@@ -1,0 +1,53 @@
+{
+  "uid": "ENG_SEN_GAME__002m55_England_Henderson",
+  "game": "ENG_SEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "2:55",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.013,
+  "V_optimal": 0.0578,
+  "V_chance": 0.0191,
+  "pct_of_optimal": 0.225,
+  "skill": -0.159,
+  "regret": 0.0448,
+  "human_regret": 0.0462,
+  "beat_player": true,
+  "margin": 0.0448,
+  "sd": 0.018,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_SEN_GAME__002m55_England_Henderson/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__002m55_England_Henderson/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__002m55_England_Henderson/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__002m55_England_Henderson/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__002m55_England_Henderson/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__002m55_England_Henderson/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__002m55_England_Henderson/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__002m55_England_Henderson/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__002m55_England_Henderson/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_SEN_GAME__002m55_England_Henderson_masked.png",
+    "player_map": "eval/prepped/ENG_SEN_GAME__002m55_England_Henderson_anon_map.png"
+  },
+  "options": {
+    "A": 0.0078,
+    "B": 0.0055,
+    "C": 0.013,
+    "D": 0.0116,
+    "SHOOT": 0.0578
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Situation:**\n\nFrom the player map, the on-ball team (Blue, marked with gold star) is attacking left to right toward x=105. Let me identify the key positions:\n\n- Gold star (on-ball player): approximately x=90, y=48\n- Teammates: A (far left), B (upper right, x~98, y~58), C (lower right, x~93, y~23), D (upper right, x~98, y~51)\n- Opponents (Red): E (x~88, y~63), H (x~90, y~48), G (x~88, y~46), K (x~93, y~36), P (x~85, y~36), M (x~100, y~37)\n\n**Defensive Shape Analysis:**\n\nThe opponent defense is clustered heavily in the right side of the field near their goal (x=88-100). Key observations:\n\n1. **H is tightly marking the on-ball player** - very close at x=90, y=48\n2. **The box is congested** - multiple defenders (H, G, K) are packed between x=85-93\n3. **D is in a dangerous advanced position** at x=98, y=51 - very close to goal\n4. **B is also advanced** at x=98, y=58\n5. **C is isolated** at x=93, y=23 - significantly lower than the main action, somewhat clear\n\n**Evaluating Options:**\n\n- **SHOOT**: From x=90 with H directly on the ball and multiple defenders in close proximity (G at x=88, K at x=93), a shot is heavily contested and likely blocked.\n\n- **PASS to D**: D is at x=98, y=51 - extremely close to goal (just 7m away). However, M is at x=100, y=37, which may be in a covering position, and the congestion suggests D might be offside or tightly marked.\n\n- **PASS to B**: B is at x=98, y=58 - also advanced but appears to be in open space higher up. B is NOT tightly marked by E (E is at y=63, slightly higher).\n\n- **PASS to C**: C is isolated at x=93, y=23, in relatively clear space away from the main defensive cluster. This is the furthest from goal but most dangerous in terms of beating defenders.\n\n- **PASS to A**: Far too far from goal.\n\n**The Critical Insight:**\n\nLooking at the defensive formation, they're stacked in the middle and upper areas (around y=36-51). **C at y=23 is in the least-defended space**, below the main defensive line. This pass beats three defenders and gives C space to operate in a dangerous position.\n\nHowever, **B at x=98, y=58** is in the most advanced position with space and could have a clearer shooting opportunity. But the congestion in the box makes this risky.\n\n**C represents the best risk-reward**: the pass is clear, C has space, and from there the team can work the ball into a more dangerous position against a defense that's already committed upfield.\n\nANSWER: C"
+}

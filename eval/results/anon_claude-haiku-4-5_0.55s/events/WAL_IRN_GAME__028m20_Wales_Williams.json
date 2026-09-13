@@ -1,0 +1,50 @@
+{
+  "uid": "WAL_IRN_GAME__028m20_Wales_Williams",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "28:20",
+  "answer": "E",
+  "astar": "B",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 7,
+  "V_model": 0.005,
+  "V_optimal": 0.0302,
+  "V_chance": 0.0124,
+  "pct_of_optimal": 0.166,
+  "skill": -0.415,
+  "regret": 0.0252,
+  "human_regret": 0.0049,
+  "beat_player": false,
+  "margin": 0.0049,
+  "sd": 0.0112,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__028m20_Wales_Williams/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m20_Wales_Williams/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m20_Wales_Williams/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m20_Wales_Williams/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__028m20_Wales_Williams_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__028m20_Wales_Williams_anon_map.png"
+  },
+  "options": {
+    "A": 0.0158,
+    "B": 0.0302,
+    "C": -0.001,
+    "D": 0.0094,
+    "E": 0.005,
+    "F": 0.0254,
+    "SHOOT": 0.0019
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense & Positioning:**\n\nLooking at the player map, the on-ball player (L, marked with gold star) is at approximately x=52, y=52 - roughly 53 meters from goal, just outside the center circle on the right side of center.\n\n**Defensive Shape:**\n- Red players are densely packed around the center circle and slightly deeper\n- J is marking tightly in front of L\n- The defensive line has multiple players (G, H, I, C, D, K) forming a compact block around x=45-52\n- The opposition goalkeeper area is well-protected\n\n**Assessing Passing Options:**\n\n- **A**: Positioned at x=35, y=25 - deep, isolated on the left flank. Long pass required, not ideal immediately.\n- **B**: At x=32, y=47 - relatively free in deeper midfield space on the left, but well away from the goal\n- **C**: At x=50, y=20 - marked/covered by defenders, in the congested center\n- **D**: At x=52, y=20 - also in the packed midfield, closely marked\n- **E**: At x=70, y=25 - this is the key player! He's advanced into space on the right side, closer to goal (70m from his own goal = 35m from opposition goal), and appears relatively free from immediate pressure\n- **F**: At x=75, y=35 - further right but slightly deeper\n\n**The Shot Option:**\nFrom 53 meters out with J closing down immediately and a packed defense ahead, a shot here has very low quality and high turnover risk.\n\n**The Best Pass:**\nE is positioned perfectly - he's the furthest player forward on the attacking team, he's in space (not tightly marked), and a pass to him moves the ball closer to goal (from 52-53m out to ~35m out) while maintaining possession security. This creates a better attacking opportunity than the congested center.\n\nThe run-up frames show L has space to play a pass right. E is the optimal recipient.\n\nANSWER: E"
+}

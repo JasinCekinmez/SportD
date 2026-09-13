@@ -1,0 +1,52 @@
+{
+  "uid": "ENG_IRN_GAME__055m04_Iran_Jahanbakhsh",
+  "game": "ENG_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "55:04",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0267,
+  "V_optimal": 0.1313,
+  "V_chance": 0.0437,
+  "pct_of_optimal": 0.203,
+  "skill": -0.194,
+  "regret": 0.1046,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1046,
+  "sd": 0.0578,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh_masked.png",
+    "player_map": "eval/prepped/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh_anon_map.png"
+  },
+  "options": {
+    "C": 0.0008,
+    "B": 0.0159,
+    "A": 0.0267,
+    "SHOOT": 0.1313
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, marked I on the map) is right at the top of the six-yard box, on the goal line side, with the keeper positioned and several red defenders swarming around.\n\nLet me read the situation:\n- The star is at roughly x=13, y=41, very close to goal but with red defenders D, F, G, E clustered tightly between him and the goal.\n- Teammate B is right next to him (x=11, y=34) but is surrounded by reds (F, G on top of him).\n- Teammate A is deeper (x=10, y=22), in space in the box with fewer immediate defenders, though H and J are near.\n- Teammate C is wide/deep (x=17, y=12), pulled out to the flank, not a threatening position.\n\nLooking at the final frame, the ball has been played across the face of goal. The star is at a very tight angle near the byline. A shot from here is nearly impossible given the keeper covers the near post and the angle is closed.\n\nThe most dangerous option is to square/cut the ball back into the central area where a teammate can attack it in front of goal. Teammate A is arriving centrally in the box, in a much better shooting position with the keeper committed to the near side. A pullback to A gives a clean look at goal because the defenders are all ball-watching and facing the wrong way.\n\nB is too congested — a pass there is likely blocked. C is too deep and wide to be a scoring threat. Shooting from the star's angle is low value.\n\nThe cutback to A breaks the defensive line open and creates the highest-value chance.\n\nANSWER: A"
+}

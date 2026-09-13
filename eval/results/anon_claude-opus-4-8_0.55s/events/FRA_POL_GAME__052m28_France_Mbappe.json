@@ -1,0 +1,52 @@
+{
+  "uid": "FRA_POL_GAME__052m28_France_Mbappé",
+  "game": "FRA_POL_GAME",
+  "stratum": "low_vaep",
+  "minute": "52:28",
+  "answer": "SHOOT",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0328,
+  "V_optimal": 0.0682,
+  "V_chance": 0.0354,
+  "pct_of_optimal": 0.481,
+  "skill": -0.08,
+  "regret": 0.0354,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0292,
+  "sd": 0.0144,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/FRA_POL_GAME__052m28_France_Mbappe/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__052m28_France_Mbappe/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__052m28_France_Mbappe/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__052m28_France_Mbappe/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__052m28_France_Mbappe/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__052m28_France_Mbappe/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__052m28_France_Mbappe/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__052m28_France_Mbappe/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__052m28_France_Mbappe/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__052m28_France_Mbappe/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/FRA_POL_GAME__052m28_France_Mbappe_masked.png",
+    "player_map": "eval/prepped/FRA_POL_GAME__052m28_France_Mbappé_anon_map.png"
+  },
+  "options": {
+    "A": 0.0345,
+    "B": 0.039,
+    "SHOOT": 0.0328
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star player is Mbappé in the box, having cut inside toward goal on the left side of the penalty area.\n\nLet me read the situation:\n\n- The star is at roughly x=87, y=50, just inside the box on the right (attacking) side.\n- Teammate A (blue) is behind/level at x=90, y=52 — deeper and marked, not a forward option.\n- Teammate B (blue) is at x=90, y=31 — central, in the box, but surrounded by defenders G (right on him) and E nearby, plus H covering. That pass would be into heavy traffic and could easily be cut out.\n- Defender D is immediately in front/beside the star (x=88, y=47), F is to the right, C is closing from behind-left.\n- The goalkeeper H is over near x=105, y=34, but the star is angled toward goal.\n\nThe star has just beaten a defender and driven into the box. He's at a decent shooting position with an open angle toward the far post. The keeper is positioned centrally/toward the near side, leaving space. Passing to B invites a turnover in a crowded central area (G and E are tight), and A is a negative option that kills the momentum.\n\nGiven Mbappé is in the box with a clear look, defenders are behind/beside rather than blocking the shooting lane, and the alternatives are congested or backward — the shot is the highest-value action here. This is exactly the kind of position he finished from.\n\nA shot from this angle, driven low/hard, beats a risky pass into three defenders around B.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "CHN_HAI_GAME__096m58_Haiti_Mondesir",
+  "game": "CHN_HAI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "96:58",
+  "answer": "C",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1489,
+  "V_optimal": 0.1489,
+  "V_chance": 0.0898,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0278,
+  "beat_player": true,
+  "margin": 0.0278,
+  "sd": 0.0388,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_HAI_GAME__096m58_Haiti_Mondesir_masked.png",
+    "player_map": "eval/prepped_women/CHN_HAI_GAME__096m58_Haiti_Mondesir_anon_map.png"
+  },
+  "options": {
+    "D": 0.0339,
+    "C": 0.1489,
+    "B": 0.0684,
+    "A": 0.0767,
+    "SHOOT": 0.1211
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation carefully.\n\n**Reading the situation:**\nThe gold star (on-ball player) is deep in the attacking third, very close to the goal line at approximately x=6, y=42. Looking at the map, the player is surrounded by a cluster of red defenders (G, H, J, K, E, I) - this is a crowded area right near the goal.\n\n**Locating teammates:**\n- **A** - not clearly on the map (may be off-frame)\n- **B** - up at x=9, y=59, out near the top of the box, fairly open\n- **C** - at x=16, y=41, just outside the penalty area, relatively open\n- **D** - at x=18, y=34, at the edge of the box near the D, has some space\n\n**Reading the defense:**\nThe star is heavily surrounded - defenders E, I, G, H, J, K are all packed tightly around the ball. The goalkeeper is positioned near the goal. From this angle (looking at the final frames), the player is near the byline in a very congested area. A shot from here is at an extremely tight angle with bodies in the way - low percentage.\n\n**Evaluating options:**\n- **SHOOT** - Too many defenders in the way, tight angle near the byline. Poor choice.\n- **B** - Far up and to the side, would require a difficult pass across traffic.\n- **C** - Positioned at x=16, y=41, this is a pullback into the middle of the box edge. There's a defender M nearby but C has separation. A cutback here is the classic high-value play.\n- **D** - Similar zone but slightly wider/deeper at y=34, less central.\n\n**Decision:**\nThe player is jammed against the byline with defenders swarming. The best play is a cutback pass to a teammate arriving centrally with space and a better shooting angle. C is the most centrally positioned target arriving into the danger zone, with the clearest lane and best shooting position facing goal.\n\nC offers a genuine shooting chance from a central position, which beats the low-percentage shot and the awkward pass to B.\n\nANSWER: C"
+}

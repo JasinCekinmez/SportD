@@ -1,0 +1,53 @@
+{
+  "uid": "ARG_RSA_GAME__050m02_Argentina_Braun",
+  "game": "ARG_RSA_GAME",
+  "stratum": "high_vaep",
+  "minute": "50:02",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 6,
+  "V_model": 0.0096,
+  "V_optimal": 0.1608,
+  "V_chance": 0.0371,
+  "pct_of_optimal": 0.06,
+  "skill": -0.222,
+  "regret": 0.1512,
+  "human_regret": 0.1484,
+  "beat_player": false,
+  "margin": 0.1459,
+  "sd": 0.052,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ARG_RSA_GAME__050m02_Argentina_Braun/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__050m02_Argentina_Braun/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__050m02_Argentina_Braun/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__050m02_Argentina_Braun/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__050m02_Argentina_Braun/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__050m02_Argentina_Braun/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__050m02_Argentina_Braun/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__050m02_Argentina_Braun/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ARG_RSA_GAME__050m02_Argentina_Braun_masked.png",
+    "player_map": "eval/prepped_women/ARG_RSA_GAME__050m02_Argentina_Braun_anon_map.png"
+  },
+  "options": {
+    "A": 0.0096,
+    "B": 0.0118,
+    "C": 0.0131,
+    "D": 0.0149,
+    "E": 0.0123,
+    "SHOOT": 0.1608
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Defensive Setup\n\nLooking at the player map, I can see:\n- **Opponent positioning**: Red defenders F, G, and M are positioned deep, with G highest up the pitch around y=50, F at y=36, and M at y=34\n- **On-ball team clustering**: Blue teammates A, B, C, D, E are tightly grouped in the penalty area around x=88-95, y=25-35\n- **Ball position**: The gold star (on-ball player) is at approximately x=88, y=30\n\n## Space and Coverage Analysis\n\nThe defensive line is relatively compact and positioned between the ball and the goal line. Let me evaluate each passing option:\n\n- **A**: Positioned at x=86, y=31 - very close to the ball, slightly deeper and to the left. Limited space to receive and turn.\n- **B**: At x=92, y=29 - to the right of the ball carrier, but very close to opposing defender M (x=94, y=34). Would be tightly marked.\n- **C**: At x=91, y=32 - near B, similarly tight to the defenders.\n- **D**: At x=89, y=26 - deeper in the box, in a potentially dangerous position to receive.\n- **E**: Not clearly visible in the immediate danger zone on the map.\n\n## Shot Assessment\n\nFrom x=88, y=30 (approximately 17-18 meters from goal, slightly right of center), there is:\n- A congested penalty area with multiple defenders (F at x=90, G at x=89, M at x=94)\n- Limited sight lines given the cluster of blue and red bodies\n- The goalkeeper visible in frame\n- No obvious clear shooting lane\n\n## The Critical Issue\n\nAll nearby teammates are tightly marked or have no space to do anything productive. This is a congested situation where the on-ball player is receiving the ball in a crowded area with limited options. However, a rushed shot from this congested position with defenders closing in is unlikely to generate a quality chance.\n\n**Best option**: The on-ball player should pass to **A** to maintain possession, keep the ball moving, and look to recycle play. From the run-up frames, there's movement happening that suggests continuation of the attacking move rather than forcing an immediate shot in a congested box.\n\nANSWER: A"
+}

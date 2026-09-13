@@ -1,0 +1,43 @@
+{
+  "uid": "AUS_FRA_GAME__081m36_Australia_Kerr",
+  "game": "AUS_FRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "81:36",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0322,
+  "V_optimal": 0.1232,
+  "V_chance": 0.055,
+  "pct_of_optimal": 0.261,
+  "skill": -0.335,
+  "regret": 0.091,
+  "human_regret": 0.091,
+  "beat_player": false,
+  "margin": 0.0594,
+  "sd": 0.0349,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_FRA_GAME__081m36_Australia_Kerr_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__081m36_Australia_Kerr_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__081m36_Australia_Kerr_anon_map.png"
+  },
+  "options": {
+    "A": 0.0367,
+    "B": 0.0192,
+    "C": 0.0638,
+    "E": 0.0322,
+    "SHOOT": 0.1232
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (J) is in a central, threatening position inside the penalty box, approximately 10-12 meters from the goal. However, there are several immediate defenders converging on J. Defender I is directly in front, likely in a position to block a shot. Defender K is also very close to J's right, further limiting shooting angles. Defender F is to J's left, near teammate B.\n\nLet's analyze the options:\n\n1.  **SHOOT:** While J is in a good central location, the immediate pressure from I, K, and F makes a clean shot difficult. There's a high risk of the shot being blocked by the converging defenders, and the goalkeeper (M) appears well-positioned.\n\n2.  **PASS to A:** A is far wide on the left, outside the box. This pass would move the ball away from the immediate goal threat and reduce the scoring urgency. It's not the best option from this dangerous position.\n\n3.  **PASS to B:** B is inside the box, but defender F is positioned almost directly between J and B, making this pass risky and likely to be intercepted or blocked. Even if B receives it, F is close enough to immediately pressure B.\n\n4.  **PASS to C:** C is outside the box and further away from the goal than J. Similar to passing to A, this would move the ball away from the most dangerous area and decrease the immediate scoring opportunity.\n\n5.  **PASS to E:** E is an excellent option. E is very close to J, inside the penalty box, and appears to be unmarked. There are no red players directly between J and E. The quick pass would bypass the defenders who are converging on J, creating space and time for E. From E's position, a shot would be viable and potentially less contested. E is well-placed to receive the ball and then either take a shot with a better angle and less immediate pressure, or make a further play. This short, low-risk pass maximizes the chance of creating a clear scoring opportunity from a dangerous area by exploiting the defensive focus on the ball carrier.\n\nGiven the tight marking on J, passing to E offers the best combination of low risk (short pass, unmarked teammate) and high reward (teammate in a dangerous area with more space for a follow-up action).\n\nANSWER: E"
+}

@@ -1,0 +1,42 @@
+{
+  "uid": "WAL_ENG_GAME__039m38_England_Kane",
+  "game": "WAL_ENG_GAME",
+  "stratum": "medium_vaep",
+  "minute": "39:38",
+  "answer": "A",
+  "astar": "B",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0145,
+  "V_optimal": 0.0565,
+  "V_chance": 0.0301,
+  "pct_of_optimal": 0.257,
+  "skill": -0.591,
+  "regret": 0.042,
+  "human_regret": 0.0241,
+  "beat_player": false,
+  "margin": 0.0215,
+  "sd": 0.0156,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/WAL_ENG_GAME__039m38_England_Kane_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/WAL_ENG_GAME/medium_vaep/labeled_image/039m38_England_Kane.png의 사본.png",
+    "player_map": "annotation_videos/WAL_ENG_GAME/medium_vaep/labeled_image/039m38_England_Kane.png의 사본.png"
+  },
+  "options": {
+    "C": 0.0144,
+    "B": 0.0565,
+    "A": 0.0145,
+    "SHOOT": 0.035
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To find the best option for the player on the ball (Harry Kane), we analyze the positions of his teammates and the defensive shape of Wales:\n\n1. **Assess the space and defenders:** Kane is driving forward toward the center-left edge of the penalty area. The Welsh defenders are backtracking but shifting their focus toward Kane to close down his shooting angle. \n2. **Evaluate the options:**\n   - **SHOOT:** A shot from this position is not ideal because a defender is directly in front of Kane, ready to block, and the goalkeeper is well-positioned.\n   - **Pass to B (middle/trailing midfielder):** This player is positioned further back and passing to them would slow down the momentum of the counter-attack.\n   - **Pass to C (right flank):** This player is too wide and far back to present an immediate goalscoring threat.\n   - **Pass to A (Phil Foden, left side):** Foden is running into the left side of the penalty area completely unmarked. The defender closest to him is caught narrow, leaving a massive gap of open space inside the box. A simple diagonal pass into Foden's path gives him a clear, high-probability scoring opportunity against the goalkeeper.\n\nTherefore, passing to teammate **A** is the most effective decision to maximize the chance of scoring.\n\nANSWER: A"
+}

@@ -1,0 +1,50 @@
+{
+  "uid": "MAR_ESP_GAME__034m50_Spain_Moreno",
+  "game": "MAR_ESP_GAME",
+  "stratum": "high_vaep",
+  "minute": "34:50",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0037,
+  "V_optimal": 0.0443,
+  "V_chance": 0.0179,
+  "pct_of_optimal": 0.084,
+  "skill": -0.537,
+  "regret": 0.0406,
+  "human_regret": 0.0331,
+  "beat_player": false,
+  "margin": 0.0253,
+  "sd": 0.0131,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped/MAR_ESP_GAME__034m50_Spain_Moreno_masked.png",
+    "player_map": "eval/prepped/MAR_ESP_GAME__034m50_Spain_Moreno_anon_map.png"
+  },
+  "options": {
+    "D": 0.0037,
+    "C": 0.019,
+    "B": 0.0092,
+    "A": 0.0132,
+    "SHOOT": 0.0443
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation step by step.\n\n**Reading the Position:**\n- The on-ball player (gold star) is in the left attacking third, roughly 18-20 meters from goal\n- Blue team is attacking left (toward x=0)\n- The opponent's goal is on the left side of the map\n\n**Analyzing the Defense:**\nLooking at the red defensive shape:\n- Heavy congestion in the central/left area where the ball carrier is located\n- Multiple red defenders (I, H, R, A, K) are clustered around the ball\n- The defense is compact and well-organized in the immediate area\n\n**Analyzing Available Passes:**\n\n- **A (far left)**: Appears to be a defender or deeper player, likely not well-positioned for a forward attack\n- **B (upper left area)**: Outside the frame or very marginal positioning\n- **C (center-back area)**: Central position, appears to be a midfielder/back, not in an advanced attacking position\n- **D (upper right area)**: Most advanced blue player visible, in space on the right side of the field - appears free of immediate defenders and in a more dangerous attacking position\n- **N (near D)**: Close to D\n\n**The Shooting Option:**\nFrom 18-20 meters out with a congested box and multiple defenders pressing, a shot here is low-probability. The defense is compact and organized.\n\n**The Best Pass:**\n**D** is the standout option. Looking at the map and the run-up frames:\n- D is the most advanced player in space\n- D is free of immediate red pressure\n- D is positioned to receive the ball in a more dangerous area\n- This creates a quick 2v1 or better situation with fewer defenders between D and goal\n- It's a forward pass that maintains attacking momentum\n\n**Why Not the Alternatives:**\n- Shooting is premature with organized defense\n- Other options are either deeper or more congested\n- D offers the clearest path to a higher-quality chance\n\nANSWER: D"
+}

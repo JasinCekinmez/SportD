@@ -1,0 +1,43 @@
+{
+  "uid": "CMR_SRB_GAME__043m47_Cameroon_Mbeumo",
+  "game": "CMR_SRB_GAME",
+  "stratum": "medium_vaep",
+  "minute": "43:47",
+  "answer": "SHOOT",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0094,
+  "V_optimal": 0.0123,
+  "V_chance": 0.0054,
+  "pct_of_optimal": 0.764,
+  "skill": 0.58,
+  "regret": 0.0029,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0029,
+  "sd": 0.0049,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CMR_SRB_GAME__043m47_Cameroon_Mbeumo_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CMR_SRB_GAME__043m47_Cameroon_Mbeumo_masked.png",
+    "player_map": "eval/prepped/CMR_SRB_GAME__043m47_Cameroon_Mbeumo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0009,
+    "B": 0.0017,
+    "C": 0.0027,
+    "D": 0.0123,
+    "SHOOT": 0.0094
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central attacking position, just outside the opponent's penalty area, around 25-30 yards from goal. He is facing immediate pressure from opponents H and G. The on-ball team is attacking left to right.\n\nLet's analyze the options:\n\n*   **Pass to A:** Player A is deep in midfield, behind the ball carrier, and marked by F. A pass back to A would move the ball away from the goal and slow down the attack, making it less likely to score soon.\n*   **Pass to B:** Player B is wide on the left flank, quite far from the goal. A long pass to B would also move the ball away from the central danger area. While B might have some space after receiving, it's not a direct route to a quick scoring opportunity.\n*   **Pass to D:** Player D is ahead and slightly to the left of the ball carrier, but he is very tightly marked by opponent K, who is positioned between the ball carrier and D. A pass to D carries a high risk of immediate interception, which would result in a \"cheap\" turnover of possession in a dangerous area, potentially leading to a counter-attack.\n*   **SHOOT:** The ball carrier is in a central position, which is a typical area for a shot. While opponent H is closing down and blocking the direct path to goal, a powerful shot might get through, deflect, or be spilled by the goalkeeper, creating a rebound opportunity. Even if the shot is blocked, it could go out for a corner kick, which is still an attacking outcome and not a \"cheap\" loss of possession. Given the tight marking on D, attempting a shot, despite the low probability of scoring directly, is less likely to result in a \"cheap\" turnover for the opponents compared to a risky pass to D. It's a direct action towards scoring.\n\nConsidering the objective of scoring soon without giving the ball away cheaply:\n*   Passes to A or B move the ball away from the immediate scoring zone.\n*   The pass to D is very high risk and likely to be intercepted, leading to a cheap turnover.\n*   A shot, though potentially blocked, is a direct attempt on goal and might lead to a corner or rebound, which are still attacking opportunities. It's a more proactive option than trying to force a pass to a tightly marked teammate.\n\nTherefore, the shot, despite the defenders in the way, represents the most direct attempt to score and potentially avoids a cheap turnover compared to the pass to D.\n\nANSWER: SHOOT"
+}

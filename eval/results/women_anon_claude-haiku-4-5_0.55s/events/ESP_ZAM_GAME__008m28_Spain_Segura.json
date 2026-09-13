@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_ZAM_GAME__008m28_Spain_Segura",
+  "game": "ESP_ZAM_GAME",
+  "stratum": "low_vaep",
+  "minute": "8:28",
+  "answer": "C",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.097,
+  "V_optimal": 0.097,
+  "V_chance": 0.0338,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0388,
+  "sd": 0.0301,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_ZAM_GAME__008m28_Spain_Segura/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__008m28_Spain_Segura/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__008m28_Spain_Segura/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__008m28_Spain_Segura/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__008m28_Spain_Segura/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__008m28_Spain_Segura/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__008m28_Spain_Segura/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__008m28_Spain_Segura/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__008m28_Spain_Segura/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_ZAM_GAME__008m28_Spain_Segura_masked.png",
+    "player_map": "eval/prepped_women/ESP_ZAM_GAME__008m28_Spain_Segura_anon_map.png"
+  },
+  "options": {
+    "A": 0.0072,
+    "B": 0.0309,
+    "C": 0.039,
+    "SHOOT": 0.0582
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Defensive Shape & Positioning\n\nFrom the player map and video sequence:\n- **Opponent D** is deep and right-sided\n- **Opponent E** is central-left \n- **Opponent F** is tight to the ball carrier (marked closely)\n- **Opponent I** is central, deeper\n- **Opponent K** is right-back, covering the flank\n- **Opponent J** appears to be goalkeeper\n\nThe white team is defending a congested box area with most defensive pressure on the immediate ball carrier.\n\n## Teammate Availability\n\n**Player A (left)**: Positioned around x=60, y=28. Clearly **offside** - well in front of the ball (x=90) and behind the defensive line. Not viable.\n\n**Player B (center-right, x=92, y=42)**: Making a diagonal run into the attacking third. Only **slightly deeper than the ball carrier** in terms of field position. While advancing, B appears close to an onside position given opponent I's positioning deeper.\n\n**Player C (upper right, x=89, y=46)**: Highest positioned teammate, advancing well into the attacking box area. Less congested with immediate defensive pressure.\n\n## Space & Shooting Assessment\n\n**Shooting option**: The ball carrier is at x=90, approximately 15 meters from goal. Opponent F is tightly marking, and opponent K is nearby. The angle is narrow and defenders are compact around the ball. A shot here faces significant obstruction with low probability of reaching the target cleanly.\n\n## Best Pass\n\n**Pass to C**: C is in an advanced position with space to receive and operate in the attacking third. C is not clearly offside (opponent D is well-tracked) and receives the ball in a more open area than the current congested possession. This move breaks the immediate defensive press and creates a cleaner shooting opportunity.\n\nANSWER: C"
+}

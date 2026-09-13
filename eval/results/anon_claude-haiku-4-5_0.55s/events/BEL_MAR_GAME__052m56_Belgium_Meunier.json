@@ -1,0 +1,51 @@
+{
+  "uid": "BEL_MAR_GAME__052m56_Belgium_Meunier",
+  "game": "BEL_MAR_GAME",
+  "stratum": "low_vaep",
+  "minute": "52:56",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0338,
+  "V_optimal": 0.0783,
+  "V_chance": 0.0445,
+  "pct_of_optimal": 0.432,
+  "skill": -0.317,
+  "regret": 0.0445,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0445,
+  "sd": 0.0257,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__052m56_Belgium_Meunier_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__052m56_Belgium_Meunier_anon_map.png"
+  },
+  "options": {
+    "A": 0.0214,
+    "B": 0.0783,
+    "SHOOT": 0.0338
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n## Reading the Situation\n\n**Player on Ball (D):** Located at approximately x=85, y=15 on the map, in a dangerous advanced position near the opponent's penalty area.\n\n**Defensive Shape:** \n- Red C is marking Blue A tightly at around x=90, y=35\n- Red B is nearby at x=93, y=33\n- Red E is at x=88, y=25\n- Red G is at x=100, y=31\n- The goalkeeper (blue) is visible on the goal line\n\n**Available Passing Options:**\n- **Blue A** (x=90, y=35): Tightly marked by Red C. Very little space. High risk of interception.\n- **Blue B** (x=93, y=33): Also closely marked, in congested area. Limited shooting angle if he receives.\n\n**The Shot Opportunity:**\nPlayer D is at x=85, y=15 - approximately 20 yards from goal, slightly to the left of the penalty area. This is a shooting position. Looking at the defensive configuration:\n- D has clear space to strike\n- The ball is at his feet\n- He appears to be in a relatively open pocket compared to his teammates\n- The angle is reasonable for a shot on goal\n\n## Analysis\n\n**Why not pass?**\n- Both A and B are tightly marked by multiple defenders\n- Passing to either creates a high turnover risk\n- Neither teammate appears to have a clear shooting opportunity if they receive\n\n**Why shoot?**\n- D is in a dangerous area with space\n- Direct attempt on goal from this range (roughly 20 yards, central-right of goal) is a legitimate chance\n- The shot bypasses the congested defensive shape\n- From the run-up frames, D appears to have good momentum and positioning\n- Goalkeeper is set but D has a reasonable attempt angle\n\nThe key principle: when teammates are marked and you have space with a shooting opportunity, taking the shot is often better than forcing a pass to a marked player.\n\nANSWER: SHOOT"
+}

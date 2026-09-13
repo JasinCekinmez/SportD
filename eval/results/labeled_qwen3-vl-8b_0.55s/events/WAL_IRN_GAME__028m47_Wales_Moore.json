@@ -1,0 +1,49 @@
+{
+  "uid": "WAL_IRN_GAME__028m47_Wales_Moore",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "28:47",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0392,
+  "V_optimal": 0.0392,
+  "V_chance": 0.0117,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0133,
+  "beat_player": true,
+  "margin": 0.0304,
+  "sd": 0.0139,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "annotation_videos/WAL_IRN_GAME/medium_vaep/labeled_image/028m47_Wales_Moore.png",
+    "player_map": "annotation_videos/WAL_IRN_GAME/medium_vaep/labeled_image/028m47_Wales_Moore.png"
+  },
+  "options": {
+    "A": 0.0021,
+    "B": 0.0066,
+    "C": 0.0016,
+    "D": 0.0088,
+    "SHOOT": 0.0392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (L) is in a dangerous position, deep in his own half, surrounded by multiple defenders (K, J, and others nearby). The immediate threat is that he is being tightly marked and has very little time or space to make a decision. The most obvious alternative is to pass, but the available teammates (A, B, C, D) are all either far away, out of position, or not in a position to receive the ball under pressure.\n\nLooking at the options:\n- Passing to A: A is on the left flank, but is at least 20-25 yards away and not in a central position to exploit the space. The defenders are converging on the center, making a pass to A risky and likely to be intercepted.\n- Passing to B: B is further up the field but is also being marked and is not in a position to create a clear scoring opportunity.\n- Passing to C: C is in a central position but is also being pressured by defenders and is not in a position to receive the ball and turn it into an attack.\n- Passing to D: D is in a central position but is also being pressured by defenders and is not in a position to receive the ball and turn it into an attack.\n\nThe only viable option is to SHOOT. The player on the ball (L) is in a position where he has a clear shot at goal. The defenders are not in a position to block the shot, and the goalkeeper is not in a position to save the shot. The shot is the best option to score a goal and to put pressure on the opposing team.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,42 @@
+{
+  "uid": "JPN_CRC_GAME__024m12_Japan_Naomoto",
+  "game": "JPN_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "24:12",
+  "answer": null,
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0106,
+  "V_optimal": 0.0876,
+  "V_chance": 0.038,
+  "pct_of_optimal": 0.121,
+  "skill": -0.553,
+  "regret": 0.077,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.054,
+  "sd": 0.0332,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/JPN_CRC_GAME__024m12_Japan_Naomoto_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/JPN_CRC_GAME__024m12_Japan_Naomoto_masked.png",
+    "player_map": "eval/prepped_women/JPN_CRC_GAME__024m12_Japan_Naomoto_anon_map.png"
+  },
+  "options": {
+    "A": 0.0106,
+    "B": 0.0203,
+    "C": 0.0336,
+    "SHOOT": 0.0876
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at the edge of the penalty area, slightly to the right of the center. She has just received the ball and is under immediate pressure from opponent E, who is directly in her shooting lane. Opponents H and F are also very close, limiting her space.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** A shot from this position is generally feasible, but opponent E is directly in front of the player on the ball, making a clear shot at goal extremely difficult and highly likely to be blocked. Opponents H and F are also nearby, further crowding the area. Attempting to shoot through this dense defensive line would likely result in a blocked shot, which could easily lead to the ball being lost or a counter-attack.\n\n2.  **PASS to A:** Teammate A is very far back and wide on the left wing, deep in their own half. A pass to A would kill any attacking momentum and move the team away from the goal, effectively giving up the attacking opportunity. This is not a viable option for scoring soon.\n\n3.  **PASS to C:** Teammate C is inside the penalty area but is heavily marked by two opponents, I and G. A pass to C would be very high risk, almost certainly leading to an interception or the ball being won by the defenders.\n\n4.  **PASS to B:** Teammate B is inside the penalty area, making a run towards the goal. Opponent D is positioned between the player on the ball and B, tracking B's movement. While D is in the vicinity, B is still actively running into a dangerous space. A well-weighted through ball played *into the space ahead of B*, rather than directly to B's feet, could bypass D and allow B to run onto it, potentially putting her in a one-on-one situation with the goalkeeper or a clear shooting opportunity. This pass requires good vision and execution, but it offers the highest potential reward for creating a high-quality scoring chance. The risk of interception by D is present, but it's a calculated risk with a significant upside compared to a highly improbable shot or passes to other marked teammates.\n\n**Conclusion:**\nGiven that a direct shot is likely to be blocked, and other passing options are either too far or too heavily marked, a well-executed through pass to B represents the best opportunity to unlock the defense and create a high-percentage scoring chance. It is the most strategic option to \"score soon without giving the ball away cheaply,\" as a successful pass to B offers a clear path to goal.\n\nThe final answer is $\\boxed{B}$"
+}

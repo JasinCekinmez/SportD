@@ -1,0 +1,41 @@
+{
+  "uid": "BEL_MAR_GAME__090m00_Morocco_Hamdallah",
+  "game": "BEL_MAR_GAME",
+  "stratum": "low_vaep",
+  "minute": "90:00",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0389,
+  "V_optimal": 0.1024,
+  "V_chance": 0.0709,
+  "pct_of_optimal": 0.38,
+  "skill": -1.018,
+  "regret": 0.0635,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0309,
+  "sd": 0.0263,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_MAR_GAME__090m00_Morocco_Hamdallah_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/BEL_MAR_GAME/low_vaep/labeled_image/090m00_Morocco_Hamdallah.png",
+    "player_map": "annotation_videos/BEL_MAR_GAME/low_vaep/labeled_image/090m00_Morocco_Hamdallah.png"
+  },
+  "options": {
+    "B": 0.0389,
+    "A": 0.0715,
+    "SHOOT": 0.1024
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (with the gold dot) has dribbled deep into the penalty area near the goal line. \n\nFrom this extremely tight angle, a **SHOOT** option is highly unlikely to succeed, as the goalkeeper (C) is covering the near post and defender (D) is blocking the direct path to goal.\n\nPassing to teammate **A** is also risky because defender **E** is tightly marking him near the six-yard box.\n\nTeammate **B** is arriving completely unmarked in the center of the penalty area. A cutback pass to **B** exploits the open space and provides a teammate with a high-probability, first-time shooting opportunity with a clear view of the goal.\n\nANSWER: B"
+}

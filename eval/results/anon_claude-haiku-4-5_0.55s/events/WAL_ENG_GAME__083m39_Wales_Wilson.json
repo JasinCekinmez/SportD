@@ -1,0 +1,52 @@
+{
+  "uid": "WAL_ENG_GAME__083m39_Wales_Wilson",
+  "game": "WAL_ENG_GAME",
+  "stratum": "high_vaep",
+  "minute": "83:39",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 7,
+  "V_model": 0.008,
+  "V_optimal": 0.068,
+  "V_chance": 0.016,
+  "pct_of_optimal": 0.118,
+  "skill": -0.154,
+  "regret": 0.06,
+  "human_regret": 0.0564,
+  "beat_player": false,
+  "margin": 0.0549,
+  "sd": 0.0202,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_ENG_GAME__083m39_Wales_Wilson_masked.png",
+    "player_map": "eval/prepped/WAL_ENG_GAME__083m39_Wales_Wilson_anon_map.png"
+  },
+  "options": {
+    "A": 0.0026,
+    "B": 0.0035,
+    "C": 0.008,
+    "D": 0.0054,
+    "E": 0.013,
+    "F": 0.0116,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Situation\n\n**Position & Space:**\n- The player on the ball (M) is just outside the penalty area on the right wing, approximately 90m along the pitch\n- The goal is at x=105, so he's roughly 15 meters from goal\n- The defense is compact and well-positioned around him\n\n**Defensive Shape:**\n- Red players O, I, K, and C form a tight cluster around the ball carrier\n- Red defenders G, H, A, J, P, N, and Q are spread across the penalty area and in deep positions\n- The goalkeeper is in position\n\n**Available Passing Options:**\n- **B** (around 75m, 50m): Central midfielder, relatively unmarked but deep\n- **A** (around 60m, 42m): Central midfielder, even deeper, less useful for an immediate attacking move\n- **C** (around 85m, 48m): Attacking midfielder, well-positioned but behind the ball slightly\n- **D** (around 90m, 30m): Fullback, very deep\n- **E** (around 60m, 20m): Well back in defensive territory\n- **F** (not clearly visible/marked)\n\n## Shot Assessment\nFrom 15 meters out, slightly to the right of center, with several defenders closing in and the keeper alert, a shot here has:\n- Low accuracy (defenders are dense)\n- Moderate power potential\n- High interception risk\n- Limited angle (tight to the goal line)\n\n## Passing vs. Shooting\n\n**Why a Pass is Better:**\n- Multiple defenders (O, I, K, C) are converging on the ball immediately—shooting risks a block\n- **C** has just moved into an advanced attacking position (85m, 48m) and appears fresher/better positioned\n- B is unmarked in midfield and could distribute to other runners\n- The ball is still in motion; a composed pass maintains momentum better than a contested shot from this angle\n\n**Why Not Other Passes:**\n- A and D are too deep/too far back for an immediate threat\n- E is in defensive territory\n\n**The Best Option:**\n**C** is the most advanced attacker, well-positioned to continue the attack with a better angle or create space. A quick pass allows the attack to maintain its momentum and possibly find an even clearer chance.\n\nANSWER: C"
+}

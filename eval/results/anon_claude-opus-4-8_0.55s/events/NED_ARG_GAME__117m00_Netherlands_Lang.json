@@ -1,0 +1,53 @@
+{
+  "uid": "NED_ARG_GAME__117m00_Netherlands_Lang",
+  "game": "NED_ARG_GAME",
+  "stratum": "medium_vaep",
+  "minute": "117:00",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 6,
+  "V_model": 0.0148,
+  "V_optimal": 0.0398,
+  "V_chance": 0.0158,
+  "pct_of_optimal": 0.372,
+  "skill": -0.041,
+  "regret": 0.025,
+  "human_regret": 0.0206,
+  "beat_player": false,
+  "margin": 0.0206,
+  "sd": 0.0115,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ARG_GAME__117m00_Netherlands_Lang_masked.png",
+    "player_map": "eval/prepped/NED_ARG_GAME__117m00_Netherlands_Lang_anon_map.png"
+  },
+  "options": {
+    "A": 0.0014,
+    "B": 0.005,
+    "C": 0.0148,
+    "D": 0.0192,
+    "E": 0.0145,
+    "SHOOT": 0.0398
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Looking at this situation:\n\n**The ball carrier (gold star)** is at roughly x=88, y=48, near the edge of the box on the right side, surrounded by defenders H and I directly adjacent, with J behind. This is a very congested area.\n\n**Available teammates:**\n- **A** (x=68, y=48): far back, deep in midfield - safe but goes backward, no threat\n- **B** (x=71, y=42): also deep midfield - backward pass, no immediate danger\n- **C** (x=92, y=50): just ahead and to the right, but tightly marked by J and near the touchline/box edge - a tough pass through defenders\n- **D** (x=95, y=32): inside the box, but surrounded by L, M defenders - heavily covered\n- **E** (x=98, y=22): deep in the box near the goal line, but tightly marked by K right next to him - covered\n\n**Reading the defence:** The star is swarmed (H, I immediately, J close). There's no shot lane - defenders block the path and the angle from x=88, y=48 is wide. Options C, D, E are all in dangerous positions but each is marked.\n\n**Best choice:** C is closest to goal and continues the attack in a dangerous zone. However C is marked by J. Looking at the run-up frames, the ball carrier is being pressed and needs a quick release. D is central in the box but bracketed by two defenders. E is right on the goal line, tightly marked.\n\nGiven the pressure and that a shot from a tight angle surrounded by defenders would likely be blocked, the pass that keeps possession and advances toward goal while the defenders are still recovering is to **C**, who is highest and can attack the byline/cutback despite J's presence - it's the most progressive option that doesn't force the ball into a fully collapsed box.\n\nANSWER: C"
+}

@@ -1,0 +1,43 @@
+{
+  "uid": "ENG_SEN_GAME__040m39_England_Kane",
+  "game": "ENG_SEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:39",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0646,
+  "V_optimal": 0.1961,
+  "V_chance": 0.069,
+  "pct_of_optimal": 0.329,
+  "skill": -0.034,
+  "regret": 0.1315,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1315,
+  "sd": 0.0767,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_SEN_GAME__040m39_England_Kane_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_SEN_GAME__040m39_England_Kane_masked.png",
+    "player_map": "eval/prepped/ENG_SEN_GAME__040m39_England_Kane_anon_map.png"
+  },
+  "options": {
+    "A": 0.0646,
+    "B": 0.0177,
+    "C": 0.0493,
+    "D": 0.0171,
+    "SHOOT": 0.1961
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (T-J, gold star) is driving into the penalty area from the right. A direct shot is largely blocked by opponent O-M, who is positioned directly between T-J and the goal. The angle for T-J is also not ideal.\n\nLet's evaluate the passing options:\n*   **PASS to B:** Teammate T-B is very wide and deep, outside the penalty area. Passing to T-B would lose all attacking momentum and take the ball away from a dangerous area. This is not a good option.\n*   **PASS to C or D:** Teammates T-C and T-D are positioned deep in the box, very close to the goal line on the right side. They are heavily marked by opponents O-K and O-L, who are goal-side. A pass to either T-C or T-D would be difficult to execute, likely intercepted, and even if successful, would leave the teammate with a very acute angle to shoot from, or force them to cut back. This is not the best option for scoring soon.\n*   **PASS to A:** Teammate T-A is making a run towards the penalty spot area, into a central and dangerous position. While T-A is being tracked by opponent O-F, O-F is slightly behind T-A. A quick, accurate pass from T-J, weighted slightly ahead of T-A, could allow T-A to connect with the ball in stride, giving them a clear shooting opportunity from a central position, arguably better than T-J's current position. T-A would be in a position to take a first-time shot or set themselves up for a strike before O-F can fully recover or O-M can shift across.\n\nComparing the best options:\n*   **SHOOT (T-J):** Low probability due to O-M's blocking position and the angle.\n*   **PASS to A:** Offers a higher probability of creating a clear scoring chance for T-A in a central location, provided the pass is accurate and timely. T-A is moving into space and has momentum towards goal.\n\nTherefore, the best choice is to pass to T-A.\n\nANSWER: A"
+}

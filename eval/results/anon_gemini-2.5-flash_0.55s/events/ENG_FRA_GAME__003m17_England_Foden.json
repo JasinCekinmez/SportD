@@ -1,0 +1,43 @@
+{
+  "uid": "ENG_FRA_GAME__003m17_England_Foden",
+  "game": "ENG_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "3:17",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1,
+  "V_optimal": 0.1,
+  "V_chance": 0.0336,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0316,
+  "sd": 0.046,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_FRA_GAME__003m17_England_Foden_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_FRA_GAME__003m17_England_Foden_masked.png",
+    "player_map": "eval/prepped/ENG_FRA_GAME__003m17_England_Foden_anon_map.png"
+  },
+  "options": {
+    "A": -0.0,
+    "B": -0.0001,
+    "C": -0.0001,
+    "D": 0.0684,
+    "SHOOT": 0.1
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball, Harry Kane (#9), is in a prime central position just outside the 18-yard box. For a world-class striker like Kane, this is a dangerous area from which he can score.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** Kane is facing the goal, and while two defenders (F and G) are closing in, they have not yet fully blocked his shooting lane. A quick, powerful shot from this distance can often beat the goalkeeper, especially if taken before the defenders can properly set themselves. The shot offers the most direct and immediate threat to score. Given Kane's ability, this is a high-percentage opportunity.\n\n2.  **PASS to A:** Player A is inside the box, slightly to the left, and appears to have some space initially, but defender F is also moving towards that area. A pass to A would need to be threaded through the closing defenders (F and G). If successful, A would then need to control the ball and potentially take a shot from a slightly wider angle, or make another pass. This introduces additional steps and risk compared to a direct shot.\n\n3.  **PASS to B:** Player B is behind the ball carrier and slightly to the right. This would be a backward pass, moving the ball away from the most threatening area and reducing the immediate goal threat.\n\n4.  **PASS to C:** Player C is wide right and much deeper, covered by defender K. A pass to C would shift the attack away from the central area, requiring a significant build-up to re-enter a dangerous zone. This is not an immediate goal-scoring option.\n\n5.  **PASS to D:** Player D is inside the box but is very tightly marked by defender L. A pass to D would be high risk, likely intercepted or putting D under immediate pressure with no clear shot.\n\n**Conclusion:**\nConsidering the player's position, his proven scoring ability, and the immediate proximity to the goal, a shot is the most decisive and threatening action. While defenders are closing, Kane has a window to take a direct shot, which maximizes the chance of scoring quickly without the added complexity and risk of a through pass to A, or the reduction of threat from passes to B, C, or D.\n\nANSWER: SHOOT"
+}

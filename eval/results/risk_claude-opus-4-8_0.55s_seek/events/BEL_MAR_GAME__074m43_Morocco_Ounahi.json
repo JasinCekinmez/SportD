@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_MAR_GAME__074m43_Morocco_Ounahi",
+  "game": "BEL_MAR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "74:43",
+  "answer": "B",
+  "astar": "A",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0305,
+  "V_optimal": 0.0357,
+  "V_chance": 0.0201,
+  "pct_of_optimal": 0.854,
+  "skill": 0.667,
+  "regret": 0.0052,
+  "human_regret": 0.0051,
+  "beat_player": false,
+  "margin": 0.0051,
+  "sd": 0.0125,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__074m43_Morocco_Ounahi_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__074m43_Morocco_Ounahi_anon_map.png"
+  },
+  "options": {
+    "C": 0.0077,
+    "B": 0.0305,
+    "A": 0.0357,
+    "SHOOT": 0.0065
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this counter-attacking situation carefully.\n\n**The situation:** The gold star (player 7, Ziyech-type position) is on the ball in a fast counter-attack, attacking right to left toward goal (x=0). This is Morocco countering against Belgium.\n\n**Reading the defence:**\n- The star is at roughly (34, 53), surrounded by red defenders but with space ahead\n- Red defenders G, F, E, I, D are clustered on the left side (defensive third)\n- The goal is at x=0, still ~34m away\n\n**Reading the teammates:**\n- **A** is at (24, 43) — advanced, closer to goal, but tightly marked between E (red) just below and D (red) near the box. A is fairly boxed in.\n- **B** is at (24, 28) — on the far left/wide, ahead of the star, with only H (red) near. B has space on the flank in an advanced position.\n- **C** is at (34, 68) — level with the star but wide on the near touchline, marked closely by J (red) right beside him. C is covered and offers no penetration.\n\n**The analysis:**\nThe star has red bodies immediately around him (M is right on him). Holding won't help. A shot from 34m through traffic is not on.\n\nPlayer C is marked by J and going backward/sideways — low value. Player A is the natural attacking option but is congested between two defenders (E and D), making that pass risky and low-upside.\n\nPlayer B is the ambitious, penetrating choice: B is wide left, advanced beyond most of Belgium's scrambling defenders, with only H nearby. A ball played into B's path down the left releases him behind the collapsing defensive block, creating a genuine goal-scoring attack from the flank rather than running into the crowded central cluster.\n\nThe pass to B breaks the defensive shape and exploits the open left channel where the counter has the most upside.\n\nANSWER: B"
+}

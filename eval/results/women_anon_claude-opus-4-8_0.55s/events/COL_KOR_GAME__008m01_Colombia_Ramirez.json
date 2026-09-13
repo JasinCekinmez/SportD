@@ -1,0 +1,53 @@
+{
+  "uid": "COL_KOR_GAME__008m01_Colombia_Ramírez",
+  "game": "COL_KOR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "8:01",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0266,
+  "V_optimal": 0.067,
+  "V_chance": 0.0426,
+  "pct_of_optimal": 0.397,
+  "skill": -0.656,
+  "regret": 0.0404,
+  "human_regret": 0.0002,
+  "beat_player": false,
+  "margin": 0.0014,
+  "sd": 0.0205,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/COL_KOR_GAME__008m01_Colombia_Ramirez_masked.png",
+    "player_map": "eval/prepped_women/COL_KOR_GAME__008m01_Colombia_Ramírez_anon_map.png"
+  },
+  "options": {
+    "A": 0.0181,
+    "B": 0.0357,
+    "C": 0.0266,
+    "D": 0.0656,
+    "SHOOT": 0.067
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in the box near the byline at roughly x=97, y=48, right up against the goal line area with defenders swarming.\n\nLet me read the situation:\n\n- The star is at a very tight angle, close to the byline on the right side of the box. Red defender H is right on top of the star.\n- Teammate C is at x≈100, y≈25 — inside the box, central, in a dangerous position but surrounded by reds (J, K, L cluster).\n- Teammate B is at x≈97, y≈39 — very close, just ahead/central, but red G is right there too.\n- Teammate D is at x≈101, y≈32 — deep in the box, but red J, K, L are clustered right around him.\n- Teammate A is far back at x≈88, y≈57 — safe recycle option but not immediately threatening.\n\nShooting from the star's position is a very tight angle near the byline with defender H tight — low percentage.\n\nThe key is that the star is being pressured immediately by H. A pass into the crowded central cluster (C, D) risks being cut out by the reds packed there. B is close but also marked by G.\n\nLooking at the run-up frames, the ball carrier is driving toward the byline and the danger is real congestion in the six-yard area. The cutback to a central runner is the classic high-value option, but C and D are both tightly marked.\n\nTeammate C sits in the central \"cutback\" zone around the penalty spot — the most dangerous shooting location. Despite reds nearby, a low cutback pull-back to C attacks the space in front of goal where a first-time finish is possible, and it beats the poor-angle shot and the covered B.\n\nANSWER: C"
+}

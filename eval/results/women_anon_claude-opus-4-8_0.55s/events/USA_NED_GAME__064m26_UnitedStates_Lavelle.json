@@ -1,0 +1,53 @@
+{
+  "uid": "USA_NED_GAME__064m26_UnitedStates_Lavelle",
+  "game": "USA_NED_GAME",
+  "stratum": "high_vaep",
+  "minute": "64:26",
+  "answer": "E",
+  "astar": "C",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0091,
+  "V_optimal": 0.0593,
+  "V_chance": 0.022,
+  "pct_of_optimal": 0.153,
+  "skill": -0.345,
+  "regret": 0.0502,
+  "human_regret": 0.0439,
+  "beat_player": false,
+  "margin": 0.0168,
+  "sd": 0.02,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__064m26_UnitedStates_Lavelle/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__064m26_UnitedStates_Lavelle/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__064m26_UnitedStates_Lavelle/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__064m26_UnitedStates_Lavelle/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__064m26_UnitedStates_Lavelle/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__064m26_UnitedStates_Lavelle/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__064m26_UnitedStates_Lavelle/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__064m26_UnitedStates_Lavelle/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__064m26_UnitedStates_Lavelle_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__064m26_UnitedStates_Lavelle_anon_map.png"
+  },
+  "options": {
+    "A": 0.0011,
+    "B": 0.0045,
+    "C": 0.0593,
+    "D": 0.0154,
+    "E": 0.0091,
+    "SHOOT": 0.0425
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment carefully.\n\n**Reading the situation:**\nThe gold star player is at approximately (82, 34), inside the attacking third near the top of the penalty box area, attacking left to right toward goal at x=105.\n\n**The defence:**\nThe opponents (red) are clustered densely around the ball carrier: M (85,41), I (76,35), L (88,33), J (85,28), plus F (72,31), H (75,28), G (74,16), K (85,16). This is a heavily congested central zone.\n\n**My teammates:**\n- A (72,14) - deep on the left, well behind play, marked by G\n- B (68,26) - behind the ball, surrounded by defenders (F, H), not advancing goal\n- C (76,47) - up and to the left/wide, fairly open, but not closer to goal\n- D (85,29) - very close to me, right next to defenders J and L, tightly covered\n- E (88,7) - wide right, near the byline area, quite isolated but with space around him\n\n**Analyzing options:**\n- SHOOT: I'm at x=82, roughly 23m from goal but at an angle, and there are 4+ defenders directly between me and the goal (M, L, J). A shot would almost certainly be blocked. Poor choice.\n- D is too tightly marked, right in the congestion.\n- B is behind me and surrounded.\n- C is a lateral/backward option, safe but doesn't progress.\n- E is the most interesting: he sits wide right at (88,7) with significant open space around him. Defender K (85,16) is nearby but E is beyond/wider. A pass to E opens the flank, escapes the central congestion, and lets E attack the space toward the byline for a cutback or cross.\n\nThe central area is a trap - too many bodies. E offers a progressive, space-exploiting option away from pressure, keeping possession while advancing toward goal.\n\nANSWER: E"
+}

@@ -1,0 +1,43 @@
+{
+  "uid": "ENG_IRN_GAME__092m51_England_Bellingham",
+  "game": "ENG_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "92:51",
+  "answer": "D",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0359,
+  "V_optimal": 0.1223,
+  "V_chance": 0.0317,
+  "pct_of_optimal": 0.294,
+  "skill": 0.046,
+  "regret": 0.0864,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0639,
+  "sd": 0.0368,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_IRN_GAME__092m51_England_Bellingham_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_IRN_GAME__092m51_England_Bellingham_masked.png",
+    "player_map": "eval/prepped/ENG_IRN_GAME__092m51_England_Bellingham_anon_map.png"
+  },
+  "options": {
+    "A": 0.0337,
+    "B": 0.0177,
+    "C": 0.0584,
+    "D": 0.0359,
+    "SHOOT": 0.0128
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (I, gold star) is in a tight situation. He is under immediate, heavy pressure from opponent L, who is right in front of him. A shot from this position is highly likely to be blocked, essentially giving the ball away cheaply and not contributing to scoring soon.\n\nLet's analyze the passing options:\n\n*   **PASS to A:** Player A is further back and to the left, away from the immediate goal-scoring zone. A is also marked by opponent E. A pass here would likely slow down the attack without creating a clear advantage.\n*   **PASS to B:** Player B is very far back and wide left. This pass would completely remove the ball from a dangerous attacking position and negate any immediate scoring threat.\n*   **PASS to C:** Player C is far wide right and slightly behind player I. Similar to B, this pass moves the ball away from the central attacking area and is unlikely to lead to a goal soon.\n*   **PASS to D:** Player D is positioned slightly behind player I in terms of attacking direction (x-coordinate) but is more central (lower y-coordinate). Although D is being tracked by opponents G and H, a quick, sharp pass from I to D could potentially bypass the immediate pressure on I (from L). If D can receive the ball and turn quickly, or play a quick one-two, D would be in a more central and potentially more dangerous position for a shot than I currently is, especially given I's direct blocking defender. The pass to D allows the ball to move into a more central area where a shot can still be attempted relatively quickly. It's the most aggressive and goal-oriented pass among the options, aiming to create space and a shooting opportunity despite the marking. It avoids the almost certain block of a shot from I.\n\nGiven the immediate pressure on player I, a shot is a poor option. Among the passes, passing to D is the only one that keeps the ball in a threatening central area and attempts to bypass the tight marking, offering the best chance to create a scoring opportunity soon.\n\nANSWER: D"
+}

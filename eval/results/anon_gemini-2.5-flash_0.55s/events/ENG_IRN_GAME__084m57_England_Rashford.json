@@ -1,0 +1,43 @@
+{
+  "uid": "ENG_IRN_GAME__084m57_England_Rashford",
+  "game": "ENG_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "84:57",
+  "answer": "SHOOT",
+  "astar": "D",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0333,
+  "V_optimal": 0.044,
+  "V_chance": 0.0293,
+  "pct_of_optimal": 0.757,
+  "skill": 0.271,
+  "regret": 0.0107,
+  "human_regret": 0.0159,
+  "beat_player": true,
+  "margin": 0.0107,
+  "sd": 0.0105,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_IRN_GAME__084m57_England_Rashford_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_IRN_GAME__084m57_England_Rashford_masked.png",
+    "player_map": "eval/prepped/ENG_IRN_GAME__084m57_England_Rashford_anon_map.png"
+  },
+  "options": {
+    "A": 0.0088,
+    "B": 0.0324,
+    "C": 0.0281,
+    "D": 0.044,
+    "SHOOT": 0.0333
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous central position just outside the penalty area. Let's analyze the options:\n\n1.  **PASS to A:** Player A is very far away on the left wing and deep in his own half. A pass to A would effectively reset the attack, losing all current momentum and penetration. This is not an option to score soon.\n2.  **PASS to B:** Player B is slightly ahead and to the left of the player on the ball. However, B is tightly marked by multiple red defenders (Red K, Red C, Red B are all in close proximity and forming a defensive wall). A pass here is very risky and likely to be intercepted or result in immediate loss of possession.\n3.  **PASS to C:** Player C is slightly behind and to the right of the player on the ball. He is also marked by Red J. A pass to C would be backward or sideways, losing forward momentum and not creating a scoring opportunity.\n4.  **PASS to D:** Player D is inside the box, in a potentially good position, but he is extremely tightly marked by Red C and Red D, and Red B is also very close. The passing lane to D is completely blocked by multiple defenders. A through ball into this congested area has a very high chance of being intercepted.\n5.  **SHOOT:** The player on the ball is in a prime shooting position, centrally located just outside the D. While Red K is closing in, the player has just received the ball and is facing goal, appearing to have enough space and time to get a shot off before being fully closed down. The other attacking players are well-covered, making a pass difficult and risky. Given the density of the opposition defense in the box, a direct shot from this position offers the best chance to create a goal-scoring opportunity compared to attempting a high-risk pass into a congested area.\n\nConsidering the tight marking on all advanced teammates and the player's good shooting position, a shot is the most direct and viable option.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "CRO_CAN_GAME__019m50_Croatia_Kramarić",
+  "game": "CRO_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "19:50",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0102,
+  "V_optimal": 0.0726,
+  "V_chance": 0.0297,
+  "pct_of_optimal": 0.14,
+  "skill": -0.456,
+  "regret": 0.0624,
+  "human_regret": 0.0621,
+  "beat_player": false,
+  "margin": 0.0513,
+  "sd": 0.0237,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__019m50_Croatia_Kramaric/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__019m50_Croatia_Kramaric/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__019m50_Croatia_Kramaric/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__019m50_Croatia_Kramaric/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__019m50_Croatia_Kramaric/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__019m50_Croatia_Kramaric/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__019m50_Croatia_Kramaric/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__019m50_Croatia_Kramaric/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__019m50_Croatia_Kramaric_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__019m50_Croatia_Kramarić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0102,
+    "B": 0.0149,
+    "C": 0.0213,
+    "SHOOT": 0.0726
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation in the box.\n\n**Reading the situation:**\nThe gold star player has just received the ball at the edge of the six-yard area, roughly at x=97, y=24. This is deep in the box on a dangerous cross/cutback moment. Looking at the final frames, the ball appears to be arriving/loose near the penalty spot area with several players converging.\n\n**Defensive shape:**\n- The opponents (red) are packed heavily around the goal area: D, I, G, F, E, J form a dense cluster. The keeper is on his line.\n- The star is surrounded closely by F (right at the star), G, and I — very congested.\n\n**Teammate positions:**\n- **A** (x≈89, y≈29): outside the box near the penalty arc, in space, but facing away from goal — a safe recycle option.\n- **B** (x≈93, y≈41): wider left, marked closely by D right next to him. Covered.\n- **C** (x≈100, y≈37): between defenders I and G, tightly packed in traffic. Risky.\n\n**The decision:**\nThe star is very close to goal (around 8 meters out) but heavily surrounded by defenders F, G, and I, plus the keeper set. A shot from here would need to get through a wall of bodies — low percentage.\n\nPassing to C or B means threading through congestion — high turnover risk with defenders draped over them.\n\nPlayer A is genuinely free at the top of the box. A cutback/lay-off to A allows a cleaner shooting opportunity from the penalty spot area against a defense that's ball-watching and collapsed goalward, leaving the arc open.\n\nHowever — given the star is this close to goal in the six-yard region and the keeper hasn't fully set, and defenders are between the ball and goal but a quick shot can catch the keeper — but the bodies genuinely block the lane.\n\nThe cleaner, higher-value action is the cutback to A, who has time and space to strike a shot into a defense that's out of shape.\n\nANSWER: A"
+}

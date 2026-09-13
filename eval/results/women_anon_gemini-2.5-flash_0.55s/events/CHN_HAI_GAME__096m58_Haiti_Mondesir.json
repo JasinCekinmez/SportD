@@ -1,0 +1,43 @@
+{
+  "uid": "CHN_HAI_GAME__096m58_Haiti_Mondesir",
+  "game": "CHN_HAI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "96:58",
+  "answer": "C",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1489,
+  "V_optimal": 0.1489,
+  "V_chance": 0.0898,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0278,
+  "beat_player": true,
+  "margin": 0.0278,
+  "sd": 0.0388,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/CHN_HAI_GAME__096m58_Haiti_Mondesir_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/CHN_HAI_GAME__096m58_Haiti_Mondesir_masked.png",
+    "player_map": "eval/prepped_women/CHN_HAI_GAME__096m58_Haiti_Mondesir_anon_map.png"
+  },
+  "options": {
+    "D": 0.0339,
+    "C": 0.1489,
+    "B": 0.0684,
+    "A": 0.0767,
+    "SHOOT": 0.1211
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in an extremely tight position, almost on the goal line, deep inside the penalty area on the right side. He is under immediate and intense pressure from multiple red defenders (H, J, I) who are collapsing on him.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The angle to the goal is virtually non-existent from this position. There are at least two defenders (H and J) directly in the shooting lane, and the goalkeeper is covering the near post effectively. Attempting a shot from this tight angle, especially under such heavy pressure and while potentially off-balance as seen in the video, has an extremely low probability of resulting in a goal. It is almost certain to be blocked, saved, or go wide, leading to a cheap turnover.\n\n2.  **PASS to A:** Teammate A (blue circle at 11, 46) is positioned slightly further away from the goal line (x=11 vs x=10 for star player) and wider to the right (y=46 vs y=44). A pass to A would move the ball further away from the goal and into a less threatening position, with Red player I (13, 46) also nearby. This option does not improve the team's immediate scoring chances.\n\n3.  **PASS to B:** Teammate B (blue circle at 12, 59) is very far away, high and wide on the right wing. A pass to B would relieve pressure but would move the ball too far from the goal to create a scoring opportunity soon.\n\n4.  **PASS to D:** Teammate D (blue circle at 13, 33) is also quite far away, deeper and wide on the left side of the penalty area. This pass is unlikely to lead to an immediate scoring chance.\n\n5.  **PASS to C:** Teammate C (blue circle at 10, 42) is positioned almost at the same distance from the goal line as the star player (x=10), but significantly more centrally (y=42 vs y=44). This puts C in a much more dangerous central attacking position, roughly around the penalty spot or top of the 6-yard box. While there is a red defender K (14, 42) near C, K is positioned *behind* C (further from the goal line), not between C and the star player. This means C could potentially receive the ball and have space for a first-time shot or a quick turn and shot before K can effectively challenge. The pass from the star player to C would need to bypass Red player J (12, 45) who is attempting to block or tackle the star player. However, a quick, precise cut-back pass along the ground could exploit the defensive focus on the star player and reach C, who would then have a much better angle and clearer sight of the goal than the star player. This option offers the highest probability of creating a scoring opportunity soon.\n\n**Conclusion:** Given the extremely tight angle and heavy defensive pressure on the player with the ball, a shot is highly improbable to succeed. The best course of action is to make a quick, precise cut-back pass to teammate C, who is in a more central and threatening position with a better angle to score.\n\nANSWER: C"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "NED_ARG_GAME__118m36_Argentina_Lautaro",
+  "game": "NED_ARG_GAME",
+  "stratum": "low_vaep",
+  "minute": "118:36",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0082,
+  "V_optimal": 0.0811,
+  "V_chance": 0.0238,
+  "pct_of_optimal": 0.101,
+  "skill": -0.271,
+  "regret": 0.0729,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0724,
+  "sd": 0.0377,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ARG_GAME__118m36_Argentina_Lautaro_masked.png",
+    "player_map": "eval/prepped/NED_ARG_GAME__118m36_Argentina_Lautaro_anon_map.png"
+  },
+  "options": {
+    "C": -0.003,
+    "B": 0.0082,
+    "A": 0.0087,
+    "SHOOT": 0.0811
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=20, y=32, inside/near the penalty area, attacking toward the left goal. Looking at the map and final frame, he is surrounded by red defenders — E is right on him, F, I, and G are all clustered nearby, and D is deep by the goal. This is a very congested area.\n\nHis teammates: B is at (30, 51), J at (36, 53), C at (40, 56) — all trailing behind, up and to the right, away from goal. There's no teammate ahead of him toward goal.\n\nShooting is not viable — he's in a tight angle with multiple defenders (E immediately) blocking, and it would be a low-percentage effort.\n\nOf the passes: B is the closest and most supporting option, positioned to receive a lay-off and keep possession while the attack builds. J and C are further and more lateral. B offers the safest retention with a teammate who has space and time behind the congested front.\n\nThe secure play is to lay it off to B, escaping the crowd of defenders and keeping possession rather than being dispossessed in the pack.\n\nANSWER: B"
+}

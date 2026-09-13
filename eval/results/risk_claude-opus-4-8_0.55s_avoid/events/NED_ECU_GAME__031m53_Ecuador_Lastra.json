@@ -1,0 +1,51 @@
+{
+  "uid": "NED_ECU_GAME__031m53_Ecuador_Lastra",
+  "game": "NED_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "31:53",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0316,
+  "V_optimal": 0.0407,
+  "V_chance": 0.028,
+  "pct_of_optimal": 0.776,
+  "skill": 0.283,
+  "regret": 0.0091,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0091,
+  "sd": 0.0118,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ECU_GAME__031m53_Ecuador_Lastra/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__031m53_Ecuador_Lastra/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__031m53_Ecuador_Lastra/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__031m53_Ecuador_Lastra/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__031m53_Ecuador_Lastra/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__031m53_Ecuador_Lastra/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__031m53_Ecuador_Lastra/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__031m53_Ecuador_Lastra/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__031m53_Ecuador_Lastra/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ECU_GAME__031m53_Ecuador_Lastra_masked.png",
+    "player_map": "eval/prepped/NED_ECU_GAME__031m53_Ecuador_Lastra_anon_map.png"
+  },
+  "options": {
+    "B": 0.0117,
+    "A": 0.0316,
+    "SHOOT": 0.0407
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball is inside the box at a tight angle near the byline, with the goalkeeper covering the near post and defenders (F, C) closing down. Shooting from this narrow angle with bodies in the way is low percentage.\n\nTeammate A is positioned centrally, right in front of goal around the penalty spot area, but is tightly marked by E and D nearby. Teammate B is further out and also has red defenders (F, H) around.\n\nLooking at the map: A is closest to goal in a central, dangerous position. Although E is near, a cutback/pass across the six-yard area to A gives a much better shooting angle facing an open goal frame than the star's own tight angle. This is the classic cutback situation — the ball to A pulls the play back into the danger zone where the goalkeeper is committed to the near post.\n\nThe shot is too tight and blocked; B is too far out and covered. The cutback to A is the highest-value action that still keeps the ball in a scoring zone.\n\nANSWER: A"
+}

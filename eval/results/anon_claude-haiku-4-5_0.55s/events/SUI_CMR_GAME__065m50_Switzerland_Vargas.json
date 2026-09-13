@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__065m50_Switzerland_Vargas",
+  "game": "SUI_CMR_GAME",
+  "stratum": "low_vaep",
+  "minute": "65:50",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0704,
+  "V_optimal": 0.1671,
+  "V_chance": 0.0832,
+  "pct_of_optimal": 0.421,
+  "skill": -0.153,
+  "regret": 0.0967,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.082,
+  "sd": 0.0512,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__065m50_Switzerland_Vargas_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__065m50_Switzerland_Vargas_anon_map.png"
+  },
+  "options": {
+    "A": 0.0467,
+    "B": 0.0704,
+    "C": 0.0852,
+    "D": 0.0468,
+    "SHOOT": 0.1671
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Reading the Situation\n\n**Ball position:** The on-ball player (gold star \"A\") is at approximately x=90, y=28 - in the right side of the attacking third, inside the box but not in an ideal shooting position.\n\n**Attacking direction:** LEFT to RIGHT (toward x=105, the opponent's goal line at the bottom right).\n\n**Immediate defensive shape:**\n- Red E is very close, marking A tightly\n- Red F is nearby on the left of the ball\n- Red H and K are clustering around the box\n- Red J is deeper/lower\n- Red I is also in the defensive block\n\n**Teammate positions (Blue):**\n- **B** (x≈90, y≈38): Upper right, slightly deeper - appears to have some space\n- **D** (x≈100, y≈12): Far right, very deep position - isolated, would be offside or very deep\n- **C**: Not visible on the map in this frame\n- **A** (on ball): x≈90, y≈28\n\n## Key Analysis\n\n1. **Shooting option:** A shot from this position (x=90, y=28) is relatively wide/lateral to the goal. The defenders E, F, H, K form a compact block. The shooting angle is not particularly favorable - A is more on the side than in front of goal.\n\n2. **Pass to B:** B has moved into space (x≈90, y≈38), positioned higher/deeper. B appears to have a yard or two of separation from immediate markers. A pass to B would move the ball to a player in a slightly better position with more time to operate.\n\n3. **Pass to D:** D is extremely deep and isolated (x≈100, y≈12). This would be a long, difficult pass laterally across the box. Even if completed, D is too deep to create immediate danger.\n\n4. **Space recognition:** The real space appears to be for B - that pass creates a passing option with time rather than A trying a tight-angle shot from the side of the box.\n\n## Decision\n\nThe tight defensive block around A, combined with A's lateral position (not directly in front of goal), makes shooting inefficient. B has moved into space and offers a better platform to build the next attacking move. A pass to B preserves possession, moves into slightly better territory, and gives a teammate time to make the next decision.\n\nANSWER: B"
+}

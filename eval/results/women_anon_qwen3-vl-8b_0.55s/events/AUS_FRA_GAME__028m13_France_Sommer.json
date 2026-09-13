@@ -1,0 +1,51 @@
+{
+  "uid": "AUS_FRA_GAME__028m13_France_Sommer",
+  "game": "AUS_FRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "28:13",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.004,
+  "V_optimal": 0.0285,
+  "V_chance": 0.0117,
+  "pct_of_optimal": 0.14,
+  "skill": -0.461,
+  "regret": 0.0245,
+  "human_regret": 0.0231,
+  "beat_player": false,
+  "margin": 0.0245,
+  "sd": 0.0106,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__028m13_France_Sommer_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__028m13_France_Sommer_anon_map.png"
+  },
+  "options": {
+    "B": 0.004,
+    "A": 0.0027,
+    "SHOOT": 0.0285
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very tight, high-pressure situation. The immediate decision is whether to shoot or pass to a teammate. A shot from this position, with the goalkeeper likely in position and defenders closing in, would be extremely difficult to score and would almost certainly result in a turnover. The best option is to pass to a teammate who is in a better position to continue the attack.\n\nLooking at the player map, the two available teammates are A and B. Player A is positioned very low on the left flank, near the corner flag, and is not in a position to receive a pass and immediately threaten the goal. Player B is positioned higher up the field, near the center of the penalty area, and is the only teammate who is not being actively marked by an opponent. Player B is in a central position that allows them to either shoot or make a pass to the center or to a teammate in the penalty box.\n\nPassing to B is the best option because:\n1.  B is the only free player who is positioned to receive the ball and continue the attack.\n2.  B is in a central position that allows them to exploit the space in the penalty area.\n3.  Passing to B avoids the immediate risk of a shot and allows the team to maintain possession and build a better attacking position.\n\nANSWER: B"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "POR_URU_GAME__057m25_Uruguay_Gómez",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "57:25",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0201,
+  "V_optimal": 0.1263,
+  "V_chance": 0.0532,
+  "pct_of_optimal": 0.159,
+  "skill": -0.452,
+  "regret": 0.1062,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1061,
+  "sd": 0.0549,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__057m25_Uruguay_Gomez_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__057m25_Uruguay_Gómez_anon_map.png"
+  },
+  "options": {
+    "B": 0.0201,
+    "A": 0.0131,
+    "SHOOT": 0.1263
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation.\n\nThe gold star (on-ball player) is deep in their own defensive third, near their own penalty box (x ≈ 15, close to their own goal at x = 0). They are attacking RIGHT to LEFT, meaning toward x = 0 — but that's their OWN goal. Wait, let me re-read.\n\nThe arrow points LEFT toward x = 0, and it says \"their goal: x = 0.\" So the on-ball team is defending the x=0 goal, but attacking toward it? That's contradictory. Let me reconsider: the arrow shows the attacking direction is toward x=0. So they need to go LEFT.\n\nThe player on the ball (star at ~x=15, y=33) is surrounded by red opponents: C (left), D (below-left), E (below), F/G (above), H (right). This is a dangerous position deep in their own half, heavily pressed.\n\nTeammate options:\n- **A** (blue, x≈19, y≈58) — up and slightly ahead, but marked closely by red G and F nearby. A is fairly isolated on the flank.\n- **B** (blue, x≈31, y=31) — behind the play (to the right, away from own goal), in open space with no red defenders immediately near him. B is the safer outlet going backward/away from the pressure.\n\nGiven the star is swarmed by five opponents in a tight area near his own box, the priority is to NOT lose the ball cheaply here — a turnover leads directly to a scoring chance for the opponents. \n\nA is tightly covered by F and G. Passing to A risks an interception in a very dangerous zone.\n\nB is completely free, in open space away from the cluster of red pressure, and receiving the ball facing forward gives the team a clean outlet to build the attack.\n\nThe safe, retention-focused, and productive choice is B.\n\nANSWER: B"
+}

@@ -1,0 +1,43 @@
+{
+  "uid": "AUS_DEN_GAME__069m45_Australia_Fowler",
+  "game": "AUS_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "69:45",
+  "answer": "D",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0524,
+  "V_optimal": 0.0524,
+  "V_chance": 0.0209,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0225,
+  "sd": 0.0135,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_DEN_GAME__069m45_Australia_Fowler_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__069m45_Australia_Fowler_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__069m45_Australia_Fowler_anon_map.png"
+  },
+  "options": {
+    "A": 0.0299,
+    "B": 0.021,
+    "C": 0.0248,
+    "D": 0.0209,
+    "SHOOT": 0.0078
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, F) is under immediate pressure from opponent E. Player F is in a central midfield position, still quite far from the goal, making a shot a very low-percentage option.\n\nLet's evaluate the passing options:\n*   **PASS to A:** A is deep and mostly unmarked, but a pass to A would be backward, slowing down the attack and moving further from the goal. This does not help the team score soon.\n*   **PASS to B:** B is in an advanced central position but is heavily marked by two opponents, E and H. A pass to B would likely lead to immediate pressure and a high risk of losing possession.\n*   **PASS to C:** C is deeper and to the right, also marked by opponent I. Similar to a pass to A, this would not significantly advance the attack.\n*   **PASS to D:** D is in an advanced position on the right wing, closer to the opponents' penalty area. While D is marked by opponent J, there is slightly more space for D to receive the ball and potentially drive towards the goal line or deliver a cross. A well-weighted pass to D would bypass the immediate central pressure on F and move the ball into a more dangerous wide attacking zone. This option provides the best balance of advancing the play, maintaining possession, and creating a potential scoring opportunity.\n\nTherefore, the best action for the player on the ball is to pass to D.\n\nANSWER: D"
+}

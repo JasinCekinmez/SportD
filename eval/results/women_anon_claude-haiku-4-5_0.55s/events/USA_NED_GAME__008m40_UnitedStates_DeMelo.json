@@ -1,0 +1,53 @@
+{
+  "uid": "USA_NED_GAME__008m40_UnitedStates_DeMelo",
+  "game": "USA_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "8:40",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1718,
+  "V_optimal": 0.1718,
+  "V_chance": 0.0563,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1325,
+  "sd": 0.0689,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__008m40_UnitedStates_DeMelo_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__008m40_UnitedStates_DeMelo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0066,
+    "B": 0.038,
+    "D": 0.0258,
+    "E": 0.0394,
+    "SHOOT": 0.1718
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Current Situation\nThe on-ball player (gold star) is positioned at approximately x=95, y=28 on the right side of the field, with the goal at x=105. This is a **very advanced attacking position** - essentially at the right edge of the penalty area.\n\n## Defensive Shape\n- **Goalkeeper** is positioned in goal at x=105\n- **Red defenders (O)** are clustered around the ball carrier and near the goal line\n- Multiple red defenders (labeled 1, H, I, M) are positioned between the ball carrier and goal\n- The defense is **compact but not perfectly organized** for an immediate shot\n\n## Teammate Positioning\n\n**A (Blue)**: Far back at approximately x=88, y=20 - too deep, in a worse position than the ball carrier\n\n**B (Blue)**: Even further back at approximately x=88, y=12 - worst positioned of all options\n\n**D & E**: Not clearly visible on the map but must be considered\n\n## Shot Analysis\nFrom x=95, y=28, the on-ball player has:\n- A direct line to goal with minimal angle\n- Defenders clustered but not forming a perfect wall\n- The goalkeeper is positioned but there's space around the near post\n- Distance to goal: approximately 10 meters - a reasonable shooting range\n- **Multiple defenders between ball and goal make this a blocked opportunity**\n\n## Key Observation\nThe defenders (I, H, M, 1) are tightly packed near the goal. A pass backward to A or B would move the ball away from goal into worse positions. The defender configuration suggests any pass would either be intercepted or create a lower-quality chance.\n\nHowever, looking at the actual defensive line, there are narrow passing channels that could exist. But given the ball carrier's exceptional position just 10m from goal with shooting space available around the clustered defenders, and the fact that passing options (A and B visible) are both retreating and in worse positions...\n\nThe shot is high-risk with defenders in the way, but a pass backward to already-covered teammates is guaranteed to lose the advantage. The most direct option - **SHOOT** - tests the goalkeeper and maintains pressure despite defensive crowding.\n\nANSWER: SHOOT"
+}

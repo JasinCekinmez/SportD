@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_BEL_GAME__057m02_Croatia_Kovačić",
+  "game": "CRO_BEL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "57:02",
+  "answer": "C",
+  "astar": "D",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 8,
+  "V_model": 0.0235,
+  "V_optimal": 0.0518,
+  "V_chance": 0.022,
+  "pct_of_optimal": 0.454,
+  "skill": 0.051,
+  "regret": 0.0283,
+  "human_regret": 0.0282,
+  "beat_player": false,
+  "margin": 0.0213,
+  "sd": 0.0126,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__057m02_Croatia_Kovacic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__057m02_Croatia_Kovacic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__057m02_Croatia_Kovacic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__057m02_Croatia_Kovacic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__057m02_Croatia_Kovacic/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__057m02_Croatia_Kovacic_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__057m02_Croatia_Kovačić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0107,
+    "B": 0.0048,
+    "C": 0.0235,
+    "D": 0.0518,
+    "E": 0.0175,
+    "F": 0.018,
+    "G": 0.019,
+    "SHOOT": 0.0305
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me read the situation.\n\nThe gold star is at roughly x=78, y=32, in the attacking half, surrounded by red opponents (H, J immediately in front and to the right). The player is central, around the top of the box area but well guarded.\n\nTeammates:\n- A (66, 26): behind and to the left, a supporting/recycle option.\n- B (72, 8): deep left, wide and back.\n- C (80, 51): wide right, higher up but marked area is open around him.\n- D (80, 40): just ahead and to the right, fairly close but red O is near.\n- E (85, 19): further right into the box, surrounded by reds K, L, N.\n- G (88, 4): wide right corner, deep.\n\nLooking at the map, the defence is compact and dense right around the ball (H, J, M, N, K, L clustered). Pushing centrally or into E's zone risks losing it in traffic.\n\nC at (80, 51) is the least crowded — no red defender close to him, and he's advanced on the right flank. A pass wide to C escapes the congestion and gives a chance to attack a stretched defence. D is closer but O is right beside him, and the ball forward risks the tight cluster.\n\nA shot from x=78 central is too far and blocked by H/J — not viable.\n\nC is free in space out wide, breaking the pressure and letting the team attack with the defence pulled narrow.\n\nANSWER: C"
+}

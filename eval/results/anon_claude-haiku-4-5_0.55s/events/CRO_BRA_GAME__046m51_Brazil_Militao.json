@@ -1,0 +1,51 @@
+{
+  "uid": "CRO_BRA_GAME__046m51_Brazil_Militão",
+  "game": "CRO_BRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "46:51",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0133,
+  "V_optimal": 0.0933,
+  "V_chance": 0.039,
+  "pct_of_optimal": 0.143,
+  "skill": -0.474,
+  "regret": 0.08,
+  "human_regret": 0.0632,
+  "beat_player": false,
+  "margin": 0.0632,
+  "sd": 0.0288,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__046m51_Brazil_Militao/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__046m51_Brazil_Militao/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__046m51_Brazil_Militao/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__046m51_Brazil_Militao/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__046m51_Brazil_Militao/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__046m51_Brazil_Militao/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__046m51_Brazil_Militao/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__046m51_Brazil_Militao/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__046m51_Brazil_Militao_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__046m51_Brazil_Militão_anon_map.png"
+  },
+  "options": {
+    "C": 0.0133,
+    "B": 0.0194,
+    "A": 0.0301,
+    "SHOOT": 0.0933
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the situation:**\n\nFrom the map, the on-ball player (gold star) is in the left side of the field, roughly at x=10m, y=45m. The team is attacking LEFT (toward x=0, the opponent's goal).\n\n**Positioning of teammates:**\n- **A**: Far up the left flank, roughly x=15m, y=37m - ahead and slightly right\n- **B**: Upper left area, x=8m, y=53m - well ahead and wider\n- **C**: Central area, x=18m, y=39m - central and ahead\n- **H, F, D, G, I, J**: Other teammates positioned deeper or wider\n\n**Positioning of opponents:**\n- Multiple red circles (G, D, F, H) clustered around x=5-15m, y=30-35m, forming a compact defensive block\n- **J** positioned around x=25m, y=43m - deeper\n- The defense is tightly packed in the left third\n\n**Key observations:**\n\n1. **Shot feasibility**: The ball appears to be outside the box with several defenders between the player and goal. The angle is poor, distance too far, and defenders are blocking any direct shooting lane. A shot from this position is low-probability and likely to be blocked.\n\n2. **Pass to A**: A is ahead but closely marked by defensive cluster. Pass would likely be intercepted or A would receive under heavy pressure.\n\n3. **Pass to B**: B is in space higher up the left wing (y=53m), but is very wide and deeper in terms of attacking potential. The pass would be lateral/backward.\n\n4. **Pass to C**: C is in the central area at x=18m, y=39m - ahead of the current player, relatively free from immediate pressure given the defensive cluster is more to the left. C is positioned to receive in promising space and can turn toward goal or drive forward.\n\n**Decision:**\n\n**C** is the best option. C is:\n- Ahead of the ball in a more central, less crowded area\n- Not surrounded by immediate defenders in the current shape\n- Positioned to receive and advance toward goal\n- In space that allows a forward pass, not a regressive one\n\nA shot is blocked and low-quality. B is too wide. A is too pressured.\n\nANSWER: C"
+}

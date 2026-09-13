@@ -1,0 +1,43 @@
+{
+  "uid": "CRO_MAR_GAME_2__073m38_Croatia_Oršić",
+  "game": "CRO_MAR_GAME_2",
+  "stratum": "low_vaep",
+  "minute": "73:38",
+  "answer": "D",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.069,
+  "V_optimal": 0.069,
+  "V_chance": 0.0114,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0564,
+  "sd": 0.0215,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_MAR_GAME_2__073m38_Croatia_Orsic_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CRO_MAR_GAME_2__073m38_Croatia_Orsic_masked.png",
+    "player_map": "eval/prepped/CRO_MAR_GAME_2__073m38_Croatia_Oršić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0114,
+    "B": 0.0101,
+    "C": 0.0119,
+    "D": 0.0126,
+    "SHOOT": 0.0111
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (G, gold star) is under immediate pressure from opponent E, who is closing down rapidly. Opponent F is also nearby, making a shot from this position very likely to be blocked.\n\nLet's evaluate the passing options:\n*   **PASS to A:** A is to the left and slightly behind G. Opponent F is in a good position to intercept or immediately pressure A. This pass does not progress the ball well.\n*   **PASS to B:** B is very deep and wide on the right. A pass to B would take the ball far away from the danger area and would not lead to a scoring opportunity soon.\n*   **PASS to C:** C is central, just inside the box, but is very tightly marked by opponent I. A pass to C is high-risk and likely to be intercepted, leading to a cheap turnover.\n*   **PASS to D:** D is to the right of G, slightly deeper. Opponent H is nearby but is slightly behind D and also focused on G. A quick, accurate pass to D moves the ball away from the immediate pressure on G and into a less congested, albeit still tight, area on the edge of the box. D might have a moment to control the ball, assess options, and either drive towards the byline, look for a cutback, or play a quick pass to another teammate. While not an immediate goal-scoring pass, it's the safest option that maintains possession in an attacking position, potentially creating a scoring opportunity in the next phase of play.\n\nComparing the options:\n*   Shooting is a low-percentage option due to immediate pressure and multiple defenders in the way, likely resulting in a blocked shot and turnover.\n*   Passes to A and C are high-risk due to tight marking.\n*   Pass to B is safe but retreats the attack significantly.\n*   Pass to D is the most balanced option, relieving immediate pressure, maintaining possession in a forward area, and allowing for a continuation of the attack, which could lead to scoring soon.\n\nTherefore, the best option is to pass to D.\n\nANSWER: D"
+}

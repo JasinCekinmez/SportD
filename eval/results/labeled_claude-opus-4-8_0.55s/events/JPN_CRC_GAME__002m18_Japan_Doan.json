@@ -1,0 +1,51 @@
+{
+  "uid": "JPN_CRC_GAME__002m18_Japan_Doan",
+  "game": "JPN_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:18",
+  "answer": "F",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 7,
+  "V_model": 0.012,
+  "V_optimal": 0.0287,
+  "V_chance": 0.0083,
+  "pct_of_optimal": 0.418,
+  "skill": 0.18,
+  "regret": 0.0167,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0167,
+  "sd": 0.0108,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "annotation_videos/JPN_CRC_GAME/low_vaep/labeled_image/002m18_Japan_Doan.png의 사본.png",
+    "player_map": "annotation_videos/JPN_CRC_GAME/low_vaep/labeled_image/002m18_Japan_Doan.png의 사본.png"
+  },
+  "options": {
+    "A": 0.0011,
+    "B": 0.0031,
+    "C": 0.002,
+    "D": 0.0038,
+    "E": 0.0077,
+    "F": 0.012,
+    "SHOOT": 0.0287
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E, F. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the player on the ball (gold dot) and their teammates, but the labeled frame doesn't show clear letter tags in the description I can parse. Let me analyze based on the visual sequence.\n\nLooking at the run-up sequence: This is Japan vs Costa Rica. The play develops with an attacker driving toward the Costa Rica goal (right side of frame). By the final frames, a Japanese player in blue is on the ball in a congested area near the top of the penalty box, surrounded by both blue (Japan) and red (Costa Rica) shirts.\n\nReading the shape of the defense:\n- The player on the ball is central, roughly at the edge of the penalty area, with multiple Costa Rica defenders and the goalkeeper set.\n- There are teammates spread around; the goal is well-guarded by the keeper positioned centrally.\n- A shot from this congested position, with defenders in the lane, would likely be blocked.\n\nThe key attacking overload appears to be on the flanks and around the box. A teammate making a run into space on the right side (toward the far post area) or a lay-off to a supporting player arriving would be more productive than forcing a blocked shot through traffic.\n\nGiven the density of red shirts directly ahead and the goalkeeper set, shooting isn't the highest-value choice. The better option is to release a teammate who is in a wider or less-covered pocket to create a cleaner angle. Based on the runs developing, the wide right-side runner (arriving into the box with space) is the standout.\n\nWithout perfectly legible tags, I'll choose the teammate positioned in the freest attacking lane toward goal — the right-side/far attacker.\n\nANSWER: F"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "NED_QAT_GAME__025m15_Netherlands_Depay",
+  "game": "NED_QAT_GAME",
+  "stratum": "low_vaep",
+  "minute": "25:15",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1611,
+  "V_optimal": 0.1611,
+  "V_chance": 0.0974,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0511,
+  "sd": 0.0572,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_QAT_GAME__025m15_Netherlands_Depay_masked.png",
+    "player_map": "eval/prepped/NED_QAT_GAME__025m15_Netherlands_Depay_anon_map.png"
+  },
+  "options": {
+    "A": 0.0211,
+    "B": 0.11,
+    "SHOOT": 0.1611
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Run-Up (9 Frames)**\nThe sequence shows the attacking team (white/blue) progressing the ball toward the opponent's goal (right side). The player on the ball is moving with the ball in a relatively controlled manner, with teammates positioned around him. The defensive shape appears somewhat disorganized early on, but defenders are converging.\n\n**Final Frame Analysis**\nThe on-ball player (gold star, labeled as I based on the map) is positioned in the right side of the attacking third, roughly at x=100, y=42 on the pitch map—very close to the opponent's goal line.\n\n**Defensive Shape**\nLooking at the red circles (opponents):\n- D is directly above the on-ball player\n- F is to the left of the on-ball player\n- C is further left\n- The goalkeeper (unmarked but visible in the net area) is positioned\n- There appears to be defensive coverage around the penalty area\n\n**Teammate Positioning**\n- A (blue circle) is positioned low, around x=65, y=22—deeper, in a more withdrawn position\n- B (blue circle) is positioned around x=88, y=43—very close to the on-ball player, nearly adjacent\n- The on-ball player I is at approximately x=100, y=42\n\n**Space Analysis**\nThe on-ball player is extremely close to the goal line with a clear sight line to goal. Defenders D and F are nearby but not in a perfect blocking position for a shot. The player is in the penalty area with a very direct opportunity.\n\n**Shot vs. Pass Consideration**\n- **SHOOT**: From this position (x≈100, near the goal), this is an elite finishing opportunity. The player has a direct angle on goal with minimal defenders between him and the goalkeeper.\n- **PASS to B**: B is immediately adjacent, but passing sideways/backwards when in this advanced position wastes the opportunity and allows defenders to reset.\n- **PASS to A**: A is much deeper (x=65), requiring a longer pass that kills the attack's tempo and attacking momentum.\n\n**Conclusion**\nThe on-ball player is in the penalty area in an advanced attacking position with a clear shooting opportunity. Passing to nearby teammate B would be lateral/backwards, and passing to A would move away from goal. This is a prime moment to shoot—the player has space and a direct angle on goal.\n\nANSWER: SHOOT"
+}

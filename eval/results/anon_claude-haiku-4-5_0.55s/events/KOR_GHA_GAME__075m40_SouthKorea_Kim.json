@@ -1,0 +1,53 @@
+{
+  "uid": "KOR_GHA_GAME__075m40_SouthKorea_Kim",
+  "game": "KOR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "75:40",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.1219,
+  "V_optimal": 0.1527,
+  "V_chance": 0.0835,
+  "pct_of_optimal": 0.798,
+  "skill": 0.555,
+  "regret": 0.0308,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0308,
+  "sd": 0.0489,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__075m40_SouthKorea_Kim/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__075m40_SouthKorea_Kim/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__075m40_SouthKorea_Kim/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__075m40_SouthKorea_Kim/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__075m40_SouthKorea_Kim/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__075m40_SouthKorea_Kim/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__075m40_SouthKorea_Kim/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__075m40_SouthKorea_Kim/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__075m40_SouthKorea_Kim/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__075m40_SouthKorea_Kim_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__075m40_SouthKorea_Kim_anon_map.png"
+  },
+  "options": {
+    "A": 0.1219,
+    "B": 0.037,
+    "C": 0.0607,
+    "D": 0.0454,
+    "SHOOT": 0.1527
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Looking at this position, let me analyze the key factors:\n\n**Defensive Shape & Coverage:**\n- The red defense is tightly packed around the penalty area, with multiple defenders (F, H, I, E) occupying central positions\n- The goalkeeper is actively positioned\n- Defender C is right-footed and positioned well defensively on the near side\n- There's congestion in the shooting area that makes a direct strike high-risk\n\n**Teammate Positioning:**\n- **Player A** (top left, marked blue circle): Located at approximately (88, 34) - completely free on the left flank with significant space between him and the nearest defender. He has clear separation and an open attacking lane.\n- **Player B** (left side, lower): In a deeper position\n- **Player C**: Marked/covered by defender C with limited separation\n- **Player D**: In the congested central area\n\n**Shot Quality:**\nFrom this tight angle with defenders clustering (F at (103,43), H at (100,36), I at (102,25)), a shot would require precision threading through bodies. The congestion and positioning of multiple defenders makes this low-probability.\n\n**Pass Quality:**\nPlayer A is genuinely free with space to advance. A pass to A gives him:\n- Time to receive and reposition\n- Space to deliver a better-quality chance from the flank or create a clearer shooting opportunity\n- Momentum toward goal with support\n\nThis is a textbook situation where the free flank player (A) offers better progression than a contested central shot. The pass creates a higher-quality attacking move than attempting to force it from a congested area.\n\nANSWER: A"
+}

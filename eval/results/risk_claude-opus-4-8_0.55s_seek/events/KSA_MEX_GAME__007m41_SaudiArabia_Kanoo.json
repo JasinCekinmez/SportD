@@ -1,0 +1,53 @@
+{
+  "uid": "KSA_MEX_GAME__007m41_SaudiArabia_Kanoo",
+  "game": "KSA_MEX_GAME",
+  "stratum": "low_vaep",
+  "minute": "7:41",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.025,
+  "V_optimal": 0.0792,
+  "V_chance": 0.0333,
+  "pct_of_optimal": 0.316,
+  "skill": -0.182,
+  "regret": 0.0542,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0507,
+  "sd": 0.0273,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KSA_MEX_GAME__007m41_SaudiArabia_Kanoo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__007m41_SaudiArabia_Kanoo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__007m41_SaudiArabia_Kanoo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__007m41_SaudiArabia_Kanoo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__007m41_SaudiArabia_Kanoo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__007m41_SaudiArabia_Kanoo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__007m41_SaudiArabia_Kanoo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__007m41_SaudiArabia_Kanoo/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__007m41_SaudiArabia_Kanoo/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KSA_MEX_GAME__007m41_SaudiArabia_Kanoo_masked.png",
+    "player_map": "eval/prepped/KSA_MEX_GAME__007m41_SaudiArabia_Kanoo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0175,
+    "B": 0.0165,
+    "C": 0.025,
+    "D": 0.0285,
+    "SHOOT": 0.0792
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation for the on-ball player (gold star, J) near the bottom edge of the penalty area.\n\n**Reading the situation:**\n- The star (J) is at roughly x=100, y=22, on the right side of the penalty area, near the byline area\n- The goal is at x=105 (to the right)\n- Teammates: A (~90,39), B (~92,43) both further out; C (~95,34) central; D (~97,29) closest, just ahead in the box\n- Defenders: G, F (upper), H (~100,35), I (~101,31), K (~104,31 near post), E (~93,31)\n\n**The defensive shape:**\nThe box is crowded. The star is at a tight angle near the byline. Shooting from this position (x=100, y=22) is a very acute angle with defenders H, I, K clustered between the ball and goal, plus the keeper. A shot here is low-percentage.\n\n**Passing options:**\n- **D** (~97,29) is the closest teammate, just central and slightly behind. But D is surrounded by defenders E, I nearby — tight and covered.\n- **C** (~95,34) is central, at the penalty spot area — this is a dangerous zone, but H is right next to C marking.\n- **A and B** are further out (~90, high y) — safe but backward/lateral, low value.\n\n**The key insight:**\nThe star is in a dangerous cutback position near the byline. A cutback (pull-back pass) to a central runner is exactly the highest-value action from this location. The ball just needs to be pulled back into the space at the top of the six-yard box / penalty spot where an arriving teammate can strike it.\n\nC is in the central striking zone at the penalty spot. D is close but very tightly marked with defenders on all sides. C offers a cleaner central shooting position if the cutback finds the pocket. Given the crowd around D, the cutback to C in the more central, higher-value shooting lane is the ambitious, penetrating choice that breaks the defense open.\n\nThe cutback to C represents the classic high-payoff option from this byline position — it opens a central chance while defenders are facing the wrong way.\n\nANSWER: C"
+}

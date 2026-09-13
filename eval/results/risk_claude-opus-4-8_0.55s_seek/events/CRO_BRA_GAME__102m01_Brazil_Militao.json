@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_BRA_GAME__102m01_Brazil_Militão",
+  "game": "CRO_BRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "102:01",
+  "answer": "A",
+  "astar": "D",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0283,
+  "V_optimal": 0.0602,
+  "V_chance": 0.0259,
+  "pct_of_optimal": 0.47,
+  "skill": 0.071,
+  "regret": 0.0319,
+  "human_regret": 0.008,
+  "beat_player": false,
+  "margin": 0.0319,
+  "sd": 0.0181,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__102m01_Brazil_Militao/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m01_Brazil_Militao/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m01_Brazil_Militao/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m01_Brazil_Militao/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m01_Brazil_Militao/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m01_Brazil_Militao/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m01_Brazil_Militao/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m01_Brazil_Militao/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__102m01_Brazil_Militao_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__102m01_Brazil_Militão_anon_map.png"
+  },
+  "options": {
+    "E": 0.0164,
+    "D": 0.0602,
+    "C": 0.0227,
+    "B": 0.022,
+    "A": 0.0283,
+    "SHOOT": 0.0056
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this counter-attack situation.\n\n**The situation:** This is a Brazil counter-attack (blue attacking right-to-left toward x=0). The star player is at roughly (33, 57), carrying the ball in transition. There's clearly space ahead as Brazil breaks forward.\n\n**Reading the defense:**\n- The star is surrounded closely — red I, J, and the red player right beside him are pressing tightly. This is a congested area.\n- Red H, F, G form a defensive block near the box/left side.\n- Red L is behind the play near center.\n\n**Evaluating my teammates:**\n- **A (28, 39):** Between defenders H and F, tightly marked. Risky.\n- **B (30, 66):** Wide right, higher up, but flanked by red I. Limited upside.\n- **C (30, 21):** Wide on the far side, deep, no immediate threat.\n- **D (30, 36):** Central but red L and H nearby, in a crowd.\n- **E (40, 60):** This is the key one. E is level with/ahead of the star, positioned toward the touchline but crucially with space in behind. Wait — E is at x=40, which is BEHIND the star (further from goal since attacking toward x=0). \n\nLet me reconsider direction: attacking toward x=0, so LOWER x = closer to goal. The star at x=33 is ahead of E (x=40). E is trailing/supporting.\n\n- **A (28,39)** and **D (30,36)** are the most advanced central options, but both are in traffic.\n\n**The best choice:** The star is being swarmed by three red defenders — holding the ball invites a turnover. A is the furthest advanced runner (lowest x=28) breaking into the space between the Croatian defensive line. Though marked by H and F, A is positioned to run in behind toward goal on the left-center channel, which is where the danger is on this counter. This penetrates the defense rather than recycling backward to E.\n\nA gives forward momentum into the attacking third with a runner attacking the box.\n\nANSWER: A"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "NOR_PHI_GAME__071m59_Norway_Engen",
+  "game": "NOR_PHI_GAME",
+  "stratum": "high_vaep",
+  "minute": "71:59",
+  "answer": "B",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.2581,
+  "V_optimal": 0.2581,
+  "V_chance": 0.1775,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0923,
+  "beat_player": true,
+  "margin": 0.0923,
+  "sd": 0.0536,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/NOR_PHI_GAME__071m59_Norway_Engen/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__071m59_Norway_Engen/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__071m59_Norway_Engen/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__071m59_Norway_Engen/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__071m59_Norway_Engen/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__071m59_Norway_Engen/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__071m59_Norway_Engen/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__071m59_Norway_Engen/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__071m59_Norway_Engen/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/NOR_PHI_GAME__071m59_Norway_Engen_masked.png",
+    "player_map": "eval/prepped_women/NOR_PHI_GAME__071m59_Norway_Engen_anon_map.png"
+  },
+  "options": {
+    "A": 0.1084,
+    "B": 0.2581,
+    "SHOOT": 0.1659
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Looking at this moment systematically:\n\n**Reading the Defense:**\n- The red opponents have set a compact shape around the ball area and near the goal\n- Defenders C, D, E form a line across the dangerous zone near goal (x ≈ 90-100)\n- Defender H is positioned on the right flank\n- The goalkeeper is active in goal\n\n**Evaluating the On-Ball Options:**\n\n**SHOOT:** The player is around 35 meters from goal with multiple defenders in a line between the ball and goal. The shot distance is too great and the defensive block too dense for a direct effort to create a real chance. Shooting here is speculative.\n\n**PASS to B:** Located near x ≈ 100, y ≈ 37. This is directly behind/level with the main defensive line. However, B appears to be in a more advanced attacking position, and a pass here could open up a chance from a better angle closer to goal. The defenders (C, D, H) are currently focused on the center/left of the goal area.\n\n**PASS to A:** Located at x ≈ 95, y ≈ 15. This is much deeper (near the goal line but low in the box). A is in a very advanced position, but the pass trajectory would likely be intercepted or cut out by the tight defensive shape.\n\n**The Best Choice:**\nB represents the balance of advancing the attack while maintaining safety. B is in an advanced attacking position that can receive the ball in a more dangerous zone than the current position, and can then take another touch or shoot from closer range. The pass is more achievable than trying to thread a ball to A through the defensive line, and it's superior to a speculative long-range shot.\n\nANSWER: B"
+}

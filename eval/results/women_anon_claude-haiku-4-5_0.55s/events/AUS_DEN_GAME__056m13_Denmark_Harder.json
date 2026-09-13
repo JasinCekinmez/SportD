@@ -1,0 +1,51 @@
+{
+  "uid": "AUS_DEN_GAME__056m13_Denmark_Harder",
+  "game": "AUS_DEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "56:13",
+  "answer": "C",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1095,
+  "V_optimal": 0.1095,
+  "V_chance": 0.0861,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.066,
+  "beat_player": true,
+  "margin": 0.0046,
+  "sd": 0.0289,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_DEN_GAME__056m13_Denmark_Harder/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__056m13_Denmark_Harder/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__056m13_Denmark_Harder/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__056m13_Denmark_Harder/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__056m13_Denmark_Harder/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__056m13_Denmark_Harder/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__056m13_Denmark_Harder/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__056m13_Denmark_Harder/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__056m13_Denmark_Harder_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__056m13_Denmark_Harder_anon_map.png"
+  },
+  "options": {
+    "C": 0.1095,
+    "B": 0.1049,
+    "A": 0.0866,
+    "SHOOT": 0.0435
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Looking at this situation, I need to analyze the defensive shape and passing options.\n\n**Reading the Position:**\n\nThe on-ball player (gold star, marked as 'I') is at approximately (18m, 41m), roughly in the left-center area, about 40 meters from goal. He's facing left toward the opponent's goal at x=0.\n\n**Analyzing Available Options:**\n\n**Player A (x≈13, y≈21):** Deep in the left flank, well behind the ball. Not in a dangerous attacking position.\n\n**Player B (x≈16, y≈48):** Higher up the pitch and slightly ahead. More progressive than A, but...\n\n**Player C (x≈15, y≈53):** Even further up and ahead—the most advanced teammate, positioned near or at the opponent's penalty area.\n\n**The Defensive Picture:**\n\nOpponent defenders are clustered around the ball area:\n- E (x≈15, y≈29)\n- F (x≈15, y≈36)  \n- G and H (x≈15-16, y≈41-43)\n\nThese form a **tight vertical line** along x≈15, directly between the current position and the goal. This is essentially a defensive wall.\n\n**Why PASS to C:**\n\nThe critical advantage here is that **C is in an advanced, less-marked position** relative to this defensive line. By playing the ball to C (who appears to be the highest and most dangerous attacker), the team moves into immediate goal-scoring range. C would likely have clearer shooting opportunities from a position much closer to goal.\n\n**Why not SHOOT:**\n\nA shot from (18m, 41m)—approximately 50m from goal with defenders densely packed in front—is a low-percentage attempt. The goalkeeper would have ample time to react, and the tight defensive shape offers no clear shooting lanes.\n\n**Why not pass to A or B:**\n\nThese options move backward or sideways rather than forward into dangerous territory. The pass lacks the aggressive forward intent needed to create immediate scoring chances.\n\nThe strategic principle is clear: when facing a organized defensive wall between you and goal, **move the ball to the most advanced, least-marked teammate to increase scoring probability**.\n\nANSWER: C"
+}

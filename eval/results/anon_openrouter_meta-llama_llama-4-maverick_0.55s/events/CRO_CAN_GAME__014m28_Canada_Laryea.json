@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_CAN_GAME__014m28_Canada_Laryea",
+  "game": "CRO_CAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "14:28",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0122,
+  "V_optimal": 0.036,
+  "V_chance": 0.019,
+  "pct_of_optimal": 0.339,
+  "skill": -0.403,
+  "regret": 0.0238,
+  "human_regret": 0.0235,
+  "beat_player": false,
+  "margin": 0.0081,
+  "sd": 0.0106,
+  "coinflip": true,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__014m28_Canada_Laryea_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__014m28_Canada_Laryea_anon_map.png"
+  },
+  "options": {
+    "D": 0.005,
+    "C": 0.0122,
+    "B": 0.0279,
+    "A": 0.0141,
+    "SHOOT": 0.036
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information and images.\n\nThe player on the ball is represented by a gold star on the player map. The team with possession is attacking from right to left, as indicated by the arrow on the map. The opponents are marked in red, while the teammates are marked in blue.\n\nFrom the sequence of still frames (1. RUN-UP), we can observe the movement of the players leading up to the moment when the decision needs to be made. The frames show that the player on the ball is being closely marked by an opponent but manages to maintain possession and move forward.\n\nIn the final frame (2. FINAL FRAME) and the player map (3. PLAYER MAP), we see that the player on the ball is positioned near the edge of the penalty area, with several opponents between them and the goal. The teammates are positioned around them, with some closer to the goal than others.\n\nLooking at the player map, we can identify the available passing options: A, B, C, and D. We need to assess which of these teammates is in a better position to receive the pass and potentially create a scoring opportunity.\n\n*   Teammate A is relatively far from the goal and not in a particularly threatening position.\n*   Teammate B is closer to the goal but appears to be in an offside position, as indicated by their proximity to the goal and the position of the defenders.\n*   Teammate C is also relatively close to the goal and seems to have some space, but there are defenders nearby.\n*   Teammate D is positioned more centrally and has a clearer path to the goal, although there are still defenders in the vicinity.\n\nConsidering the positions of the teammates and the opponents, the best option for the player on the ball is to pass to teammate C. Teammate C is in a relatively good position, with some space to maneuver and potentially create a scoring opportunity. Passing to C appears to be the most viable option among the available choices.\n\nANSWER: C"
+}

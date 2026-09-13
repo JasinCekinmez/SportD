@@ -1,0 +1,43 @@
+{
+  "uid": "CRO_BEL_GAME__050m35_Belgium_Menama",
+  "game": "CRO_BEL_GAME",
+  "stratum": "high_vaep",
+  "minute": "50:35",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0705,
+  "V_optimal": 0.0877,
+  "V_chance": 0.0517,
+  "pct_of_optimal": 0.804,
+  "skill": 0.523,
+  "regret": 0.0172,
+  "human_regret": 0.0502,
+  "beat_player": true,
+  "margin": 0.0173,
+  "sd": 0.0222,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_BEL_GAME__050m35_Belgium_Menama_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/CRO_BEL_GAME/high_vaep/labeled_image/050m35_Belgium_Menama.jpg",
+    "player_map": "annotation_videos/CRO_BEL_GAME/high_vaep/labeled_image/050m35_Belgium_Menama.jpg"
+  },
+  "options": {
+    "D": 0.0267,
+    "C": 0.0419,
+    "B": 0.0315,
+    "A": 0.0705,
+    "SHOOT": 0.0877
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Based on the positioning of the defence and the teammates at the moment the ball is played:\n\n* **The player on the ball (gold dot)** is heavily marked in the center of the box with his back to goal. Attempting to turn and **SHOOT** is highly risky as defenders **G** and **H** are positioned to block any immediate attempt.\n* **C (De Bruyne)** is at the edge of the box but is being watched by defender **K**, making a pass there less dangerous.\n* **A (Meunier)** is completely unmarked in a highly advantageous position on the right side of the penalty area. Passing to him allows him to take a first-time shot or cross from a dangerous angle inside the box with plenty of space.\n\nTherefore, laying the ball off to the open player on the right is the most effective decision to create a high-quality scoring opportunity.\n\nANSWER: A"
+}

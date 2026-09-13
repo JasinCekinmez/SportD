@@ -1,0 +1,52 @@
+{
+  "uid": "WAL_IRN_GAME__002m02_Wales_Williams",
+  "game": "WAL_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:02",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 7,
+  "V_model": 0.0187,
+  "V_optimal": 0.0393,
+  "V_chance": 0.0168,
+  "pct_of_optimal": 0.476,
+  "skill": 0.085,
+  "regret": 0.0206,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0195,
+  "sd": 0.0126,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__002m02_Wales_Williams/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__002m02_Wales_Williams/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__002m02_Wales_Williams/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__002m02_Wales_Williams/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__002m02_Wales_Williams/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__002m02_Wales_Williams/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "annotation_videos/WAL_IRN_GAME/low_vaep/labeled_image/002m02_Wales_Williams.png",
+    "player_map": "annotation_videos/WAL_IRN_GAME/low_vaep/labeled_image/002m02_Wales_Williams.png"
+  },
+  "options": {
+    "A": 0.0043,
+    "B": 0.0051,
+    "C": 0.0124,
+    "D": 0.0198,
+    "E": 0.0187,
+    "F": 0.0179,
+    "SHOOT": 0.0393
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E, F. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (H) is in a tight, congested midfield area with the opposition pressing. His immediate options are limited by the defensive shape. Passing to A (a defender) or B (a central midfielder) would likely result in a turnover or a poor pass under pressure. Passing to C (a winger) is possible, but C is positioned wide and far from the goal, and the space to receive the ball cleanly is minimal. The best immediate passing option is to E (a central midfielder), who is positioned slightly deeper and more centrally, offering a better chance to control the play and create a more dangerous attacking position.\n\nHowever, the most critical factor is the space available. The defensive line is compact, and the goalkeeper is positioned centrally. A shot from H's position would be a long-range attempt with little chance of success. The best option is to pass to E, who can then either take a shot or make a better pass to a more dangerous position.\n\nANSWER: E"
+}

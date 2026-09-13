@@ -1,0 +1,51 @@
+{
+  "uid": "QAT_ECU_GAME__054m46_Ecuador_Mina",
+  "game": "QAT_ECU_GAME",
+  "stratum": "high_vaep",
+  "minute": "54:46",
+  "answer": "SHOOT",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0888,
+  "V_optimal": 0.1252,
+  "V_chance": 0.0902,
+  "pct_of_optimal": 0.709,
+  "skill": -0.039,
+  "regret": 0.0364,
+  "human_regret": 0.0364,
+  "beat_player": false,
+  "margin": 0.0364,
+  "sd": 0.0243,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__054m46_Ecuador_Mina_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__054m46_Ecuador_Mina_anon_map.png"
+  },
+  "options": {
+    "B": 0.0565,
+    "A": 0.1252,
+    "SHOOT": 0.0888
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to figure out what the gold star player (in the yellow shirt, attacking right to left toward the goal at x=0) should do.\n\n**Reading the situation:**\n\nFrom the run-up frames, this is a fast counter-attack. The yellow team is breaking into the box. In the final frames, the ball carrier has driven into the penalty area on the left side, with the goalkeeper out and defenders scrambling back.\n\n**Reading the map:**\n\n- The gold star is at roughly x=17, y=27 - inside the penalty area, close to goal (goal at x=0).\n- Teammate A (blue) is at x=15, y=36 - just ahead/central, near the penalty spot area, but surrounded by red defenders C, F, E.\n- Teammate B (blue) is at x=22, y=40 - further back and wider, trailing the play.\n- Defenders D, E, G are right around the ball carrier. Defender C is deep near the goal line. F is central.\n\n**Analysis:**\n\nThe star is already inside the box at a shooting position. From the broadcast final frame, the goalkeeper is out near the top of the six-yard box and the shooter has an angle. However, the star is quite wide (y=27) and being closed down by D, E, G.\n\nTeammate A is central at y=36 but heavily marked by three red defenders (C, F, E) - a pass there is dangerous and likely intercepted or crowded out.\n\nTeammate B is well behind the play and wide - passing back kills the momentum of the counter.\n\nThe key insight: the shooter has broken into the box, the keeper is committed/off his line, and defenders are behind or level. In the earlier frames the keeper is caught out. The angle from x=17, y=27 is workable, and delaying to pass to a marked A just lets the recovering defenders (E, D, G) block the lane.\n\nA shot now, while the keeper is exposed and before the defenders fully recover, is the highest-value action. The passes are either into traffic (A) or backward (B).\n\nANSWER: SHOOT"
+}

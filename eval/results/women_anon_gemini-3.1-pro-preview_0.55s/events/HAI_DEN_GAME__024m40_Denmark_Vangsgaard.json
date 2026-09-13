@@ -1,0 +1,43 @@
+{
+  "uid": "HAI_DEN_GAME__024m40_Denmark_Vangsgaard",
+  "game": "HAI_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "24:40",
+  "answer": "A",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0325,
+  "V_optimal": 0.0425,
+  "V_chance": 0.0189,
+  "pct_of_optimal": 0.765,
+  "skill": 0.577,
+  "regret": 0.01,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.01,
+  "sd": 0.013,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-3.1-pro-preview",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/HAI_DEN_GAME__024m40_Denmark_Vangsgaard_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__024m40_Denmark_Vangsgaard_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__024m40_Denmark_Vangsgaard_anon_map.png"
+  },
+  "options": {
+    "D": 0.0099,
+    "C": 0.0085,
+    "B": 0.0305,
+    "A": 0.0325,
+    "SHOOT": 0.0129
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action, we need to evaluate the attacking options and the defensive shape. \n\nThe player on the ball (the gold star) is attacking the left side of the pitch and has drawn multiple defenders (F and H) towards them. This creates space elsewhere.\n\n1.  **SHOOT:** The player is too far from the goal and surrounded by defenders, making a shot highly ineffective.\n2.  **Pass to D or C:** Both are trailing the play and tightly surrounded by defenders (K, J, I). A pass here would slow the attack down and allow the defense to set.\n3.  **Pass to B:** B is completely unmarked on the far wing. However, a pass to B would be a longer, more difficult ball that takes the attack wide, reducing the immediate threat on goal. \n4.  **Pass to A:** A is making a dynamic, penetrating run down the middle channel into the penalty area and has a step on their marker (G). Because the opposing goalkeeper (E) is caught somewhat out of position, a well-weighted through ball into A's path immediately creates a 1v1 scoring opportunity. A is level with the last line of defenders (F and G), keeping them onside. \n\nA through ball to A exploits the central space and offers the quickest, most dangerous route to goal.\n\nANSWER: A"
+}

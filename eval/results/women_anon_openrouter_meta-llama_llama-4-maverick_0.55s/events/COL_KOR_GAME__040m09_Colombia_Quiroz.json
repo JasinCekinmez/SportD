@@ -1,0 +1,53 @@
+{
+  "uid": "COL_KOR_GAME__040m09_Colombia_Quiróz",
+  "game": "COL_KOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:09",
+  "answer": "D",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0383,
+  "V_optimal": 0.0383,
+  "V_chance": 0.0251,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0001,
+  "sd": 0.0129,
+  "coinflip": true,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/COL_KOR_GAME__040m09_Colombia_Quiroz_masked.png",
+    "player_map": "eval/prepped_women/COL_KOR_GAME__040m09_Colombia_Quiróz_anon_map.png"
+  },
+  "options": {
+    "A": 0.0165,
+    "B": 0.0382,
+    "C": 0.0282,
+    "D": 0.0383,
+    "SHOOT": 0.0045
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball, represented by the gold star, is part of the team attacking from right to left on the player map. The team is denoted by blue circles (T), and their opponents are represented by red circles (O).\n\n2. **Analyzing the Player Map**: \n   - The gold star (F) is near the bottom center of the map, indicating they have the ball.\n   - The teammates (blue circles) are labeled A, B, C, and D.\n   - A is positioned more centrally and slightly behind F.\n   - B is further back and higher up on the map, near the center circle.\n   - C is closer to F but still slightly behind and to the left.\n   - D is ahead of F, closer to the opponent's goal.\n\n3. **Assessing the Opponents' Positions**:\n   - The opponents (red circles) are labeled E, G, H, J, and K.\n   - E is near A, potentially marking them.\n   - G is between F and C, likely marking C.\n   - H is closer to B but not directly on them.\n   - J and K are near D, indicating they are marking D.\n\n4. **Evaluating the Options**:\n   - **PASS to A**: A is somewhat centrally located but is likely being marked by E. Passing to A might not be the most effective as A is not significantly free and is not in a more advanced position than F.\n   - **PASS to B**: B is further back and not in a position to receive a pass that would immediately threaten the opponent's goal. B's position is too deep to be considered for an immediate pass.\n   - **PASS to C**: C is closer to F and slightly behind, with G between F and C. This pass is risky due to G's positioning.\n   - **PASS to D**: D is ahead and closer to the goal, with J and K marking them. However, D is in a more advanced position and could potentially create a scoring opportunity if they can evade J and K.\n   - **SHOOT**: F is relatively close to the goal and has a clear path to shoot. The decision to shoot depends on the goalkeeper's position and the presence of defenders between F and the goal.\n\n5. **Decision Making**:\n   - The player map indicates that F has several opponents around them, but there's a potential passing lane to D, who is closer to the goal.\n   - Considering the positions, passing to D could be risky due to J and K's presence, but D is in a more advanced position.\n   - Shooting is an option but may not be the best due to the potential presence of the goalkeeper and other defenders not fully visible on the map.\n\n6. **Choosing the Best Action**:\n   - The most promising action appears to be passing to **D**, as they are in a more advanced position and could potentially create a scoring opportunity. Although D is being marked, the pass could be executed quickly, and D's movement could create space or distract the defenders.\n\n7. **Conclusion**:\n   - Given the information and the positions of the players, the best action for the player on the ball (F) is to pass to **D**, as this offers the most significant potential to create a scoring opportunity without giving the ball away cheaply.\n\nANSWER: D"
+}

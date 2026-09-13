@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_GER_GAME__055m02_Spain_Martín",
+  "game": "ESP_GER_GAME",
+  "stratum": "high_vaep",
+  "minute": "55:02",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0065,
+  "V_optimal": 0.0482,
+  "V_chance": 0.0162,
+  "pct_of_optimal": 0.135,
+  "skill": -0.304,
+  "regret": 0.0417,
+  "human_regret": 0.0417,
+  "beat_player": false,
+  "margin": 0.0417,
+  "sd": 0.017,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ESP_GER_GAME__055m02_Spain_Martin_masked.png",
+    "player_map": "eval/prepped/ESP_GER_GAME__055m02_Spain_Martín_anon_map.png"
+  },
+  "options": {
+    "A": 0.0065,
+    "B": 0.0041,
+    "C": 0.0061,
+    "SHOOT": 0.0482
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Defensive Shape\nLooking at the player map, the red defenders (O) are positioned as follows:\n- **D, E, H, C** are clustered tightly around the penalty area and goal line\n- **F, J, G** form a second defensive line\n- The defense is concentrated on the right side of the pitch where the ball is\n\n## Blue Team Positioning (T)\n- **A** is deep on the left (approximately x=90, y=60) - quite advanced but isolated\n- **B** is very high up, almost at the goal line (x=105, y=64) - appears to be in an offside-adjacent position\n- **C** is similarly advanced (x=95, y=60) - well-marked by defenders\n\nThe player on the ball (gold star) is at approximately (x=100, y=50) on the right flank, with good space around him.\n\n## Shot Assessment\nFrom this position:\n- Distance: ~5 yards from goal line, central-ish to right\n- Angle: Reasonable but not ideal for a direct shot\n- Defenders blocking: Multiple red shirts (D, E, H) are between the ball and goal\n- The goalkeeper appears to have line of sight blocked somewhat by defenders\n\n## Pass Assessment\n\n**PASS TO A:**\n- A is isolated on the left, creating a 2v1+ situation with space\n- Creates a numerical advantage on the open side\n- A would have time and space to finish or create further chances\n- Requires a crisp diagonal pass but it's achievable\n\n**PASS TO B:**\n- B appears to be in an extremely advanced/potentially offside position\n- Even if onside, B is tightly marked and has minimal space\n\n**PASS TO C:**\n- C is well-covered by multiple defenders\n- No clear advantage over passing to A\n\n## Decision\n**A** is clearly the best option. He's unmarked on the left wing with space to operate, creating a tactical overload away from the congested right side. This is a higher-percentage play than attempting a blocked shot or passing to a heavily-marked forward.\n\nANSWER: A"
+}

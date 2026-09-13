@@ -1,0 +1,42 @@
+{
+  "uid": "IRL_NGA_GAME__024m46_RepublicofIreland_Farrelly",
+  "game": "IRL_NGA_GAME",
+  "stratum": "low_vaep",
+  "minute": "24:46",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1924,
+  "V_optimal": 0.1924,
+  "V_chance": 0.0664,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1427,
+  "sd": 0.0835,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/IRL_NGA_GAME__024m46_RepublicofIreland_Farrelly_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/IRL_NGA_GAME__024m46_RepublicofIreland_Farrelly_masked.png",
+    "player_map": "eval/prepped_women/IRL_NGA_GAME__024m46_RepublicofIreland_Farrelly_anon_map.png"
+  },
+  "options": {
+    "A": 0.0137,
+    "B": 0.0098,
+    "C": 0.0497,
+    "SHOOT": 0.1924
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is positioned inside the penalty area, slightly to the right of the center of the goal, roughly 12-13 yards out. An opponent (L) is actively closing down, attempting to block a shot or pass, and another opponent (H) is also moving towards the ball.\n\nLet's evaluate the options:\n\n*   **PASS to A:** Player A is wide left, outside the box, and very far from the goal. A pass here would surrender attacking momentum and is not a viable option for scoring soon.\n*   **PASS to B:** Player B is behind the gold star, near the byline, and marked by opponent D. This pass would be backwards, putting B in a difficult position to create a scoring chance, and is also not a good option.\n*   **PASS to C:** Player C is in a very dangerous central position, just outside the 6-yard box, directly in front of goal. If the ball reaches C, it would likely be a tap-in goal. However, C is extremely tightly marked by opponent K, who is practically on C's back, and opponent I is also very close to C. More critically, the passing lane from the gold star to C is heavily obstructed by opponents H and K. Attempting this pass would be incredibly risky and have a very high chance of being intercepted, leading to a cheap turnover.\n*   **SHOOT:** The player on the ball has a direct line to goal from a reasonable distance inside the box. While opponent L is closing quickly to block, a swift and powerful shot could beat the block and the goalkeeper. The angle is decent, and a shot to the far post could be effective. Compared to the extremely difficult pass to C, a shot, even if blocked or saved, is less likely to result in a cheap giveaway. It maintains offensive pressure, potentially leading to a corner or rebound.\n\nConsidering the objective to \"score soon without giving the ball away cheaply,\" the shot is the best option. The pass to C, despite C's proximity to goal, is too high-risk due to the density of defenders in the passing lane and C's tight marking. A direct shot provides a more immediate and less error-prone path to threatening the goal.\n\nANSWER: SHOOT"
+}

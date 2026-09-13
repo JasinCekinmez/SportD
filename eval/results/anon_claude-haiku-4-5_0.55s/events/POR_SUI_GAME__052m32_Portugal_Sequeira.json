@@ -1,0 +1,52 @@
+{
+  "uid": "POR_SUI_GAME__052m32_Portugal_Sequeira",
+  "game": "POR_SUI_GAME",
+  "stratum": "low_vaep",
+  "minute": "52:32",
+  "answer": "I",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0154,
+  "V_optimal": 0.0597,
+  "V_chance": 0.0386,
+  "pct_of_optimal": 0.258,
+  "skill": -1.096,
+  "regret": 0.0443,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0165,
+  "sd": 0.0151,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__052m32_Portugal_Sequeira/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__052m32_Portugal_Sequeira/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__052m32_Portugal_Sequeira/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__052m32_Portugal_Sequeira/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__052m32_Portugal_Sequeira/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__052m32_Portugal_Sequeira/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__052m32_Portugal_Sequeira/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__052m32_Portugal_Sequeira/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__052m32_Portugal_Sequeira_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__052m32_Portugal_Sequeira_anon_map.png"
+  },
+  "options": {
+    "A": 0.0154,
+    "B": 0.0431,
+    "C": 0.0373,
+    "D": 0.0373,
+    "SHOOT": 0.0597
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the Defence:**\n\nThe on-ball player (gold star) is positioned around x=90, y=45 in the attacking third, with the goal at x=105. The defending shape shows:\n- **E** (red) is closest to the ball, directly in front\n- **F** (red) is high and wide left\n- **D** (blue) is marked tightly by opponent K\n- **K** (red) is tight on D\n- **I** (blue) is in a central advanced position, appears relatively free\n- **C** (blue) is deeper, in the pocket\n- **B** (blue) is deeper still\n\n**Assessing Each Option:**\n\n**PASS to D:** D is tightly marked by K. This is a dangerous pass as K is right there. High turnover risk.\n\n**PASS to C:** C is positioned deeper (around x=85, y=35), not advancing the ball effectively into the danger zone. Too lateral/backward.\n\n**PASS to B:** B is even deeper. Doesn't create immediate threat.\n\n**PASS to A:** A is moderately advanced but appears to have less immediate impact.\n\n**PASS to I:** I is in an advanced central position (around x=85, y=46), relatively free of tight marking compared to D. This is a solid option that maintains forward momentum into a congested area.\n\n**SHOOT:** The player is at approximately x=90, y=45 with the goal at x=105. There's a defender (E) directly in front. The angle is reasonable but not ideal—roughly 30-35 yards out at a tight angle. With E blocking the direct line and other defenders in the box (K, opponents clustered), a shot here faces significant obstruction.\n\n**The Best Choice:**\n\nI is the freest teammate in an advanced position. The pass to I keeps the attack moving forward into the box where there's congestion but also opportunity. It's better than the poorly-angled, obstructed shot or passes to marked/deeper players.\n\nANSWER: I"
+}

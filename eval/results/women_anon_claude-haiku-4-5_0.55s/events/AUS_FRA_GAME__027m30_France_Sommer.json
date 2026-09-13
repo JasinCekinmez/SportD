@@ -1,0 +1,52 @@
+{
+  "uid": "AUS_FRA_GAME__027m30_France_Sommer",
+  "game": "AUS_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "27:30",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0052,
+  "V_optimal": 0.0543,
+  "V_chance": 0.0216,
+  "pct_of_optimal": 0.096,
+  "skill": -0.502,
+  "regret": 0.0491,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0366,
+  "sd": 0.0217,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__027m30_France_Sommer_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__027m30_France_Sommer_anon_map.png"
+  },
+  "options": {
+    "C": 0.0052,
+    "B": 0.0093,
+    "A": 0.0176,
+    "SHOOT": 0.0543
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n## Reading the Situation\n\n**The Ball Carrier (Gold Star):** Positioned around x=17, y=40 on the left side of the field, with the ball. Attacking left toward x=0.\n\n**Defensive Shape:** \n- Red opponents (E, D, H, G) are clustered tightly around the ball carrier on the left side\n- The defense is compact and pressing aggressively\n- Multiple defenders are within 2-3 meters\n\n**Available Teammates:**\n- **A**: x≈17, y≈28 (deep, central area, appears to be moving)\n- **B**: x≈32, y≈18 (far right, deep, isolated)\n- **C**: x≈35, y≈34 (right side, midfield area)\n\n## Analyzing Each Option\n\n**SHOOT:** \nFrom x=17, y=40, this is extremely far from goal (attacking toward x=0 means the goal line is roughly 17 meters away). The angle is poor, defenders are immediately around him, and there's no clear sight line. A shot here has almost no chance of scoring and wastes a possession.\n\n**PASS to A (x≈17, y≈28):**\nA is roughly 12 meters deeper and slightly centralized. However, A appears to be in a deeper, more congested area with limited space to receive and turn. The pass is vertical and doesn't escape the pressing cluster.\n\n**PASS to B (x≈32, y≈18):**\nB is isolated on the right flank, roughly 15+ meters away horizontally. This is a longer diagonal pass but B is genuinely free with space to receive and operate. However, B is very deep and far from goal.\n\n**PASS to C (x≈35, y≈34):**\nC is the most advanced attacking option, positioned on the right side of the field at a more dangerous distance (roughly 18 meters away horizontally, at y≈34). C has space and is closer to the opponent's goal than A or B. C can receive in a more advanced, threatening position.\n\n## Conclusion\n\nThe pressing defense on the left means the ball carrier needs to move it quickly away from the cluster. **C is the best option** because:\n1. C is free/not marked\n2. C is in a more advanced attacking position than the alternatives\n3. The pass moves the ball away from the congested left side to open space on the right\n4. C can receive in a dangerous area and create a second attacking opportunity with clearer space\n\nANSWER: C"
+}

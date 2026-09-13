@@ -1,0 +1,52 @@
+{
+  "uid": "QAT_ECU_GAME__048m53_Ecuador_Lastra",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "48:53",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 6,
+  "V_model": 0.0026,
+  "V_optimal": 0.0363,
+  "V_chance": 0.0089,
+  "pct_of_optimal": 0.072,
+  "skill": -0.229,
+  "regret": 0.0337,
+  "human_regret": 0.0265,
+  "beat_player": false,
+  "margin": 0.0265,
+  "sd": 0.0117,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__048m53_Ecuador_Lastra_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__048m53_Ecuador_Lastra_anon_map.png"
+  },
+  "options": {
+    "E": 0.0001,
+    "D": 0.0025,
+    "C": 0.0021,
+    "B": 0.0026,
+    "A": 0.0097,
+    "SHOOT": 0.0363
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me read through the sequence and final position:\n\n## Reading the Run-Up (frames 1-7)\nThe yellow team (attacking right to left) has the ball on the left flank, near the opponent's goal area. The player with the ball (gold star, position G) is in a dangerous area close to goal. I can see:\n- Yellow players moving into attacking positions\n- Red defenders converging toward the ball carrier\n- The ball carrier has space but is being closed down\n\n## Final Frame Analysis\nLooking at the player map:\n- **Ball carrier (G)**: positioned at approximately (25m, 37m) - very close to the goal line on the left side\n- **Defending team shape**: Multiple red defenders (H, I, J, K, L, M) are positioned between G and the goal, creating a compact defensive block\n- **Yellow teammates' positioning**:\n  - **A**: Far left, deep (around 8m, 35m) - well offside, not in play\n  - **B**: Central-left area (around 28m, 52m) - higher up but not in immediate scoring position\n  - **C**: Behind the ball carrier - not useful\n  - **D**: Central area (around 48m, 38m) - in midfield, away from immediate danger\n  - **E**: Right side (around 50m, 52m) - further from goal\n\n## Shot vs. Pass Assessment\nFrom this position (very close to the left goal line, around x=25m):\n- The ball carrier has a **narrow, congested shooting angle** with multiple defenders (H, I, K, L) between him and goal\n- A shot from this tight angle against crowded defense has low conversion probability\n- **B** is positioned higher up the pitch in a more advanced position and appears to have space/time to receive and shoot\n\n**Why B is best**: B is in a more advanced attacking position with better sight of goal and likely more space to receive the ball and create a clear shooting opportunity, versus a congested shot from the current position.\n\nANSWER: B"
+}

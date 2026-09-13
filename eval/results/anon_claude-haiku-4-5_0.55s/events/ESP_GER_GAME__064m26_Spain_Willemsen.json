@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_GER_GAME__064m26_Spain_Willemsen",
+  "game": "ESP_GER_GAME",
+  "stratum": "low_vaep",
+  "minute": "64:26",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0204,
+  "V_optimal": 0.1011,
+  "V_chance": 0.0437,
+  "pct_of_optimal": 0.202,
+  "skill": -0.405,
+  "regret": 0.0807,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0558,
+  "sd": 0.0347,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ESP_GER_GAME__064m26_Spain_Willemsen_masked.png",
+    "player_map": "eval/prepped/ESP_GER_GAME__064m26_Spain_Willemsen_anon_map.png"
+  },
+  "options": {
+    "A": 0.0286,
+    "B": 0.0204,
+    "C": 0.0452,
+    "D": 0.023,
+    "SHOOT": 0.1011
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking moment systematically.\n\n**Reading the defensive shape:**\n\nLooking at the player map, the on-ball team (Blue) is attacking left-to-right toward x=105. The ball carrier (gold star) is positioned around x=88, y=30. \n\nThe opposition (Red) has defenders:\n- E, G, F, D, H clustered in a tight defensive block around the penalty area (x=90-95)\n- C appears to be inside the box area as well\n- J is on the far right flank\n\n**Assessing passing options:**\n\n- **A** (x≈85): Positioned left of the ball carrier, facing away from goal. Not a dangerous option for an immediate threat.\n- **B** (x≈92, y≈48): High and wide on the right flank, completely unmarked. However, he's far from goal and the pass would need to travel across the field.\n- **C** (x≈92, y≈40): Appears to be in a central position but is surrounded by red defenders (the cluster at F, G, D, H). Likely marked or in a congested area.\n- **D** (x≈93, y≈42): Very close to the ball carrier but tightly marked by multiple red defenders in the box (G, F, H nearby).\n\n**Analyzing the shot:**\n\nFrom x=88, y=30, a shot is approximately 17m from goal at a wide angle. The penalty area is congested with defenders (E, G, F, D, H, C). However, the ball carrier has some space to shoot and the goalkeeper would need to react.\n\n**The key insight:**\n\nB is completely unmarked on the right flank. While he's not in the box yet, a pass to B would:\n1. Move the ball away from the congested defensive cluster\n2. Create a 1v1 or favorable attacking situation on the wing\n3. Allow B to either cut back for a tap-in or find space for a shot\n\nHowever, looking more carefully at the positioning: the ball carrier has some shooting space, but B's position on the flank offers the clearest path to a high-quality chance because he's free to receive and advance toward goal with fewer defenders between him and the box.\n\nThe congestion in the central area around C and D makes those passes risky. A is too far from the action. B offers space to work with and advance toward goal.\n\n**ANSWER: B**"
+}

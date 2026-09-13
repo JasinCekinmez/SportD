@@ -1,0 +1,52 @@
+{
+  "uid": "JAM_BRA_GAME__051m41_Brazil_João",
+  "game": "JAM_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "51:41",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.028,
+  "V_optimal": 0.1837,
+  "V_chance": 0.1064,
+  "pct_of_optimal": 0.152,
+  "skill": -1.013,
+  "regret": 0.1557,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0198,
+  "sd": 0.0684,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/JAM_BRA_GAME__051m41_Brazil_Joao/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__051m41_Brazil_Joao/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__051m41_Brazil_Joao/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__051m41_Brazil_Joao/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__051m41_Brazil_Joao/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__051m41_Brazil_Joao/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__051m41_Brazil_Joao/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__051m41_Brazil_Joao/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__051m41_Brazil_Joao/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/JAM_BRA_GAME__051m41_Brazil_Joao_masked.png",
+    "player_map": "eval/prepped_women/JAM_BRA_GAME__051m41_Brazil_João_anon_map.png"
+  },
+  "options": {
+    "C": 0.028,
+    "B": 0.0498,
+    "A": 0.1639,
+    "SHOOT": 0.1837
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense and Space:**\n\nFrom the player map, the on-ball player (gold star, marked D on the map) is in the left side of the attacking third, roughly at x=8, y=32. He's attacking right-to-left toward the opponent's goal at x=0.\n\n**Opponent positioning:**\n- E (opponent goalkeeper area) - deep left\n- I, K, H, J (red opponents) - clustered in the left-hand defensive box/area around x=8-15\n- C (opponent) - on the right flank around x=20, y=18\n\n**Teammate positioning:**\n- A (blue) - x=12, y=35 - relatively close, but tightly marked by K\n- B (blue) - x=13, y=20 - deeper, less pressured\n- C (blue) - x=20, y=18 - wide right, furthest from goal but free\n\n**Analysis:**\n\n1. **Passing to A:** A is close and in a more advanced position, but K is directly on him. This is a high-risk pass that could be intercepted. A would have limited space to operate.\n\n2. **Passing to B:** B is deeper and appears less marked than A. However, B is further from goal and would need to progress the ball further. This doesn't create immediate danger.\n\n3. **Passing to C:** C is on the right flank, completely free with space around him. He's the furthest from goal but has clear space to receive and advance or cross.\n\n4. **Shooting:** From this position (left side, x=8), approximately 40+ meters from goal, with multiple defenders between the player and goal, a shot here has very low expected value and low accuracy. The goalkeeper E is well-positioned.\n\n**The Decision:**\n\nThe ball-carrier is in a congested area with multiple defenders around him (I, H, J, K all clustered). The immediate pressure is high. **Pass to C** is the best option because:\n- C is completely unmarked and has space to work\n- He can receive in stride and either drive forward or create a crossing opportunity\n- This moves the ball away from the congestion while maintaining attacking momentum\n- It keeps possession safe while advancing the play\n\nA is too tightly marked, B is too deep, and shooting is premature and low-probability.\n\nANSWER: C"
+}

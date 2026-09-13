@@ -1,0 +1,49 @@
+{
+  "uid": "DEN_TUN_GAME__050m23_Tunisia_Laïdouni",
+  "game": "DEN_TUN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "50:23",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 2,
+  "V_model": 0.0106,
+  "V_optimal": 0.042,
+  "V_chance": 0.0263,
+  "pct_of_optimal": 0.252,
+  "skill": -1.0,
+  "regret": 0.0314,
+  "human_regret": 0.0314,
+  "beat_player": false,
+  "margin": 0.0314,
+  "sd": 0.0148,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/DEN_TUN_GAME__050m23_Tunisia_Laidouni/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__050m23_Tunisia_Laidouni/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__050m23_Tunisia_Laidouni/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__050m23_Tunisia_Laidouni/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__050m23_Tunisia_Laidouni/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__050m23_Tunisia_Laidouni/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__050m23_Tunisia_Laidouni/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__050m23_Tunisia_Laidouni/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/DEN_TUN_GAME__050m23_Tunisia_Laidouni_masked.png",
+    "player_map": "eval/prepped/DEN_TUN_GAME__050m23_Tunisia_Laïdouni_anon_map.png"
+  },
+  "options": {
+    "A": 0.0106,
+    "SHOOT": 0.042
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the situation:**\n\nFrom the map and frames, the on-ball player (D, marked with gold star) is in the left side of the field near the opponent's goal area, approximately at x=15m, y=22m. He's attacking left (toward x=0, the opponent's goal).\n\n**Defensive shape:**\n- Red opponent (O) is very close to the ball carrier at approximately x=18m, y=22m - actively pressuring\n- Another red defender (E) is positioned deeper at roughly x=30m, y=28m\n- The defense is compressed on the left side where the ball is\n\n**Teammate positioning:**\n- Teammate A is positioned at approximately x=35m, y=35m - that's roughly 20 meters away and deeper/toward the center\n- Teammate B is at approximately x=5m, y=30m - behind and slightly wider\n\n**Space analysis:**\n- The immediate area around the ball is congested with opponent O closing down\n- There's no clear shooting lane from this position (x=15m) - the angle is very tight and the shot would need to bend significantly\n- Teammate A has space in front of him at x=35m, suggesting the defense hasn't fully shifted to cut off that passing lane\n- The ball carrier appears to have just received the ball and has a moment to act before being fully closed down\n\n**Decision:**\nA pass to A offers:\n1. Better positioning for a clearer goal attempt\n2. Creates numerical superiority in that zone with more space to work\n3. The shot from the current position (tight angle, heavy pressure) has low probability of being on target\n\nA long pass to A, despite the distance, plays into the open space where he can receive the ball with time and space to create a more dangerous opportunity.\n\nANSWER: A"
+}

@@ -1,0 +1,42 @@
+{
+  "uid": "NED_POR_GAME__011m49_Netherlands_Beerensteyn",
+  "game": "NED_POR_GAME",
+  "stratum": "low_vaep",
+  "minute": "11:49",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1631,
+  "V_optimal": 0.1631,
+  "V_chance": 0.0747,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1134,
+  "sd": 0.0578,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/NED_POR_GAME__011m49_Netherlands_Beerensteyn_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/NED_POR_GAME__011m49_Netherlands_Beerensteyn_masked.png",
+    "player_map": "eval/prepped_women/NED_POR_GAME__011m49_Netherlands_Beerensteyn_anon_map.png"
+  },
+  "options": {
+    "A": 0.0459,
+    "B": 0.0497,
+    "C": 0.0403,
+    "SHOOT": 0.1631
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a strong attacking position, just inside the penalty area, slightly to the left of the goal's center. This is a prime shooting zone.\n\nLet's evaluate the options:\n\n1.  **PASS to A:** Player A is wide on the left flank, well outside the penalty box and behind the ball carrier. A pass to A would move the ball away from the goal, sacrificing the attacking momentum and position. This is not a direct scoring opportunity.\n\n2.  **PASS to B:** Player B is closer to the goal than the ball carrier, inside the box, but is tightly marked by opponent E. A pass to B would need to be very precise to bypass E, and even then, B would immediately be under pressure from E to control and shoot. This option carries a high risk of interception or the ball being lost due to immediate pressure on B.\n\n3.  **PASS to C:** Player C is very close to the goal but is heavily marked by opponents F and G. Passing to C would be extremely difficult and highly likely to be intercepted. Even if successful, C would have no space to shoot.\n\n4.  **SHOOT:** The player on the ball is well-positioned for a shot. While opponent I is moving to close down, and H and G are nearby, there appears to be a shooting lane. A quick shot before the block is fully committed could find the net. The angle is good, and the distance to goal (around 12-15 yards) makes a powerful and accurate shot a significant threat. Given the difficulty and risk associated with passing to the marked teammates B and C, and the non-threatening nature of a pass to A, a direct shot from this position is the most aggressive and potentially rewarding option.\n\nConsidering the immediate pressure, the good shooting position, and the limited clear passing lanes to teammates in scoring positions, taking a shot is the best choice to maximize the chance of scoring.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__017m59_Switzerland_Araya",
+  "game": "SUI_CMR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "17:59",
+  "answer": "C",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 6,
+  "V_model": 0.0202,
+  "V_optimal": 0.0538,
+  "V_chance": 0.0304,
+  "pct_of_optimal": 0.375,
+  "skill": -0.437,
+  "regret": 0.0336,
+  "human_regret": 0.0012,
+  "beat_player": false,
+  "margin": 0.0032,
+  "sd": 0.0175,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__017m59_Switzerland_Araya/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__017m59_Switzerland_Araya/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__017m59_Switzerland_Araya/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__017m59_Switzerland_Araya/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__017m59_Switzerland_Araya/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__017m59_Switzerland_Araya/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__017m59_Switzerland_Araya/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__017m59_Switzerland_Araya/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__017m59_Switzerland_Araya_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__017m59_Switzerland_Araya_anon_map.png"
+  },
+  "options": {
+    "A": 0.0065,
+    "B": 0.0211,
+    "C": 0.0202,
+    "D": 0.0538,
+    "E": 0.0507,
+    "SHOOT": 0.0302
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous but promising position, just outside the penalty area, with the on-ball team (blue) attacking from left to right. The key is to assess the defensive shape and the available passing lanes versus the shot opportunity.\n\nLooking at the player map, the defenders (red circles) are tightly packed in the penalty box, but there is a significant gap between the center-back (L) and the right-back (O). The most immediate threat is the center-back (L) who is positioned directly in front of the goal and is the closest defender to the ball carrier. However, the player on the ball is not in a position to shoot effectively; the angle is poor, and the goalkeeper is likely already anticipating a shot. A shot from this position would be a speculative effort with low probability of success.\n\nThe best option is to pass to a teammate who can exploit the space. The most attractive target is player **C**, who is positioned in the middle of the penalty area, just inside the box, and is unmarked. Player C is the only teammate who is in a position to receive the ball and immediately create a scoring chance, either by shooting or by passing to a teammate in a better position. Passing to C would bypass the immediate pressure from the center-back (L) and allow the team to maintain possession and build an attack.\n\nOther teammates are less ideal:\n- Player A is too far forward and not in a position to receive a pass or create a scoring opportunity.\n- Player B is behind the ball carrier and not in a position to receive a pass.\n- Player D is too far to the right and is being covered by the right-back (O).\n- Player E is too far to the left and is not in a position to receive a pass.\n\nTherefore, the best decision is to pass to player **C**.\n\nANSWER: C"
+}

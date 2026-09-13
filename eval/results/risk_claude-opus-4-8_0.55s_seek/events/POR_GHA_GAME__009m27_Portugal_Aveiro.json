@@ -1,0 +1,51 @@
+{
+  "uid": "POR_GHA_GAME__009m27_Portugal_Aveiro",
+  "game": "POR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "9:27",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1699,
+  "V_optimal": 0.1699,
+  "V_chance": 0.0806,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1178,
+  "sd": 0.0679,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__009m27_Portugal_Aveiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__009m27_Portugal_Aveiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__009m27_Portugal_Aveiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__009m27_Portugal_Aveiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__009m27_Portugal_Aveiro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__009m27_Portugal_Aveiro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__009m27_Portugal_Aveiro/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__009m27_Portugal_Aveiro/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__009m27_Portugal_Aveiro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__009m27_Portugal_Aveiro_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__009m27_Portugal_Aveiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.0522,
+    "B": 0.0198,
+    "SHOOT": 0.1699
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in the box, roughly at the penalty spot area, with the goalkeeper (visible in the final frame) coming out but not yet set. Let me read the situation.\n\nFrom the final frame and map: the star is at about x=95, y=35 - central, inside the box, with the keeper off his line and defenders around but not directly blocking a shot. Defender I is beside him, F and G are close, but none are square in front of the ball on the shooting line.\n\nPassing options:\n- A is back at x=87, y=30, near the edge of the box - a lateral/backward pass that kills the momentum and adds no value.\n- B is at x=88, y=43, behind and to the side - again not penetrating.\n\nBoth passes are safe but retreat away from goal. The star has already beaten the line and is bearing down on goal with the keeper committed and out of position. This is a prime shooting chance - central, close range, keeper caught between the ball and his line. Delaying with a pass lets the covering defenders (F, G, I) reorganise and the keeper reset.\n\nThe highest-value action is to strike now while the keeper is exposed and the angle is open.\n\nANSWER: SHOOT"
+}

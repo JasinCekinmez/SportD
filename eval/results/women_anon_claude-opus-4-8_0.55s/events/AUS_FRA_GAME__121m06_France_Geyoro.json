@@ -1,0 +1,52 @@
+{
+  "uid": "AUS_FRA_GAME__121m06_France_Geyoro",
+  "game": "AUS_FRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "121:06",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": -0.0456,
+  "V_optimal": 0.0068,
+  "V_chance": -0.0154,
+  "pct_of_optimal": -6.706,
+  "skill": -1.358,
+  "regret": 0.0524,
+  "human_regret": 0.0201,
+  "beat_player": false,
+  "margin": 0.0162,
+  "sd": 0.017,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__121m06_France_Geyoro/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__121m06_France_Geyoro/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__121m06_France_Geyoro/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__121m06_France_Geyoro/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__121m06_France_Geyoro/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__121m06_France_Geyoro/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__121m06_France_Geyoro/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__121m06_France_Geyoro/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__121m06_France_Geyoro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__121m06_France_Geyoro_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__121m06_France_Geyoro_anon_map.png"
+  },
+  "options": {
+    "C": -0.0095,
+    "B": -0.0456,
+    "A": -0.0134,
+    "SHOOT": 0.0068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this counter-attack situation.\n\n**Reading the shape:**\n- The on-ball player (gold star) is around x=42, y=32, near the halfway line.\n- The team is attacking RIGHT to LEFT, so their target goal is at x=0 (far left).\n- Teammate A is at (31, 39) - ahead and slightly wide, but has defender D (21, 36) tracking near them and E (35, 44) close behind.\n- Teammate B is at (32, 53) - wide left, fairly high up. E (35, 44) is the nearest opponent but B is ahead of E.\n- Teammate C is at (44, 24) - basically level with the ball carrier, slightly behind, with defender F (28, 28) between C and goal.\n\n**Assessing the defense:**\n- D and E are the two nearest defenders, positioned centrally between the ball and goal.\n- A is in a congested area (D and E nearby), so a pass there is contested.\n- C is level/behind - passing there doesn't advance the attack and just recycles.\n- B is the most advanced attacker with space ahead. B is beyond E and has room on the left flank to run into. The path to B is a diagonal forward pass into space.\n\n**Shooting?** Way too far out (around 42m from goal near halfway) - not an option.\n\n**Comparing passes:**\n- A is covered by two defenders converging - risky, likely to be crowded out.\n- C is a lateral/backward ball that kills the counter's momentum.\n- B is free, advanced, on the far side away from the ball-side defenders D and F, and can carry into space toward goal. This progresses the attack fastest while keeping possession safe.\n\nThe pass to B breaks the defensive line into open space and keeps the counter alive with least risk.\n\nANSWER: B"
+}

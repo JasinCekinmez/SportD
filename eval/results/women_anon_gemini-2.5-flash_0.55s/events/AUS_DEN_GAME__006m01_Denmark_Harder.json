@@ -1,0 +1,42 @@
+{
+  "uid": "AUS_DEN_GAME__006m01_Denmark_Harder",
+  "game": "AUS_DEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "6:01",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0453,
+  "V_optimal": 0.0453,
+  "V_chance": 0.0191,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0346,
+  "beat_player": true,
+  "margin": 0.0323,
+  "sd": 0.0141,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_DEN_GAME__006m01_Denmark_Harder_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__006m01_Denmark_Harder_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__006m01_Denmark_Harder_anon_map.png"
+  },
+  "options": {
+    "C": 0.0107,
+    "B": 0.0073,
+    "A": 0.0131,
+    "SHOOT": 0.0453
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "At the moment of decision, the player on the ball (E) is inside the 18-yard box, just to the left of the penalty spot.\n\n1.  **Analyze Player E (Gold Star):**\n    *   **Position:** Excellent shooting position, relatively central and close to goal.\n    *   **Pressure:** Opponent D is sliding in from the right, very close to E. Opponent H is also closing in from E's right.\n    *   **Angle:** Good angle for a shot on goal.\n\n2.  **Analyze Teammate A:**\n    *   **Position:** Close to goal, but very wide on the left, near the 6-yard box.\n    *   **Marking:** Heavily marked by opponent G, who is practically on top of A. Opponent H is also in the vicinity, creating a crowded area.\n    *   **Pass Viability:** A pass to A would be extremely difficult due to the tight marking and the acute angle for A to then do anything productive. It's a high-risk pass with a low reward potential given A's constrained position.\n\n3.  **Analyze Teammate C:**\n    *   **Position:** Deeper and wider on the left, outside the 18-yard box.\n    *   **Marking:** Relatively free, no immediate marker.\n    *   **Pass Viability:** A pass to C would be safe and would retain possession. However, it takes the ball away from the most dangerous area in front of the goal and moves it backward/outward, sacrificing the immediate scoring opportunity. This does not align with \"score soon.\"\n\n4.  **Analyze SHOOT:**\n    *   **Opportunity:** E is in a prime location to shoot. While D is sliding, E has possession and can get a shot off quickly. The slide by D actually opens a small window above or to the side of D's body for a shot, as D is committed to the ground.\n    *   **Goal:** A shot is the most direct way to score quickly.\n    *   **Defensive Reaction:** The defenders are converging on E, which means they perceive E as the immediate threat. Taking a shot here exploits that focus.\n\n**Conclusion:**\nA pass to A is too risky due to tight marking. A pass to C is too safe and moves the ball away from goal, sacrificing the immediate threat. Player E is in a good shooting position, and despite the sliding defender D, a quick shot is the best option to \"score soon\" and take advantage of the advanced position. The committed slide tackle by D creates a temporary vulnerability in the defense that E can exploit with a shot.\n\nANSWER: SHOOT"
+}

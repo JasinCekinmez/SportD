@@ -1,0 +1,53 @@
+{
+  "uid": "KSA_MEX_GAME__002m37_Mexico_Rojas",
+  "game": "KSA_MEX_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:37",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0116,
+  "V_optimal": 0.1075,
+  "V_chance": 0.0285,
+  "pct_of_optimal": 0.108,
+  "skill": -0.214,
+  "regret": 0.0959,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0958,
+  "sd": 0.0466,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KSA_MEX_GAME__002m37_Mexico_Rojas/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__002m37_Mexico_Rojas/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__002m37_Mexico_Rojas/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__002m37_Mexico_Rojas/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__002m37_Mexico_Rojas/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__002m37_Mexico_Rojas/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__002m37_Mexico_Rojas/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__002m37_Mexico_Rojas/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__002m37_Mexico_Rojas/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KSA_MEX_GAME__002m37_Mexico_Rojas_masked.png",
+    "player_map": "eval/prepped/KSA_MEX_GAME__002m37_Mexico_Rojas_anon_map.png"
+  },
+  "options": {
+    "D": 0.0031,
+    "C": 0.0103,
+    "B": 0.0099,
+    "A": 0.0116,
+    "SHOOT": 0.1075
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at the gold star player positioned inside/near the penalty area, roughly at x=16, y=32, attacking toward the goal on the left (x=0).\n\n**Reading the situation:**\n\nFrom the run-up frames, this is clearly a counter-attack/break into the box. The final frames show the ball carrier bearing down on goal with the goalkeeper coming out, and teammates arriving.\n\n**The defensive shape:**\n- The star is heavily surrounded by red opponents: E (left, ~12,33), F (~16,40), G (~17,31), plus I, K nearby. This is congested.\n- The goalkeeper is engaged/committed (seen in final frames diving/spreading).\n\n**Teammate options:**\n- **A** (~18,41): close but tightly marked by F right beside him — a pass there runs into traffic.\n- **B** (~19,18): trailing wide-left, deeper, in space with no red immediately on him. But he's behind the play and away from goal.\n- **C** (~21,52): wide right, well away from the action and marked area.\n- **D** (~28,35): further out, behind, marked by K.\n\n**The key read:** From the final broadcast frames, the ball carrier (#23 in red/green Mexico kit) has driven into the box and the keeper has come off his line. Looking at frames 8–10, there's a teammate arriving centrally in front of goal with the keeper beaten/on the ground. \n\nThe star is at a tight angle surrounded by defenders — a shot from x=16 at that angle, with the keeper actually still positioned, is low-percentage and cluttered. But there's a teammate breaking into the six-yard box area in a much better central finishing position.\n\nOn the map, **A** is the most advanced attacking teammate near goal, but he's tightly covered by F. However, the square/cut-back option is the classic counter finish here. Given the keeper is committed and A is arriving in the danger zone closest to goal, the cutback beats forcing a shot from a crowded tight angle.\n\nThe shot is contested and angled; **A** is the runner closest to goal despite the marker, and the cutback into that zone is the highest-value play.\n\nANSWER: A"
+}

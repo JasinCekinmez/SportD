@@ -1,0 +1,47 @@
+{
+  "uid": "ARG_CRO_GAME__082m12_Argentina_MacAllister",
+  "game": "ARG_CRO_GAME",
+  "stratum": "low_vaep",
+  "minute": "82:12",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1541,
+  "V_optimal": 0.1541,
+  "V_chance": 0.0758,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0322,
+  "sd": 0.056,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ARG_CRO_GAME__082m12_Argentina_MacAllister/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__082m12_Argentina_MacAllister/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__082m12_Argentina_MacAllister/0.55s_masked/f03.jpg"
+    ],
+    "final_frame": "eval/prepped/ARG_CRO_GAME__082m12_Argentina_MacAllister_masked.png",
+    "player_map": "eval/prepped/ARG_CRO_GAME__082m12_Argentina_MacAllister_anon_map.png"
+  },
+  "options": {
+    "A": 0.03,
+    "B": 0.0256,
+    "C": 0.1219,
+    "D": 0.0473,
+    "SHOOT": 0.1541
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 3 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this situation. The gold star player is in the box, around x=95, y=28, very close to goal.\n\n**Reading the defense:**\n- The star is inside the penalty area, near the penalty spot area, slightly right of center of goal.\n- Red defenders I, J are just to the left/upfield of the star. M is behind (to the right, deeper).\n- The goalkeeper is on the far left in orange.\n- Teammate D is up near x=93, y=40 - inside the box but marked by defenders (L is right next to D).\n- Teammate C is right next to the star at x=93, y=27 - essentially alongside, but crowded by defenders.\n- Teammate B is further back at x=88, y=37, surrounded by red (F, G, I).\n\n**Shooting angle:**\nThe star is at roughly x=95, y=28. The goal is at x=105 centered around y=34. The star is close to goal (about 10-12m out) with a decent angle. The keeper is positioned but there's space. Looking at the final frame, the shooter has broken into the box with a shooting opportunity - defenders are collapsing but haven't fully closed.\n\n**Evaluating passes:**\n- Pass to D: D is marked tightly by L and near other reds - risky.\n- Pass to C: C is right beside the star but also surrounded by defenders - a square pass in a crowded box could be intercepted.\n- Pass to B: further from goal and surrounded by reds - poor option.\n- Pass to A: not available (only A,B,C,D listed... A is listed too). A is far back at midfield - no.\n\n**Decision:**\nThe star is in a prime shooting position inside the box, close to goal with the keeper not perfectly set. The defenders are approaching but the shooter still has a clear-ish look at goal. Any pass here risks running into the crowd of red defenders. From this position, so close to goal, a shot is the highest-value option before the defenders (I, J, M) fully close the space.\n\nThe frames show the player driving into the box with the ball at his feet, defenders trailing - this is the moment to strike.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_CRC_GAME__046m46_Spain_Fuentes",
+  "game": "ESP_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "46:46",
+  "answer": "B",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 6,
+  "V_model": 0.0223,
+  "V_optimal": 0.0495,
+  "V_chance": 0.0208,
+  "pct_of_optimal": 0.451,
+  "skill": 0.052,
+  "regret": 0.0272,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0155,
+  "sd": 0.0124,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_CRC_GAME__046m46_Spain_Fuentes/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__046m46_Spain_Fuentes/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__046m46_Spain_Fuentes/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__046m46_Spain_Fuentes/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__046m46_Spain_Fuentes/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__046m46_Spain_Fuentes/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__046m46_Spain_Fuentes/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__046m46_Spain_Fuentes/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_CRC_GAME__046m46_Spain_Fuentes_masked.png",
+    "player_map": "eval/prepped_women/ESP_CRC_GAME__046m46_Spain_Fuentes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0114,
+    "B": 0.0223,
+    "C": 0.034,
+    "D": 0.0128,
+    "E": 0.0178,
+    "SHOOT": 0.0266
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n## Reading the Situation\n\n**Ball Position & Team Shape:**\n- The ball is with player R (gold star) at approximately x=75, y=47\n- Team is attacking left to right (toward x=105)\n- This is the right side of the attacking third, near the opponent's goal area\n\n**Opponent Defense Shape:**\nLooking at the red players:\n- K is high up at x=95, y=52\n- H is at x=88, y=42\n- O is at x=97, y=32\n- Multiple defenders (F, G, M) are more central/withdrawn around x=75-85, y=15-30\n- The defense appears somewhat stretched and disorganized on the right flank\n\n**Available Passing Options (Blue Teammates):**\n- **A**: x=85, y=33 - Central, relatively open space\n- **B**: x=88, y=28 - Central, between the lines\n- **C**: x=92, y=48 - Right side, higher up\n- **D**: x=92, y=10 - Far right, deep\n- **E**: x=85, y=20 - Central, deeper position\n\n**Defensive Pressure:**\n- K and H are relatively close to R's position\n- The central defenders (M, O) are dropping deep\n- There's space in the box area, particularly in the central zones around B and A\n\n## Evaluating Options\n\n**SHOOT**: R is at x=75, y=47 - quite wide and approximately 30m from goal. This is not an optimal shooting position given his distance from goal and angle. Defenders K and H are also nearby, potentially blocking.\n\n**PASS to C**: C is at x=92, y=48 (similar height to ball, even further right). While C might have space, he's on the wing with limited goal-scoring threat - creates a cutback opportunity but loses momentum.\n\n**PASS to A**: A is at x=85, y=33 - moving into a more central, advanced position in dangerous territory. This is in the attacking third with reasonable space and closer to goal than R.\n\n**PASS to B**: B is at x=88, y=28 - even more advanced than A, in a central position where he could have a shooting opportunity. Fewer defenders immediately between B and goal.\n\n**PASS to D**: D is at x=92, y=10 - too deep, regresses the ball and kills attacking momentum.\n\n## Best Choice\n\n**B** is the optimal target. He's positioned centrally at x=88, y=28 - deeper than I'd like ideally for a shot, but he's in the box area with space to receive and shoot/create. The pass from R to B moves the ball forward into the most dangerous central zone, closer to goal, where B has options to shoot or lay off. The defense is somewhat disorganized on this flank, and B receiving here puts immediate pressure on the goal.\n\nA is also reasonable but B's positioning is slightly more advanced and more threatening.\n\nANSWER: B"
+}

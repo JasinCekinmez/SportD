@@ -1,0 +1,51 @@
+{
+  "uid": "POL_KSA_GAME__081m28_Poland_Lewandowski",
+  "game": "POL_KSA_GAME",
+  "stratum": "low_vaep",
+  "minute": "81:28",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 2,
+  "V_model": 0.05,
+  "V_optimal": 0.1552,
+  "V_chance": 0.1026,
+  "pct_of_optimal": 0.322,
+  "skill": -1.0,
+  "regret": 0.1052,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1052,
+  "sd": 0.0496,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/POL_KSA_GAME__081m28_Poland_Lewandowski_masked.png",
+    "player_map": "eval/prepped/POL_KSA_GAME__081m28_Poland_Lewandowski_anon_map.png"
+  },
+  "options": {
+    "A": 0.05,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Run-Up:**\nThe sequence shows the blue team (attacking left to right) moving the ball toward the opponent's goal. The player on the ball (gold star) is advancing into dangerous territory on the right side of the pitch. The defensive shape of the red team appears relatively organized but stretched.\n\n**Analyzing the Final Frame & Map:**\n\n**Current Position:** The ball carrier (gold star) is at approximately x=92, y=30 - deep in the attacking third, right side of the box.\n\n**Teammate Availability:**\n- **Player A** (blue circle): Located at approximately x=85, y=25 - inside the box, well-positioned and appears to be in space\n- No other blue teammates are clearly marked as passing options on the map\n\n**Defensive Shape:**\n- **Player C** (red): x=90, y=15 - deep, covering the back\n- **Player D** (red): x=85, y=32 - central, marking space\n- **Player B** (red): x=80, y=35 - wider\n- **Player E** (red): x=85, y=52 - high up the pitch\n\n**Spatial Analysis:**\n\nFrom the run-up frames, I can see the ball carrier has good space and is in advanced territory. Player A appears free in the box with the defensive shape not directly blocking him.\n\n**Shot vs. Pass Evaluation:**\n\n**SHOOT:** The ball carrier is at approximately 13 meters from goal, right side of the box. The angle is tight (far post attempt). From these images, the goalkeeper or defensive setup likely has reasonable coverage.\n\n**PASS to A:** Player A is positioned centrally in the box at roughly x=85, y=25. The pass would be short and high-probability. Player A would have a better angle and closer range to goal than the current ball carrier. The space between the ball carrier and A is clear - A is not tightly marked and has room to receive and shoot.\n\n**Reasoning:**\nPlayer A is better positioned for a quality shot - more central, closer to goal, and appearing free from tight marking. A pass here maintains possession in a dangerous area while giving a teammate in better position the chance to finish. The alternative (shooting from the wing with a tight angle) is lower probability.\n\nANSWER: A"
+}

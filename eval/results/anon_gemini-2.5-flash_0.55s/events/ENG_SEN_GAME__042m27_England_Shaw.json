@@ -1,0 +1,42 @@
+{
+  "uid": "ENG_SEN_GAME__042m27_England_Shaw",
+  "game": "ENG_SEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "42:27",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0601,
+  "V_optimal": 0.0737,
+  "V_chance": 0.055,
+  "pct_of_optimal": 0.815,
+  "skill": 0.273,
+  "regret": 0.0136,
+  "human_regret": 0.0424,
+  "beat_player": true,
+  "margin": 0.0136,
+  "sd": 0.0167,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_SEN_GAME__042m27_England_Shaw_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_SEN_GAME__042m27_England_Shaw_masked.png",
+    "player_map": "eval/prepped/ENG_SEN_GAME__042m27_England_Shaw_anon_map.png"
+  },
+  "options": {
+    "A": 0.0601,
+    "B": 0.0313,
+    "C": 0.0549,
+    "SHOOT": 0.0737
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very tight spot, deep inside the penalty area, close to the goal line and under immediate pressure from opponent I. This acute angle, combined with the defender's proximity and the goalkeeper (K) covering the near post, makes a shot a very low-percentage option. It is highly likely to be blocked, go wide, or be saved, resulting in the ball being given away cheaply.\n\nLet's evaluate the pass options:\n\n*   **Pass to B:** Opponent G is directly in the passing lane between the gold star and B. A pass to B would have a very high chance of being intercepted.\n*   **Pass to C:** Opponent J is marking C very tightly, almost shoulder-to-shoulder. C has no space to receive the ball and do anything productive, making this pass extremely risky and unlikely to lead to a scoring opportunity.\n*   **Pass to A:** A is positioned more centrally, slightly behind the gold star's current position (a cut-back pass). While not completely free, A has the most relative space among the attacking teammates. There isn't an immediate defender directly blocking the passing lane to A. If the gold star can execute a quick, precise cut-back pass to A, A would receive the ball in a better, more central shooting position within the penalty area. This would give A a clearer sight of goal and a better angle than the gold star has. Although A would still be under some pressure, this is the best option to create a higher-percentage scoring chance or at least retain possession in a dangerous area without giving the ball away cheaply.\n\nTherefore, the best action is to pass to A.\n\nANSWER: A"
+}

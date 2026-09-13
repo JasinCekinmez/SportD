@@ -1,0 +1,53 @@
+{
+  "uid": "NED_ARG_GAME__084m32_Netherlands_Jong",
+  "game": "NED_ARG_GAME",
+  "stratum": "high_vaep",
+  "minute": "84:32",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.021,
+  "V_optimal": 0.1209,
+  "V_chance": 0.0375,
+  "pct_of_optimal": 0.174,
+  "skill": -0.198,
+  "regret": 0.0999,
+  "human_regret": 0.0967,
+  "beat_player": false,
+  "margin": 0.0895,
+  "sd": 0.0392,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ARG_GAME__084m32_Netherlands_Jong/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__084m32_Netherlands_Jong/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__084m32_Netherlands_Jong/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__084m32_Netherlands_Jong/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__084m32_Netherlands_Jong/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__084m32_Netherlands_Jong/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__084m32_Netherlands_Jong/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__084m32_Netherlands_Jong/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__084m32_Netherlands_Jong/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ARG_GAME__084m32_Netherlands_Jong_masked.png",
+    "player_map": "eval/prepped/NED_ARG_GAME__084m32_Netherlands_Jong_anon_map.png"
+  },
+  "options": {
+    "A": 0.0072,
+    "B": 0.0072,
+    "C": 0.021,
+    "D": 0.0314,
+    "SHOOT": 0.1209
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a tight, congested area near the penalty area, surrounded by multiple opponents (red circles). The defensive shape is compact and well-organized, with players covering key passing lanes and the goalmouth. The only viable passing options are A, B, C, and D, but all are either tightly marked or in positions that would require a risky, long pass.\n\n- Passing to A (left side) is tempting, as A is near the byline and could deliver a cross. However, A is heavily marked by opponent H and is not in a position to receive a precise pass under pressure. Moreover, the cross would likely be cut out or cleared by the defenders.\n- Passing to B (top of the box) is a high-risk option. B is isolated but is under immediate pressure from opponent F and is surrounded by defenders. A pass to B would likely be intercepted or blocked before B can turn or shoot.\n- Passing to C (near the goal line) is the most attractive option. C is positioned centrally in the box, close to the goal, and appears to have a clear path to the goal. C is not immediately marked by a defender, and the space between C and the goal is relatively open. A short, accurate pass to C would allow C to take a shot on goal or a simple tap-in.\n- Passing to D (center of the box) is also a viable option, but D is slightly further from the goal and is under pressure from opponent G. A pass to D would require D to make a quick decision under pressure, which might lead to a turnover.\n\nThe best option is to pass to C. C is the most advanced and most unmarked player in the box, and a pass to C would create the best scoring opportunity. A shot from the current position would be too difficult to score, as the goalkeeper is in position and the angle is too narrow. A pass to C would allow the team to exploit the space in the box and create a clear scoring opportunity.\n\nANSWER: C"
+}

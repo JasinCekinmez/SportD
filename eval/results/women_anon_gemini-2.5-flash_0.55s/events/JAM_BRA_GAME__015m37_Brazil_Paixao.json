@@ -1,0 +1,42 @@
+{
+  "uid": "JAM_BRA_GAME__015m37_Brazil_Paixão",
+  "game": "JAM_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "15:37",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0869,
+  "V_optimal": 0.0869,
+  "V_chance": 0.0421,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0576,
+  "sd": 0.0293,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/JAM_BRA_GAME__015m37_Brazil_Paixao_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/JAM_BRA_GAME__015m37_Brazil_Paixao_masked.png",
+    "player_map": "eval/prepped_women/JAM_BRA_GAME__015m37_Brazil_Paixão_anon_map.png"
+  },
+  "options": {
+    "C": 0.0293,
+    "B": 0.0239,
+    "A": 0.0283,
+    "SHOOT": 0.0869
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball, G (wearing number 10 for the blue team), is in a very central and dangerous position inside the penalty box, roughly 13-14 meters from the goal. She has taken a touch to settle the ball and is facing the goal directly.\n\nLet's analyze the options:\n\n1.  **SHOOT:** G is in a prime scoring position. While there is a defender (J, opponent's #10) directly in front of her, she is set to shoot. A well-struck shot, even with a defender in the way, can still find the net, be deflected for a corner, or lead to a rebound for another attacker. Given her central location and proximity to goal, this is a high-percentage shooting opportunity.\n\n2.  **PASS to A:** Teammate A (blue #14) is also in the box, slightly to G's left, but she is very tightly marked by two defenders (H and I). A pass to A would be very risky, likely intercepted, or result in A being immediately dispossessed with little space to shoot.\n\n3.  **PASS to B:** Teammate B (blue #17) is closer to goal than G, but also very tightly marked by opponent K. The pass lane is also congested, and even if B received it, she would be under immediate pressure and have little room to get a shot off.\n\n4.  **PASS to C:** Teammate C (blue #8) is further back and slightly outside the box. While she is relatively free, passing to her would move the ball away from the immediate scoring threat and allow the defense to regroup. This doesn't align with the objective of \"scoring soon\" as effectively as a direct attempt from G's current position.\n\n**Conclusion:**\nConsidering the tight marking on teammates A and B, the high risk of losing possession with those passes, and the less impactful option of passing to C, G's best decision is to take the shot. She is in a good, central position, and despite the immediate defender, a direct shot from here offers the highest probability of creating a scoring chance or scoring directly.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "GHA_URU_GAME__003m29_Uruguay_Colmán",
+  "game": "GHA_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "3:29",
+  "answer": "C",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0073,
+  "V_optimal": 0.0516,
+  "V_chance": 0.0085,
+  "pct_of_optimal": 0.141,
+  "skill": -0.028,
+  "regret": 0.0443,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0377,
+  "sd": 0.0163,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/GHA_URU_GAME__003m29_Uruguay_Colman_masked.png",
+    "player_map": "eval/prepped/GHA_URU_GAME__003m29_Uruguay_Colmán_anon_map.png"
+  },
+  "options": {
+    "D": 0.0074,
+    "C": 0.0073,
+    "B": 0.0079,
+    "A": 0.014,
+    "SHOOT": 0.0059
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "This is a fast counter-attacking situation. Let me read the shape.\n\nThe on-ball player (gold star) is around x=40, y=25, attacking right to left toward goal at x=0. He's being pressured closely by opponent A (immediately behind/beside him) and has opponents F, I, G surrounding him.\n\nLet me look at the teammates:\n- **A** (x=44, y=36): behind and to the side, marked tightly by opponent E. Not a good option — backward and covered.\n- **B** (x=38, y=14): trailing runner, deeper, marked closely by opponent G right next to him. Backward pass into pressure.\n- **C** (x=42, y=56): wide on the far side, isolated up front but a long lateral pass across traffic (H is nearby). Risky diagonal.\n- **D** (x=42, y=38): level with the ball carrier, but opponent K is right beside him and H is above. Covered.\n\nThe ball carrier is quite congested with red shirts (F, I, G, A all close). This is a counter where he's driving through the middle.\n\nLooking at the run-up frames, the white team (on-ball team here per the map coloring... wait, map says blue = on-ball). The carrier has space directly ahead of him toward goal — the defenders are mostly level or behind. The lane in front (toward x=15-25) looks open before the penalty area.\n\nA shot from x=40 (about 40m out) is far too optimistic — no.\n\nGiven all passing options are tightly marked and backward/lateral, the best action is to **carry/drive** — but that's not an option. Among passes, C is the only one breaking forward into space but it's a long cross-field ball with H lurking.\n\nActually D is roughly level and ahead, though marked by K. The carrier himself has the clearest forward space. Since I must pass, C offers the advanced free-ish runner making a forward burst on the far flank, away from the congestion.\n\nANSWER: C"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__061m29_Cameroon_Mbeumo",
+  "game": "SUI_CMR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "61:29",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 6,
+  "V_model": 0.0039,
+  "V_optimal": 0.0378,
+  "V_chance": 0.0161,
+  "pct_of_optimal": 0.103,
+  "skill": -0.562,
+  "regret": 0.0339,
+  "human_regret": 0.01,
+  "beat_player": false,
+  "margin": 0.01,
+  "sd": 0.0123,
+  "coinflip": true,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__061m29_Cameroon_Mbeumo_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__061m29_Cameroon_Mbeumo_anon_map.png"
+  },
+  "options": {
+    "E": 0.0045,
+    "D": 0.0039,
+    "C": 0.0093,
+    "B": 0.0133,
+    "A": 0.0278,
+    "SHOOT": 0.0378
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball, marked with a gold star, is part of the team attacking from right to left. The team is represented by blue circles (T), and their opponents are represented by red circles (O).\n\n2. **Analyzing the Player Map**: Looking at the player map, we see the positions of all players at the decision point. The gold star (player on the ball) is positioned near the left edge of the opponent's half, slightly above the center. The teammates (blue circles) are labeled A, B, C, D, and E.\n\n3. **Assessing Teammate Positions**:\n   - **A**: Positioned relatively close to the player on the ball but is being closely marked by an opponent.\n   - **B**: Also near the player on the ball and is somewhat free but still within a pressured area.\n   - **C**: Located deeper in their own half of the field relative to the player on the ball and is not in an immediate scoring position.\n   - **D**: Higher up the field than the player on the ball and appears to be in a more advanced position, potentially closer to the goal.\n   - **E**: Also higher up and potentially in a good position, but we need to assess their relative freedom and the defensive setup around them.\n\n4. **Reading the Defense**: The opponents (red circles) are spread out across the field, with some closer to the player on the ball and others further away. Notably, there are several opponents between the player on the ball and their goal, indicating a defensive setup.\n\n5. **Evaluating Options**:\n   - The player on the ball is not in a direct shooting position with a clear path to the goal, and there are opponents in between.\n   - Passing to **A** or **B** might not immediately create a scoring opportunity due to their positions relative to the goal and the defensive pressure.\n   - **C** is too deep and not in a scoring position.\n   - **D** and **E** are in more advanced positions. Between them, **D** seems more isolated and potentially further from defensive pressure compared to **E**, who is closer to an opponent.\n\n6. **Choosing the Best Action**: Given the positions and the defensive setup, the best action would be to pass to a teammate who is in a better position to create a scoring opportunity. **D** appears to be a viable option as they are further up the field and potentially less marked.\n\n7. **Comparing to Shooting**: Shooting from the current position may not be the best option due to the distance from the goal and the presence of defenders. A well-placed pass to a teammate in a better position could be more effective.\n\n8. **Conclusion**: The most appropriate action is to pass to **D**, as they are in a more advanced position and potentially have a better opportunity to create a scoring chance.\n\nANSWER: D"
+}

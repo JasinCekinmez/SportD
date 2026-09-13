@@ -1,0 +1,53 @@
+{
+  "uid": "ARG_CRO_GAME__051m59_Croatia_Petković",
+  "game": "ARG_CRO_GAME",
+  "stratum": "high_vaep",
+  "minute": "51:59",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0187,
+  "V_optimal": 0.0885,
+  "V_chance": 0.0408,
+  "pct_of_optimal": 0.211,
+  "skill": -0.463,
+  "regret": 0.0698,
+  "human_regret": 0.0486,
+  "beat_player": false,
+  "margin": 0.0453,
+  "sd": 0.0234,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ARG_CRO_GAME__051m59_Croatia_Petkovic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__051m59_Croatia_Petkovic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__051m59_Croatia_Petkovic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__051m59_Croatia_Petkovic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__051m59_Croatia_Petkovic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__051m59_Croatia_Petkovic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__051m59_Croatia_Petkovic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__051m59_Croatia_Petkovic/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__051m59_Croatia_Petkovic/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ARG_CRO_GAME__051m59_Croatia_Petkovic_masked.png",
+    "player_map": "eval/prepped/ARG_CRO_GAME__051m59_Croatia_Petković_anon_map.png"
+  },
+  "options": {
+    "D": 0.0431,
+    "C": 0.0187,
+    "B": 0.0184,
+    "A": 0.0353,
+    "SHOOT": 0.0885
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Defense and Positioning:**\n\nFrom the player map, the on-ball player (gold star at position A, approximately x=16, y=37) is in the left attacking third with the ball. Let me assess each option:\n\n**Defensive Shape:**\n- Red defenders (opponents) are clustered around the ball and in the central areas\n- Key opposing players: E (far left), F, H, G in the central-left area, with K, J, D, M, L spread across the middle and right\n- The defense is relatively compact in the middle but there's space to exploit\n\n**Assessing Pass Options:**\n\n**A** - This is the player on the ball, so not a passing option.\n\n**B** (approximately x=16, y=13) - This is a deep/backward option. B is a blue teammate positioned lower on the pitch, away from goal. A backward pass loses attacking momentum and doesn't create immediate danger.\n\n**C** (approximately x=20, y=50) - This is an advanced option, high up the pitch. C appears to be well-positioned in space above the current play, relatively free from tight marking. This would advance the ball toward goal with a teammate in a promising attacking position.\n\n**D** (approximately x=23, y=35) - This teammate is close by but appears to be at a similar depth and would be a lateral/slightly backward pass. Less progressive than C.\n\n**Shooting:**\nFrom this distance (approximately 16m from goal, on the left side of the box), a shot would be difficult to control and likely blocked or saved. The angle is poor and the distance significant.\n\n**Key Observation:**\nC is the most advanced blue player and appears to have space to receive the ball. The pass would be relatively short (about 15-20m) to an unmarked teammate in a higher attacking position, creating a better shooting opportunity than the current position allows.\n\n**Why C beats alternatives:**\n- B is too deep/backward, kills momentum\n- D is lateral with no real progression\n- Shooting from here is low-probability with poor angle\n- C is free, advanced, and can create the next opportunity\n\nANSWER: C"
+}

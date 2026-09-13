@@ -1,0 +1,43 @@
+{
+  "uid": "POR_URU_GAME__036m45_Portugal_Fernandes",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "36:45",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0387,
+  "V_optimal": 0.0387,
+  "V_chance": 0.0152,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0243,
+  "sd": 0.014,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_URU_GAME__036m45_Portugal_Fernandes_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_URU_GAME__036m45_Portugal_Fernandes_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__036m45_Portugal_Fernandes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0075,
+    "B": 0.0078,
+    "C": 0.0078,
+    "D": 0.0144,
+    "SHOOT": 0.0387
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a prime attacking position, centrally located just outside the penalty box, roughly 18-20 yards from goal. He has just dribbled past opponent 'G' and is driving towards the goal with momentum.\n\n*   **Opponent pressure:** Opponent 'H' is closing down from his right, attempting to block a shot or force him wide. Opponent 'J' is further right, also closing. Opponent 'G' is behind him.\n*   **Teammate options:**\n    *   **A and C:** Both are wide players, high up the pitch but far from the ball. A pass to either would be a long, cross-field pass with a high risk of interception or going out of play. Even if successful, it would put them in a wide crossing position, not an immediate shooting chance.\n    *   **B:** Is deep and wide, moving the ball back and away from the goal, which is not conducive to scoring soon.\n    *   **D:** Is not visible or lettered on the map, so it's not a valid option to consider.\n\nConsidering the circumstances:\nThe player on the ball has a clear sight of goal and is in a strong shooting position. While there are defenders closing, he has a momentary window to get a shot off. This is a high-value opportunity. Attempting a long pass to the wings (A or C) would sacrifice this direct threat for a lower-percentage chance of a cross later, with a significant risk of losing possession. Passing to B would negate the attacking momentum entirely.\n\nThe most direct and highest-probability action to score from this position is to take the shot. He has beaten his immediate marker and has momentum towards goal.\n\nANSWER: SHOOT"
+}

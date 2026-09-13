@@ -1,0 +1,53 @@
+{
+  "uid": "NED_USA_GAME__008m21_Netherlands_Depay",
+  "game": "NED_USA_GAME",
+  "stratum": "high_vaep",
+  "minute": "8:21",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0265,
+  "V_optimal": 0.1249,
+  "V_chance": 0.046,
+  "pct_of_optimal": 0.212,
+  "skill": -0.248,
+  "regret": 0.0984,
+  "human_regret": 0.0991,
+  "beat_player": true,
+  "margin": 0.0949,
+  "sd": 0.0368,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_USA_GAME__008m21_Netherlands_Depay_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__008m21_Netherlands_Depay_anon_map.png"
+  },
+  "options": {
+    "A": 0.03,
+    "B": 0.0265,
+    "C": 0.023,
+    "D": 0.0258,
+    "SHOOT": 0.1249
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the information provided by the run-up frames, the final frame, and the player map.\n\n1. **Run-up Frames**: The sequence of images shows the player on the ball (in orange) receiving the ball and then moving towards the right side of the frame. As he progresses, he is closely followed by an opponent. The frames indicate that the player is making a run down the flank, and there are other players from his team making movements towards the center and the opponent's goal.\n\n2. **Final Frame**: At the moment the decision is made, the player on the ball is seen dribbling the ball. He is being closely marked by an opponent but appears to have some space to maneuver.\n\n3. **Player Map**: The map provides a clear overview of the positions of all players at the decision point. The player on the ball (gold star) is positioned near the opponent's penalty area, with several opponents (red circles) around him. There are two teammates (blue circles, A and B) visible near the opponent's goal.\n\n**Analysis**:\n- The player on the ball is in a relatively advanced position on the field, near the opponent's goal.\n- There are two teammates (A and B) in potentially scoring positions or near the goal.\n- Teammate A is positioned more centrally and closer to the goal, potentially in a better position to score.\n- Teammate B is closer to the player on the ball and appears to be in a relatively good position to receive a pass.\n\n**Decision Making**:\nGiven the positions and the context, the player on the ball has a few options: passing to A or B, or shooting. \n\n- **Passing to A**: A is in a central position near the goal and could potentially score. However, the map indicates that A is somewhat covered by opponents, and the pass might be difficult due to the distance and the defensive positioning.\n  \n- **Passing to B**: B is closer to the player on the ball and appears to be in a good position to receive the pass. B is also relatively close to the goal and could potentially create a scoring opportunity.\n\n- **Shooting**: The player on the ball is in a position to shoot, and shooting could be a viable option if he has a clear path to the goal or if the goalkeeper is out of position. The run-up frames suggest that he is being closely marked, which might affect the quality of the shot.\n\n**Reasoning**:\nThe most straightforward and potentially effective action would be to pass to **B**, as B is in a relatively good position to receive the ball and is closer to the player on the ball than A. While A is in a potentially better scoring position, the pass to A might be more difficult due to the defensive setup. Shooting is also an option but might not be as effective given the defensive pressure.\n\n**Conclusion**:\nGiven the available information and the positions of the teammates, passing to **B** seems like the most appropriate action as it is a relatively safe and potentially effective way to maintain possession and create a scoring opportunity.\n\nANSWER: B"
+}

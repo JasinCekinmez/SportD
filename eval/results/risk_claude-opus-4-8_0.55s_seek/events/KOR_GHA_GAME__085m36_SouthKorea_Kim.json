@@ -1,0 +1,51 @@
+{
+  "uid": "KOR_GHA_GAME__085m36_SouthKorea_Kim",
+  "game": "KOR_GHA_GAME",
+  "stratum": "high_vaep",
+  "minute": "85:36",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.1122,
+  "V_optimal": 0.1469,
+  "V_chance": 0.1197,
+  "pct_of_optimal": 0.764,
+  "skill": -0.276,
+  "regret": 0.0347,
+  "human_regret": 0.0346,
+  "beat_player": false,
+  "margin": 0.0346,
+  "sd": 0.0175,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__085m36_SouthKorea_Kim/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__085m36_SouthKorea_Kim/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__085m36_SouthKorea_Kim/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__085m36_SouthKorea_Kim/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__085m36_SouthKorea_Kim/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__085m36_SouthKorea_Kim/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__085m36_SouthKorea_Kim/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__085m36_SouthKorea_Kim/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__085m36_SouthKorea_Kim/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__085m36_SouthKorea_Kim_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__085m36_SouthKorea_Kim_anon_map.png"
+  },
+  "options": {
+    "A": 0.1,
+    "B": 0.1469,
+    "SHOOT": 0.1122
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at a scramble inside the box from a corner/cross situation.\n\n**The situation:** The gold star player is right at the top of the six-yard area, roughly 100m out, central-to-slightly-right of goal (y≈40). The final frame shows him in the thick of bodies near the penalty spot area with the ball at his feet, defenders (white shirts) packed around, and the goalkeeper in the near corner.\n\n**Reading the defence:** This is a chaotic penalty-box moment. There is a dense cluster of red (opponent) defenders directly between the ball and the goal — D, F, G, H, I are all packed in tight. The goalkeeper is set. Teammate B is behind/beside the star (deeper, lower toward the goal line area), and teammate A is not clearly a better option either.\n\n**Why shoot:** In a broken box situation like this, the player on the ball is essentially on the penalty spot with the ball at his feet and the goal in front of him. Passing sideways or backward to A or B in this congestion is extremely low-value — the defenders are compact and any lateral pass risks being cut out, and it surrenders the moment of chaos when the keeper and defenders are unset. The greatest attacking upside here is to strike first. Even with bodies in the way, a shot from the penalty spot in a scramble carries a real chance of a deflection, a rebound, or squeezing through the packed area — and defenders blocking means possible ricochets falling kindly. Hesitating to pass lets the defence organize.\n\nThe whole value of being first to the ball in a six-yard scramble is to hit it before the defence settles.\n\nANSWER: SHOOT"
+}

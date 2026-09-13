@@ -1,0 +1,42 @@
+{
+  "uid": "ESP_ENG_GAME__005m27_Spain_Conca",
+  "game": "ESP_ENG_GAME",
+  "stratum": "low_vaep",
+  "minute": "5:27",
+  "answer": "C",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0312,
+  "V_optimal": 0.141,
+  "V_chance": 0.0266,
+  "pct_of_optimal": 0.221,
+  "skill": 0.04,
+  "regret": 0.1098,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0975,
+  "sd": 0.0469,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_ENG_GAME__005m27_Spain_Conca_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_ENG_GAME__005m27_Spain_Conca_masked.png",
+    "player_map": "eval/prepped_women/ESP_ENG_GAME__005m27_Spain_Conca_anon_map.png"
+  },
+  "options": {
+    "A": 0.0176,
+    "B": 0.0434,
+    "C": 0.0312,
+    "SHOOT": 0.0142
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (F, gold star) is in a challenging position just outside the penalty box, with two red defenders (G and I) very close, and another (H) positioned between F and the goal. A shot from this position is high risk due to the number of defenders in the shooting lane, making it likely to be blocked.\n\nLooking at the teammates:\n*   **Teammate A:** Is behind F and wide left. A pass to A would be backward and sideways, taking the ball away from the goal and resetting the attack. This does not help the team \"score soon.\"\n*   **Teammate B:** Is also behind F and wide right. Similar to A, a pass to B would be backward and sideways, slowing down the attack and moving the ball away from a dangerous area.\n*   **Teammate C:** Is off-camera to the right, but we can see red defender D is specifically marking C. The video shows C (player #17) making a strong, penetrating run down the right channel towards the goal line. Although D is tracking C, a well-weighted through ball from F, aimed into the space C is running into behind D, could bypass the defender and put C in a very dangerous position. From there, C could either shoot from a tight angle or provide a cut-back pass/cross. This pass offers the highest potential for creating a goal-scoring opportunity \"soon\" by breaking the defensive line. While it requires precision and carries a moderate risk of interception compared to passing back to A or B, it is the only option that directly advances the attack towards a goal-scoring situation. Given the lack of a clear shot and the unproductiveness of passes to A or B, attempting to exploit C's run is the best choice for immediate attacking impact.\n\nANSWER: C"
+}

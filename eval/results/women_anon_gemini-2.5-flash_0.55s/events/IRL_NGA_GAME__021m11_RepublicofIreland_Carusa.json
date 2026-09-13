@@ -1,0 +1,42 @@
+{
+  "uid": "IRL_NGA_GAME__021m11_RepublicofIreland_Carusa",
+  "game": "IRL_NGA_GAME",
+  "stratum": "high_vaep",
+  "minute": "21:11",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0841,
+  "V_optimal": 0.0868,
+  "V_chance": 0.0536,
+  "pct_of_optimal": 0.969,
+  "skill": 0.919,
+  "regret": 0.0027,
+  "human_regret": 0.0612,
+  "beat_player": true,
+  "margin": 0.0027,
+  "sd": 0.0308,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/IRL_NGA_GAME__021m11_RepublicofIreland_Carusa_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/IRL_NGA_GAME__021m11_RepublicofIreland_Carusa_masked.png",
+    "player_map": "eval/prepped_women/IRL_NGA_GAME__021m11_RepublicofIreland_Carusa_anon_map.png"
+  },
+  "options": {
+    "A": 0.0178,
+    "B": 0.0256,
+    "C": 0.0841,
+    "SHOOT": 0.0868
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a good attacking position, just inside the penalty box, slightly right of center. However, she is under immediate and intense pressure from two opponents (F and G) who are closing her down rapidly.\n\nLet's analyze the options:\n\n1.  **SHOOT:** The player is in a shooting position, but the immediate pressure from F and G means any shot would likely be rushed, easily blocked, or saved by the goalkeeper who is well-positioned. Taking a shot here carries a high risk of losing possession cheaply.\n\n2.  **PASS to A:** Teammate A is wide on the left wing, quite far back from the goal. Passing to A would relieve the immediate pressure but would move the ball away from a dangerous scoring area, effectively resetting the attack from a deeper, wider position. This option does not help the team score soon.\n\n3.  **PASS to B:** Teammate B is inside the box, to the left of the player on the ball. While B is in a central area, she is marked by opponent H, who is positioned to block her path to goal. Passing to B would be a risky pass into a congested area, with a high chance of interception or the ball being won by the defender.\n\n4.  **PASS to C:** Teammate C is positioned on the right flank, at the edge of the penalty box, and is completely unmarked. A simple, short pass to C would bypass the immediate pressure on the ball carrier. C would receive the ball with space and time to control it, allowing her to then take a shot from a good angle, deliver a cross, or find another pass. This option is a low-risk pass that maintains possession in a dangerous attacking area and creates a clear opportunity for a free teammate to generate a higher quality chance, thus maximizing the potential to score soon without giving the ball away cheaply.\n\nConsidering the immediate pressure on the ball carrier and the availability of an unmarked teammate in a threatening position, passing to C is the optimal choice.\n\nANSWER: C"
+}

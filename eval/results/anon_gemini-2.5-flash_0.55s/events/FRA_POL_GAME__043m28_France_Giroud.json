@@ -1,0 +1,43 @@
+{
+  "uid": "FRA_POL_GAME__043m28_France_Giroud",
+  "game": "FRA_POL_GAME",
+  "stratum": "low_vaep",
+  "minute": "43:28",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0109,
+  "V_optimal": 0.1392,
+  "V_chance": 0.0419,
+  "pct_of_optimal": 0.078,
+  "skill": -0.319,
+  "regret": 0.1283,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1083,
+  "sd": 0.0577,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/FRA_POL_GAME__043m28_France_Giroud_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/FRA_POL_GAME__043m28_France_Giroud_masked.png",
+    "player_map": "eval/prepped/FRA_POL_GAME__043m28_France_Giroud_anon_map.png"
+  },
+  "options": {
+    "A": 0.0145,
+    "B": 0.0142,
+    "C": 0.0109,
+    "D": 0.0308,
+    "SHOOT": 0.1392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central attacking position, just outside the penalty box. He is immediately challenged by defender K, with other defenders (M, N) also covering the direct path to goal. A shot from his current position would be low percentage due to the congestion and the likelihood of being blocked or saved.\n\nLet's evaluate the options:\n\n1.  **PASS to A:** Player A is very deep and wide on the right flank. A pass to A would pull the ball away from the danger area and restart the attack from a much less threatening position. This does not help score soon.\n2.  **PASS to B:** Similar to A, player B is deep and wide right. A pass to B would also move the ball away from the goal and reduce the immediate scoring threat. This does not help score soon.\n3.  **SHOOT:** As noted, the shooting lane is congested with multiple defenders directly in front of the ball carrier. The chance of a successful shot is low, and it carries a high risk of losing possession cheaply.\n4.  **PASS to C:** (Assuming 'C' refers to the blue player visible just inside the penalty box, slightly to the left of the player on the ball, moving towards the goal). This teammate is in a much more advantageous position. He is making a run into a central area of the box and appears to have more space than the ball carrier. A quick, incisive pass to this player would bypass the immediate defenders surrounding the gold star, putting 'C' in an excellent position for a direct shot on goal or a further play in a dangerous area. This option maximizes the chance of scoring quickly without giving the ball away cheaply.\n5.  **PASS to D:** (Assuming 'D' refers to another unlettered blue player, e.g., the one wide left or deeper central). While there are other blue players, the player designated as 'C' in the analysis above (inside the box, near the penalty spot) is in the most immediate and threatening position for a pass.\n\nThe best option is to pass to the teammate making the run into the box, who is in a better position to create a scoring opportunity. Based on the options provided and the visual evidence, \"C\" represents this player.\n\nANSWER: C"
+}

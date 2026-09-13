@@ -1,0 +1,43 @@
+{
+  "uid": "BEL_MAR_GAME__034m54_Belgium_Bruyne",
+  "game": "BEL_MAR_GAME",
+  "stratum": "low_vaep",
+  "minute": "34:54",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.01,
+  "V_optimal": 0.0494,
+  "V_chance": 0.0172,
+  "pct_of_optimal": 0.202,
+  "skill": -0.224,
+  "regret": 0.0394,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0374,
+  "sd": 0.0192,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_MAR_GAME__034m54_Belgium_Bruyne_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__034m54_Belgium_Bruyne_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__034m54_Belgium_Bruyne_anon_map.png"
+  },
+  "options": {
+    "A": 0.0028,
+    "B": 0.0118,
+    "C": 0.01,
+    "D": 0.012,
+    "SHOOT": 0.0494
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (J, gold star) is in a central position, just inside the penalty area. However, he is immediately and tightly marked by opponent L (red player #20), who is directly in front of him and challenging for the ball. Opponent K (red player #2) is also closing in from J's left. This makes a clean and powerful shot from J very difficult, with a high risk of being blocked by the immediate defenders.\n\nLet's evaluate the passing options:\n*   **A and B:** These teammates are too far back or wide to offer an immediate scoring threat. Passing to them would likely reset the attack, moving the ball away from the dangerous area.\n*   **C:** Teammate C (blue player #7) is in an extremely advanced position, inside the 6-yard box, very close to the goal line. Opponent H (red player #13) is marking C, but C is positioned slightly ahead of H, closer to the goal. A precise, short pass from J to C, threaded between L and H, would put C in a highly advantageous position. From this proximity to the goal, C would have a much higher probability of scoring, even with the tight angle or immediate pressure. While the pass requires precision to avoid interception by H, it represents a significantly higher-percentage chance to score quickly compared to J's heavily contested shot. If the pass gets through, C is essentially past the main defensive line and only needs to beat the goalkeeper (M) from very close range.\n\nTherefore, despite the tight window, the best option is to attempt the short, incisive pass to C, who is in a prime scoring position.\n\nANSWER: C"
+}

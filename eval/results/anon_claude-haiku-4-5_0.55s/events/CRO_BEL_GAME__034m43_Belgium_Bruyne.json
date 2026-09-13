@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_BEL_GAME__034m43_Belgium_Bruyne",
+  "game": "CRO_BEL_GAME",
+  "stratum": "high_vaep",
+  "minute": "34:43",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 7,
+  "V_model": 0.0462,
+  "V_optimal": 0.1,
+  "V_chance": 0.0344,
+  "pct_of_optimal": 0.462,
+  "skill": 0.18,
+  "regret": 0.0538,
+  "human_regret": 0.0538,
+  "beat_player": false,
+  "margin": 0.0538,
+  "sd": 0.0274,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__034m43_Belgium_Bruyne/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__034m43_Belgium_Bruyne/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__034m43_Belgium_Bruyne/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__034m43_Belgium_Bruyne/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__034m43_Belgium_Bruyne/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__034m43_Belgium_Bruyne/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__034m43_Belgium_Bruyne_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__034m43_Belgium_Bruyne_anon_map.png"
+  },
+  "options": {
+    "F": 0.0086,
+    "E": 0.0275,
+    "D": 0.0172,
+    "C": 0.0168,
+    "B": 0.0462,
+    "A": 0.0242,
+    "SHOOT": 0.1
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Defensive Shape & Positioning\n\nThe opponent (Red) has set a compact defensive block in the left half of the field. Their goalkeeper is positioned centrally. Let me identify the key constraints:\n\n- **Red's defensive line**: Compact group around x=10-20m, y=25-40m, directly between the ball carrier and goal\n- **Red's goalkeeper**: Centered in goal at approximately x=3m\n- **Offside risk**: Multiple Red defenders are deeper than the ball carrier's position\n\n## Blue's Available Options\n\n**A (deep left wing)**: Appears to be in wide space but positioned toward the touchline. Potential outlet but lateral play.\n\n**B (near ball, high-left)**: Positioned around x=15, y=42 - this player appears relatively free and in advanced territory. Good position for a direct pass forward.\n\n**C (upper-left)**: Far back, not in immediate threatening position.\n\n**D (deep)**: Drop-off pass into deeper area - loses momentum.\n\n**E (up-left)**: Advanced position around x=16, y=43 - similar level to B, appears available.\n\n**F (right side)**: Right-side positioning, away from the main attacking thrust.\n\n## Key Observations\n\n1. **The defense is compact**: Red has massed players in the left half-space. A direct shot from this distance (approximately 20m out, slightly off-center) would likely be blocked.\n\n2. **B and E are both advanced and appear relatively free**: Both are positioned higher up the field in advanced attacking positions. B appears to have slightly better separation from defenders.\n\n3. **Passing lanes exist**: Rather than forcing a low-percentage shot through a crowded box, the clearer option is a forward pass to a teammate in a better advanced position.\n\n4. **B's positioning**: B is positioned in a more central, threatening area (approximately x=15, y=42) where he could receive and either shoot or create further attacking opportunities.\n\n## Decision Reasoning\n\nA shot from here faces a wall of Red defenders and is unlikely to create a clear goalscoring opportunity. **B** is well-positioned in advanced territory with enough separation from defenders to receive the ball and maintain attacking momentum. This pass maintains the attacking shape, gets the ball to a teammate in a more dangerous position, and preserves the offensive opportunity.\n\nANSWER: B"
+}

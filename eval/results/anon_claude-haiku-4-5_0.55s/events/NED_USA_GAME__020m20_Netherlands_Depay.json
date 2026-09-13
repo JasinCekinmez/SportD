@@ -1,0 +1,51 @@
+{
+  "uid": "NED_USA_GAME__020m20_Netherlands_Depay",
+  "game": "NED_USA_GAME",
+  "stratum": "low_vaep",
+  "minute": "20:20",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0051,
+  "V_optimal": 0.0356,
+  "V_chance": 0.015,
+  "pct_of_optimal": 0.143,
+  "skill": -0.478,
+  "regret": 0.0305,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0305,
+  "sd": 0.0155,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_USA_GAME__020m20_Netherlands_Depay/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_USA_GAME__020m20_Netherlands_Depay/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_USA_GAME__020m20_Netherlands_Depay/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_USA_GAME__020m20_Netherlands_Depay/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_USA_GAME__020m20_Netherlands_Depay/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_USA_GAME__020m20_Netherlands_Depay/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_USA_GAME__020m20_Netherlands_Depay/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_USA_GAME__020m20_Netherlands_Depay/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_USA_GAME__020m20_Netherlands_Depay/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_USA_GAME__020m20_Netherlands_Depay_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__020m20_Netherlands_Depay_anon_map.png"
+  },
+  "options": {
+    "A": 0.0042,
+    "B": 0.0051,
+    "SHOOT": 0.0356
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation systematically.\n\n**Reading the defense and positioning:**\n\nFrom the player map, I can see:\n- Player F (gold star) is on the ball in the right side of the attacking third, roughly at x=90, y=15\n- The attacking direction is left to right (toward x=105)\n- Opponent D is at approximately x=88, y=38\n- Opponent C is at approximately x=83, y=12\n- Opponent F is at approximately x=95, y=18\n- Opponent G is at approximately x=100, y=30\n\n**Available passing options:**\n- **Player A** (blue): positioned at approximately x=75, y=18 - relatively deep, in midfield\n- **Player B** (blue): positioned at approximately x=88, y=32 - higher up the pitch, closer to goal\n\n**Shot analysis:**\nPlayer F is at x=90, y=15, which is:\n- On the right flank of the attacking third\n- Approximately 15 meters from goal line (x=105)\n- At a wide angle (y=15 is near the touchline)\n- Closely marked by opponent F at x=95, y=18\n- The goalkeeper is visible in the far post area\n\nA shot from this position would be from a tight angle on the flank with a defender very close. This is a low-probability shot.\n\n**Pass analysis:**\n- **To A**: A backward pass to midfield loses attacking momentum and territorial advantage. A would be relatively isolated.\n- **To B**: B is at x=88, y=32, which is higher and more central than F's current position. B appears to have space and is closer to the goal-scoring area with a more central position. This moves the ball to a teammate in a better attacking position.\n\n**The key insight:**\nThe sequence shows attacking movement building momentum down the right flank. Player F on the ball is at the edge of the box but at a very wide angle with close defensive pressure. Player B is positioned in space in a more central, advanced position—better for a shot or creating a clearer scoring opportunity.\n\nA pass to B maintains attacking rhythm, moves to a better-positioned teammate, and avoids the low-probability wide-angle shot while under pressure.\n\nANSWER: B"
+}

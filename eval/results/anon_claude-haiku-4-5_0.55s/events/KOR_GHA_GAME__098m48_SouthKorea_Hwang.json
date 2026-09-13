@@ -1,0 +1,52 @@
+{
+  "uid": "KOR_GHA_GAME__098m48_SouthKorea_Hwang",
+  "game": "KOR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "98:48",
+  "answer": "B",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0456,
+  "V_optimal": 0.0616,
+  "V_chance": 0.0217,
+  "pct_of_optimal": 0.74,
+  "skill": 0.598,
+  "regret": 0.016,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.016,
+  "sd": 0.0206,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__098m48_SouthKorea_Hwang_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__098m48_SouthKorea_Hwang_anon_map.png"
+  },
+  "options": {
+    "A": 0.0126,
+    "B": 0.0456,
+    "C": 0.0207,
+    "SHOOT": 0.0081
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Run-Up Frames:**\nThe sequences show the blue team building an attacking move from deep. The player on the ball (gold star) has progressed toward the opponent's box. Blue teammates A and B are ahead/to the right, while red opponents D and E are positioned defensively near the ball.\n\n**Current Position Analysis (Player Map):**\n- Gold star (on-ball player F) is at approximately x=85, y=5 - very deep in the attacking third, near the goal line\n- Player E (opponent) is at x=83, y=8 - tightly marking\n- Player B (teammate) is at x=91, y=32 - unmarked, in a promising attacking position\n- Player A (teammate) is at x=87, y=32 - also in an advanced position\n- Player D (opponent) is at x=87, y=20 - centrally positioned but slightly deeper\n- Player C is not visible on the map in this frame\n\n**Defensive Shape:**\nThe opposition has compressed defenders E and D relatively close together in a moderate defensive shape. They're not in a tight goal-mouth scramble but are organized.\n\n**Critical Assessment:**\n\n1. **Shot viability:** The player is at x=85, extremely close to the goal line (at x=105). This is essentially a corner/byline position. A shot from here would be at a very acute angle and likely blocked by defender E who is tight.\n\n2. **Pass to B:** Player B at x=91, y=32 is well-positioned, unmarked, and at a much better shooting angle than the current position. This is a clear passing lane.\n\n3. **Pass to A:** Player A is also available at x=87, y=32, though slightly deeper than B.\n\n4. **Offside consideration:** Both A and B appear onside given the defensive line positioning.\n\n**The Decision:**\nFrom the byline with a tight defender (E) marking, a shot is low-percentage. Player B is in a far superior position - higher up the pitch, clearer shooting angle, and unmarked. A pass to B creates an immediate, higher-quality chance.\n\nANSWER: B"
+}

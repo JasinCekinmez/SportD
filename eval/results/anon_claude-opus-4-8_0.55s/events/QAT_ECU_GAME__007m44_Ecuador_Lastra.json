@@ -1,0 +1,51 @@
+{
+  "uid": "QAT_ECU_GAME__007m44_Ecuador_Lastra",
+  "game": "QAT_ECU_GAME",
+  "stratum": "high_vaep",
+  "minute": "7:44",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0124,
+  "V_optimal": 0.165,
+  "V_chance": 0.06,
+  "pct_of_optimal": 0.075,
+  "skill": -0.454,
+  "regret": 0.1526,
+  "human_regret": 0.1525,
+  "beat_player": false,
+  "margin": 0.1525,
+  "sd": 0.0676,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__007m44_Ecuador_Lastra_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__007m44_Ecuador_Lastra_anon_map.png"
+  },
+  "options": {
+    "B": 0.0027,
+    "A": 0.0124,
+    "SHOOT": 0.165
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star player is in a dangerous position, roughly at the top of the penalty area (~11m from goal at x=11, y=32). Let me read the situation.\n\nLooking at the final frame and map: the on-ball player is in the box surrounded by red defenders (C, E to his immediate side, H nearby, G behind). This is a crowded central area near the penalty spot.\n\n**Shooting:** The player is very close to goal (~11m out), but he's heavily surrounded — E is right next to him at (12, 28), C at (3, 33), and H at (28, 30). The final frame shows the ball is loose/being controlled with a defender tightly on him. A shot from here would likely be blocked or rushed with defenders in the immediate line. However, this is prime scoring territory.\n\n**Pass to A:** A is at (20, 25), just behind and to the side of the ball carrier, in space with only F (21, 21) somewhat near. A is in a clean pocket at the edge of the box, facing goal, and relatively unmarked. This is a strong lay-off option to a supporting runner who can shoot cleanly.\n\n**Pass to B:** B is far back at (32, 1), out wide near the touchline and much deeper. Passing there kills the attack and moves away from goal.\n\nThe decision: the ball carrier is boxed in by three red defenders, making a clean shot difficult. A is the free supporting teammate in an excellent shooting position at the edge of the box with space in front. Laying it off to A gives a much better, cleaner strike on goal than forcing a crowded shot.\n\nANSWER: A"
+}

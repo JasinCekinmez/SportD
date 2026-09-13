@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_SWE_GAME__041m37_Sweden_Rolfö",
+  "game": "ESP_SWE_GAME",
+  "stratum": "low_vaep",
+  "minute": "41:37",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0559,
+  "V_optimal": 0.1718,
+  "V_chance": 0.0553,
+  "pct_of_optimal": 0.325,
+  "skill": 0.005,
+  "regret": 0.1159,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1159,
+  "sd": 0.0701,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__041m37_Sweden_Rolfo_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__041m37_Sweden_Rolfö_anon_map.png"
+  },
+  "options": {
+    "D": 0.0559,
+    "C": 0.0173,
+    "B": 0.0145,
+    "A": 0.0171,
+    "SHOOT": 0.1718
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation systematically.\n\n**Reading the Defense:**\n- The on-ball player (gold star) is at approximately x=5, y=27 in the left side of the pitch\n- Looking at the red opponents (O), they are compressed in the left half of the field\n- Opponent positions: A (top), B-C-J clustered high, F-D-G-K-L in midfield, I lower\n- The defense is tightly packed on the left/center, creating congestion\n\n**Analyzing Passing Options:**\n\n**Option A (top-left, ~x=8, y=55):** Very high up the pitch, far from goal. Would require a long pass and likely offside given the positioning. Not viable.\n\n**Option B (top, ~x=12, y=57):** Similar issues to A—too high, too far from the goal. Offside risk.\n\n**Option C (high-left, ~x=10, y=52):** Still in the crowded defensive zone. Heavily marked.\n\n**Option D (left-center, ~x=14, y=36):** Closer to goal than others, but still in congested space with multiple red defenders nearby (F, G, K around this area).\n\n**Evaluating the Shot:**\n- The player is on the left wing, ~15 meters from goal\n- The goalkeeper is visible and positioned\n- This is a wide angle shot with significant distance—low probability finish\n- The ball would need to travel through a congested midfield area\n\n**Key Observation:**\nAll four passing options are either offside, heavily marked, or in poor positions to advance the attack meaningfully. The defense is compressed and organized in the left half. However, none of these passes lead to an immediate, clear scoring opportunity.\n\n**The Critical Issue:**\nFrom this position and angle, a direct shot has low success probability. None of the available passes create a clear, immediate goalscoring chance either. However, **Option D** is the most advanced teammate in a playable position (not obviously offside, closest to the goal), offering the best chance to continue the attack into the final third with a teammate who could potentially take a higher-quality shot.\n\nBut honestly, this is a congested situation where the best option might be to maintain possession and shift play. Given the constraint of available options, **D** is the least poor choice—he's most advanced and could receive and shoot in one motion.\n\nActually, reconsidering: with congestion here and no clear shooting lane, a lateral or backward pass to recycle and shift play would be ideal, but that's not an option. Among the four, **D** offers the only real progression.\n\nANSWER: D"
+}

@@ -1,0 +1,43 @@
+{
+  "uid": "AUS_DEN_GAME__000m26_Denmark_Madsen",
+  "game": "AUS_DEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "0:26",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0135,
+  "V_optimal": 0.0758,
+  "V_chance": 0.0222,
+  "pct_of_optimal": 0.178,
+  "skill": -0.162,
+  "regret": 0.0623,
+  "human_regret": 0.0703,
+  "beat_player": true,
+  "margin": 0.0623,
+  "sd": 0.0254,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_DEN_GAME__000m26_Denmark_Madsen_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__000m26_Denmark_Madsen_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__000m26_Denmark_Madsen_anon_map.png"
+  },
+  "options": {
+    "D": 0.0055,
+    "C": 0.0049,
+    "B": 0.0135,
+    "A": 0.0113,
+    "SHOOT": 0.0758
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very advanced position, just outside the six-yard box. However, they are under immediate pressure from opponent K, who is directly in front, and I, who is also closing in. Taking a shot from this position would be difficult, likely blocked by K, or at a tight angle to the goal.\n\nLet's evaluate the passing options:\n\n*   **PASS to A:** Teammate A is in a prime scoring position but is heavily marked by K, who is between the player on the ball and A. A pass to A is high risk and likely to be intercepted.\n*   **PASS to C:** Teammate C is wide open on the left wing, but they are far from the goal. A pass to C would relieve pressure but move the attack away from the immediate scoring zone, losing the present advantage.\n*   **PASS to D:** Teammate D is very close to the goal line, but they are tightly marked by opponent I, making a pass difficult and likely to be intercepted.\n*   **PASS to B:** Teammate B is positioned centrally, slightly behind the player on the ball, around the penalty spot. B is relatively free, with opponent M not tightly marking. A short, simple pass backward to B would give B space and time to take a shot on goal from a central and less congested area, or potentially create another opportunity. This pass has a low risk of interception and creates a higher-quality scoring chance than the other options.\n\nConsidering the immediate pressure on the player on the ball and the positions of the defenders, a shot is not the best option. Passes to A and D are too risky due to tight marking. A pass to C is too far from goal. Passing to B is the most strategic move, creating a clear, central shooting opportunity for a teammate.\n\nANSWER: B"
+}

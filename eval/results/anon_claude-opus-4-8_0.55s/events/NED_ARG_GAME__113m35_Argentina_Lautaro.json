@@ -1,0 +1,51 @@
+{
+  "uid": "NED_ARG_GAME__113m35_Argentina_Lautaro",
+  "game": "NED_ARG_GAME",
+  "stratum": "high_vaep",
+  "minute": "113:35",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0207,
+  "V_optimal": 0.0914,
+  "V_chance": 0.0346,
+  "pct_of_optimal": 0.226,
+  "skill": -0.245,
+  "regret": 0.0707,
+  "human_regret": 0.0732,
+  "beat_player": true,
+  "margin": 0.0574,
+  "sd": 0.0276,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ARG_GAME__113m35_Argentina_Lautaro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__113m35_Argentina_Lautaro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__113m35_Argentina_Lautaro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__113m35_Argentina_Lautaro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__113m35_Argentina_Lautaro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__113m35_Argentina_Lautaro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__113m35_Argentina_Lautaro/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ARG_GAME__113m35_Argentina_Lautaro_masked.png",
+    "player_map": "eval/prepped/NED_ARG_GAME__113m35_Argentina_Lautaro_anon_map.png"
+  },
+  "options": {
+    "D": 0.0088,
+    "C": 0.0207,
+    "B": 0.0182,
+    "A": 0.034,
+    "SHOOT": 0.0914
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment carefully.\n\n**Situation:** The gold star player is on the left side, deep in the attacking third, very close to the goal line (around x=3-5m, y=46m). This is a wide/byline position, not a central shooting position.\n\n**The defence:** The star is heavily surrounded by red defenders (I, E, H, G, K all nearby). The goal is behind the star and slightly to the right of the map view. From this position and angle, a shot would be from a very tight angle near the byline with defenders directly in the way - a poor, low-percentage option.\n\n**Teammates available:**\n- **A** - right next to the star (x~6, y~33), but hemmed in by red G and H. Congested, risky.\n- **B** - central (x~14, y~48), but marked closely by reds I and K around him.\n- **C** - at the edge of the box (x~15, y~26), in space, relatively open with fewer defenders immediately around him. This is a pullback opportunity.\n- **D** - furthest out (x~20, y~52), safest but least dangerous, deeper.\n\n**Reasoning:** From the run-up frames, the star has driven to the byline. The classic and most dangerous play here is the cut-back/pullback into the \"danger zone\" at the top of the six-yard box / penalty spot area. Looking at the map, C is positioned at the penalty area edge in relatively clean space, arriving into the box. A cutback to C gives a shooting chance from a much better central angle, while the keeper is committed to the near post.\n\nA shot is poor from this tight byline angle. Passing to A or B risks turnover in a crowded area. C is the pullback that turns a tight-angle situation into a genuine scoring chance.\n\nANSWER: C"
+}

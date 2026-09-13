@@ -1,0 +1,43 @@
+{
+  "uid": "AUS_FRA_GAME__123m14_Australia_Yallop",
+  "game": "AUS_FRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "123:14",
+  "answer": "A",
+  "astar": "E",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.2371,
+  "V_optimal": 0.4571,
+  "V_chance": 0.2575,
+  "pct_of_optimal": 0.519,
+  "skill": -0.102,
+  "regret": 0.22,
+  "human_regret": 0.1767,
+  "beat_player": false,
+  "margin": 0.1509,
+  "sd": 0.1255,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_FRA_GAME__123m14_Australia_Yallop_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__123m14_Australia_Yallop_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__123m14_Australia_Yallop_anon_map.png"
+  },
+  "options": {
+    "A": 0.2371,
+    "B": 0.2564,
+    "D": 0.3062,
+    "E": 0.4571,
+    "SHOOT": 0.0309
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central position, just outside the penalty area. This is a potential shooting range, but there are multiple defenders (I, L) positioned to block a direct shot. Defender I is closing down the player, and defender L is well-positioned in front of the goal.\n\nLet's evaluate the passing options:\n*   **Pass to B:** B is tightly marked by H and I. A pass here would be high risk and likely lead to immediate pressure or a turnover.\n*   **Pass to D:** D is heavily marked by J and K inside the box. This pass is extremely risky and unlikely to result in a good outcome.\n*   **Pass to E:** E is also tightly marked by L, who is almost directly in the passing lane. This pass is very likely to be intercepted.\n\nNow, consider **Pass to A**:\n*   A is positioned wide on the left flank, just outside the box. Crucially, A appears to have significant space around them.\n*   A pass to A would draw the defense wider, opening up the field. A could then take a touch, assess options, and either dribble towards the goal line for a cross, cut inside for a shot, or even look for a pass back into the central area.\n*   This option carries the lowest risk of losing possession cheaply, as A is in space and can receive the ball calmly. It allows the team to maintain possession in an advanced position and create a potentially higher quality scoring chance through further buildup. While not a direct shot, it’s the best way to progress the attack effectively.\n\nComparing shooting to passing to A: A shot from this position is plausible but has a high chance of being blocked due to the defensive density. Passing to A, while not immediately leading to a shot, creates a less congested attacking opportunity and allows for a more controlled buildup, which aligns with \"score soon without giving the ball away cheaply.\"\n\nANSWER: A"
+}

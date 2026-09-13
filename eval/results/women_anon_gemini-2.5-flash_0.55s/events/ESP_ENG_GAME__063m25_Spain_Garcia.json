@@ -1,0 +1,43 @@
+{
+  "uid": "ESP_ENG_GAME__063m25_Spain_García",
+  "game": "ESP_ENG_GAME",
+  "stratum": "high_vaep",
+  "minute": "63:25",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0868,
+  "V_optimal": 0.0868,
+  "V_chance": 0.0426,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0429,
+  "beat_player": true,
+  "margin": 0.0429,
+  "sd": 0.0234,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_ENG_GAME__063m25_Spain_Garcia_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_ENG_GAME__063m25_Spain_Garcia_masked.png",
+    "player_map": "eval/prepped_women/ESP_ENG_GAME__063m25_Spain_García_anon_map.png"
+  },
+  "options": {
+    "A": 0.0079,
+    "B": 0.0426,
+    "C": 0.0316,
+    "D": 0.0439,
+    "SHOOT": 0.0868
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very dangerous position, practically at the edge of the six-yard box and central to the goal. She has just driven into this position, and the defenders (G, J, K) are tightly marking her but also potentially reacting to her dribble.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The player is at an optimal distance and angle for a shot. While defenders are close, a quick, powerful shot from this range gives the goalkeeper very little time to react and offers the highest probability of scoring directly. The immediate pressure means she needs to make a decision quickly. Delaying or attempting a complex pass might lead to the ball being dispossessed.\n\n2.  **PASS to A:** Player A is far wide and outside the box. A pass here would take the ball away from a prime scoring opportunity and reset the attack, reducing the immediate threat.\n\n3.  **PASS to B:** Player B is inside the box but to the left of the gold star, and likely still in the sightline of defender G. A pass to B would move the ball to a slightly less central position and require B to then take a shot or make another play, potentially allowing the defense to recover. It's not a clear advantage over shooting directly from the current position.\n\n4.  **PASS to C:** Player C is wide left and deeper in the box, not in a good position for an immediate shot. This would also slow down the attack considerably.\n\n5.  **PASS to D:** Player D is marked closely by defender I, making a pass to D risky and unlikely to lead to an immediate scoring chance.\n\nGiven the gold star's central and very close proximity to the goal, and the fact that she has just created this space, a direct shot is the most incisive and highest-percentage option for scoring quickly. The risk of a blocked shot is present, but the potential reward (a goal) from this position outweighs the benefits of any available pass.\n\nANSWER: SHOOT"
+}

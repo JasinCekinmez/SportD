@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_BRA_GAME__119m45_Croatia_Majer",
+  "game": "CRO_BRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "119:45",
+  "answer": "A",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 6,
+  "V_model": 0.0049,
+  "V_optimal": 0.1524,
+  "V_chance": 0.0612,
+  "pct_of_optimal": 0.032,
+  "skill": -0.618,
+  "regret": 0.1475,
+  "human_regret": 0.1258,
+  "beat_player": false,
+  "margin": 0.0307,
+  "sd": 0.0537,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__119m45_Croatia_Majer/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__119m45_Croatia_Majer/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__119m45_Croatia_Majer/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__119m45_Croatia_Majer/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__119m45_Croatia_Majer/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__119m45_Croatia_Majer/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__119m45_Croatia_Majer/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__119m45_Croatia_Majer/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__119m45_Croatia_Majer_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__119m45_Croatia_Majer_anon_map.png"
+  },
+  "options": {
+    "A": 0.0049,
+    "B": 0.1524,
+    "C": 0.0089,
+    "D": 0.053,
+    "E": 0.1217,
+    "SHOOT": 0.0265
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this situation carefully.\n\n**Reading the map:**\n- Gold star (ball carrier) is at roughly x=80, y=21, in an advanced attacking position.\n- The player is surrounded by red opponents: H (right beside him at ~82,20), J (behind at ~85,27), K (~88,18), I (~85,9).\n- Blue teammates: A (~68,38 - well behind), B (~78,3 - deep on the touchline), C (~90,10 - ahead near the byline), L (~91,28 and ~89,17 - two blue near the box).\n\n**Reading the run-up frames:**\nThis is a Croatia counter/attack breaking down the right side. The ball carrier is being pressed heavily by Brazilian defenders who have swarmed back. There's tight congestion near the right touchline.\n\n**Evaluating options:**\n- **SHOOT:** Far too wide and far out, surrounded by defenders. Not viable.\n- **A:** Safe but very far back (x=68), gives up the advanced position, though it retains possession securely. A recycling option.\n- **B:** Deep on the touchline at y=3, isolated, a difficult diagonal pass through/past traffic — risky angle.\n- **C:** At ~90,10, ahead and toward the byline. This teammate is more advanced and closer to goal, but there are red defenders (I at 85,9; K at 88,18) between/near the passing lane. It's a penetrating option but contested.\n\nThe ball carrier is heavily pressed with defenders (H, J, K) closing. Forcing forward into C risks running into I and K. The most reliable ball that keeps possession and doesn't get swallowed by the press is the pass back to **A**, who is open in space with no red nearby, allowing the team to reset and switch play.\n\nGiven the congestion and the priority on not giving the ball away cheaply, A is the secure retention choice, but C offers genuine forward progress toward the box. However, C's lane is threatened by defenders and the pass would be into a tight, contested area near the touchline. The higher-percentage play that keeps possession is A.\n\nANSWER: A"
+}

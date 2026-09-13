@@ -1,0 +1,48 @@
+{
+  "uid": "MAR_ESP_GAME__031m27_Morocco_Amallah",
+  "game": "MAR_ESP_GAME",
+  "stratum": "high_vaep",
+  "minute": "31:27",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0108,
+  "V_optimal": 0.0452,
+  "V_chance": 0.0219,
+  "pct_of_optimal": 0.239,
+  "skill": -0.474,
+  "regret": 0.0344,
+  "human_regret": 0.0344,
+  "beat_player": false,
+  "margin": 0.0344,
+  "sd": 0.0151,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/MAR_ESP_GAME__031m27_Morocco_Amallah/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__031m27_Morocco_Amallah/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__031m27_Morocco_Amallah/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__031m27_Morocco_Amallah/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__031m27_Morocco_Amallah/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__031m27_Morocco_Amallah/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped/MAR_ESP_GAME__031m27_Morocco_Amallah_masked.png",
+    "player_map": "eval/prepped/MAR_ESP_GAME__031m27_Morocco_Amallah_anon_map.png"
+  },
+  "options": {
+    "A": 0.0108,
+    "B": 0.0096,
+    "SHOOT": 0.0452
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is inside the box, roughly at the penalty spot area, but he's surrounded by red defenders (E is essentially on him, F, G, D all clustered close). A shot from here would be heavily blocked by the wall of defenders right in front of goal.\n\nLet me assess the passing options:\n\n- **A** is a blue teammate just outside the box at roughly (82, 37), fairly central. He's relatively open — the nearest defender (D) is committed toward the ball carrier. A lay-off to A gives a shooting/attacking chance from the edge of the box, but D is close and could close down quickly.\n\n- **B** is wide/deep at (82, 58), further from goal on the right flank. That's a safer, sideways/backward-ish ball that resets play but doesn't penetrate.\n\nThe ball carrier is being swarmed and can't shoot cleanly through 3-4 bodies. Holding it risks losing possession to the pressure from E, F, G. The most valuable action is to lay it back to **A**, who is arriving centrally with space in front of him and a clear sight of goal once the defenders are drawn toward the ball carrier. This is the classic cut-back situation — the defense is ball-watching and collapsed onto the star, leaving the trailing central runner with a high-value shooting opportunity.\n\nPassing to B is too safe and non-penetrating. Shooting is blocked. The cut-back to A breaks the collapsed defense open with a genuine goal-scoring chance.\n\nANSWER: A"
+}

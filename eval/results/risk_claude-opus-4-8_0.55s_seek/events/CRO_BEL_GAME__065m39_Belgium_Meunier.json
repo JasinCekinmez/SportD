@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_BEL_GAME__065m39_Belgium_Meunier",
+  "game": "CRO_BEL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "65:39",
+  "answer": "E",
+  "astar": "A",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 7,
+  "n_options": 8,
+  "V_model": 0.0188,
+  "V_optimal": 0.0792,
+  "V_chance": 0.0322,
+  "pct_of_optimal": 0.237,
+  "skill": -0.286,
+  "regret": 0.0604,
+  "human_regret": 0.021,
+  "beat_player": false,
+  "margin": 0.0231,
+  "sd": 0.0221,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__065m39_Belgium_Meunier/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__065m39_Belgium_Meunier/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__065m39_Belgium_Meunier/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__065m39_Belgium_Meunier/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__065m39_Belgium_Meunier/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__065m39_Belgium_Meunier_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__065m39_Belgium_Meunier_anon_map.png"
+  },
+  "options": {
+    "G": 0.021,
+    "F": 0.0211,
+    "E": 0.0188,
+    "D": 0.0219,
+    "C": 0.056,
+    "B": 0.0297,
+    "A": 0.0792,
+    "SHOOT": 0.0102
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation carefully.\n\n**The setup:** The gold star player is on the ball at roughly (28, 53), attacking right-to-left toward the goal at x=0. The opponent's goal is to the left.\n\n**Reading the defense:**\n- The star is being closely marked by O (directly in front) and pressured by L nearby.\n- Teammate A is at (22, 34), just outside the box, but tightly marked by J (defender right on him).\n- Teammate C is at (28, 59), behind/level with the star, marked by L nearby.\n- Teammate G is at (34, 45), fairly open in a central-right pocket.\n- Teammate E is at (37, 28), open in space.\n- Teammate D is at (24, 20) marked by N/K.\n- Teammate F is at (42, 20), open on the flank but deeper.\n- Teammate B is at (25, 6), very wide/deep.\n\n**Where's the upside?**\nThe star is heavily congested — O, L, Q all around him near the top of the box. A direct dribble or shot from here is blocked (too far, defenders in the way, ~50m from goal actually since goal is at x=0... wait the goal is close, x=0 is left).\n\nActually the goal is at x=0, and the star is at x=28, so about 28m out but heavily crowded. A shot isn't on with O right in front.\n\nTeammate A (22,34) is closest to goal but is tightly marked by J and near defenders I, M, K — very congested penalty area.\n\nTeammate G (34,45) is open and can receive facing the goal, but is further from goal.\n\nThe most penetrating realistic option is E at (37,28) — he's in open space, can turn and attack, or A if the pass can slip through. But A is marked.\n\nGiven congestion around the star, releasing to G who is free and can drive at the disorganized defense, or E who has space, is best. G is more central and advanced-facing. E has more open space to attack into.\n\nE has clear space and a lane; he can drive toward the box on the diagonal.\n\nANSWER: E"
+}

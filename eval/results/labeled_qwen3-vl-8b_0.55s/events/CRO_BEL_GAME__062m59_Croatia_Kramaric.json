@@ -1,0 +1,49 @@
+{
+  "uid": "CRO_BEL_GAME__062m59_Croatia_Kramarić",
+  "game": "CRO_BEL_GAME",
+  "stratum": "high_vaep",
+  "minute": "62:59",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0296,
+  "V_optimal": 0.0811,
+  "V_chance": 0.0224,
+  "pct_of_optimal": 0.365,
+  "skill": 0.123,
+  "regret": 0.0515,
+  "human_regret": 0.074,
+  "beat_player": true,
+  "margin": 0.0515,
+  "sd": 0.0261,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__062m59_Croatia_Kramaric/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__062m59_Croatia_Kramaric/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__062m59_Croatia_Kramaric/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__062m59_Croatia_Kramaric/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "annotation_videos/CRO_BEL_GAME/high_vaep/labeled_image/062m59_Croatia_Kramarić.jpg",
+    "player_map": "annotation_videos/CRO_BEL_GAME/high_vaep/labeled_image/062m59_Croatia_Kramarić.jpg"
+  },
+  "options": {
+    "A": 0.0051,
+    "B": 0.0055,
+    "C": 0.0063,
+    "D": 0.0068,
+    "E": 0.0296,
+    "SHOOT": 0.0811
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (H) is in a crowded central area, surrounded by multiple defenders (I, J, G, and others nearby). The immediate defensive pressure is high, and the space to shoot is minimal. A shot from this position would be speculative at best and likely blocked or saved.\n\nLooking at the available teammates:\n- **A, B, C, D, E** are all positioned further away from the goal and are not in immediate attacking positions.\n- **E** is the most promising option among them. E is positioned centrally, slightly ahead of the defensive line, and appears to be moving towards the goal. E is not under immediate pressure from a defender and is in a position to receive a pass and potentially continue the attack.\n\nPassing to E is the best option because:\n1.  **It creates a clear, immediate opportunity.** E is the only teammate who is in a relatively open space and is moving into a favorable position to receive the ball.\n2.  **It avoids the immediate danger.** Passing to E immediately removes the ball from the high-pressure area around H and allows the play to develop in a more dangerous zone.\n3.  **It is more efficient than a shot.** A shot from H's position is unlikely to beat the goalkeeper and risks giving away possession cheaply. Passing to E allows for a more controlled and higher-percentage continuation of the attack.\n\nTherefore, the optimal decision is to pass to E.\n\nANSWER: E"
+}

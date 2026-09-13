@@ -1,0 +1,43 @@
+{
+  "uid": "SUI_CMR_GAME__014m38_Switzerland_Embolo",
+  "game": "SUI_CMR_GAME",
+  "stratum": "high_vaep",
+  "minute": "14:38",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0392,
+  "V_optimal": 0.0529,
+  "V_chance": 0.0284,
+  "pct_of_optimal": 0.741,
+  "skill": 0.441,
+  "regret": 0.0137,
+  "human_regret": 0.0337,
+  "beat_player": true,
+  "margin": 0.0137,
+  "sd": 0.0154,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/SUI_CMR_GAME__014m38_Switzerland_Embolo_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__014m38_Switzerland_Embolo_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__014m38_Switzerland_Embolo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0067,
+    "B": 0.0529,
+    "C": 0.0156,
+    "D": 0.0275,
+    "SHOOT": 0.0392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous central-right attacking position, just outside or on the edge of the penalty box, facing the opponent's goal.\n\nLet's evaluate the options:\n\n*   **PASS to A:** Teammate A is very deep and wide in midfield. A pass to A would be a backward/lateral pass, retreating from a promising attacking position and breaking the momentum. This is not a good option for scoring soon.\n*   **PASS to B:** Teammate B is in a slightly more advanced central position, but appears to be well-marked by opponent K and also has J nearby. A pass to B would likely result in B being immediately pressured or dispossessed, and it doesn't offer a clear path to goal.\n*   **PASS to C:** Teammate C is very wide on the right touchline and extremely far from the ball. A pass to C would be a very long and risky cross-field pass, taking the ball away from the central danger area. This is not an effective attacking option here.\n*   **PASS to D:** Teammate D is very close to the gold star, but also heavily marked by opponents H and I. A short pass to D would put D under immediate pressure in a congested area, with no clear advantage gained.\n\n*   **SHOOT:** The player on the ball is in a good shooting position, roughly 18-20 yards from goal, with a clear sightline to the goal. While there are opponents (H, I, J) closing in, the player's body position allows for a quick shot. Given that all immediate passing options are either too far, too wide, or heavily marked, taking a shot is the most direct way to threaten the goal. A quick, well-placed shot from this position can beat the goalkeeper or force a save/rebound. No other option provides a better immediate scoring opportunity.\n\nConsidering the immediate pressure and the lack of an open teammate in a superior position, taking a shot is the most proactive and potentially rewarding action.\n\nANSWER: SHOOT"
+}

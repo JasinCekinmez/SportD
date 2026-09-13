@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_ZAM_GAME__002m42_Spain_Segura",
+  "game": "ESP_ZAM_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:42",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0384,
+  "V_optimal": 0.1285,
+  "V_chance": 0.0482,
+  "pct_of_optimal": 0.299,
+  "skill": -0.122,
+  "regret": 0.0901,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0715,
+  "sd": 0.0503,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_ZAM_GAME__002m42_Spain_Segura_masked.png",
+    "player_map": "eval/prepped_women/ESP_ZAM_GAME__002m42_Spain_Segura_anon_map.png"
+  },
+  "options": {
+    "A": 0.005,
+    "B": 0.0121,
+    "C": 0.0384,
+    "D": 0.057,
+    "SHOOT": 0.1285
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking moment for the on-ball player (gold star) in the penalty area.\n\n**Reading the situation:**\n- The gold star player is deep in the penalty box, around the 6-yard region, at roughly x=100, y=42.\n- She's tightly surrounded by red defenders (H, F, I, L, M all clustered around her).\n- The goalkeeper is off-screen to the right (the goal is at x=105).\n\n**Assessing the passing options:**\n- **A** – far back at (87, 54), outside the box near the top corner. Not a scoring position and marked by E.\n- **B** – at (91, 49), inside the box but marked, and it's a lateral/backward pass.\n- **C** – at (95, 31), open in space near the penalty spot, with a clearer lane. This is the most promising option — she's relatively unmarked and in a central position to shoot or attack the goal.\n- **D** – not clearly available.\n\n**Shooting consideration:**\n- The gold star is jammed by multiple defenders (H directly beside her, F, I, L, M surrounding). Getting a clean shot off through that cluster is very difficult and likely to be blocked.\n\n**Decision:**\nGiven the congestion around the ball, forcing a shot risks a block. Teammate **C** is in a pocket of space near the penalty spot, more centrally positioned with fewer immediate defenders on her. A pass to C creates a better shooting chance than the crowded shot the star currently has, and it's a safe lane (short, central).\n\nWhile C is slightly behind, laying it back to a teammate with a cleaner look at goal beats a smothered shot.\n\nANSWER: C"
+}

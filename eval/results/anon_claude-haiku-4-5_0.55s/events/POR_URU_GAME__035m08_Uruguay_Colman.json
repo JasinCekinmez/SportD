@@ -1,0 +1,53 @@
+{
+  "uid": "POR_URU_GAME__035m08_Uruguay_Colmán",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "35:08",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0379,
+  "V_optimal": 0.1249,
+  "V_chance": 0.0511,
+  "pct_of_optimal": 0.303,
+  "skill": -0.179,
+  "regret": 0.087,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0787,
+  "sd": 0.0443,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__035m08_Uruguay_Colman_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__035m08_Uruguay_Colmán_anon_map.png"
+  },
+  "options": {
+    "D": 0.0179,
+    "C": 0.0379,
+    "B": 0.0287,
+    "A": 0.0462,
+    "SHOOT": 0.1249
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the field state:**\n\nFrom the player map, the on-ball team (Blue) is attacking left (toward x=0). The player with the ball (gold star marked as H) is positioned around x=12, y=25, deep in the opponent's left flank.\n\n**Positioning of teammates:**\n- **A**: Far right, x≈95, y≈40 - too far away, likely in an advanced position but disconnected\n- **B**: x≈10, y≈12 - deep and behind the ball, not in attacking space\n- **C**: x≈12, y≈42 - highest and relatively forward\n- **D**: x≈10, y≈12 - appears to be in similar depth as B\n\n**Opponent shape (Red):**\nMultiple defenders (E, F, G, H, I, K, L) are clustered in the left third. The defense is compact and positioned to block central/interior passing lanes. Defenders are tightly marking around H's position.\n\n**Analysis of options:**\n\n1. **PASS TO C**: C is the most advanced teammate, positioned higher up the field at y≈42. There's space between the current position and C's location. This is a natural progression up the field into a more dangerous attacking area.\n\n2. **PASS TO B or D**: Both are behind the ball and in deeper positions - moving backward loses attacking momentum.\n\n3. **PASS TO A**: Too isolated on the opposite flank, too far away to receive in a useful way.\n\n4. **SHOOT**: H is still quite deep in the left flank (x≈12), over 50 meters from goal. The shooting angle is poor, and a long-range shot from this position would be low-percentage.\n\n**The decision:**\n\nThe defense is compact but H has space to play a forward pass to **C**, who is positioned higher and more advanced. This maintains attacking momentum, gets the ball into a more dangerous zone, and C appears to have room to receive and continue the attack. It's significantly better than shooting from 50+ meters out with poor angle, and better than regressing to B or D.\n\nANSWER: C"
+}

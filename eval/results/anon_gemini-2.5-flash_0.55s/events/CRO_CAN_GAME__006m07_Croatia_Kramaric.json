@@ -1,0 +1,42 @@
+{
+  "uid": "CRO_CAN_GAME__006m07_Croatia_Kramarić",
+  "game": "CRO_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "6:07",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0482,
+  "V_optimal": 0.0482,
+  "V_chance": 0.0246,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0348,
+  "beat_player": true,
+  "margin": 0.0282,
+  "sd": 0.0131,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_CAN_GAME__006m07_Croatia_Kramaric_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__006m07_Croatia_Kramaric_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__006m07_Croatia_Kramarić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0134,
+    "B": 0.0168,
+    "C": 0.02,
+    "SHOOT": 0.0482
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is positioned just inside the right edge of the penalty area, with the goal to his right. He has possession and is facing the goal.\n\nLet's analyze the options:\n\n1.  **PASS to A:** Teammate A is positioned behind and wider than the player on the ball, further away from the goal. Passing back to A would take the ball away from the most dangerous area and reduce the immediate goal threat. Additionally, A is marked by D. This is not the best option for scoring soon.\n\n2.  **PASS to B or C:** Both teammates B and C are centrally located inside the penalty box, in potentially dangerous positions. However, both are very tightly marked. B is sandwiched by opponents E and L, and C is similarly covered by K and J. A pass into such crowded areas is highly likely to be intercepted, blocked, or lead to a quick loss of possession without a clear shot or control for B or C. This would be a cheap turnover.\n\n3.  **SHOOT:** The player on the ball is in a shooting position, albeit on a somewhat wide angle. Opponent G is very close and moving to close him down, but a quick shot might still find a path. Opponent H is also nearby but not directly in the shooting lane. The central defenders are focused on marking B and C, which means a direct shot from the player on the ball could exploit the space directly towards the goal if G doesn't block it effectively. Given the difficulty of passing to the heavily marked teammates, a shot, even from a slightly wider angle, offers the most direct route to goal and minimizes the risk of losing possession in a congested area. The goalkeeper is in position, but a well-placed shot could still beat him.\n\nConsidering the tight marking on all viable passing options and the directness of the shooting opportunity, the best choice is to shoot.\n\nANSWER: SHOOT"
+}

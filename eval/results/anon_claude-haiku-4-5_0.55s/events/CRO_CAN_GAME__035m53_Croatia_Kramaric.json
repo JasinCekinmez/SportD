@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_CAN_GAME__035m53_Croatia_Kramarić",
+  "game": "CRO_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "35:53",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 6,
+  "V_model": 0.008,
+  "V_optimal": 0.1278,
+  "V_chance": 0.0411,
+  "pct_of_optimal": 0.063,
+  "skill": -0.382,
+  "regret": 0.1198,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0842,
+  "sd": 0.0482,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__035m53_Croatia_Kramaric/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__035m53_Croatia_Kramaric/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__035m53_Croatia_Kramaric/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__035m53_Croatia_Kramaric/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__035m53_Croatia_Kramaric/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__035m53_Croatia_Kramaric/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__035m53_Croatia_Kramaric/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__035m53_Croatia_Kramaric_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__035m53_Croatia_Kramarić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0247,
+    "B": 0.0126,
+    "C": 0.008,
+    "D": 0.0301,
+    "E": 0.0436,
+    "SHOOT": 0.1278
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Moment:**\n\nFrom the run-up frames, I can see:\n- The on-ball player (gold star, marked K on the map) is on the right wing, relatively advanced\n- The team is building an attack moving left-to-right toward the opponent's goal (x=105)\n- Defenders are positioned across the defensive shape\n\n**Examining the Final Frame & Map:**\n\nCurrent position of K (on ball): approximately x=95, y=45 - very advanced on the right wing, near the byline area.\n\nChecking available teammates:\n- **A**: x≈90, y≈17 - deep left-back, far from goal\n- **B**: x≈90, y≈50 - central, at similar depth to K\n- **C**: x≈88, y≈48 - central, slightly deeper than K\n- **D**: x≈85, y≈32 - central midfielder, deeper\n- **E**: x≈83, y≈43 - central, deeper\n\n**Defensive Shape Analysis:**\n\nThe opponent has multiple defenders (I, L, N, M, O, etc.) clustered around the penalty area. Looking at the positioning:\n- Defenders are well-organized in the box\n- K is extremely wide and advanced on the wing\n- The central area has some congestion but there appears to be minimal clear shooting space from K's current wide position\n\n**Pass vs Shoot Decision:**\n\nFrom K's wide position near the byline (x=95), a direct shot is:\n- Very tight angle (nearly at the goal line)\n- Difficult to beat the goalkeeper from the side\n- Low probability of success\n\nLooking at passing options:\n- **B or C** in central positions (x=88-90) would be more advanced and central - better shooting positions\n- These players appear to have slightly more space and better angles\n\n**The Play:**\n\nK should **PASS to C** (or B) because:\n1. C is in a more central, advanced position with better shooting geometry\n2. K is too wide for an effective shot from this extreme angle\n3. C can receive and either shoot or create from a position closer to goal with better sightlines\n4. This maintains momentum while repositioning for a higher-quality opportunity\n\nBetween B and C, C appears marginally better positioned (slightly deeper but more central).\n\nANSWER: C"
+}

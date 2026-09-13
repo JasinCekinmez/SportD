@@ -1,0 +1,52 @@
+{
+  "uid": "NGA_CAN_GAME__011m05_Canada_Sinclair",
+  "game": "NGA_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "11:05",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.011,
+  "V_optimal": 0.0316,
+  "V_chance": 0.0132,
+  "pct_of_optimal": 0.348,
+  "skill": -0.117,
+  "regret": 0.0206,
+  "human_regret": 0.0258,
+  "beat_player": true,
+  "margin": 0.0206,
+  "sd": 0.0102,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/NGA_CAN_GAME__011m05_Canada_Sinclair_masked.png",
+    "player_map": "eval/prepped_women/NGA_CAN_GAME__011m05_Canada_Sinclair_anon_map.png"
+  },
+  "options": {
+    "C": 0.0042,
+    "B": 0.0058,
+    "A": 0.011,
+    "SHOOT": 0.0316
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the Run-Up:**\nThe frames show the ball carrier (F) moving left along the touchline with possession. The team has been building play from their defensive left wing. Multiple teammates are positioning themselves in anticipation of the next phase.\n\n**Current Situation (Final Frame & Map):**\n- F is on the ball at approximately (5m, 13m) - the team's left side, deep in the attacking half\n- The team is attacking RIGHT to LEFT (toward x=0, the opponent's goal on the left)\n- Opponents are scattered: I, D, G are higher up; H, J are midfield; C is right-back\n\n**Analyzing Passing Options:**\n\n1. **Pass to A (approximately 2m, 15m):** A is very close, positioned near the left wing just ahead. However, A appears to be in a congested area with limited space to operate.\n\n2. **Pass to B (approximately 2m, 3m):** B is deep, backing away from the play. This would be backwards/sideways and would lose momentum.\n\n3. **Pass to C (approximately 15m, 15m):** C is the right-back, positioned to the right and slightly forward. This is a lateral pass that moves away from goal and would reset play.\n\n**Assessing the Shot:**\nThe player is approximately 45m from goal, wide on the left wing with a congested box ahead. A shot from here has very low probability of success - it's too far, too narrow an angle, and the goalkeeper would be well-positioned.\n\n**The Real Opportunity:**\nLooking at the positioning, F appears to have space to continue running down the line (the defenders are marked on the map but the touchline offers a path forward). However, given the constraint that I must choose between PASS (A, B, or C) or SHOOT:\n\n**A is the best option** - closest teammate in advanced territory. While space is tight, continuing the move with a short pass to A maintains attack momentum and keeps the play alive in the dangerous area, rather than the backward pass to B or the resetting pass to C.\n\nANSWER: A"
+}

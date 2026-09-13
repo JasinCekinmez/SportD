@@ -1,0 +1,49 @@
+{
+  "uid": "WAL_IRN_GAME__028m47_Wales_Moore",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "28:47",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0088,
+  "V_optimal": 0.0392,
+  "V_chance": 0.0117,
+  "pct_of_optimal": 0.224,
+  "skill": -0.104,
+  "regret": 0.0304,
+  "human_regret": 0.0133,
+  "beat_player": false,
+  "margin": 0.0304,
+  "sd": 0.0139,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__028m47_Wales_Moore_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__028m47_Wales_Moore_anon_map.png"
+  },
+  "options": {
+    "A": 0.0021,
+    "B": 0.0066,
+    "C": 0.0016,
+    "D": 0.0088,
+    "SHOOT": 0.0392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the Defense and Space:**\n\nFrom the player map, Player K (gold star) is positioned at approximately (90, 42) on the right wing, just outside the penalty area. The on-ball team is attacking left-to-right toward x=105.\n\n**Available teammates:**\n- **A** (60, 38): Central, deeper position - would require a back pass\n- **B** (60, 58): High up field but very deep/wide - not in immediate attacking position\n- **C** (55, 15): Far too deep, not viable\n- **D** (75, 30): Central, closer to goal than K\n\n**Opponent positioning:**\n- **K** (the opponent, not the player on ball) is very close to the ball carrier\n- **E** (65, 43): Marking space centrally\n- **J** (80, 28): Positioned between K and the goal\n- **I** (60, 15): Deep\n- **G, H, F**: Various defensive positions\n\n**Analysis:**\n\nK is isolated on the right flank with limited space. The immediate opponent (K in red) is pressing tightly. Looking at the run-up frames, the play has progressed down the right wing with limited support arriving quickly.\n\n**Pass options:**\n- **D** is in a relatively advanced position (75, 30) with space around him, closer to goal than K's current position\n- **A** would be a sideways pass to a deeper position\n- **B and C** are too deep/wide to be immediately dangerous\n\n**Shot option:**\nFrom x=90 on the wing, this is a difficult shooting angle. The distance to goal is ~15m at an acute angle, and opponent J is positioned to block.\n\n**Decision:**\n**D** is the best option. He's in an advanced, central position closer to goal with relatively clear space. A pass to D moves the ball closer to the target with a player who can then either shoot or continue the attack. This is superior to:\n- A long-range wing shot from K's position (low percentage, poor angle)\n- Backward passes to A, B, or C (losing attacking momentum)\n\nANSWER: D"
+}

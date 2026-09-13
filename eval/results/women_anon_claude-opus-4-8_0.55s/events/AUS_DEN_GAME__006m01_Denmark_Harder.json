@@ -1,0 +1,52 @@
+{
+  "uid": "AUS_DEN_GAME__006m01_Denmark_Harder",
+  "game": "AUS_DEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "6:01",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0107,
+  "V_optimal": 0.0453,
+  "V_chance": 0.0191,
+  "pct_of_optimal": 0.236,
+  "skill": -0.321,
+  "regret": 0.0346,
+  "human_regret": 0.0346,
+  "beat_player": false,
+  "margin": 0.0323,
+  "sd": 0.0141,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__006m01_Denmark_Harder_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__006m01_Denmark_Harder_anon_map.png"
+  },
+  "options": {
+    "C": 0.0107,
+    "B": 0.0073,
+    "A": 0.0131,
+    "SHOOT": 0.0453
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at this situation carefully.\n\nThe player on the ball (gold star) is at roughly x=20, y=24, just inside the penalty area, attacking right to left toward the goal at x=0. This is a red team (Canada) counter-attack against the yellow team (Australia).\n\nLet me assess the situation:\n\n**Position of the on-ball player:** They're inside the box, being closed down by opponent E (very close, right next to the star) and with defenders D, A/G nearby. There's significant pressure.\n\n**Teammates available:**\n- **A** is at roughly x=17, y=42 — up near the top of the box but tightly marked by opponent G right beside them.\n- **B** is at roughly x=18, y=44 — also up high, similarly congested with G.\n- **C** is at roughly x=20, y=18 — trailing runner behind/beside the ball carrier, on the near side, relatively free of a direct marker.\n\n**Reading the defense:** The area in front of goal (lower left, toward x=0) is congested but there are defenders A/G/D clustered high. Opponent E is right on the ball carrier. A shot from x=20 at a tight angle with a defender draped over would be low-percentage and easily blocked.\n\n**Best option:** Teammate C is the free runner. C is positioned to the near side and slightly behind, unmarked, and would receive the ball with space to attack the goal or cut back. The ball carrier is under immediate pressure from E and cannot easily turn to shoot cleanly. A and B are both crowded by G.\n\nC is arriving with momentum into space, unmarked, giving a cleaner look at goal than a contested shot from the current tight angle.\n\nANSWER: C"
+}

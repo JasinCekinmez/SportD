@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__061m29_Cameroon_Mbeumo",
+  "game": "SUI_CMR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "61:29",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 6,
+  "V_model": 0.0039,
+  "V_optimal": 0.0378,
+  "V_chance": 0.0161,
+  "pct_of_optimal": 0.103,
+  "skill": -0.562,
+  "regret": 0.0339,
+  "human_regret": 0.01,
+  "beat_player": false,
+  "margin": 0.01,
+  "sd": 0.0123,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "annotation_videos/SUI_CMR_GAME/medium_vaep/labeled_image/061m29_Cameroon_Mbeumo.png",
+    "player_map": "annotation_videos/SUI_CMR_GAME/medium_vaep/labeled_image/061m29_Cameroon_Mbeumo.png"
+  },
+  "options": {
+    "E": 0.0045,
+    "D": 0.0039,
+    "C": 0.0093,
+    "B": 0.0133,
+    "A": 0.0278,
+    "SHOOT": 0.0378
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the player on the ball (gold dot) and his teammates.\n\nThe gold dot is on a green (Cameroon) player near J on the right side, deep in the attacking third, being pressured by a red (Switzerland) defender.\n\nMy teammates (Cameroon, green) available for passing are A, B, C, D, E.\n\nLet me assess positions:\n- **A** - Green player central, near H, in the middle area, but surrounded by red players (H is red nearby).\n- **B** - Green player high up, near I (red), in a congested central zone.\n- **C** - Green player wide left, in space but very far away, would require a long crossfield pass across danger.\n- **D** - Green player deep, near the bottom center, a safe backward/recycling option.\n- **E** - Green player on the left, in some space but far from the ball on the opposite side.\n\nThe player on the ball is being closed down by a red defender (near J and G). This is a tight situation deep in the attacking area.\n\nLooking at the situation: the ball carrier is under pressure on the right flank. A crossfield pass to C or E would travel across the pitch through midfield traffic - risky and slow.\n\nPlayer A is central but marked/surrounded by reds (H is right there). Player B is also in a congested area with red I nearby.\n\nPlayer D is the safest outlet - deep and unmarked, allowing Cameroon to keep possession and recycle rather than lose the ball cheaply. Given the pressure and the crowded forward options, keeping possession safely matters.\n\nHowever, the task emphasizes helping the team score soon without giving the ball away cheaply. A is more advanced and central. But A is closely marked by red H. B is also marked.\n\nGiven the immediate pressure from the defender, a safe retention pass backward to D keeps the ball and lets Cameroon build again. Forcing it forward into red traffic risks a turnover in a dangerous area.\n\nANSWER: D"
+}

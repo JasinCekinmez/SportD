@@ -1,0 +1,53 @@
+{
+  "uid": "USA_NED_GAME__010m52_Netherlands_Martens",
+  "game": "USA_NED_GAME",
+  "stratum": "medium_vaep",
+  "minute": "10:52",
+  "answer": "A",
+  "astar": "B",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0259,
+  "V_optimal": 0.0408,
+  "V_chance": 0.0176,
+  "pct_of_optimal": 0.635,
+  "skill": 0.359,
+  "regret": 0.0149,
+  "human_regret": 0.0149,
+  "beat_player": false,
+  "margin": 0.0149,
+  "sd": 0.0117,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__010m52_Netherlands_Martens/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__010m52_Netherlands_Martens/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__010m52_Netherlands_Martens/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__010m52_Netherlands_Martens/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__010m52_Netherlands_Martens/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__010m52_Netherlands_Martens/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__010m52_Netherlands_Martens/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__010m52_Netherlands_Martens/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__010m52_Netherlands_Martens_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__010m52_Netherlands_Martens_anon_map.png"
+  },
+  "options": {
+    "E": 0.0092,
+    "D": 0.0049,
+    "C": 0.0127,
+    "B": 0.0408,
+    "A": 0.0259,
+    "SHOOT": 0.0119
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a tight, congested area near the opponent’s penalty area. The immediate defensive pressure is high, with multiple red circles (opponents) surrounding him and closing in. The key is to assess the available passing lanes and the risk of a shot.\n\nOption 1: SHOOT\n- From the player map, the player is positioned very close to the goal, but the angle is tight and the goal is heavily covered. The goalkeeper is not visible, but the presence of multiple defenders suggests a high chance of a blocked shot or a save.\n- The space for a shot is minimal, and the risk of giving the ball away cheaply is high if the shot is not precise.\n\nOption 2: PASS to a teammate\n- The player map shows the following teammates: A, B, C, D, E.\n- **Teammate A** is positioned directly in front of the player, close to the goal line, and appears to be in a good position to receive the ball. This is a high-value option because it would immediately put pressure on the goal.\n- **Teammate B** is positioned slightly to the side of A, also in a good position to receive the ball and continue the attack.\n- **Teammate C** is further away and not in a direct line to the goal, making this a less optimal option.\n- **Teammate D** is not visible on the map, so it is not an option.\n- **Teammate E** is positioned further away and not in a direct line to the goal, making this a less optimal option.\n\nThe best option is to pass to **Teammate A**. This pass would immediately put pressure on the goal and create a high chance of scoring. The pass to A is the most direct and effective option, as it would immediately put pressure on the goal and create a high chance of scoring.\n\nANSWER: A"
+}

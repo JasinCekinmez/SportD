@@ -1,0 +1,43 @@
+{
+  "uid": "QAT_ECU_GAME__079m59_Ecuador_Charcopa",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "79:59",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0194,
+  "V_optimal": 0.046,
+  "V_chance": 0.0318,
+  "pct_of_optimal": 0.422,
+  "skill": -0.876,
+  "regret": 0.0266,
+  "human_regret": 0.0266,
+  "beat_player": false,
+  "margin": 0.0047,
+  "sd": 0.0113,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/QAT_ECU_GAME__079m59_Ecuador_Charcopa_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/QAT_ECU_GAME/medium_vaep/labeled_image/079m59_Ecuador_Charcopa.png",
+    "player_map": "annotation_videos/QAT_ECU_GAME/medium_vaep/labeled_image/079m59_Ecuador_Charcopa.png"
+  },
+  "options": {
+    "D": 0.0182,
+    "C": 0.0413,
+    "B": 0.0194,
+    "A": 0.0342,
+    "SHOOT": 0.046
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Based on the positioning of the players at the moment of the decision:\n\n- **SHOOT**: While the player on the ball (**I**) has space to cut inside, he is quite far out and at a relatively tight angle on the left side. The goalkeeper (**E**) is well-positioned to cover the goal, making a direct shot a low-probability option.\n- **PASS to A**: **A** is free on the far right, but a cross-field pass all the way to him is highly risky as it would have to travel across the entire box and past several defenders (**G**, **F**) as well as the goalkeeper.\n- **PASS to B**: **B** is making a dangerous central run into the penalty box. Although a defender is nearby, a precise low pass into **B**'s path would put him in a prime, central shooting position with a significantly higher chance of scoring.\n\nTherefore, the best option is to pass to **B**.\n\nANSWER: B"
+}

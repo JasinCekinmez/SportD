@@ -1,0 +1,53 @@
+{
+  "uid": "JPN_ESP_GAME__007m08_Japan_Tanaka",
+  "game": "JPN_ESP_GAME",
+  "stratum": "high_vaep",
+  "minute": "7:08",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 6,
+  "V_model": 0.0326,
+  "V_optimal": 0.1253,
+  "V_chance": 0.039,
+  "pct_of_optimal": 0.26,
+  "skill": -0.074,
+  "regret": 0.0927,
+  "human_regret": 0.0893,
+  "beat_player": false,
+  "margin": 0.0893,
+  "sd": 0.0368,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/JPN_ESP_GAME__007m08_Japan_Tanaka/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/JPN_ESP_GAME__007m08_Japan_Tanaka/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/JPN_ESP_GAME__007m08_Japan_Tanaka/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/JPN_ESP_GAME__007m08_Japan_Tanaka/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/JPN_ESP_GAME__007m08_Japan_Tanaka/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/JPN_ESP_GAME__007m08_Japan_Tanaka/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/JPN_ESP_GAME__007m08_Japan_Tanaka/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/JPN_ESP_GAME__007m08_Japan_Tanaka/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/JPN_ESP_GAME__007m08_Japan_Tanaka_masked.png",
+    "player_map": "eval/prepped/JPN_ESP_GAME__007m08_Japan_Tanaka_anon_map.png"
+  },
+  "options": {
+    "A": 0.0167,
+    "B": 0.0118,
+    "C": 0.0115,
+    "D": 0.036,
+    "E": 0.0326,
+    "SHOOT": 0.1253
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this crowded penalty box situation.\n\n**Reading the scene:**\n\nLooking at the final frame and player map, the gold star (L) is on the ball just inside the box, around x=90, y=40, in a very congested area. He's surrounded by red defenders (F, G on his left, K, I, J below him) and has red H nearby too.\n\n**Available options:**\n- **A** — a blue teammate deep at x=82, y=19, well behind play and to the left/lower. Safe but backward, kills the momentum.\n- **E** — a blue teammate at x=90, y=45, slightly higher and to the right of the star, closer to goal and in a pocket of space near the far post area.\n- The goal is to the right at x=105.\n\n**Assessing:**\n\nThe star is heavily surrounded — attempting to dribble or shoot from here is very risky with F, G, K, and I all crowding him. A shot from this angle with multiple bodies in front would likely be blocked immediately.\n\nTeammate E is positioned higher, closer to goal (x=90, y=45), and importantly appears to be in space near the top of the box, away from the immediate cluster of red defenders. Looking at the run-up frames, players are attacking the box and E is arriving into a dangerous central-to-right position with the keeper (M) off his line.\n\nA pass to E slips the ball out of the congested cluster to a teammate with a better shooting angle and more time. The backward pass to A wastes the attacking overload built up in these frames.\n\nGiven the crowd around the star, releasing to E — who has a cleaner look at goal and space to shoot — beats forcing a blocked shot or passing backward to A.\n\nANSWER: E"
+}

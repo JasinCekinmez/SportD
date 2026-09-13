@@ -1,0 +1,43 @@
+{
+  "uid": "POR_URU_GAME__035m08_Uruguay_Colmán",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "35:08",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1249,
+  "V_optimal": 0.1249,
+  "V_chance": 0.0511,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0787,
+  "sd": 0.0443,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_URU_GAME__035m08_Uruguay_Colman_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_URU_GAME__035m08_Uruguay_Colman_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__035m08_Uruguay_Colmán_anon_map.png"
+  },
+  "options": {
+    "D": 0.0179,
+    "C": 0.0379,
+    "B": 0.0287,
+    "A": 0.0462,
+    "SHOOT": 0.1249
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball, K, is in a dangerous position just inside the penalty area, to the left of the goal. Opponent L is closing down quickly from his right, putting him under immediate pressure. The team is attacking right to left.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** K has the ball at his feet, facing the goal. While opponent L is closing, K is in a good, central-left shooting position within the penalty box. A quick shot could surprise the goalkeeper or find a gap between defenders. This is the most direct way to score and, critically, avoids the higher risk of an intercepted pass in a crowded area, which would be a \"cheap giveaway.\"\n\n2.  **PASS to B:** B is deep in the penalty area, near the goal line, but the pass from K would have to be threaded through multiple defenders (E, F, D, K) and across the face of the goal. If B receives the ball, his shooting angle would be extremely acute, making a goal very difficult. This pass is high risk and low reward.\n\n3.  **PASS to C:** C is positioned at the top of the box, offering a good angle for a shot. However, opponent I is in the direct passing lane between K and C, making a clean pass difficult. K would need to play a precise pass around or over I, which is a significant risk under the immediate pressure from L. An intercepted pass here would be a cheap giveaway.\n\n4.  **PASS to D (Teammate):** Teammate D is directly in front of goal but is heavily marked by opponents E and F. A pass to D would almost certainly be intercepted or result in D being dispossessed immediately. This is a very high-risk, low-reward option.\n\n**Conclusion:**\nGiven the immediate pressure on K, the tight passing lanes to C, and the low-percentage nature of passes to B or D, the best option is for K to take the shot. He is in a prime scoring zone, and a direct shot provides the best chance to score without risking a cheap turnover through a difficult pass.\n\nANSWER: SHOOT"
+}

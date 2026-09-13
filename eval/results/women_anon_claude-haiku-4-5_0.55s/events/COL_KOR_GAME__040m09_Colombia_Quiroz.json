@@ -1,0 +1,53 @@
+{
+  "uid": "COL_KOR_GAME__040m09_Colombia_Quiróz",
+  "game": "COL_KOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:09",
+  "answer": "SHOOT",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0045,
+  "V_optimal": 0.0383,
+  "V_chance": 0.0251,
+  "pct_of_optimal": 0.117,
+  "skill": -1.568,
+  "regret": 0.0338,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0001,
+  "sd": 0.0129,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/COL_KOR_GAME__040m09_Colombia_Quiroz_masked.png",
+    "player_map": "eval/prepped_women/COL_KOR_GAME__040m09_Colombia_Quiróz_anon_map.png"
+  },
+  "options": {
+    "A": 0.0165,
+    "B": 0.0382,
+    "C": 0.0282,
+    "D": 0.0383,
+    "SHOOT": 0.0045
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**READING THE SITUATION:**\n\nFrom the player map, the on-ball player (gold star, marked as F) is positioned near the opponent's box at approximately x=72, y=2 - very close to goal, deep in dangerous territory.\n\n**DEFENSIVE SHAPE:**\n- Red H is positioned centrally, roughly at x=75, y=28\n- Red E is at approximately x=60, y=22\n- Red G is at x=75, y=12\n- Red K is at x=90, y=15\n- Red J is at x=87, y=3\n\nThe opponents have defenders scattered but the goalkeeper's immediate area near the goal line appears to have some space.\n\n**AVAILABLE TEAMMATES (Blue):**\n- **A** at approximately x=62, y=21 - relatively deep, would require a backward/square pass\n- **B** at x=80, y=42 - far up the field, too high\n- **C** at x=80, y=23 - roughly level, moderate distance\n- **D** at x=85, y=7 - on the right side, relatively close and in an advanced position\n\n**SHOT ANALYSIS:**\nThe player is at x=72, y=2 - essentially on the goal line or extremely close to it. This is an exceptionally dangerous position, almost too close for a conventional shot. The angle would be extremely tight, and at this proximity to goal, a shot is unlikely to be the best option given the tight positioning.\n\n**PASS ANALYSIS:**\n- **Pass to D**: D is at x=85, y=7 - relatively close on the right side. However, this is quite deep and the space for D to do anything useful is limited.\n- **Pass to C**: C is at x=80, y=23 - could potentially be in a shooting position, though slightly deeper.\n- **Pass to A**: A is deeper and would require going backward.\n- **Pass to B**: B is too far away and high up.\n\nLooking at the defensive positioning, there's a Red defender (K) very close to D at x=90, y=15. \n\n**THE VERDICT:**\nGiven F's extremely advanced position (essentially on/near the goal line), a shot is the most direct action. From this range, even a difficult angle or tight space presents a higher probability threat than any pass option. All the nearby teammates are either too far, covered, or would receive the ball in less dangerous positions.\n\nANSWER: SHOOT"
+}

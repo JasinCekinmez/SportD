@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting",
+  "game": "SUI_CMR_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:49",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 6,
+  "V_model": 0.0149,
+  "V_optimal": 0.0678,
+  "V_chance": 0.0341,
+  "pct_of_optimal": 0.22,
+  "skill": -0.569,
+  "regret": 0.0529,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0243,
+  "sd": 0.0207,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting_anon_map.png"
+  },
+  "options": {
+    "E": 0.0148,
+    "D": 0.0368,
+    "C": 0.0267,
+    "B": 0.0149,
+    "A": 0.0435,
+    "SHOOT": 0.0678
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Defense and Space:**\n\nFrom the player map, the on-ball team (blue, attacking right-to-left toward x=0) is in the opponent's left side of the pitch with the ball at approximately (15, 45).\n\n**Player Positioning Analysis:**\n\n- **Player A** (approximately 10, 30): Deep, closer to own goal - not an attacking option\n- **Player B** (approximately 12, 57): Far advanced up the left wing, well ahead of the ball\n- **Player C** (approximately 25, 42): Slightly deeper, to the right/goal-side\n- **Player D** (approximately 35, 30): Even deeper toward the right\n- **Player E** (approximately 30, 22): Deepest, back toward goal\n\n**Opponent Marking (Red players):**\n\nThe red defensive shape shows:\n- **J** is on/very close to the ball carrier\n- **I** is nearby, providing cover\n- The defense is compressed on the left side with multiple defenders (F, G, H) in close proximity\n- The goal area is relatively congested\n\n**Space Assessment:**\n\nThe most dangerous space is clearly **up the left wing where Player B is positioned** - B is advanced and separated from the immediate defensive cluster. The run-up frames show B making forward movement into attacking space.\n\n**Decision Analysis:**\n\n- **SHOOT**: From ~15m out with J pressing and I nearby providing cover, plus the congested defensive shape, a shot is low probability and likely blocked\n- **Pass to B**: B is in advanced, relatively isolated space on the wing - this is a clear passing lane that stretches the defense and creates a 1v1 or 2v1 scenario much closer to goal\n- **Pass to C, D, or E**: These are all deeper/sideways options that don't progress the attack effectively\n\nThe gold star player should exploit the space B has created by making a penetrating pass to the advanced winger, which gives the best chance of creating a clear scoring opportunity.\n\nANSWER: B"
+}

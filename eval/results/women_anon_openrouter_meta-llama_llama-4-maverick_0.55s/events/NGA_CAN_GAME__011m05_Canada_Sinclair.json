@@ -1,0 +1,52 @@
+{
+  "uid": "NGA_CAN_GAME__011m05_Canada_Sinclair",
+  "game": "NGA_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "11:05",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.011,
+  "V_optimal": 0.0316,
+  "V_chance": 0.0132,
+  "pct_of_optimal": 0.348,
+  "skill": -0.117,
+  "regret": 0.0206,
+  "human_regret": 0.0258,
+  "beat_player": true,
+  "margin": 0.0206,
+  "sd": 0.0102,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__011m05_Canada_Sinclair/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/NGA_CAN_GAME__011m05_Canada_Sinclair_masked.png",
+    "player_map": "eval/prepped_women/NGA_CAN_GAME__011m05_Canada_Sinclair_anon_map.png"
+  },
+  "options": {
+    "C": 0.0042,
+    "B": 0.0058,
+    "A": 0.011,
+    "SHOOT": 0.0316
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information and images.\n\n1. **Understanding the Situation**: The player on the ball, represented by the gold star, is part of the team attacking from right to left. The team is denoted by blue circles (T), and their opponents are represented by red circles (O).\n\n2. **Analyzing the Player Map**: The map shows the positions of the players at the moment the decision is made. The gold star (player on the ball) is positioned near the left edge of the penalty area, slightly above the bottom edge. The teammates (A, B, C) are also located in this area.\n\n3. **Positions of Players**:\n   - The gold star (F) is near the goal line, with the ball.\n   - Teammate A is closer to the goal and more central than F.\n   - Teammate B is further back and not in a more advantageous position than F for a shot or pass.\n   - Teammate C is further away from the goal than F but is positioned more centrally.\n\n4. **Opponent Positions**: Several opponents are between the gold star and the goal, including the goalkeeper. However, there are gaps between them.\n\n5. **Analyzing the Sequence of Images (RUN-UP)**: The sequence shows the player on the ball receiving the ball and having a few seconds to observe the movement of teammates and opponents. It indicates that the player has time to make a considered decision.\n\n6. **Decision Making**:\n   - **Shooting**: The player is relatively close to the goal but is not in a clear shooting lane due to the presence of opponents. However, shooting could be an option if there's a significant gap or if the player can beat the goalkeeper with their shot.\n   - **Passing**: The teammates' positions relative to the goal and the opponents need to be considered. Teammate A is in a more central position and potentially closer to the goal than F, making them a viable passing option if they are not offside.\n\n7. **Offside Check**: From the images, it appears that teammate A is not significantly ahead of the ball and is likely not offside, given their position relative to the last defender and the ball.\n\n8. **Choosing the Best Action**:\n   - The player on the ball (F) is under pressure and has opponents around them.\n   - Passing to A appears to be the most promising option as A is in a more central and potentially more dangerous position relative to the goal.\n\n9. **Conclusion**: Given the positions and the dynamics observed, passing to teammate A is likely the best option. This is because A is in a more central position and potentially has a clearer path to goal or can create a scoring opportunity more effectively than F can from their current position.\n\nANSWER: A"
+}

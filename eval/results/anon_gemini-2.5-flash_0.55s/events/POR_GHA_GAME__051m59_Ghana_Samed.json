@@ -1,0 +1,43 @@
+{
+  "uid": "POR_GHA_GAME__051m59_Ghana_Samed",
+  "game": "POR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "51:59",
+  "answer": "A",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.012,
+  "V_optimal": 0.0448,
+  "V_chance": 0.0081,
+  "pct_of_optimal": 0.268,
+  "skill": 0.106,
+  "regret": 0.0328,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0313,
+  "sd": 0.0141,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_GHA_GAME__051m59_Ghana_Samed_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_GHA_GAME__051m59_Ghana_Samed_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__051m59_Ghana_Samed_anon_map.png"
+  },
+  "options": {
+    "D": 0.0043,
+    "C": 0.0051,
+    "B": 0.0135,
+    "A": 0.012,
+    "SHOOT": 0.0056
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in the central-right channel, just inside the opponent's half, and is under immediate pressure from opponent H. The attacking team is moving right to left.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The player is very far from the goal, well outside the penalty area. There are numerous defenders between the player and the goal. A shot from this distance and position would have an extremely low chance of scoring and is very likely to be blocked or go off target, resulting in a cheap turnover. This is not a viable option to score soon.\n\n2.  **PASS to B:** Teammate B is deep, behind the player on the ball, near the halfway line. A pass back to B would maintain possession but would not advance the attack or help the team score soon. It's a safe, but non-progressive option.\n\n3.  **PASS to C or D:** Teammates C and D are both in congested central areas. C is tightly marked by opponent I, with J also nearby. D is tightly marked by opponent K. Passing to either C or D would put them under immediate pressure with very little space to control the ball, turn, or make a further play. This carries a high risk of losing possession cheaply and would likely not lead to a scoring opportunity.\n\n4.  **PASS to A:** Teammate A is on the far left wing, in an advanced position within the opponent's half. While opponent O is tracking A, A has space ahead to run into on the left flank. A long diagonal pass to A would bypass the congested central midfield and get the ball into a dangerous wide area. If successful, A could drive towards the goal, cross the ball, or set up another teammate. This pass offers the best chance of creating a scoring opportunity quickly, despite being a longer pass, because it targets an area with attacking space and advances the ball into the final third.\n\nConsidering the defensive shape and the positions of the teammates, a long pass to A on the left wing is the best option to progress the attack and create a scoring chance without giving the ball away cheaply.\n\nANSWER: A"
+}

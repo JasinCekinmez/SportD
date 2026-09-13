@@ -1,0 +1,42 @@
+{
+  "uid": "ARG_RSA_GAME__051m55_SouthAfrica_Kgatlana",
+  "game": "ARG_RSA_GAME",
+  "stratum": "low_vaep",
+  "minute": "51:55",
+  "answer": "SHOOT",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0274,
+  "V_optimal": 0.1106,
+  "V_chance": 0.0508,
+  "pct_of_optimal": 0.248,
+  "skill": -0.392,
+  "regret": 0.0832,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0695,
+  "sd": 0.0395,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ARG_RSA_GAME__051m55_SouthAfrica_Kgatlana_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ARG_RSA_GAME__051m55_SouthAfrica_Kgatlana_masked.png",
+    "player_map": "eval/prepped_women/ARG_RSA_GAME__051m55_SouthAfrica_Kgatlana_anon_map.png"
+  },
+  "options": {
+    "C": 0.0241,
+    "B": 0.0412,
+    "A": 0.1106,
+    "SHOOT": 0.0274
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball, G, is in a dangerous position inside the penalty box, slightly to the right of the center. He is approximately 17-18 meters from goal.\n\n**Evaluating the options:**\n\n1.  **PASS to A:** Teammate A is centrally located, but has a defender, H, close to him. The passing lane to A is also quite tight, with defenders E and F between G and A. Even if the pass reaches A, he would need to control the ball, likely turn, and then shoot, giving the defense more time to close him down. This is not a clear scoring opportunity.\n2.  **PASS to B:** Teammate B is very wide and deep on the left flank, well outside the penalty box. A pass to B would take the ball away from the goal and eliminate any immediate scoring threat. B would have to cross or dribble a long way.\n3.  **PASS to C:** Teammate C is also very wide and deep on the right flank, outside the penalty box. Similar to B, a pass to C would move the ball away from the danger area and require a cross or a significant dribble.\n4.  **SHOOT:** Player G is in a prime shooting zone. While defenders E and F are very close and directly in front of him, they haven't completely blocked the goal yet. G's body is oriented towards the goal, and he appears to be in the process of striking the ball. A quick, powerful, or well-placed shot could still find a path to the goal, be deflected in, or lead to a dangerous rebound. Given the immediate pressure from E and F, taking a shot quickly is often the best option to avoid losing possession or having the opportunity disappear. None of the passes lead to a more immediate or higher-probability scoring chance. Playing the ball wide (to B or C) would dissipate the pressure, and playing it to A is risky and doesn't improve the shooting angle significantly.\n\nTherefore, the best action for G is to take a shot on goal.\n\nANSWER: SHOOT"
+}

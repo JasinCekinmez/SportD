@@ -1,0 +1,50 @@
+{
+  "uid": "USA_NED_GAME__069m43_UnitedStates_Lavelle",
+  "game": "USA_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "69:43",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0422,
+  "V_optimal": 0.0576,
+  "V_chance": 0.0411,
+  "pct_of_optimal": 0.733,
+  "skill": 0.069,
+  "regret": 0.0154,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0124,
+  "sd": 0.0141,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__069m43_UnitedStates_Lavelle/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__069m43_UnitedStates_Lavelle/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__069m43_UnitedStates_Lavelle/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__069m43_UnitedStates_Lavelle/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__069m43_UnitedStates_Lavelle/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__069m43_UnitedStates_Lavelle/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__069m43_UnitedStates_Lavelle/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__069m43_UnitedStates_Lavelle_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__069m43_UnitedStates_Lavelle_anon_map.png"
+  },
+  "options": {
+    "A": 0.0192,
+    "B": 0.0576,
+    "C": 0.0452,
+    "SHOOT": 0.0422
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Situation:**\n\nFrom the player map, the on-ball player (Gold star at position G) is in the right attacking third, approximately at x=90, y=47. The team is attacking left-to-right toward x=105.\n\n**Defensive Shape Analysis:**\n\n- **Opponent D** is deep in their own half (around x=65, y=62) - not a pressing threat\n- **Opponent C** is centrally positioned around x=90, y=43 - relatively close to the ball\n- **Opponent F** is around x=95, y=40 - defending the right flank\n- **Opponent H** is around x=88, y=35 - in the box area\n- **Opponent I** is far right around x=102, y=42 - covering the flank\n\n**Available Teammates:**\n\n- **Player A** (x≈82, y≈47): Positioned left and slightly back - open, but passing backward loses attacking momentum\n- **Player B** (x≈90, y≈43): Central position, but appears marked or very tight with opponent C\n- **Player C** (x≈90, y≈42): Close to the ball, likely in similar congested area\n\n**The Shooting Option:**\n\nThe ball carrier is at approximately x=90 on the right side of the penalty box. The goal line is at x=105. This is a relatively close-range opportunity in the box with multiple defenders (C, F, H) nearby but not forming a wall. The angle is reasonable for a shot across goal toward the far post.\n\n**The Pass Option:**\n\nPlayer A is the only genuinely free option, but passing to A at x=82 would move backward and lose the attacking advantage gained. The central options (B, C) appear congested with defenders.\n\n**Decision:**\n\nFrom this range and angle (approximately 15 meters from goal, right side of box), with the ball at the player's feet and defenders crowding the central passing lanes, a shot is the best option. The goal is close enough that a shot carries genuine danger and forces the goalkeeper into action. Passing backward to A loses momentum and requires another sequence of play.\n\nANSWER: SHOOT"
+}

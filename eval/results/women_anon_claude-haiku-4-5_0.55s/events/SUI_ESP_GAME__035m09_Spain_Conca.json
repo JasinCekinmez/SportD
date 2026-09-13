@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_ESP_GAME__035m09_Spain_Conca",
+  "game": "SUI_ESP_GAME",
+  "stratum": "medium_vaep",
+  "minute": "35:09",
+  "answer": "B",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1944,
+  "V_optimal": 0.1944,
+  "V_chance": 0.1457,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0056,
+  "beat_player": true,
+  "margin": 0.0056,
+  "sd": 0.0521,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_ESP_GAME__035m09_Spain_Conca/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__035m09_Spain_Conca/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__035m09_Spain_Conca/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__035m09_Spain_Conca/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__035m09_Spain_Conca/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__035m09_Spain_Conca/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__035m09_Spain_Conca/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__035m09_Spain_Conca/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__035m09_Spain_Conca/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__035m09_Spain_Conca_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__035m09_Spain_Conca_anon_map.png"
+  },
+  "options": {
+    "D": 0.0926,
+    "C": 0.1853,
+    "B": 0.1944,
+    "A": 0.0675,
+    "SHOOT": 0.1888
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the situation:**\n\nThe on-ball player (gold star, marked as FH1) is in the left side of the opponent's box at approximately (12m, 36m). The team is attacking right-to-left toward the goal at x=0.\n\n**Defensive shape:**\n- Red opponents are clustered around the ball and in the immediate box area\n- Multiple Red defenders (FH1, J, K, L, E) are tightly marking space\n- The Red goalkeeper is visible on the line\n\n**Available passing options:**\n- **A** (bottom left, ~11m, 11m): Far from goal, deep in their own territory - not a good outlet\n- **B** (center-left, ~13m, 28m): Positioned deeper, but relatively open compared to others\n- **C** (left-center, ~14m, 30m): Closely marked by Red defender K, appears covered\n- **D** (top-center, ~17m, 40m): Positioned higher up the field but appears marked/not ideally placed for finishing\n- **E** (bottom-left, ~7m, 12m): Very deep, not useful for an immediate threat\n\n**Shot assessment:**\nFrom approximately 12m out on the left side of the box, with defenders tightly packed around the player, a shot here is heavily contested. Multiple defenders are in shooting lanes.\n\n**Best option:**\n**B** is the clearest pass option - he's positioned at approximately (13m, 28m), which moves the ball toward the center of the box and maintains attacking momentum. While not completely free, B is the least marked of the available options and would advance the ball into a more dangerous central position where he could either shoot or create.\n\nPassing to D pulls play backward/sideways away from goal. Passing to A or E moves backward. Shooting from here faces congestion.\n\nANSWER: B"
+}

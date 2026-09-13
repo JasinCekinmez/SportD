@@ -1,0 +1,50 @@
+{
+  "uid": "CRO_BEL_GAME__004m15_Belgium_Carrasco",
+  "game": "CRO_BEL_GAME",
+  "stratum": "high_vaep",
+  "minute": "4:15",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 6,
+  "V_model": 0.0325,
+  "V_optimal": 0.0554,
+  "V_chance": 0.0309,
+  "pct_of_optimal": 0.587,
+  "skill": 0.064,
+  "regret": 0.0229,
+  "human_regret": 0.0441,
+  "beat_player": true,
+  "margin": 0.005,
+  "sd": 0.0178,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__004m15_Belgium_Carrasco/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__004m15_Belgium_Carrasco/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__004m15_Belgium_Carrasco/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__004m15_Belgium_Carrasco/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__004m15_Belgium_Carrasco/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "annotation_videos/CRO_BEL_GAME/high_vaep/labeled_image/004m15_Belgium_Carrasco.jpg",
+    "player_map": "annotation_videos/CRO_BEL_GAME/high_vaep/labeled_image/004m15_Belgium_Carrasco.jpg"
+  },
+  "options": {
+    "E": 0.011,
+    "D": 0.0087,
+    "C": 0.0325,
+    "B": 0.0276,
+    "A": 0.0504,
+    "SHOOT": 0.0554
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the player on the ball (gold dot) and my Belgian teammates (A, B, C, D, E) since I'm attacking.\n\n**Reading the scene:**\n- The gold dot player is deep in the box, on the left side, near the goal line area, surrounded by defenders (K is right on him).\n- Teammate A is to the left, near the goal line, in a wide/pocket position.\n- Teammate B is central in the box, near the penalty spot area, marked by white defenders (G, H, J around).\n- Teammate C is central, further out, with defenders nearby.\n- Teammate D is wide right, near the arc.\n- Teammate E is far back on the right, deep.\n\n**Analyzing the situation:**\nThe player on the ball is in a tight, congested area with defender K immediately closing him down. Shooting from this angle is poor—he's on the byline with the keeper (F) covering the near post and a tight angle.\n\nLooking at the passing options:\n- **A** is behind/wide, no progress and no clear goal threat.\n- **B** is the most central and dangerous, but is tightly surrounded by Croatian defenders (G, H, J) — a pass there is high-risk of interception in traffic.\n- **C** is central but marked and further from goal.\n- **D** and **E** are wide/deep, safe but non-threatening.\n\nThe key danger area is B in the center of the box, but he's crowded. However, a cutback/low pass toward the penalty spot to a supporting runner is the classic high-value option. Given the congestion around B, the cleaner ball is a cutback to **C**, who is arriving centrally with space in front to shoot, and C is less tightly marked than B in that instant.\n\nWeighing it: B offers the best goal position but the passing lane is cluttered. C is arriving with momentum into space around the penalty spot for a first-time strike, and the lane appears cleaner.\n\nGiven the risk of losing it cheaply near B's crowd, the cutback to C into the pocket of space is the best balance of threat and safety.\n\nANSWER: C"
+}

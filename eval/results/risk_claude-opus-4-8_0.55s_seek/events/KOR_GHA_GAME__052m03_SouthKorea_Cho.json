@@ -1,0 +1,53 @@
+{
+  "uid": "KOR_GHA_GAME__052m03_SouthKorea_Cho",
+  "game": "KOR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "52:03",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1355,
+  "V_optimal": 0.1355,
+  "V_chance": 0.0397,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.116,
+  "sd": 0.0565,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__052m03_SouthKorea_Cho/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__052m03_SouthKorea_Cho/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__052m03_SouthKorea_Cho/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__052m03_SouthKorea_Cho/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__052m03_SouthKorea_Cho/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__052m03_SouthKorea_Cho/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__052m03_SouthKorea_Cho/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__052m03_SouthKorea_Cho/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__052m03_SouthKorea_Cho/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__052m03_SouthKorea_Cho_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__052m03_SouthKorea_Cho_anon_map.png"
+  },
+  "options": {
+    "A": 0.0118,
+    "B": 0.0152,
+    "C": 0.0164,
+    "D": 0.0195,
+    "SHOOT": 0.1355
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at the gold star player who is right in the heart of the box, roughly at the penalty spot area (x≈98, y≈35), with the ball at his feet.\n\n**Reading the situation:**\n\nThe RUN-UP frames show a Ghana attacking move where the ball has been worked into the box. The final frames (7-10) show players crowding the six-yard area with a shot/scramble developing right in front of goal.\n\nThe gold star (T) is at approximately x≈98, y≈35 — this is essentially point-blank range, inside the penalty box, very close to goal. The goalkeeper is on his line to the left.\n\n**Defenders:** Red players I, L, F, H are all clustered tightly around the gold star. This is a congested area, but the star already has the ball facing goal from an excellent central position.\n\n**Teammates:**\n- A is deep and wide (x≈85, y≈46) — a backward/lateral option, no value.\n- B and C are near the top of the box (x≈90-92, y≈47-49) — also lateral/backward, away from goal.\n- These are all safe, low-value options that pass up a golden scoring position.\n\n**The decision:**\n\nThe player is inside the box, close to goal, facing the target. While defenders are near, none is cleanly blocking the ball — this is exactly the kind of point-blank chance where the payoff of a shot (a goal) massively outweighs recycling the ball backward to B or C. Passing sideways to the edge of the box surrenders the best scoring position on the pitch. From this range even a half-yard of space is enough to get a shot away and force the keeper into an error or find the net.\n\nThe ambitious, high-value action here is obvious: get the shot off before the defenders close the gap completely.\n\nANSWER: SHOOT"
+}

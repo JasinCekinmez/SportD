@@ -1,0 +1,42 @@
+{
+  "uid": "KSA_MEX_GAME__066m01_Mexico_Bahena",
+  "game": "KSA_MEX_GAME",
+  "stratum": "medium_vaep",
+  "minute": "66:01",
+  "answer": "B",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.043,
+  "V_optimal": 0.076,
+  "V_chance": 0.0497,
+  "pct_of_optimal": 0.566,
+  "skill": -0.254,
+  "regret": 0.033,
+  "human_regret": 0.0217,
+  "beat_player": false,
+  "margin": 0.0217,
+  "sd": 0.0165,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/KSA_MEX_GAME__066m01_Mexico_Bahena_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/KSA_MEX_GAME__066m01_Mexico_Bahena_masked.png",
+    "player_map": "eval/prepped/KSA_MEX_GAME__066m01_Mexico_Bahena_anon_map.png"
+  },
+  "options": {
+    "C": 0.0254,
+    "B": 0.043,
+    "A": 0.076,
+    "SHOOT": 0.0543
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous position inside the penalty area, but he is tightly marked by opponent H, and the direct path to goal is obstructed by defenders E and F. A shot from this position is likely to be blocked or saved.\n\nLet's evaluate the passing options:\n*   **PASS to A:** Teammate A is very close to the goal, but he is completely covered by defender F. Passing to A would be extremely difficult and risky, as F is directly between the gold star and A.\n*   **PASS to C:** Teammate C is also very close to the goal, but he is tightly marked by defender G. This pass would be going slightly backward and through another congested area, making it a low-percentage option.\n*   **PASS to B:** Teammate B is positioned on the left side of the penalty area, wider than A and C. Crucially, B appears to be less tightly marked than A or C, with defender I covering a wider area. A pass to B would put the ball into an excellent position, giving B time and space to take a shot, deliver a cross, or drive towards the goal. The passing lane to B seems the clearest, and it shifts the attack to an area where the opponent's defense might be less organized to immediately stop a subsequent action. This option maintains possession in a high-threat area and creates a better opportunity for a clear shot or a dangerous cross than the player on the ball currently has.\n\nConsidering the tight marking on the shooter and the other two teammates, and the space afforded to B, passing to B is the most strategic decision to maximize the team's chances of scoring.\n\nANSWER: B"
+}

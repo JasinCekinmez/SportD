@@ -1,0 +1,53 @@
+{
+  "uid": "ENG_SEN_GAME__053m40_England_Saka",
+  "game": "ENG_SEN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "53:40",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0742,
+  "V_optimal": 0.0993,
+  "V_chance": 0.0663,
+  "pct_of_optimal": 0.747,
+  "skill": 0.24,
+  "regret": 0.0251,
+  "human_regret": 0.0251,
+  "beat_player": false,
+  "margin": 0.0202,
+  "sd": 0.0269,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_SEN_GAME__053m40_England_Saka/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__053m40_England_Saka/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__053m40_England_Saka/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__053m40_England_Saka/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__053m40_England_Saka/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__053m40_England_Saka/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__053m40_England_Saka/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__053m40_England_Saka/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__053m40_England_Saka/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_SEN_GAME__053m40_England_Saka_masked.png",
+    "player_map": "eval/prepped/ENG_SEN_GAME__053m40_England_Saka_anon_map.png"
+  },
+  "options": {
+    "A": 0.0118,
+    "B": 0.0993,
+    "C": 0.0669,
+    "D": 0.0791,
+    "SHOOT": 0.0742
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking moment systematically.\n\n**Reading the Sequence (Run-up frames):**\nThe frames show the white-shirted team (attacking left to right) building possession through midfield. The player on the ball (gold star) is advancing toward the opponent's box. The green-shirted defenders (opponents) are retreating and consolidating near their goal line.\n\n**Final Frame & Map Analysis:**\n\n**Ball position:** The gold star (player on ball) is at approximately x=85, y=22 - deep in the opponent's box, very close to goal.\n\n**Defensive shape:**\n- Opponent F is the closest defender to the ball, slightly deeper\n- Opponent E is backing up the defense\n- Opponent G, H, J, L are spread across the back line\n- The goalkeeper appears set in the box\n\n**Teammate positions:**\n- **A** (x≈85, y≈50): Far from play, high up field, off the ball but not immediately dangerous\n- **B** (x≈90, y≈40): Wide right, relatively open but not in the box\n- **C** (x≈87, y≈28): Central, close support but slightly deeper than the ball carrier\n- **D** (x≈95, y≈32): Far right, well out of immediate play\n\n**Space assessment:**\nThe ball carrier is in a SHOOTING POSITION - they are:\n- Inside the penalty box (x=85 is well within the 18-yard line)\n- Close range from goal (approximately 8-10 yards out)\n- With relatively clear sight lines\n- Opponents F and E are close but not perfectly blocking\n\n**Why not pass?**\n- A: Too far away, high up field, not in a threatening position\n- B: Outside the box, not well-positioned to finish\n- C: Supporting but deeper, would lose the advantage of being so close to goal\n- D: Far from play, not a viable option\n\n**The shot case:**\nFrom this range and position (inside the box, near the right side of the goal), a shot has high probability of:\n1. Creating a goalscoring opportunity\n2. At minimum, forcing a save or rebound\n3. Being more direct than any available pass\n\nThis is a classic finishing position where hesitation allows defenders (F, E) to close down further.\n\n**ANSWER: SHOOT**"
+}

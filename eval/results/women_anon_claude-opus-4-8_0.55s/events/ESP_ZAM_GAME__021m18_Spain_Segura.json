@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_ZAM_GAME__021m18_Spain_Segura",
+  "game": "ESP_ZAM_GAME",
+  "stratum": "medium_vaep",
+  "minute": "21:18",
+  "answer": "C",
+  "astar": "D",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0217,
+  "V_optimal": 0.044,
+  "V_chance": 0.0187,
+  "pct_of_optimal": 0.493,
+  "skill": 0.117,
+  "regret": 0.0223,
+  "human_regret": 0.0222,
+  "beat_player": false,
+  "margin": 0.0222,
+  "sd": 0.0124,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_ZAM_GAME__021m18_Spain_Segura_masked.png",
+    "player_map": "eval/prepped_women/ESP_ZAM_GAME__021m18_Spain_Segura_anon_map.png"
+  },
+  "options": {
+    "A": 0.0073,
+    "B": 0.0116,
+    "C": 0.0217,
+    "D": 0.044,
+    "SHOOT": 0.0091
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation carefully.\n\n**Reading the situation:**\nThe gold star player is at roughly x=70, y=17, being pressured immediately by red defender G right next to him. This is an attacking move into the final third, attacking left to right toward goal at x=105.\n\n**Assessing the options:**\n\n- **Player A** (x=75, y=45): Wide right, up near the touchline. Red F is close by, and it's a lateral/backward-ish pass that doesn't advance toward goal quickly.\n\n- **Player B** (x=78, y=24): Just ahead and slightly wider, but red H is right on top of him and red J is close. Heavily marked - a pass here is contested immediately.\n\n- **Player C** (x=80, y=15): Ahead and to the right, in a good advancing lane. Red I is nearby (x=82, y=12) but slightly behind/below. C is progressing toward the goal on the near side.\n\n- **Player D** (x=79, y=33): Central, more advanced, around the edge of the box. Red L (x=83, y=29) is close and red K (x=83, y=39) is nearby, but D is in a dangerous central pocket between defenders.\n\n**The key read:**\nThe star is under immediate pressure from G, so he needs a clean release. Player B is too crowded (H and J). Player A is a backward option. \n\nPlayer C is advancing into space on the right flank with only I as a trailing marker - this pass moves the ball forward and away from the immediate pressure, letting C run at the defense or cut inside. Player D is more central and dangerous but is bracketed by L and K.\n\nGiven the immediate pressure and need to keep possession while advancing, **C** offers the cleaner forward progression - C is ahead of his marker and can attack the space toward the byline/box, whereas D's pass lane is tighter with two defenders converging.\n\nANSWER: C"
+}

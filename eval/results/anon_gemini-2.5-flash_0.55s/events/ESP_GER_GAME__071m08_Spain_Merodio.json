@@ -1,0 +1,41 @@
+{
+  "uid": "ESP_GER_GAME__071m08_Spain_Merodio",
+  "game": "ESP_GER_GAME",
+  "stratum": "medium_vaep",
+  "minute": "71:08",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0488,
+  "V_optimal": 0.0736,
+  "V_chance": 0.0438,
+  "pct_of_optimal": 0.663,
+  "skill": 0.168,
+  "regret": 0.0248,
+  "human_regret": 0.0248,
+  "beat_player": false,
+  "margin": 0.0248,
+  "sd": 0.0231,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ESP_GER_GAME__071m08_Spain_Merodio_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ESP_GER_GAME__071m08_Spain_Merodio_masked.png",
+    "player_map": "eval/prepped/ESP_GER_GAME__071m08_Spain_Merodio_anon_map.png"
+  },
+  "options": {
+    "A": 0.009,
+    "B": 0.0488,
+    "SHOOT": 0.0736
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a good attacking position just outside the penalty box, but there are multiple defenders (C and E) directly in the shooting lane, making a shot highly likely to be blocked.\n\n*   **SHOOT:** While it's a central position, the immediate defensive cover from C and E makes a clean shot very difficult to achieve. It would likely be blocked before reaching the goal.\n*   **PASS to A:** Teammate A is wide on the left wing, quite far from the goal. A pass to A would take the ball away from the most dangerous central area and require further actions (dribbling, crossing) to create a scoring chance, reducing the immediacy of the threat.\n*   **PASS to B:** Teammate B is positioned centrally inside the penalty area, just beyond the penalty spot. Although he has defender G nearby, B is in a prime location to receive a through ball and have a direct shot on goal. A quick, precise pass to B would bypass the immediate defensive line in front of the ball carrier and put the ball in a much more dangerous scoring position, allowing B to potentially turn and shoot or lay off for another teammate. This option offers the highest immediate scoring potential despite the presence of defender G. The pass needs to be threaded, but the reward is significant.\n\nConsidering the high likelihood of a shot being blocked and the distance of A from goal, a precise pass to B, who is in a much more threatening central position inside the box, is the best option to create a high-quality scoring chance.\n\nANSWER: B"
+}

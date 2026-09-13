@@ -1,0 +1,41 @@
+{
+  "uid": "AUS_FRA_GAME__040m20_Australia_Fowler",
+  "game": "AUS_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:20",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0516,
+  "V_optimal": 0.2073,
+  "V_chance": 0.1105,
+  "pct_of_optimal": 0.249,
+  "skill": -0.608,
+  "regret": 0.1557,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1348,
+  "sd": 0.073,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_FRA_GAME__040m20_Australia_Fowler_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__040m20_Australia_Fowler_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__040m20_Australia_Fowler_anon_map.png"
+  },
+  "options": {
+    "A": 0.0725,
+    "B": 0.0516,
+    "SHOOT": 0.2073
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, H) is in a tight spot inside the penalty box, with a defender (K, in red) sliding in just beside them, and the goalkeeper (pink jersey) covering the near post.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The angle for a shot from player H's position is quite tight. While H is close to the goal, the goalkeeper is well-positioned to block a shot towards the near post, and any shot across goal would need significant power and accuracy to beat the keeper and several defenders crowding the box. Furthermore, opponent K is either just having slid in or is still in the immediate vicinity, potentially blocking the shot. The probability of scoring directly from this shot is not very high.\n\n2.  **PASS to A:** Teammate A is far out wide on the left flank, well outside the immediate goal-scoring zone. Passing to A would kill the momentum of the attack and remove any immediate scoring threat. This is not a viable option for scoring soon.\n\n3.  **PASS to B:** Teammate B is positioned very close to the far post, effectively in front of a largely open net. Opponent B (red) is attempting to mark blue B but is slightly behind and to the side, not directly in the passing lane. Opponent K is on the ground. A quick, precise pass from H to B would bypass the goalkeeper and the immediate defenders, setting up teammate B for an almost certain tap-in goal. The pass is short and low risk if executed quickly, and the reward is extremely high.\n\nConsidering the tight angle for the shot and the excellent, almost unmissable, position of teammate B, the optimal choice is to pass the ball. The presence of a downed defender (K) also provides a brief window to execute this pass.\n\nANSWER: B"
+}

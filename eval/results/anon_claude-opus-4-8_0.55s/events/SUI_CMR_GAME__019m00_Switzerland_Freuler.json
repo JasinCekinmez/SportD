@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__019m00_Switzerland_Freuler",
+  "game": "SUI_CMR_GAME",
+  "stratum": "low_vaep",
+  "minute": "19:00",
+  "answer": "D",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.03,
+  "V_optimal": 0.03,
+  "V_chance": 0.0102,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0229,
+  "sd": 0.0117,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__019m00_Switzerland_Freuler_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__019m00_Switzerland_Freuler_anon_map.png"
+  },
+  "options": {
+    "A": 0.0031,
+    "B": 0.0071,
+    "C": 0.0055,
+    "D": 0.03,
+    "SHOOT": 0.0052
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this counterattacking situation carefully.\n\n**Reading the situation:**\nThe gold star has just carried the ball forward through midfield on a fast break. This is a transition moment for the blue team (attacking left to right).\n\n**Positioning of teammates:**\n- **A** (~64, 51) - level with the ball, slightly ahead-left, but behind the play and near defender E\n- **B** (~74, 53) - ahead of the ball, but tightly marked by red J right next to him\n- **C** (~80, 66) - furthest advanced, wide right, but has red G ahead of him and is isolated\n- **D** (~83, 37) - ahead of the ball on the right, and critically appears to be the most advanced blue player in space\n\n**Positioning of defenders:**\n- E (~53, 44) - behind the play now, chasing back\n- F (~65, 30) - close to the ball on the underside\n- H (~71, 47) - between ball and D, a threat to intercept\n- I (~82, 43) - right next to D, marking him\n- J (~81, 53) - marking B tightly\n\n**Analysis:**\n- **Shooting** is not viable - the star is around x=63, roughly 40+ meters from goal with defenders in front. Too far.\n- **B** is closely marked by J - a pass there is contested immediately.\n- **C** is far wide and advanced but the pass is long and G is defending that lane; risky.\n- **D** is the most dangerous option - he's furthest forward and in behind, but I is right beside him and H sits in the passing lane. Still, D is running into the box area.\n\nThe cleanest, safest option that keeps the attack flowing without loss is **A**, who is unmarked in space and can recycle/switch. But A is behind play and doesn't threaten goal directly.\n\nGiven this is a fast break, the priority is progression. D is running the channel toward goal, and threading it forward maximizes the counter despite the marking. A pass to D breaks the line and gets a runner in on goal.\n\nANSWER: D"
+}

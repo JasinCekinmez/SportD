@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_MAR_GAME__074m43_Morocco_Ounahi",
+  "game": "BEL_MAR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "74:43",
+  "answer": "A",
+  "astar": "A",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0357,
+  "V_optimal": 0.0357,
+  "V_chance": 0.0201,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0051,
+  "beat_player": true,
+  "margin": 0.0051,
+  "sd": 0.0125,
+  "coinflip": true,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__074m43_Morocco_Ounahi_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__074m43_Morocco_Ounahi_anon_map.png"
+  },
+  "options": {
+    "C": 0.0077,
+    "B": 0.0305,
+    "A": 0.0357,
+    "SHOOT": 0.0065
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball is part of the team attacking from right to left. The final frame and the player map provide a snapshot of the situation at the decision point.\n\n2. **Analyzing the Player Map**: The map shows the positions of the players relative to each other and the field. The on-ball team is represented by blue circles (T), the opponents by red circles (O), and the player on the ball is marked with a gold star. The team is attacking towards the left.\n\n3. **Identifying Teammates and Opponents**: The teammates available for a pass are labeled A, B, and C. We need to assess their positions relative to the opponents and the goal.\n\n4. **Assessing the Positions**:\n   - The player on the ball (gold star) is near the center of the field, slightly towards the right half.\n   - Teammate A is positioned ahead and slightly to the left of the player on the ball, relatively close.\n   - Teammate B is closer to the player on the ball but appears to be under more pressure or not as open as A.\n   - Teammate C is further ahead and to the left, nearing the opponent's penalty area.\n\n5. **Reading the Defence**: The opponents are spread out, with some pressing the player on the ball and others covering the potential passing lanes and the goal.\n\n6. **Evaluating Options**:\n   - **PASS to A**: A is in a relatively good position, ahead of the player on the ball and not directly marked by an opponent. Passing to A could be a viable option as it advances the ball and potentially creates a scoring opportunity.\n   - **PASS to B**: B is closer but seems to be under pressure or not as open. This pass might not be as effective in advancing the team's position significantly.\n   - **PASS to C**: C is further ahead and closer to the goal. However, the map suggests C might be offside or very close to being offside, given their position relative to the opponents.\n   - **SHOOT**: The player on the ball is not immediately close to the goal, and shooting from this distance may not be the most effective option, especially if there are opponents between them and the goal.\n\n7. **Making the Decision**: Given the positions and the dynamics, passing to **A** seems like the most sensible option. A is in a relatively good position to receive the ball and continue the attack without being offside. This pass beats the obvious alternative of passing to B due to A's better positioning on the field. Shooting is not favored due to the distance from the goal and the presence of opponents.\n\nANSWER: A"
+}

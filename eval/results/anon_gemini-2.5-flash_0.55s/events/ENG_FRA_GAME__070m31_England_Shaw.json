@@ -1,0 +1,43 @@
+{
+  "uid": "ENG_FRA_GAME__070m31_England_Shaw",
+  "game": "ENG_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "70:31",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0482,
+  "V_optimal": 0.0482,
+  "V_chance": 0.0213,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0294,
+  "sd": 0.0163,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_FRA_GAME__070m31_England_Shaw_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_FRA_GAME__070m31_England_Shaw_masked.png",
+    "player_map": "eval/prepped/ENG_FRA_GAME__070m31_England_Shaw_anon_map.png"
+  },
+  "options": {
+    "A": 0.0075,
+    "B": 0.0146,
+    "C": 0.0188,
+    "D": 0.0172,
+    "SHOOT": 0.0482
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (J, gold star) is in a dangerous position just inside the opponent's penalty area, to the right of the center. He has possession with the ball at his feet.\n\nLet's analyze the potential actions:\n\n1.  **SHOOT:** J is inside the box, in a good shooting position. The angle to the goal is reasonable. An opponent (F) has just gone to ground to J's left, creating some space. Another opponent (E) is near teammate B but not directly in J's shooting lane. J has a clear line of sight to the goal. A direct shot from this position represents the most immediate and direct threat to score.\n\n2.  **PASS to A:** Teammate A is deep in the box, very close to the byline, and appears to be marked by opponent H. A pass to A would be difficult due to congestion and would lead to a very acute angle for a shot or would necessitate a cross, reducing the immediate scoring threat.\n\n3.  **PASS to B:** Teammate B is more centrally located but is also marked by opponent E, who is quite close to B and also near J. A pass to B would be short but through a somewhat congested area, and B might not have immediate space to take a shot upon receiving. J's current position appears to offer a better, less obstructed opportunity for a direct shot.\n\n4.  **PASS to D:** Teammate D is wide on the right flank, higher up the pitch than J, and further from the goal. While D has some space, a pass to D would move the ball away from the immediate goal threat area and would require further action (e.g., a cross or another pass) to create a scoring chance. This is not the fastest route to goal.\n\nGiven J's prime location inside the penalty area, the momentary space created by the fallen defender, and a relatively clear shooting lane, taking a shot is the most direct and highest-percentage option to score quickly. The alternative passes either lead to less dangerous positions, involve more defensive pressure, or require additional steps to create a scoring chance.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "POR_USA_GAME__046m36_UnitedStates_Girma",
+  "game": "POR_USA_GAME",
+  "stratum": "low_vaep",
+  "minute": "46:36",
+  "answer": "A",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0514,
+  "V_optimal": 0.1487,
+  "V_chance": 0.0281,
+  "pct_of_optimal": 0.346,
+  "skill": 0.193,
+  "regret": 0.0973,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0972,
+  "sd": 0.0471,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_USA_GAME__046m36_UnitedStates_Girma/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__046m36_UnitedStates_Girma/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__046m36_UnitedStates_Girma/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__046m36_UnitedStates_Girma/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__046m36_UnitedStates_Girma/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__046m36_UnitedStates_Girma/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__046m36_UnitedStates_Girma/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__046m36_UnitedStates_Girma/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__046m36_UnitedStates_Girma_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__046m36_UnitedStates_Girma_anon_map.png"
+  },
+  "options": {
+    "D": 0.0204,
+    "C": 0.0411,
+    "B": 0.0178,
+    "A": 0.0514,
+    "SHOOT": 0.01
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation systematically.\n\n**Reading the Position:**\n\nThe player on the ball (M, marked with gold star) is at approximately x=40, y=42. He's attacking right-to-left toward x=0. The red team (opponents) is defending the left goal.\n\n**Defensive Shape Analysis:**\n\nLooking at the opponent positions:\n- EG, H, B, F are clustered around the left side (x=10-18), creating a compact defensive block\n- I is at roughly x=25, y=47\n- K is at x=32, y=35\n- L, D are deeper at x=24-26, y=23-26\n- J is at x=22, y=34\n\n**Available Teammates (Blue):**\n- **A** at x=15, y=55 - positioned high and wide on the left, well ahead of the ball\n- **C** at x=30, y=52 - positioned higher up the pitch, ahead of play\n- **B** at x=17, y=35 - trapped in the cluster with red defenders EG, H, F\n- **D** at x=26, y=24 - deeper, more withdrawn\n\n**Space Analysis:**\n\nThe key issue is that M is currently in a crowded area with heavy opponent presence (EG, H, B, F all tightly packed). \n\n- **Pass to A**: A is making a dangerous forward run on the left wing, well ahead of the defense. He has time and space to receive and potentially create a chance. This is a progressive pass into clear space.\n\n- **Pass to C**: C is positioned higher and more centrally than M, ahead of the play. This maintains attacking momentum.\n\n- **Pass to B**: B is surrounded by defenders and would be immediately pressed.\n\n- **Pass to D**: D is deeper and more withdrawn, moving backward.\n\n- **Shoot**: From x=40, y=42, this is approximately 40m from goal with several defenders in the passing lanes. Low-probability shot from distance.\n\n**Verdict:**\n\nA is the clear answer. He's in a dangerous attacking position on the wing with genuine space to operate, having made a well-timed forward run. This pass releases him into space where he can either create or score. The defense is compact in the center, making a pass to the advancing A the most effective way to break through and create a genuine scoring opportunity.\n\nANSWER: A"
+}

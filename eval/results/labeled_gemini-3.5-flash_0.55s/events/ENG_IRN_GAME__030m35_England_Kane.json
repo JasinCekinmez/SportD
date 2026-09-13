@@ -1,0 +1,41 @@
+{
+  "uid": "ENG_IRN_GAME__030m35_England_Kane",
+  "game": "ENG_IRN_GAME",
+  "stratum": "high_vaep",
+  "minute": "30:35",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0423,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0978,
+  "pct_of_optimal": 0.273,
+  "skill": -0.966,
+  "regret": 0.1129,
+  "human_regret": 0.1128,
+  "beat_player": false,
+  "margin": 0.0594,
+  "sd": 0.0466,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_IRN_GAME__030m35_England_Kane_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/ENG_IRN_GAME/high_vaep/labeled_image/030m35_England_Kane.jpeg",
+    "player_map": "annotation_videos/ENG_IRN_GAME/high_vaep/labeled_image/030m35_England_Kane.jpeg"
+  },
+  "options": {
+    "A": 0.0958,
+    "B": 0.0423,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (John Stones) is carrying the ball forward near the center circle with no immediate pressure. \n\n- **A** is positioned behind the line of the ball, meaning a pass to him would be a sideways/recovering pass that does not progress the play.\n- **B** is centrally located in midfield, completely unmarked, and has plenty of space to receive, turn, and drive the attack forward into the opponent's half.\n\nPassing to **B** is the most progressive option to break the lines of defense and start the attacking move.\n\nANSWER: B"
+}

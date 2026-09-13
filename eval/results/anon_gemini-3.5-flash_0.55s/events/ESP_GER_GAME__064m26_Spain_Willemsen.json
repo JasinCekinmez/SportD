@@ -1,0 +1,43 @@
+{
+  "uid": "ESP_GER_GAME__064m26_Spain_Willemsen",
+  "game": "ESP_GER_GAME",
+  "stratum": "low_vaep",
+  "minute": "64:26",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0452,
+  "V_optimal": 0.1011,
+  "V_chance": 0.0437,
+  "pct_of_optimal": 0.447,
+  "skill": 0.027,
+  "regret": 0.0559,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0558,
+  "sd": 0.0347,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ESP_GER_GAME__064m26_Spain_Willemsen_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ESP_GER_GAME__064m26_Spain_Willemsen_masked.png",
+    "player_map": "eval/prepped/ESP_GER_GAME__064m26_Spain_Willemsen_anon_map.png"
+  },
+  "options": {
+    "A": 0.0286,
+    "B": 0.0204,
+    "C": 0.0452,
+    "D": 0.023,
+    "SHOOT": 0.1011
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To make the most of this attack, the player on the ball should **PASS to C**.\n\n### Reason:\nAs the ball carrier drives into the left side of the penalty area, the German defensive line (players **H**, **F**, and **I**) drops deep towards the six-yard box to protect the goal and cover potential runners. \n\nThis deep retreat creates a classic \"cutback\" opportunity, leaving a massive pocket of space around the penalty spot. Teammate **C** is running into this vacant space completely unmarked. A low, diagonal pass to **C** will give them a clear, high-probability shooting opportunity from the center of the box.\n\nANSWER: C"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_BRA_GAME__101m46_Croatia_Kovačić",
+  "game": "CRO_BRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "101:46",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.039,
+  "V_optimal": 0.0669,
+  "V_chance": 0.0437,
+  "pct_of_optimal": 0.583,
+  "skill": -0.204,
+  "regret": 0.0279,
+  "human_regret": 0.0279,
+  "beat_player": false,
+  "margin": 0.0193,
+  "sd": 0.0146,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__101m46_Croatia_Kovacic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__101m46_Croatia_Kovacic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__101m46_Croatia_Kovacic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__101m46_Croatia_Kovacic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__101m46_Croatia_Kovacic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__101m46_Croatia_Kovacic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__101m46_Croatia_Kovacic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__101m46_Croatia_Kovacic/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__101m46_Croatia_Kovacic/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__101m46_Croatia_Kovacic_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__101m46_Croatia_Kovačić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0177,
+    "B": 0.0473,
+    "C": 0.039,
+    "D": 0.0477,
+    "SHOOT": 0.0669
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Looking at this situation carefully:\n\n**Reading the defensive shape:**\nThe gold star is deep inside the box, very close to the goal line on the right side, surrounded by red opponents (H, F, G, N clustered around him). This is a heavily congested area near the byline.\n\n**Where is the ball carrier?**\nThe star is at approximately x=100, y=47 - essentially at the goal line, wide on the right, with the keeper (far right red) covering the near post. Shooting from this tight angle with defenders surrounding him is very low percentage - the angle is nearly closed and multiple bodies are in the way.\n\n**Who is free?**\n- **A** - far back at x=76, y=22, deep and central but very far from goal, not an immediate threat.\n- **B** - at x=88, y=38, at the edge of the box, marked/near opponent E but has space to shoot.\n- **C** - at x=95, y=38, central, roughly the penalty spot area, in a dangerous position with defenders (I, J) nearby but a prime scoring zone.\n- **D** - at x=93, y=32, slightly deeper and central.\n\n**The decision:**\nFrom the star's position on the byline, the classic and highest-value play is the cutback/pull-back to the central runner arriving. **C** is positioned centrally around the penalty spot - the ideal cutback target facing goal, where a first-time finish is available before the defense (I, J) can adjust. This beats shooting (bad angle, blocked) and beats B (further out, tighter to a marker) and D (deeper, less immediate).\n\nA pull-back to C creates a much higher-quality shooting chance from a central position than the star's own blocked, acute-angle attempt.\n\nANSWER: C"
+}

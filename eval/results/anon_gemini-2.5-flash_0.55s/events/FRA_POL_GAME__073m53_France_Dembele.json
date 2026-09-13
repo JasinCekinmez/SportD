@@ -1,0 +1,41 @@
+{
+  "uid": "FRA_POL_GAME__073m53_France_Dembélé",
+  "game": "FRA_POL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "73:53",
+  "answer": "SHOOT",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0223,
+  "V_optimal": 0.1057,
+  "V_chance": 0.0678,
+  "pct_of_optimal": 0.211,
+  "skill": -1.202,
+  "regret": 0.0834,
+  "human_regret": 0.0026,
+  "beat_player": false,
+  "margin": 0.0302,
+  "sd": 0.0335,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/FRA_POL_GAME__073m53_France_Dembele_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/FRA_POL_GAME__073m53_France_Dembele_masked.png",
+    "player_map": "eval/prepped/FRA_POL_GAME__073m53_France_Dembélé_anon_map.png"
+  },
+  "options": {
+    "A": 0.1057,
+    "B": 0.0755,
+    "SHOOT": 0.0223
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (E, gold star) is positioned just outside the penalty area, slightly to the left of the central axis. He has a defender (D) closing him down, but still has a window to take a shot.\n\nLet's evaluate the passing options:\n*   **Pass to A:** Teammate A is inside the box, wide right. However, he is tightly marked by opponent C, who is goal-side, making a direct pass to A very difficult and prone to interception. Opponent H is also deeper, covering that side.\n*   **Pass to B:** Teammate B is inside the box, more central. He is heavily marked by opponents D (who is also pressing the player on the ball) and F. A pass to B would have to go directly through or past two defenders in a very congested area, making it extremely high risk.\n\nConsidering the tight marking on both available teammates (A and B), attempting a pass carries a high risk of immediate turnover. The player on the ball (E) is in a reasonable shooting position from just outside the box. Although a defender is closing, a quick, powerful strike could find the net or at least force a save, potentially creating a rebound. Given the lack of a clear, low-risk passing option to a teammate in a better position, taking the shot is the most direct way to threaten the goal.\n\nANSWER: SHOOT"
+}

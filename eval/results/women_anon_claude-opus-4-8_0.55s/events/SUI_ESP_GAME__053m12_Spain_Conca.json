@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_ESP_GAME__053m12_Spain_Conca",
+  "game": "SUI_ESP_GAME",
+  "stratum": "medium_vaep",
+  "minute": "53:12",
+  "answer": "F",
+  "astar": "A",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 7,
+  "n_options": 10,
+  "V_model": 0.0057,
+  "V_optimal": 0.0413,
+  "V_chance": 0.0102,
+  "pct_of_optimal": 0.138,
+  "skill": -0.144,
+  "regret": 0.0356,
+  "human_regret": 0.0296,
+  "beat_player": false,
+  "margin": 0.0278,
+  "sd": 0.0104,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_ESP_GAME__053m12_Spain_Conca/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__053m12_Spain_Conca/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__053m12_Spain_Conca/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__053m12_Spain_Conca/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__053m12_Spain_Conca_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__053m12_Spain_Conca_anon_map.png"
+  },
+  "options": {
+    "I": 0.0052,
+    "H": 0.0041,
+    "G": 0.0059,
+    "F": 0.0057,
+    "E": 0.0014,
+    "D": 0.0061,
+    "C": 0.0114,
+    "B": 0.0134,
+    "A": 0.0413,
+    "SHOOT": 0.0073
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G, H, I.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze the situation from the final frame and player map.\n\nThe gold star player has the ball around midfield (x≈37, y≈50), attacking right to left toward goal at x=0. Let me assess the options.\n\n**Defensive shape:** The red opponents are concentrated centrally. K, B, J are near the top-left, M, O, N form a central cluster, Q is nearby, L and P are lower. The star is fairly boxed in by M, O, and nearby reds.\n\n**Teammate options:**\n- **A** (x≈22, y≈39): Advanced, in a good attacking position closer to goal, but surrounded by reds J, L, N in that zone. A dangerous but risky pass through traffic.\n- **C** (x≈32, y≈60): Wide top position, marked closely by K.\n- **B, D:** These are actually the reds... no, B is red. Let me focus on blue: A, C, E, F, G, H, I.\n- **G** (x≈43, y≈55): Behind the star (further from goal), relatively free.\n- **I** (x≈47, y≈48): Behind star, free on the right side.\n- **F** (x≈43, y≈33): Slightly behind, open with space, Q nearby but F has room.\n- **H** (x≈48, y≈34): Deep, safe, well behind.\n- **E** (x≈32, y≈17): Wide low, isolated but has space.\n\n**Assessment:** Shooting is not viable — far too deep (x≈37 means ~37m out) and no clear line.\n\nA forward pass to A would be penetrating but A is heavily surrounded by three red defenders — high turnover risk in a dangerous central area.\n\nThe star is under pressure from M and O closing in. The safest progressive option that keeps possession and lets the team recycle is F, who has clear space to the left-side and can switch or drive forward. F is open with only Q loosely nearby, and receiving there opens up the attack down that flank without risking a giveaway.\n\nF beats the risky A pass (too crowded) and beats backward passes to G/I (non-progressive). F retains possession safely while offering a forward angle.\n\nANSWER: F"
+}

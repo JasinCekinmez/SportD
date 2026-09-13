@@ -1,0 +1,53 @@
+{
+  "uid": "POR_URU_GAME__036m45_Portugal_Fernandes",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "36:45",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0078,
+  "V_optimal": 0.0387,
+  "V_chance": 0.0152,
+  "pct_of_optimal": 0.202,
+  "skill": -0.317,
+  "regret": 0.0309,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0243,
+  "sd": 0.014,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__036m45_Portugal_Fernandes_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__036m45_Portugal_Fernandes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0075,
+    "B": 0.0078,
+    "C": 0.0078,
+    "D": 0.0144,
+    "SHOOT": 0.0387
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation carefully.\n\n**Reading the situation:**\n\nThe gold star player (Portugal, in red - this is Nuno Mendes/the winger) is on the ball around x=82, y=40, driving into the attacking third. From the run-up frames, he's carrying the ball at pace after breaking through the midfield.\n\n**Defensive shape (Red = opponents):**\n- E is behind/beside at x=72 (chasing, no longer a threat)\n- H is close at x=88, y=37 - the nearest defender, right in front and slightly right\n- F at x=80, y=33 - covering\n- K at x=90, y=29 - covering the near side\n- I, J, L clustered at x=90-93, y=44-53 - a wall of defenders on the far/right side\n- M at x=104 - likely the goalkeeper\n\n**Teammates (Blue):**\n- A at x=76, y=53 - trailing, wide left, behind play\n- B at x=82, y=24 - deep, wide, behind the covering defenders\n- C at x=88, y=60 - advanced but wide right, and I/J/L are between him and the ball\n- D... the star is essentially D's position\n\n**Analysis:**\n\nThe player is at the edge of the box area (x=82) with the goal at x=105. That's still ~23m out with defenders H, F, K clustered directly between him and goal. A shot from here through traffic is low-percentage.\n\nTeammate C is the most advanced (x=88, y=60) and running into space on the right, but the defensive cluster (I, J, L) sits right in that passing lane and could intercept a cross-field ball.\n\nThe player still has momentum and space directly ahead - H is the only immediate obstacle. Given the run-up shows him beating defenders with his dribbling, and no teammate is cleanly free in a better goalscoring position, but C is making the forward run into the widest available space with the defense ball-watching.\n\nHowever, the pass to C is threatened by the I/J/L cluster. B is too deep. A is behind play. The best value is C, who is highest up and can attack the space, forcing the keeper (M) into a decision.\n\nGiven the defensive congestion centrally, releasing C on the overlap into the right channel is the highest-value option.\n\nANSWER: C"
+}

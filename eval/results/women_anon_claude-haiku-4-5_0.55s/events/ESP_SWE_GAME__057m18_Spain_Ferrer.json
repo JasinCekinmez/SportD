@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_SWE_GAME__057m18_Spain_Ferrer",
+  "game": "ESP_SWE_GAME",
+  "stratum": "low_vaep",
+  "minute": "57:18",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1718,
+  "V_optimal": 0.1718,
+  "V_chance": 0.0647,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1325,
+  "sd": 0.0702,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__057m18_Spain_Ferrer/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__057m18_Spain_Ferrer/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__057m18_Spain_Ferrer/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__057m18_Spain_Ferrer/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__057m18_Spain_Ferrer/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__057m18_Spain_Ferrer/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__057m18_Spain_Ferrer/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__057m18_Spain_Ferrer/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__057m18_Spain_Ferrer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__057m18_Spain_Ferrer_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__057m18_Spain_Ferrer_anon_map.png"
+  },
+  "options": {
+    "A": 0.0234,
+    "B": 0.0393,
+    "C": 0.0242,
+    "SHOOT": 0.1718
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Sequence\nLooking at the run-up frames, the player on the ball (gold star) is moving toward the right with supportive movement from teammates. The defense appears scattered, with opponents not forming a compact shape.\n\n## Reading the Final Frame and Map\n\n**Player Position:**\n- The ball carrier (gold star) is at approximately x=90, y=43 - very close to the opponent's goal, in the right penalty area.\n\n**Available Passing Options:**\n- **A**: High and deep (x≈90, y≈60) - far from goal, isolated, would move backward\n- **B**: Close nearby (x≈85, y≈49) - marked by multiple defenders (E, D, G nearby)\n- **C**: Wide right (x≈98, y≈54) - open space on the wing, but further from goal\n\n**Defense Shape:**\n- Multiple red defenders (D, E, G, H, I, J) are tightly clustered around the central penalty area\n- The goalkeeper is in position\n- Defenders are between the ball and goal\n\n## Strategic Assessment\n\n**Why NOT pass:**\n- **Pass to B**: Congested, multiple defenders nearby would likely intercept or force a poor touch\n- **Pass to A**: Moves backward, away from goal - loses attacking momentum\n- **Pass to C**: Opens space but is further from goal and typically less direct\n\n**Why SHOOT:**\nThe player is positioned inside the penalty box at close range with defenders clustered. While the space is contested, from this distance and angle:\n1. A shot creates an immediate, direct threat on goal\n2. The goalkeeper must react instantly\n3. Rebounds and second-phase opportunities are likely\n4. The tight defensive cluster means passing lanes are limited and defenders are blocking passing angles better than they're blocking shooting lanes\n\nThe proximity to goal and the congested defense make a direct attempt more likely to produce an immediate scoring opportunity than lateral or backward passing.\n\nANSWER: SHOOT"
+}

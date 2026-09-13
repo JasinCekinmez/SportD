@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_CAN_GAME__052m15_Belgium_Hazard",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "52:15",
+  "answer": "D",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1303,
+  "V_optimal": 0.1303,
+  "V_chance": 0.0347,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0541,
+  "sd": 0.0432,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__052m15_Belgium_Hazard/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__052m15_Belgium_Hazard/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__052m15_Belgium_Hazard/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__052m15_Belgium_Hazard/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__052m15_Belgium_Hazard/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__052m15_Belgium_Hazard/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__052m15_Belgium_Hazard/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__052m15_Belgium_Hazard/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__052m15_Belgium_Hazard/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__052m15_Belgium_Hazard_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__052m15_Belgium_Hazard_anon_map.png"
+  },
+  "options": {
+    "A": 0.01,
+    "B": 0.053,
+    "C": 0.0292,
+    "D": 0.0762,
+    "SHOOT": 0.0053
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball, marked by a gold star, is part of the team in red jerseys (Team T), and they are attacking from left to right. The opponent team is in white jerseys (Team O).\n\n2. **Analyzing the Player Map**: \n   - The gold star (player on the ball) is positioned near the center circle, slightly towards the right half of the field.\n   - The available teammates (blue circles) are labeled A, B, C, and D.\n   - A is positioned below the center circle, relatively far from the player on the ball and closer to the left edge of the field.\n   - B is near the center circle, slightly above and to the right of the player on the ball.\n   - C is on the right side of the field, near the edge of the opponent's penalty area.\n   - D is positioned between the center circle and the opponent's penalty area, closer to the center than C.\n\n3. **Assessing the Opponent's Position**:\n   - The opponents (red circles) are labeled E, F, G, H, I, J, K, and L.\n   - E and H are close to the player on the ball, with E directly in front and H to the right.\n   - Other opponents are spread out across the defensive half, with some near their penalty area.\n\n4. **Evaluating the Options**:\n   - **PASS to A**: A is quite far from the player on the ball and is closer to the left edge. This pass might be long and could be intercepted by an opponent.\n   - **PASS to B**: B is relatively close to the player on the ball and is positioned to receive a pass. However, the presence of opponents around the center circle might make this pass risky.\n   - **PASS to C**: C is near the edge of the opponent's penalty area. This pass could be a good option if executed correctly, as it puts C in a potentially dangerous position.\n   - **PASS to D**: D is between the center circle and the opponent's penalty area. This position is promising for a potential scoring opportunity.\n   - **SHOOT**: The player on the ball is not very close to the goal. Shooting from this distance might not be the most effective option, especially if there are opponents between them and the goal.\n\n5. **Decision Making**:\n   - The player on the ball has several opponents around them, making a pass a potentially safer option than shooting.\n   - Among the teammates, D is in a relatively advanced position and closer to the goal than A and B, making them a more viable option for creating a scoring chance.\n   - C is also in a good position but is on the edge and might be offside or have a more difficult angle to work with.\n\n6. **Conclusion**: \n   - Given the positions, passing to D appears to be the most promising action as it advances the ball towards the opponent's goal and puts D in a potentially dangerous position to create a scoring opportunity.\n\nANSWER: D"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "ENG_SEN_GAME__090m23_England_Rashford",
+  "game": "ENG_SEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "90:23",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.024,
+  "V_optimal": 0.2859,
+  "V_chance": 0.0859,
+  "pct_of_optimal": 0.084,
+  "skill": -0.31,
+  "regret": 0.2619,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.2197,
+  "sd": 0.1191,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_SEN_GAME__090m23_England_Rashford/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__090m23_England_Rashford/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__090m23_England_Rashford/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__090m23_England_Rashford/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__090m23_England_Rashford/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__090m23_England_Rashford/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__090m23_England_Rashford/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__090m23_England_Rashford/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__090m23_England_Rashford/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_SEN_GAME__090m23_England_Rashford_masked.png",
+    "player_map": "eval/prepped/ENG_SEN_GAME__090m23_England_Rashford_anon_map.png"
+  },
+  "options": {
+    "A": 0.0427,
+    "B": 0.0108,
+    "C": 0.024,
+    "D": 0.0663,
+    "SHOOT": 0.2859
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very tight, high-pressure situation inside the penalty area. The immediate defensive shape is compact and aggressive. The goalkeeper is positioned centrally, and multiple defenders (E, F, G, H, I, J, K, L, M) are clustered tightly around the goalmouth, forming a wall that is difficult to penetrate. The space is minimal, and the player is surrounded.\n\nLet’s evaluate the options:\n\n1.  **SHOOT:** This is a high-risk, high-reward option. The goalkeeper is alert and positioned well. The angle is narrow, and the player is under immense pressure. A shot from this position is unlikely to beat the keeper, especially given the tight defensive line. It's a desperate option that would likely result in a save or a blocked shot, and it doesn't create a clear chance for a teammate.\n\n2.  **PASS to a teammate:** The viable passing options are A, B, C, and D. \n    - **Pass to A:** A is positioned very far away from the goal, near the halfway line. This is a long, risky pass that would likely be intercepted by the opposing midfield or defense. It doesn't create a scoring opportunity.\n    - **Pass to B:** B is also positioned far away, near the center of the pitch. This is another long, high-risk pass that would likely be intercepted or cleared.\n    - **Pass to C:** C is positioned near the penalty spot, but is being closely marked by defender J. While C is in a good position, the pass would be under immediate pressure and likely intercepted.\n    - **Pass to D:** D is positioned near the penalty spot, but is being closely marked by defender H. The pass would be under immediate pressure and likely intercepted.\n\nThe best option is to **PASS to C**. While C is being marked, the pass is a short, quick one that would likely be executed before the defender can react. The pass would create a scoring opportunity for C, who is in a good position to shoot or pass to a teammate. This is a more controlled and higher-percentage option than shooting or passing to A, B, or D.\n\nANSWER: C"
+}

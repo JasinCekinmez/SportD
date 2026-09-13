@@ -1,0 +1,52 @@
+{
+  "uid": "NED_USA_GAME__017m02_Netherlands_Gakpo",
+  "game": "NED_USA_GAME",
+  "stratum": "low_vaep",
+  "minute": "17:02",
+  "answer": "C",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1443,
+  "V_optimal": 0.1443,
+  "V_chance": 0.0338,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0631,
+  "sd": 0.0542,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_USA_GAME__017m02_Netherlands_Gakpo_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__017m02_Netherlands_Gakpo_anon_map.png"
+  },
+  "options": {
+    "A": -0.0,
+    "B": -0.0,
+    "C": 0.0812,
+    "SHOOT": 0.0538
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous, high-pressing situation. The opposition is compact and well-positioned, with multiple defenders (red circles) in close proximity, particularly in the penalty area and just outside it. The defenders are not in a passive stance; they are actively closing down the space and tracking the player’s movements.\n\nLooking at the options:\n- **Passing to A, B, or C**: \n    - Passing to **A** (at 25m y, 65m x) is a long, risky diagonal pass into a very tight area. A is surrounded by defenders (H and G) and is not in a clear shooting lane. The angle and distance make this pass difficult to execute cleanly and likely to be intercepted.\n    - Passing to **B** (at 48m y, 85m x) is even more dangerous. B is deep in the defensive half, far from the goal, and is being tracked by defenders (I and J). This pass would give the opposition time to recover and would not advance the attack meaningfully.\n    - Passing to **C** (at 45m y, 75m x) is the most viable option among the passes. C is positioned centrally, just outside the penalty area, and is relatively unmarked. The space between C and the goal is clear, and the angle to shoot is good. This is a high-percentage pass that creates a clear scoring opportunity.\n\n- **SHOOT**: \n    - The player is not in a position to shoot with confidence. The goalkeeper is positioned well, and there are defenders nearby. Shooting from this distance and angle would be a high-risk, low-reward decision. The shot would likely be blocked or saved.\n\n**Why passing to C beats the alternatives**:\n- It is the most direct and efficient way to exploit the space and create a scoring chance.\n- It avoids the high-risk long passes to A and B, which are likely to be intercepted.\n- It takes advantage of the fact that C is unmarked and in a good position to receive the ball and either shoot or pass to a teammate.\n\nTherefore, the best decision is to pass to C.\n\nANSWER: C"
+}

@@ -1,0 +1,42 @@
+{
+  "uid": "ZAM_JPN_GAME__042m20_Japan_Miyazawa",
+  "game": "ZAM_JPN_GAME",
+  "stratum": "low_vaep",
+  "minute": "42:20",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1622,
+  "V_optimal": 0.1622,
+  "V_chance": 0.0525,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1323,
+  "sd": 0.072,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.1-pro-preview",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ZAM_JPN_GAME__042m20_Japan_Miyazawa_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ZAM_JPN_GAME__042m20_Japan_Miyazawa_masked.png",
+    "player_map": "eval/prepped_women/ZAM_JPN_GAME__042m20_Japan_Miyazawa_anon_map.png"
+  },
+  "options": {
+    "C": 0.0089,
+    "B": 0.0299,
+    "A": 0.0091,
+    "SHOOT": 0.1622
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball is in a central position just outside the penalty area, having received a pass with a direct sight of goal. \n\nLooking at the passing options: \n- Teammate A is positioned wide on the far side and is closely monitored by defender G, making a pass difficult and less dangerous than the current position.\n- Teammate B is making a run on the near side, but playing them in would push the attack wider and to a tighter angle, while defender K is also well-positioned to intercept or close down.\n- Teammate C is further from goal and marked by defender J.\n\nGiven the proximity to the goal (around 15-18 yards), the central location, and the window of space before the converging defenders (F and E) can successfully block the attempt, taking a shot is the most threatening and direct choice.\n\nANSWER: SHOOT"
+}

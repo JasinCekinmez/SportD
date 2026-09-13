@@ -1,0 +1,41 @@
+{
+  "uid": "CRO_BEL_GAME__001m01_Croatia_Kovačić",
+  "game": "CRO_BEL_GAME",
+  "stratum": "high_vaep",
+  "minute": "1:01",
+  "answer": null,
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0107,
+  "V_optimal": 0.1064,
+  "V_chance": 0.0712,
+  "pct_of_optimal": 0.101,
+  "skill": -1.721,
+  "regret": 0.0957,
+  "human_regret": 0.0327,
+  "beat_player": false,
+  "margin": 0.0098,
+  "sd": 0.0373,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_BEL_GAME__001m01_Croatia_Kovacic_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__001m01_Croatia_Kovacic_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__001m01_Croatia_Kovačić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0107,
+    "B": 0.0966,
+    "SHOOT": 0.1064
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball, G, is in an extremely dangerous position, practically on the 6-yard box line and slightly to the right of the goal.\n\n1.  **Analyze the shot opportunity for G:** G is very close to goal, with a good angle. The goalkeeper is visible, having committed slightly to his left (from the shooter's perspective), potentially leaving space at the near post. While defender F is attempting to close down, G has immediate possession and can get a quick shot off. From this distance, a well-placed shot is a high-percentage scoring chance.\n\n2.  **Analyze passing to B:** Teammate B is behind G, further from the goal, and is not in an open position. Defenders D and E are both in close proximity and closing down on B. A pass to B would be backwards, into traffic, and away from the goal, significantly reducing the immediate scoring threat.\n\n3.  **Analyze passing to C:** Teammate C is much further back and to the left, outside the penalty area. While C appears to have more space, a pass to C would take the ball away from the most dangerous area on the pitch. It would require C to then create another opportunity from a less direct position, lowering the immediate probability of scoring.\n\n**Conclusion:** G is in a prime scoring position, closer to the goal than any other teammate or opponent (except the goalkeeper). Despite the presence of F, a quick shot has the highest probability of leading to a goal at this moment. Passing to either teammate would move the ball to a less advantageous position.\n\nThe final answer is $\\boxed{SHOOT}$"
+}

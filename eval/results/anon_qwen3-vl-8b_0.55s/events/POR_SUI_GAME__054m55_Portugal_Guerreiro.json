@@ -1,0 +1,53 @@
+{
+  "uid": "POR_SUI_GAME__054m55_Portugal_Guerreiro",
+  "game": "POR_SUI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "54:55",
+  "answer": "D",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.1097,
+  "V_optimal": 0.1719,
+  "V_chance": 0.134,
+  "pct_of_optimal": 0.638,
+  "skill": -0.641,
+  "regret": 0.0622,
+  "human_regret": 0.0167,
+  "beat_player": false,
+  "margin": 0.0167,
+  "sd": 0.0312,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__054m55_Portugal_Guerreiro_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__054m55_Portugal_Guerreiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.082,
+    "B": 0.1512,
+    "C": 0.1719,
+    "D": 0.1097,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a high-pressure, crowded area just outside the penalty box. The defensive shape is compact and well-organized, with multiple red opponents (O) surrounding him. Specifically, players F, B, I, and D are in close proximity, forming a tight defensive wall. The only clear passing options are to teammates A, B, C, or D.\n\n- Passing to A (bottom left) is a long, risky pass into a potentially crowded area with no clear space for a teammate to receive it safely.\n- Passing to B (middle left) is also risky, as B is tightly marked by the red player F, who is positioned to intercept.\n- Passing to C (middle) is a possibility, but C is also under pressure from the red player I, who is closing in.\n- Passing to D (bottom right) is the most viable option. D is positioned in a relatively open space, away from the immediate pressure of the two red defenders (I and D) who are closest to him. D is not directly in front of the goal, but is in a position to receive the ball and immediately turn to shoot or pass into the open space.\n\nA shot from this position is highly unlikely to beat the goalkeeper, who is positioned well and has time to react. The defenders are in a good shape to block or intercept a shot.\n\nTherefore, the best decision is to pass to D. This pass will allow the team to maintain possession and create a better scoring opportunity, rather than risking a shot that is unlikely to succeed.\n\nANSWER: D"
+}

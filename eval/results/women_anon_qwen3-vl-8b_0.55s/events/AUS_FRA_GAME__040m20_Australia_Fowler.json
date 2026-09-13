@@ -1,0 +1,51 @@
+{
+  "uid": "AUS_FRA_GAME__040m20_Australia_Fowler",
+  "game": "AUS_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:20",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.2073,
+  "V_optimal": 0.2073,
+  "V_chance": 0.1105,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1348,
+  "sd": 0.073,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__040m20_Australia_Fowler_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__040m20_Australia_Fowler_anon_map.png"
+  },
+  "options": {
+    "A": 0.0725,
+    "B": 0.0516,
+    "SHOOT": 0.2073
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a tight, crowded area just outside the penalty box, surrounded by multiple defenders (red circles). The defenders are in a compact shape, with several (H, I, J, K) forming a wall directly in front of the goal. Player A is positioned wide on the left, but is not in a direct passing lane to the goal. Player B is in a central position, but is also closely marked by defenders (H and I). The space to shoot is minimal and heavily contested.\n\nA pass to A would require the ball to be played wide, but A is isolated and not in a position to immediately threaten the goal; the defenders are likely to close down the angle and force a turnover. A pass to B would be a central option, but B is under heavy pressure from defenders H and I, who are positioned to intercept or block the pass. Both options involve a high risk of losing possession cheaply.\n\nA shot from this position is not ideal due to the tight marking, but it is the most direct way to create a scoring opportunity. The player on the ball has a clear sightline to the goal, and the goalkeeper is positioned centrally. A well-placed shot, even if not a guaranteed goal, has a higher chance of beating the keeper than a risky pass that could be intercepted. The defenders are not in a position to block a shot from this angle effectively, as they are focused on closing down the pass options.\n\nTherefore, the best immediate action is to shoot.\n\nANSWER: SHOOT"
+}

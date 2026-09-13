@@ -1,0 +1,51 @@
+{
+  "uid": "WAL_IRN_GAME__046m08_Iran_Gholizadeh",
+  "game": "WAL_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "46:08",
+  "answer": "A",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0712,
+  "V_optimal": 0.0712,
+  "V_chance": 0.0075,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0584,
+  "sd": 0.0257,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "annotation_videos/WAL_IRN_GAME/low_vaep/labeled_image/046m08_Iran_Gholizadeh.png",
+    "player_map": "annotation_videos/WAL_IRN_GAME/low_vaep/labeled_image/046m08_Iran_Gholizadeh.png"
+  },
+  "options": {
+    "C": 0.0076,
+    "B": 0.0044,
+    "A": 0.0128,
+    "SHOOT": 0.0051
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the situation. The gold-dot player is an Iran player (white) who has just intercepted/won the ball in the attacking half, breaking forward. Let me read the defensive shape.\n\n**Reading the frame:**\n- The gold-dot player is central, around midfield, with the ball at his feet, facing the Wales goal (to the left).\n- **A** is a white teammate to the left, advanced, near defender D.\n- **B** is a white teammate lower/central, being tracked by defender H (dark shirt = referee actually, but H is close).\n- **C** is far bottom-right, deep behind play — not a useful forward option.\n- Red Wales defenders (D, E, G, F, I, J) are scattered, several recovering.\n\n**The counter-attack picture:**\nThis is a transition moment. Iran has won the ball and there's space ahead. The gold-dot carrier is running into open space toward goal. Teammate **A** is furthest advanced on the left, but marked closely by D. Teammate **B** is central and slightly behind, with H nearby.\n\n**Assessment:**\n- **SHOOT** — too far out, no clear sight, goalkeeper set. Not sensible.\n- **Pass to A** — A is advanced but tightly covered by D, and it's a longer cross-field ball that could be cut out.\n- **Pass to C** — C is deep and behind, wrong direction, kills the counter.\n- **Pass to B** — B is central and offers a supporting option, but H is right on him.\n\nThe best action here is actually to **keep driving**, but since I must pick, the counter is still developing and the carrier has space to run into. Among passes, **A** is the most advanced attacking option pushing the defensive line, giving the best chance to score soon if timed into the space ahead of D rather than to feet.\n\nGiven A is furthest forward with the run on, releasing him into the channel beats a lateral ball to a marked B.\n\nANSWER: A"
+}

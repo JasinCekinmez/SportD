@@ -1,0 +1,52 @@
+{
+  "uid": "URU_KOR_GAME__012m38_Uruguay_Falero",
+  "game": "URU_KOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "12:38",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0739,
+  "V_optimal": 0.0739,
+  "V_chance": 0.0295,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0476,
+  "sd": 0.0297,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/URU_KOR_GAME__012m38_Uruguay_Falero_masked.png",
+    "player_map": "eval/prepped/URU_KOR_GAME__012m38_Uruguay_Falero_anon_map.png"
+  },
+  "options": {
+    "A": 0.0086,
+    "B": 0.0091,
+    "C": 0.0263,
+    "SHOOT": 0.0739
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Looking at this situation, I need to analyze the defensive structure and available options:\n\n**Reading the Defense:**\n- The on-ball player (I) is in a dangerous area near the penalty box at approximately (90, 44)\n- The red defense is reasonably organized but with critical gaps\n- There's a clear line of sight to goal from the current position\n\n**Assessing Available Passes:**\n- **Player A** (upper right): Extremely wide, at the byline area. Far from goal with heavy traffic, unlikely to create a better chance\n- **Player B** (center, lower area ~85, 25): Deeper and wider than the ball carrier - moving backward rather than forward into dangerous space\n- **Player C** (center-left ~75, 33): Central but also in a deeper position; would require the ball to go backward/sideways, allowing defenders to reset\n\n**The Shot Opportunity:**\nFrom the current position (approximately 9-10m from goal), the on-ball player has:\n- A direct, unobstructed sight line to the keeper\n- Sufficient distance for a driving, low-trajectory effort that's difficult to handle\n- Momentum already moving forward into the attacking phase\n- The defense is still recovering/reorganizing\n\n**Why not pass?**\nEach passing option either moves the ball backward (B, C) or to an ineffective wide area (A). These moves allow the compact red defense time to reorganize and consolidate. The window of opportunity is closing as defenders converge.\n\n**Why shoot?**\nAt this distance and angle, with good positioning and momentum, there's a genuine chance to trouble the keeper before the defense sets. A composed strike at goal is more likely to yield a positive outcome than any of the available passes.\n\nANSWER: SHOOT"
+}

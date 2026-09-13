@@ -1,0 +1,52 @@
+{
+  "uid": "NGA_CAN_GAME__040m32_Nigeria_Oshoala",
+  "game": "NGA_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:32",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.121,
+  "V_optimal": 0.121,
+  "V_chance": 0.0648,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.058,
+  "sd": 0.0379,
+  "coinflip": false,
+  "errored": false,
+  "model": "gpt-5.6-sol",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/NGA_CAN_GAME__040m32_Nigeria_Oshoala/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__040m32_Nigeria_Oshoala/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__040m32_Nigeria_Oshoala/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__040m32_Nigeria_Oshoala/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__040m32_Nigeria_Oshoala/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__040m32_Nigeria_Oshoala/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__040m32_Nigeria_Oshoala/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__040m32_Nigeria_Oshoala/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__040m32_Nigeria_Oshoala/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/NGA_CAN_GAME__040m32_Nigeria_Oshoala_masked.png",
+    "player_map": "eval/prepped_women/NGA_CAN_GAME__040m32_Nigeria_Oshoala_anon_map.png"
+  },
+  "options": {
+    "B": 0.0408,
+    "C": 0.063,
+    "D": 0.0343,
+    "SHOOT": 0.121
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The ball is arriving centrally about 10 metres from goal, with the goalkeeper drawn into traffic and only one defender providing deeper cover. The star player has an immediate headed shooting opportunity before the defence can reset.\n\nB and D are tightly crowded near the goalkeeper, while C is surrounded and close to the offside line; attempting a knockdown or short pass to any of them adds another difficult touch in a congested area. A direct header toward the exposed part of goal is the highest-value and least wasteful action.\n\nANSWER: SHOOT"
+}

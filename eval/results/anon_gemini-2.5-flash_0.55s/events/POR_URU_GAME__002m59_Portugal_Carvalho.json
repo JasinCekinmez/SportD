@@ -1,0 +1,43 @@
+{
+  "uid": "POR_URU_GAME__002m59_Portugal_Carvalho",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:59",
+  "answer": null,
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0037,
+  "V_optimal": 0.1058,
+  "V_chance": 0.0307,
+  "pct_of_optimal": 0.035,
+  "skill": -0.36,
+  "regret": 0.1021,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0828,
+  "sd": 0.0447,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_URU_GAME__002m59_Portugal_Carvalho_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_URU_GAME__002m59_Portugal_Carvalho_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__002m59_Portugal_Carvalho_anon_map.png"
+  },
+  "options": {
+    "A": 0.0051,
+    "B": 0.0037,
+    "C": 0.016,
+    "E": 0.023,
+    "SHOOT": 0.1058
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (K) is in a good central position inside the penalty area, but he is under immediate pressure from opponent F, who is directly in his path to goal. A shot from K would very likely be blocked by F.\n\nLet's evaluate the passing options:\n*   **Pass to A or B:** Both are too wide and too far from the goal to create an immediate scoring threat. The passing lanes are also difficult through multiple defenders.\n*   **Pass to C:** C is also inside the box, but the passing lane is obstructed by defenders F and H. Even if the ball reaches C, he would be immediately closed down.\n*   **Pass to E:** E is positioned just outside the penalty area, directly behind K. Critically, E has more space around him and a relatively clear passing lane from K. If K lays the ball off to E quickly, E would have a better opportunity to take a first-time shot, potentially catching the defenders (who are focused on K) off guard. This pass would bypass the immediate pressure on K and open up a shooting angle for E.\n\nConsidering the immediate pressure on K and the blocked shooting lane, a shot by K is low percentage. The most effective way to create a scoring opportunity is to lay the ball back to E, who is in a supporting position with more space and a clearer path to goal.\n\nThe final answer is $\\boxed{E}$"
+}

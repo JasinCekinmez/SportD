@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_MAR_GAME__034m54_Belgium_Bruyne",
+  "game": "BEL_MAR_GAME",
+  "stratum": "low_vaep",
+  "minute": "34:54",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.012,
+  "V_optimal": 0.0494,
+  "V_chance": 0.0172,
+  "pct_of_optimal": 0.243,
+  "skill": -0.161,
+  "regret": 0.0374,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0374,
+  "sd": 0.0192,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/BEL_MAR_GAME/low_vaep/labeled_image/034m54_Belgium_Bruyne.png",
+    "player_map": "annotation_videos/BEL_MAR_GAME/low_vaep/labeled_image/034m54_Belgium_Bruyne.png"
+  },
+  "options": {
+    "A": 0.0028,
+    "B": 0.0118,
+    "C": 0.01,
+    "D": 0.012,
+    "SHOOT": 0.0494
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (marked with the gold dot) is in a high-pressing situation, surrounded by multiple defenders. The immediate tactical reality is that a direct shot is not viable. The goal is to break the defensive line and create a clear scoring opportunity.\n\nLet’s analyze the options:\n\n1.  **SHOOT:** This is a high-risk, low-reward option. The goalkeeper is positioned well, and there are defenders closing in. The angle and distance suggest the shot would be easily saved. It would be a poor decision given the defensive pressure.\n\n2.  **PASS to A, B, C, or D:** We must evaluate which of these teammates is the best option.\n\n    *   **A (bottom left):** This player is running towards the ball but is still some distance away and not in a position to receive a pass and immediately threaten the goal. He is not the best option for a quick, decisive pass.\n    *   **B (top left):** This player is positioned high up the field, near the opponent's half, but is currently moving away from the play. He is not a viable target for a pass at this moment.\n    *   **C (bottom right):** This player is positioned wide on the right flank. He is running forward but is not in a position to receive a pass that would immediately create a goal-scoring chance. He is covered by the defensive line.\n    *   **D (center-right):** This player is positioned centrally and is running towards the ball. He is the only teammate who is actively moving into space and is in a position to receive a pass and potentially create a shot. He is not immediately covered by a defender, and his movement creates a potential passing lane.\n\nTherefore, the best option is to pass to **D**. This pass would allow the team to maintain possession, break the defensive line, and create a clear scoring opportunity. It is the most effective way to use the current moment to move the ball forward without giving it away cheaply.\n\nANSWER: D"
+}

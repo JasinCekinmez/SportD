@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_SWE_GAME__013m15_Spain_Fuentes",
+  "game": "ESP_SWE_GAME",
+  "stratum": "high_vaep",
+  "minute": "13:15",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0496,
+  "V_optimal": 0.086,
+  "V_chance": 0.0484,
+  "pct_of_optimal": 0.577,
+  "skill": 0.032,
+  "regret": 0.0364,
+  "human_regret": 0.0715,
+  "beat_player": true,
+  "margin": 0.032,
+  "sd": 0.0256,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__013m15_Spain_Fuentes/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__013m15_Spain_Fuentes/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__013m15_Spain_Fuentes/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__013m15_Spain_Fuentes/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__013m15_Spain_Fuentes/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__013m15_Spain_Fuentes/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__013m15_Spain_Fuentes/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__013m15_Spain_Fuentes/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__013m15_Spain_Fuentes_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__013m15_Spain_Fuentes_anon_map.png"
+  },
+  "options": {
+    "A": 0.01,
+    "C": 0.0496,
+    "D": 0.0541,
+    "E": 0.0423,
+    "SHOOT": 0.086
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n**Reading the Defensive Shape:**\nThe defending team (red) has organized a compact block in the box with players clustered around the penalty area. The goalkeeper is positioned centrally. Defenders are positioned between the ball carrier and goal.\n\n**Player Positioning Analysis:**\n\n- **A (far left, ~x=5, y=43)**: Extremely wide and deep - not in an advanced attacking position. Far from goal.\n- **C (top right, ~x=92, y=43)**: High and wide on the right flank, in space away from immediate defenders.\n- **D (right side, ~x=92, y=33)**: Positioned centrally-right in the box area, relatively close to goal.\n- **E (right side, ~x=98, y=24)**: Deep on the right side, in a withdrawn position.\n\n**Space Assessment:**\n- The ball carrier (gold star, ~x=88, y=28) is in a dangerous central area with multiple defenders tightly packed (I, K, L, M, N, H, G, F marking).\n- **Right side has significant space** - both C and D are relatively free of immediate pressure.\n- **C is the most advanced and free** option, in a high attacking position with clear sightlines and space to operate.\n\n**Shot vs. Pass Evaluation:**\nA shot from the ball carrier's current position (x=88, y=28) would be tightly marked with defenders between them and goal. The defensive block is well-organized. The chance quality is moderate.\n\n**Passing Option:**\n**Pass to C**: C is in advanced territory on the right flank with space around them. This creates a fresh attacking opportunity from a better angle/position with more creative freedom. C can either:\n- Cross into the now-clearing box\n- Cut inside\n- Create a better shooting opportunity\n\nC is clearly the most advantageous option - further forward, freer of immediate pressure, and in a position to generate a high-quality chance rather than forcing a congested shot.\n\nANSWER: C"
+}

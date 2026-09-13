@@ -1,0 +1,52 @@
+{
+  "uid": "POR_GHA_GAME__054m17_Portugal_Aveiro",
+  "game": "POR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "54:17",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0597,
+  "V_optimal": 0.0737,
+  "V_chance": 0.0423,
+  "pct_of_optimal": 0.81,
+  "skill": 0.554,
+  "regret": 0.014,
+  "human_regret": 0.014,
+  "beat_player": false,
+  "margin": 0.014,
+  "sd": 0.0238,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__054m17_Portugal_Aveiro_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__054m17_Portugal_Aveiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.0107,
+    "B": 0.0252,
+    "C": 0.0597,
+    "SHOOT": 0.0737
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment carefully.\n\n**The situation:** The gold star player is on the ball at approximately x=103, y=46, right near the goal line on the right side of the penalty area. He's attacking left to right, so the goal is to his right at x=105.\n\n**Reading the defence:**\n- The player on the ball is surrounded by multiple red defenders (G, F, J, H) clustered tightly around him near the byline.\n- He's at an extremely tight angle to the goal - almost on the goal line itself. Shooting from here would be nearly impossible given the angle and the wall of defenders.\n\n**The teammates:**\n- **A** is at (88, 52), out near the edge of the box - too far back and wide.\n- **B** is at (88, 41), on the edge of the penalty arc, but has defender E nearby.\n- **C** is at (98, 32), in a central position around the penalty spot area, relatively open. In the final broadcast frame, there's a Portuguese player (red shirt in reality, but our team) making a run into a dangerous central position.\n\n**Analysis:**\nFrom the tight byline angle, a shot is a poor choice - the keeper covers the near post and the angle is closed by defenders. The classic and highest-value play here is the cutback/pull-back to a supporting teammate arriving centrally.\n\nLooking at the map, **C** at (98, 32) is the best-placed teammate - central, in a shooting position around the penalty spot, and the cutback pass would find him with space as the defenders are all ball-watching and collapsed onto the ball carrier near the line. This is the textbook cutback goal scenario.\n\nB is more covered by defender E and further from goal. C is in the prime \"cutback zone.\"\n\nANSWER: C"
+}

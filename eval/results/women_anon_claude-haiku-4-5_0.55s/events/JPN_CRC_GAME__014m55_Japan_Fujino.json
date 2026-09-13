@@ -1,0 +1,51 @@
+{
+  "uid": "JPN_CRC_GAME__014m55_Japan_Fujino",
+  "game": "JPN_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "14:55",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0304,
+  "V_optimal": 0.214,
+  "V_chance": 0.0877,
+  "pct_of_optimal": 0.142,
+  "skill": -0.454,
+  "regret": 0.1836,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1835,
+  "sd": 0.0948,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/JPN_CRC_GAME__014m55_Japan_Fujino/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__014m55_Japan_Fujino/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__014m55_Japan_Fujino/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__014m55_Japan_Fujino/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__014m55_Japan_Fujino/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__014m55_Japan_Fujino/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__014m55_Japan_Fujino/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__014m55_Japan_Fujino/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__014m55_Japan_Fujino/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/JPN_CRC_GAME__014m55_Japan_Fujino_masked.png",
+    "player_map": "eval/prepped_women/JPN_CRC_GAME__014m55_Japan_Fujino_anon_map.png"
+  },
+  "options": {
+    "A": 0.0187,
+    "B": 0.0304,
+    "SHOOT": 0.214
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Sequence\nFrom the run-up frames, I can see:\n- The ball carrier (gold star) is progressing toward the opponent's goal down the right flank\n- Opponent defenders (red) are converging toward the ball\n- Blue teammates are spreading to create options\n- The attack is moving with purpose toward the right side of the pitch\n\n## Final Frame Analysis\n\n**Ball position:** The player on the ball is near the right edge of the penalty area (approximately x=100, y=28-35m)\n\n**Defensive shape:**\n- Multiple red defenders are clustered around the ball carrier\n- The goalkeeper is in position\n- Defenders C, E, F, and others are tightly marking near the goal line\n\n**Available passing options:**\n- **Player A (left side):** Positioned deeper, around x=90, y=37m - marked and not in an advanced attacking position\n- **Player B (upper right):** Positioned at approximately x=98, y=43m - this is a high, wide position on the flank, relatively isolated from the immediate goal-scoring action\n\n**Shooting option:**\n- The ball carrier is at a tight angle near the goal line with multiple defenders between them and goal\n- Limited clear sight of goal due to defender clustering\n- High difficulty from this acute angle with packed defense\n\n## Reasoning\n\nFrom this position (near the corner of the penalty box), with defenders closing in tightly:\n- A shot faces congested space and an unfavorable angle\n- **Player B** represents the best passing option - they're in an advanced attacking position on the wing with space to either cross back into the box or continue the attack\n- Player A is too deep and marked\n\nThe ball carrier should use Player B to maintain attacking momentum rather than forcing a low-percentage shot into a crowded penalty area.\n\nANSWER: B"
+}

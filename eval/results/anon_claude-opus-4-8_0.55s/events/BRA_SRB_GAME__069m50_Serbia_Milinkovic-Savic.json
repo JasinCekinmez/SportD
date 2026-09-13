@@ -1,0 +1,53 @@
+{
+  "uid": "BRA_SRB_GAME__069m50_Serbia_Milinković-Savić",
+  "game": "BRA_SRB_GAME",
+  "stratum": "high_vaep",
+  "minute": "69:50",
+  "answer": "M",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 6,
+  "V_model": 0.0642,
+  "V_optimal": 0.3857,
+  "V_chance": 0.1336,
+  "pct_of_optimal": 0.166,
+  "skill": -0.275,
+  "regret": 0.3215,
+  "human_regret": 0.3135,
+  "beat_player": false,
+  "margin": 0.271,
+  "sd": 0.1079,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BRA_SRB_GAME__069m50_Serbia_Milinkovic-Savic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__069m50_Serbia_Milinkovic-Savic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__069m50_Serbia_Milinkovic-Savic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__069m50_Serbia_Milinkovic-Savic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__069m50_Serbia_Milinkovic-Savic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__069m50_Serbia_Milinkovic-Savic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__069m50_Serbia_Milinkovic-Savic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__069m50_Serbia_Milinkovic-Savic/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/BRA_SRB_GAME__069m50_Serbia_Milinkovic-Savic_masked.png",
+    "player_map": "eval/prepped/BRA_SRB_GAME__069m50_Serbia_Milinković-Savić_anon_map.png"
+  },
+  "options": {
+    "E": 0.0663,
+    "D": 0.0642,
+    "C": 0.0984,
+    "B": 0.1147,
+    "A": 0.0722,
+    "SHOOT": 0.3857
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "This is a corner kick situation. The gold star player (L) is the corner taker, positioned right at the corner flag. The ball has just been played into the box based on the run-up frames showing the delivery arcing toward the crowded penalty area.\n\nLet me read the map carefully:\n- The star (L) is at the corner, roughly x=4, y=37\n- Teammates (blue): M (x=7, y=41), A (x=6, y=28), B (x=8, y=30), E (x=12, y=37), plus others crowded in the six-yard box\n- Opponents (red): clustered densely in and around the goal area (H, K, N, F, plus O out at x=17)\n\nThis is the moment of a corner delivery. The whole point of a corner is to deliver the ball into the danger zone where the attacking teammates are contesting headers near the goal. The frames confirm a large cluster of players (both blue and red) packed into the six-yard box in front of goal.\n\nThe corner taker cannot shoot directly (a shot from the corner flag is not a realistic scoring attempt, and directly scoring from a corner is a fluke). The player must pass/deliver.\n\nAmong the pass options, E is positioned at the top of the box (x=12, y=37) as an outlet, but the correct play on a corner is to whip the ball into the mass of attackers in front of goal. Looking at the teammates in scoring positions, M is the most advanced attacker near the goal cluster, well-placed to attack a delivery.\n\nA short pass to E would waste the attacking overload already established in the box. The strong play is the in-swinging delivery toward the crowd of attackers at the near/central area — M is the target furthest forward and best placed to attack the cross.\n\nANSWER: M"
+}

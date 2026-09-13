@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_CAN_GAME__066m41_Belgium_Tunga",
+  "game": "BEL_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "66:41",
+  "answer": "SHOOT",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.1324,
+  "V_optimal": 0.146,
+  "V_chance": 0.1074,
+  "pct_of_optimal": 0.907,
+  "skill": 0.647,
+  "regret": 0.0136,
+  "human_regret": 0.0136,
+  "beat_player": false,
+  "margin": 0.0136,
+  "sd": 0.033,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/BEL_CAN_GAME/medium_vaep/labeled_image/066m41_Belgium_Tunga.png",
+    "player_map": "annotation_videos/BEL_CAN_GAME/medium_vaep/labeled_image/066m41_Belgium_Tunga.png"
+  },
+  "options": {
+    "A": 0.0958,
+    "B": 0.0556,
+    "C": 0.146,
+    "SHOOT": 0.1324
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (marked with the gold dot, who is player F) is in a very tight, high-pressure situation inside the penalty area. The immediate defensive threat is the goalkeeper (H), who is positioned to cover the near post, and the central defender (E) who is closing down the space. The key to this decision is not just the immediate options but the spatial dynamics of the attack.\n\nLooking at the labeled frame, player F is the only attacker in a direct line of sight with the goal. He has a clear path to the near post, which is unmarked by defenders. Player G is positioned centrally but is not in a position to receive a pass that would create a clear shooting opportunity. Player B is further upfield and is not in a position to exploit the space created by a pass. Player C is far away and not a viable option.\n\nThe obvious alternative is to pass to G, who is centrally located. However, G is being closely marked by defender E, and any pass to G would likely be intercepted or result in a turnover. Passing to B or C is even less viable as they are not in a position to exploit the space.\n\nThe best option is to shoot. Player F has a clear path to the near post, which is unmarked by defenders. The goalkeeper is positioned to cover the near post, but the angle is such that a shot to the far post or a low shot into the corner would be difficult for the goalkeeper to save. The shot is the only option that creates a real chance of scoring.\n\nANSWER: SHOOT"
+}

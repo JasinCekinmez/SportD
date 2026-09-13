@@ -1,0 +1,53 @@
+{
+  "uid": "QAT_ECU_GAME__020m25_Ecuador_Martínez",
+  "game": "QAT_ECU_GAME",
+  "stratum": "high_vaep",
+  "minute": "20:25",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0151,
+  "V_optimal": 0.0687,
+  "V_chance": 0.0293,
+  "pct_of_optimal": 0.22,
+  "skill": -0.362,
+  "regret": 0.0536,
+  "human_regret": 0.038,
+  "beat_player": false,
+  "margin": 0.0399,
+  "sd": 0.0187,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__020m25_Ecuador_Martinez_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__020m25_Ecuador_Martínez_anon_map.png"
+  },
+  "options": {
+    "D": 0.0151,
+    "C": 0.0119,
+    "B": 0.0222,
+    "A": 0.0288,
+    "SHOOT": 0.0687
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this moment carefully.\n\n**Reading the situation:**\nThe gold star (on-ball player) is a red-shirted (Qatar) player who has just intercepted/won the ball inside their own penalty box area, near the left side of the field (from the attacking perspective, they attack right to left, toward x=0). Wait — actually the on-ball team is BLUE (T), and the star is on the blue team.\n\nLooking at the map: the star is at roughly x=15, y=45, deep in their own defensive third near their own goal (their goal is at x=0). This is a defensive/counter-attacking situation. The player has just won the ball back under heavy pressure.\n\n**The defensive shape around the star:**\n- The star is surrounded by red opponents: F (right next to it), H, E, G, I are all clustered nearby. This is a very congested area near his own box.\n- Red opponents A(blue?), no — A is blue at x=15, y=53.\n\n**Blue teammates available:**\n- A: x=15, y=53 — close, wide left, near own box but tightly marked area\n- B: x=21, y=41 — close, just ahead, but red H and J nearby\n- C: x=25, y=24 — open space, lower flank, some distance from pressure\n- D: x=33, y=35 — furthest forward/upfield, in more open space toward midfield, closest to breaking out\n\n**Assessment:**\nThe star is under intense pressure in his own box. Passing to A or B keeps the ball in a congested, dangerous area where losing it means a chance against. C is more open but still fairly deep. \n\nD is the best option — he's the furthest advanced into open space (x=33), giving the team a chance to break out of the defensive pressure and launch a counter-attack. D has room ahead and defenders are behind the ball line. Escaping this trap and springing forward is the highest-value action: it relieves the immediate danger AND creates a transition opportunity going right-to-left down the field with space.\n\nPassing to D breaks the press and turns defense into a counter, which is where the real upside lies given all the red pressure collapsing on the star.\n\nANSWER: D"
+}

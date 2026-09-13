@@ -1,0 +1,52 @@
+{
+  "uid": "NED_USA_GAME__047m55_Netherlands_Blind",
+  "game": "NED_USA_GAME",
+  "stratum": "high_vaep",
+  "minute": "47:55",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0371,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0728,
+  "pct_of_optimal": 0.239,
+  "skill": -0.433,
+  "regret": 0.1181,
+  "human_regret": 0.0942,
+  "beat_player": false,
+  "margin": 0.0942,
+  "sd": 0.0437,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_USA_GAME__047m55_Netherlands_Blind_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__047m55_Netherlands_Blind_anon_map.png"
+  },
+  "options": {
+    "A": 0.0379,
+    "B": 0.0609,
+    "C": 0.0371,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=98, y=27, just inside the box, but is surrounded by a wall of defenders — E, G, D, F, I are all clustered tightly around him. A shot from here is heavily blocked and low percentage.\n\nLet me assess the passing options:\n\n- **A**: at ~x=88, y=25, behind the ball and back toward the edge of the box. This is a safe recycling option but away from goal, and a defender (D) is nearby. It kills the momentum.\n\n- **B**: at ~x=90, y=34, near the penalty spot but tightly marked by F and G right beside him. A pass there is likely intercepted or immediately closed down.\n\n- **C**: at ~x=104, y=15, wide near the byline on the right, with only H (a defender) nearby but not tight on him. Looking at the frames, C is arriving at the far post/byline area with space. A pass here pulls the ball wide of the congested central cluster and gives C a clean look at a cut-back or tap-in from close range.\n\nThe defensive shape is jammed centrally around the ball. The best value is to release the ball out of the congestion to the teammate arriving with the most space and the best angle. C is nearly on the byline with only one defender loosely tracking, in a prime cut-back/finishing position.\n\nShooting is blocked; A is backward; B is smothered. C is the free man in a dangerous position.\n\nANSWER: C"
+}

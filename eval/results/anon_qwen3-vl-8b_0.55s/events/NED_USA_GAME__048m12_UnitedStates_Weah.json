@@ -1,0 +1,50 @@
+{
+  "uid": "NED_USA_GAME__048m12_UnitedStates_Weah",
+  "game": "NED_USA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "48:12",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0156,
+  "V_optimal": 0.0482,
+  "V_chance": 0.0276,
+  "pct_of_optimal": 0.324,
+  "skill": -0.58,
+  "regret": 0.0326,
+  "human_regret": 0.0326,
+  "beat_player": false,
+  "margin": 0.0293,
+  "sd": 0.0137,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_USA_GAME__048m12_UnitedStates_Weah/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_USA_GAME__048m12_UnitedStates_Weah/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_USA_GAME__048m12_UnitedStates_Weah/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_USA_GAME__048m12_UnitedStates_Weah/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_USA_GAME__048m12_UnitedStates_Weah/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_USA_GAME__048m12_UnitedStates_Weah/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_USA_GAME__048m12_UnitedStates_Weah/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_USA_GAME__048m12_UnitedStates_Weah/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_USA_GAME__048m12_UnitedStates_Weah_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__048m12_UnitedStates_Weah_anon_map.png"
+  },
+  "options": {
+    "B": 0.0189,
+    "A": 0.0156,
+    "SHOOT": 0.0482
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a high-pressing, narrow corridor just outside the penalty area, with the goal to his left. His immediate options are to pass to A or B, or to shoot.\n\nLooking at the player map, the defensive shape is compact and well-organized. The two closest defenders (red circles F and G) are positioned directly in front of the goal, forming a wall. The goalkeeper is positioned centrally, ready to react. The only available passing lanes are to the left (towards A) or slightly behind (towards B). However, both A and B are under immediate pressure from defenders (E and H, respectively) and are not in clear, unmarked space. A pass to A would likely be intercepted or blocked by the defender in front of him. A pass to B would require a long, risky diagonal pass that would be easily cut off by the compact defensive line.\n\nA shot from this position is not a realistic option. The angle is too narrow, and the goalkeeper is positioned to cover the near post. The shot would be easily saved, and it would not create a clear goal-scoring opportunity.\n\nThe best option is to pass to A. Although A is under pressure, he is the closest teammate to the goal and is the only one who can receive the ball in a position to potentially create a shot. A quick, low pass to A would force the defender to commit, potentially creating space for a follow-up shot or a cross.\n\nANSWER: A"
+}

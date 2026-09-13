@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_CAN_GAME__024m24_Belgium_Bruyne",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "24:24",
+  "answer": "B",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0169,
+  "V_optimal": 0.0633,
+  "V_chance": 0.0183,
+  "pct_of_optimal": 0.267,
+  "skill": -0.031,
+  "regret": 0.0464,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0275,
+  "sd": 0.0191,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__024m24_Belgium_Bruyne_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__024m24_Belgium_Bruyne_anon_map.png"
+  },
+  "options": {
+    "A": 0.012,
+    "B": 0.0169,
+    "C": 0.0358,
+    "D": 0.0203,
+    "SHOOT": 0.0065
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Defense\n\nLooking at the pitch map and video sequence:\n\n- The ball carrier (gold star) is at approximately x=60, y=28, roughly in the center of the pitch at the edge of the opposition's danger zone\n- The opposition has a fairly compact shape with defenders (E, F, H, J) between the ball and goal\n- Notably, **defender K is deep on the right flank** around x=90, y=33\n\n## Assessing Available Passes\n\n**Option A (x=65, y=10):** Positioned deep and wide left. This would be a backwards/sideways pass into congestion with defenders E and F nearby. Low attacking value.\n\n**Option B (x=75, y=57):** Making a forward run down the right side! This is the most advanced blue player and is well away from the opposition defensive shape. The run appears timed well and B has significant space ahead.\n\n**Option C (x=80, y=41):** Central but closely marked by defender G. Tight space, high turnover risk.\n\n**Option D:** Not clearly visible on map.\n\n## Shot Assessment\n\nFrom x=60, y=28 with defenders (H, J, C, I) in the immediate proximity, a shot here would be:\n- Rushed and congested\n- Unlikely to generate quality chance\n- Wasteful when cleaner options exist\n\n## Why B is Best\n\n**B is running in open space down the right wing with momentum and separation from all defenders.** This creates a 2v1+ attacking opportunity (or better) in a dangerous area. A pass to B:\n- Maintains possession momentum\n- Creates genuine attacking threat in space\n- Puts the opposition on the back foot with fewer defenders nearby\n- Allows B to either cross, cut back, or create a shooting opportunity with time and space\n\nThis is a far better attacking foundation than attempting a congested shot or playing backwards.\n\nANSWER: B"
+}

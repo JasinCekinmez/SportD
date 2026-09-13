@@ -1,0 +1,43 @@
+{
+  "uid": "POL_KSA_GAME__053m33_Poland_Bielik",
+  "game": "POL_KSA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "53:33",
+  "answer": "B",
+  "astar": "D",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0158,
+  "V_optimal": 0.0409,
+  "V_chance": 0.0218,
+  "pct_of_optimal": 0.386,
+  "skill": -0.313,
+  "regret": 0.0251,
+  "human_regret": 0.0242,
+  "beat_player": false,
+  "margin": 0.0046,
+  "sd": 0.0132,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POL_KSA_GAME__053m33_Poland_Bielik_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POL_KSA_GAME__053m33_Poland_Bielik_masked.png",
+    "player_map": "eval/prepped/POL_KSA_GAME__053m33_Poland_Bielik_anon_map.png"
+  },
+  "options": {
+    "A": 0.0114,
+    "B": 0.0158,
+    "C": 0.0364,
+    "D": 0.0409,
+    "SHOOT": 0.0044
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in the middle third of the pitch, too far from the goal for a shot to be a high-percentage option. Attempting a shot from this distance would likely result in a turnover without a meaningful scoring chance.\n\nLet's evaluate the passing options:\n\n*   **Pass to A:** Teammate A is wide on the left flank, deeper than the player on the ball. A pass here would be safe for retaining possession but does not progress the ball significantly towards the goal and would not help the team \"score soon.\"\n*   **Pass to B:** Teammate B is positioned ahead and slightly to the right of the player on the ball. While opponent O (H) is nearby, B has space to receive the ball and turn, or potentially lay it off. This pass is progressive and moves the ball into a more dangerous area of the pitch, creating an opportunity for B to drive forward or combine with other teammates. The pass lane appears open.\n*   **Pass to C:** Teammate C is in a more central, advanced position. However, C is quite tightly marked by opponent O (I) and O (K) is also closing in. The passing lane is less clear and there's a higher risk of interception.\n*   **Pass to D:** Teammate D is the most advanced. However, D is very tightly marked by opponent O (K) and O (J) is also in close proximity, making a pass to D extremely risky and likely to be intercepted.\n\nConsidering the objective of helping the team score soon without giving the ball away cheaply, the most effective option is to pass to B. B is in a progressive position, has enough space to receive the ball, and can then look to penetrate further or link up with other attackers. This option offers a good balance of progression and reasonable risk compared to the other passes.\n\nANSWER: B"
+}

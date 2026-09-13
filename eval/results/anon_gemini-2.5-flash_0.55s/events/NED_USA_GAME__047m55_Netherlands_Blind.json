@@ -1,0 +1,42 @@
+{
+  "uid": "NED_USA_GAME__047m55_Netherlands_Blind",
+  "game": "NED_USA_GAME",
+  "stratum": "high_vaep",
+  "minute": "47:55",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0371,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0728,
+  "pct_of_optimal": 0.239,
+  "skill": -0.433,
+  "regret": 0.1181,
+  "human_regret": 0.0942,
+  "beat_player": false,
+  "margin": 0.0942,
+  "sd": 0.0437,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/NED_USA_GAME__047m55_Netherlands_Blind_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/NED_USA_GAME__047m55_Netherlands_Blind_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__047m55_Netherlands_Blind_anon_map.png"
+  },
+  "options": {
+    "A": 0.0379,
+    "B": 0.0609,
+    "C": 0.0371,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous position just inside the penalty area, about 10-12 meters from the goal. However, he is under immediate and heavy pressure from two red defenders (G and E) who are directly in front of him, blocking his path to the goal. A shot from this position would have a very high chance of being blocked, potentially leading to a cheap turnover of possession.\n\nLet's evaluate the passing options:\n*   **Pass to A:** Teammate A is tightly marked by red defender D and appears to have his back somewhat to the goal. Passing to A would likely result in A receiving the ball under pressure in a crowded area, making it difficult to create a scoring opportunity or even retain possession.\n*   **Pass to B:** Teammate B is also tightly marked by red defender F and is in a very wide position close to the byline. The angle to the goal from B's position would be extremely tight, and getting the ball to him through traffic would be risky.\n*   **Pass to C:** Teammate C is positioned wider and slightly deeper, outside the penalty area. Crucially, C is completely unmarked and has a significant amount of space around him. A pass to C would be a relatively safe, short pass that would move the ball to an open player. C would then have time and space to control the ball, assess the situation, and either deliver a cross into the penalty area (where teammates A, B, and the Gold Star could potentially find space) or drive forward to create a new attacking angle. This option maintains possession in a dangerous attacking zone and allows the team to reset or switch the point of attack, which is a better chance to score soon compared to a low-percentage shot or pass into traffic.\n\nConsidering the defensive density around the player on the ball and the clear space available to Teammate C, the best option is to pass to C. This choice prioritizes maintaining possession and creating a higher-percentage attacking opportunity over a low-percentage shot into a wall of defenders.\n\nANSWER: C"
+}

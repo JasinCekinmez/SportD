@@ -1,0 +1,43 @@
+{
+  "uid": "BEL_CAN_GAME__052m15_Belgium_Hazard",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "52:15",
+  "answer": "D",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1303,
+  "V_optimal": 0.1303,
+  "V_chance": 0.0347,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0541,
+  "sd": 0.0432,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_CAN_GAME__052m15_Belgium_Hazard_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/BEL_CAN_GAME/low_vaep/labeled_image/052m15_Belgium_Hazard.png",
+    "player_map": "annotation_videos/BEL_CAN_GAME/low_vaep/labeled_image/052m15_Belgium_Hazard.png"
+  },
+  "options": {
+    "A": 0.01,
+    "B": 0.053,
+    "C": 0.0292,
+    "D": 0.0762,
+    "SHOOT": 0.0053
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Based on the positions of the players and the direction of attack:\n\n* **SHOOT** is not a viable option as the player on the ball (Eden Hazard) is too far from the goal and at a difficult wide angle.\n* Passing to **A** or **B** would be a backward or lateral pass to a deeper position, which does not exploit the space behind the opponent's midfield.\n* **D** is making a forward run into a dangerous central space between the opposition's midfield and defensive lines. A well-weighted pass to **D** allows him to receive the ball on the turn and drive directly at the defense, creating a high-value attacking opportunity.\n\nANSWER: D"
+}

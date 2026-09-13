@@ -1,0 +1,43 @@
+{
+  "uid": "ESP_ENG_GAME__016m47_Spain_Ayingono",
+  "game": "ESP_ENG_GAME",
+  "stratum": "low_vaep",
+  "minute": "16:47",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.3356,
+  "V_optimal": 0.3356,
+  "V_chance": 0.0796,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.3138,
+  "sd": 0.1509,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_ENG_GAME__016m47_Spain_Ayingono_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_ENG_GAME__016m47_Spain_Ayingono_masked.png",
+    "player_map": "eval/prepped_women/ESP_ENG_GAME__016m47_Spain_Ayingono_anon_map.png"
+  },
+  "options": {
+    "A": 0.0132,
+    "B": 0.0151,
+    "C": 0.0122,
+    "D": 0.0218,
+    "SHOOT": 0.3356
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (J) is in a good central position inside the penalty area, facing the goal. Two red defenders (E and I) are closing in very quickly, putting immediate pressure on J.\n\nLet's evaluate the options:\n\n*   **SHOOT:** J is well-positioned to take a shot. While defenders E and I are converging, a quick shot could get past them before they can fully block, or it could force a save from the goalkeeper. This is the most direct route to goal from this position.\n*   **PASS to A:** A is far back and wide, outside the penalty area. Passing to A would relieve pressure but would move the ball away from the goal and slow down the attack considerably. This is not a goal-scoring option.\n*   **PASS to B:** Defender E is directly in the passing lane between J and B. A pass to B would be highly risky and likely intercepted.\n*   **PASS to C:** C is wide on the left side of the penalty area. A pass to C would need to bypass defenders E and I, and F is also tracking C. Even if successful, C would then be in a wider position to shoot or cross, not as central as J.\n*   **PASS to D:** D is on the far right, almost on the goal line. The angle for D to shoot is extremely tight, almost impossible. A pass to D would be very difficult to execute without going out of bounds or being intercepted by K.\n\nConsidering the immediate pressure on J and the lack of clear passing lanes to teammates in more advantageous positions, the best option is to take a direct shot. J is central, in the box, and a quick attempt before the defenders fully commit to a block or tackle gives the highest chance of scoring or forcing a dangerous rebound.\n\nANSWER: SHOOT"
+}

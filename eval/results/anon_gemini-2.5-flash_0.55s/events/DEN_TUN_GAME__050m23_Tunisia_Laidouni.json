@@ -1,0 +1,40 @@
+{
+  "uid": "DEN_TUN_GAME__050m23_Tunisia_Laïdouni",
+  "game": "DEN_TUN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "50:23",
+  "answer": null,
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 2,
+  "V_model": 0.0106,
+  "V_optimal": 0.042,
+  "V_chance": 0.0263,
+  "pct_of_optimal": 0.252,
+  "skill": -1.0,
+  "regret": 0.0314,
+  "human_regret": 0.0314,
+  "beat_player": false,
+  "margin": 0.0314,
+  "sd": 0.0148,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/DEN_TUN_GAME__050m23_Tunisia_Laidouni_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/DEN_TUN_GAME__050m23_Tunisia_Laidouni_masked.png",
+    "player_map": "eval/prepped/DEN_TUN_GAME__050m23_Tunisia_Laïdouni_anon_map.png"
+  },
+  "options": {
+    "A": 0.0106,
+    "SHOOT": 0.042
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (C, gold star) is in a very tight spot. He is deep on the left wing, almost on the byline, with two opponents (B and D) closing him down immediately. Opponent B is directly in his path towards the goal, and opponent D is also very close.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The angle for a shot from C's position is extremely tight, almost impossible to score from directly. Furthermore, opponent B is directly in the shooting lane, making a block highly probable. A shot from here would almost certainly result in the ball being blocked, going wide, or being easily saved by the goalkeeper, thus giving the ball away cheaply.\n\n2.  **PASS to A:** Teammate A is positioned centrally, just outside the penalty box. While this is a more dangerous area of the pitch, A is also being marked by opponent E, who is goal-side of A. The pass from C to A would need to travel through a relatively crowded area, with B and D close to C, increasing the risk of interception. However, if the pass reaches A, even though he is marked, he is in a central position where he might be able to turn, lay off the ball, draw a foul, or attempt a quick shot if he can get past E. Critically, passing to A, even under pressure, offers a better chance of retaining possession in an attacking zone than a highly improbable shot from C's current position. A shot from C's position would be a \"cheap\" giveaway due to the extremely low probability of success. A pass to A, while risky, aims to put the ball into a more central area where possession can potentially be maintained and a new attacking phase can begin, even if not an immediate shot for A.\n\nComparing the two, a shot from C's angle is almost certainly a wasted possession. A pass to A, despite A being marked, offers a *slightly* better chance of maintaining possession and creating a subsequent opportunity, making it the less \"cheap\" option for giving the ball away.\n\nThe final answer is $\\boxed{A}$"
+}

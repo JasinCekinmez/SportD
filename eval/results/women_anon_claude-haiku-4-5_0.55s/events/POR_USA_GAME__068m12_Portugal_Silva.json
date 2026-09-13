@@ -1,0 +1,51 @@
+{
+  "uid": "POR_USA_GAME__068m12_Portugal_Silva",
+  "game": "POR_USA_GAME",
+  "stratum": "high_vaep",
+  "minute": "68:12",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0088,
+  "V_optimal": 0.0534,
+  "V_chance": 0.0194,
+  "pct_of_optimal": 0.165,
+  "skill": -0.311,
+  "regret": 0.0446,
+  "human_regret": 0.0426,
+  "beat_player": false,
+  "margin": 0.0426,
+  "sd": 0.018,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_USA_GAME__068m12_Portugal_Silva/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__068m12_Portugal_Silva/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__068m12_Portugal_Silva/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__068m12_Portugal_Silva/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__068m12_Portugal_Silva/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__068m12_Portugal_Silva/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__068m12_Portugal_Silva/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__068m12_Portugal_Silva/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__068m12_Portugal_Silva_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__068m12_Portugal_Silva_anon_map.png"
+  },
+  "options": {
+    "A": 0.0044,
+    "B": 0.0109,
+    "C": 0.0088,
+    "SHOOT": 0.0534
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the situation:**\n\nFrom the map, the on-ball player (gold star) is positioned around x=85, y=35, quite advanced on the right side of the attacking half. The attacking direction is left to right (toward x=105, the opponent's goal).\n\n**Analyzing player positions:**\n\n- **A** (x≈75, y≈47): Deep and to the left, well behind the ball\n- **B** (x≈70, y≈31): Also behind the ball, roughly level or slightly deeper\n- **C** (x≈80, y≈51): Highest up the field, ahead and to the left - appears to be in an advanced position\n- **D, E, F, J, I, H**: All red (opponents), clustered around x=85-95, y=31-41, forming a tight defensive unit around the ball\n\n**Defensive shape:**\n\nThe opponents have compressed heavily around the ball carrier with a tight cluster. The defensive block is well-organized and positioned between the ball and goal. Multiple red defenders are very close.\n\n**Assessing passing options:**\n\n- **Pass to A**: Requires a back pass, moving away from goal with defensive pressure nearby. Low probability of creating immediate danger.\n- **Pass to B**: Similar to A - backward, into congestion, losing attacking momentum.\n- **Pass to C**: This is the only forward-oriented option. C is ahead (y=51 vs ball at y=35), meaning C has gained ground upfield. However, the pass is quite lateral/slightly backward in terms of forward progress, and C appears to still be well outside the box.\n\n**Shooting option:**\n\nFrom x=85 on a 105m field, that's roughly 20m from goal - medium range. With defenders tightly packed around the ball (multiple reds within striking distance), a shot now would be:\n- Heavily contested/blocked\n- From a congested area\n- Without clear sightline to goal likely obscured by defenders\n\n**Decision:**\n\nThe tight defensive compression and the ball carrier's position (tight coverage, no clear shooting lane) makes a shot here very low probability of success and high risk of turnover. Among the passing options, **C is the only one moving forward/ahead**, maintaining attacking momentum toward goal, even though it's not an ideal final pass. C's advanced position (y=51, higher up the pitch) gives the best chance of progressing the attack immediately.\n\nANSWER: C"
+}

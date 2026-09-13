@@ -1,0 +1,43 @@
+{
+  "uid": "ESP_GER_GAME__064m26_Spain_Willemsen",
+  "game": "ESP_GER_GAME",
+  "stratum": "low_vaep",
+  "minute": "64:26",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0204,
+  "V_optimal": 0.1011,
+  "V_chance": 0.0437,
+  "pct_of_optimal": 0.202,
+  "skill": -0.405,
+  "regret": 0.0807,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0558,
+  "sd": 0.0347,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ESP_GER_GAME__064m26_Spain_Willemsen_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ESP_GER_GAME__064m26_Spain_Willemsen_masked.png",
+    "player_map": "eval/prepped/ESP_GER_GAME__064m26_Spain_Willemsen_anon_map.png"
+  },
+  "options": {
+    "A": 0.0286,
+    "B": 0.0204,
+    "C": 0.0452,
+    "D": 0.023,
+    "SHOOT": 0.1011
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is deep in the penalty area, on the right side.\nLet's analyze the options:\n\n1.  **SHOOT:** The player is at a tight angle to the goal. More importantly, defender E is directly in the shooting lane, very close to the player on the ball, making a clear shot at goal highly improbable without being blocked. The goalkeeper is also set.\n\n2.  **PASS to A:** Player A is wide on the left, quite far from the goal and almost outside the penalty box. A pass to A would move the ball away from the goal, slow down the attack, and require the player on the ball to turn significantly. This is not an option for an immediate scoring opportunity.\n\n3.  **PASS to C or D:** Both C and D are tightly marked by opponents (C by I and D by G). A pass to either of them would be very risky, likely leading to an immediate turnover or a very difficult situation for the receiving player. These are not good options for creating a scoring chance.\n\n4.  **PASS to B:** Player B is positioned extremely dangerously near the far post, inside the six-yard box. While opponent J is marking B, a well-timed, low pass across the face of the goal could get to B. Defender E is blocking the shot lane, but a pass *behind* E and towards B's run could create a clear tap-in or a very close-range shot for B. This pass requires precision to bypass defenders E, F, G, and I who are centrally located, but if successful, it presents the highest probability of a goal. The space between E and the deeper defenders (G, I) is the target for this pass. Given the tight angle and immediate block for a shot, and the poor positioning or marking of other teammates, a precise pass to B is the best option to create a high-value scoring opportunity.\n\nConsidering the objective to score soon without giving the ball away cheaply, the pass to B carries risk but offers the best reward for an immediate goal. The shot is too likely to be blocked.\n\nANSWER: B"
+}

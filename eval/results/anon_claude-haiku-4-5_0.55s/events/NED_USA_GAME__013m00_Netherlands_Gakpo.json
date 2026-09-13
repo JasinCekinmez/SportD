@@ -1,0 +1,50 @@
+{
+  "uid": "NED_USA_GAME__013m00_Netherlands_Gakpo",
+  "game": "NED_USA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "13:00",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 2,
+  "V_model": 0.0295,
+  "V_optimal": 0.0295,
+  "V_chance": 0.018,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0233,
+  "beat_player": true,
+  "margin": 0.0229,
+  "sd": 0.0109,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_USA_GAME__013m00_Netherlands_Gakpo_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__013m00_Netherlands_Gakpo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0065,
+    "SHOOT": 0.0295
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking moment systematically.\n\n## Reading the Situation\n\n**Current Position & Context:**\n- The blue team (attacking left to right toward x=105) has the ball at approximately x=88, y=23\n- Player C (gold star) is the ball carrier, positioned on the right side of the field, deep in the attacking third\n- Opponent's goal is at x=105\n\n**Defensive Shape:**\n- Red defenders E, F are positioned high up the field (around y=36-37)\n- Red defenders B, D are centrally positioned around y=24-27\n- Red defender A appears isolated on the left side around x=62, y=27\n- The goalkeeper is visible in frame\n\n**Blue Team Positioning:**\n- Player A is isolated on the left side (x=62, y=27) - significantly out of play and deep\n- Player B is centrally positioned (x=80, y=24)\n- Players D, E, F are the other defenders/deep players\n- The ball carrier (C) has space on the right flank\n\n**Spatial Analysis:**\nLooking at the final frame and the run-up sequence:\n- C has advanced to approximately x=88, deep in the attacking third\n- The shot distance to goal (x ≈ 17m from goal line) is reasonable for an attempt\n- Red defender B is nearby but not in direct shooting lane\n- Player A is too far left and isolated - any pass would require a long ball with high risk of interception\n\n**Shot vs. Pass Assessment:**\n\n*Shooting Option:*\n- Distance: ~17 meters from goal - well within range for a composed finish\n- Defender B is marked nearby but not blocking the shooting lane\n- The goalkeeper is present but at distance\n- This is a direct threat on goal from a dangerous position\n\n*Pass to A:*\n- A is isolated on the left side, far from the goal\n- Any pass would be a backward/sideways ball that loses attacking momentum\n- High risk of turnover given the distance and positioning\n- This delays the attack and reduces immediacy of threat\n\n## Decision\n\nThe attacking team has pushed deep into the opponent's penalty area (x=88) with the ball carrier in space. At this range and with this spatial advantage, a direct shot creates immediate danger on goal. Passing back to the isolated A would sacrifice the attacking position and momentum without creating a better chance.\n\nThe shot is the correct decision - it maintains attacking tempo and tests the goalkeeper from a dangerous position.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_SWE_GAME__010m47_Spain_Ferrer",
+  "game": "ESP_SWE_GAME",
+  "stratum": "high_vaep",
+  "minute": "10:47",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.036,
+  "V_optimal": 0.1412,
+  "V_chance": 0.0686,
+  "pct_of_optimal": 0.255,
+  "skill": -0.45,
+  "regret": 0.1052,
+  "human_regret": 0.1058,
+  "beat_player": true,
+  "margin": 0.0276,
+  "sd": 0.0467,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__010m47_Spain_Ferrer_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__010m47_Spain_Ferrer_anon_map.png"
+  },
+  "options": {
+    "A": 0.036,
+    "B": 0.0168,
+    "C": 0.0355,
+    "D": 0.1137,
+    "SHOOT": 0.1412
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Defense and Positioning:**\n\nFrom the player map, the attacking team (blue) has the ball with player at the gold star (appears to be in the right side of the box, around x=100, y=27). The defending team (red) has players clustered around the goal area.\n\n**Available Teammates:**\n- **A** (x≈90, y≈30): Deep, near the back post area, relatively unmarked\n- **B** (x≈95, y≈43): Higher up, wider position, appears to have space but further from goal\n- **C** (x≈105, y≈47): Furthest away, right wing area, not in immediate threatening position\n- **D** (x≈100, y≈35): Central, very close to the ball carrier\n\n**Defensive Shape:**\nThe defenders (E, H, I, F, J, K) are tightly packed around the box. They form a congested defensive block, but notably:\n- There's a gap between the goal line and some defenders\n- Player **A** appears to have a clearer lane to the back post area\n- The space is very compressed - the defense is well-organized\n\n**Shot Analysis:**\nFrom x≈100, y≈27, this is a tight angle shot from the side of the box. The keeper appears positioned to handle this, and there are multiple defenders between the shooter and goal. A shot here is low-probability and easily defended.\n\n**Pass Analysis:**\n- **Pass to A**: A is deeper (y≈30, close to goal line) and in space beyond most defenders. This is a classic cut-back to a free player at the back post - high percentage chance of a quality second touch or even direct finishing opportunity. This exploits the weakness in the defensive block.\n- **Pass to D**: Too close, likely to be intercepted or immediately pressured\n- **Pass to B or C**: These move the ball sideways/backwards and away from the goal; not progressive enough given the advanced position\n\n**Why A is Best:**\nA is positioned perfectly at the back post with space to receive and either shoot directly or create a rebound opportunity. The cut-back pass to A exploits the defending team's congested middle and gives the clearest path to a high-quality chance.\n\nANSWER: A"
+}

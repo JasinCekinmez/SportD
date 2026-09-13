@@ -1,0 +1,52 @@
+{
+  "uid": "ENG_IRN_GAME__026m54_England_Mount",
+  "game": "ENG_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "26:54",
+  "answer": "C",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0099,
+  "V_optimal": 0.0371,
+  "V_chance": 0.0086,
+  "pct_of_optimal": 0.267,
+  "skill": 0.044,
+  "regret": 0.0272,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0268,
+  "sd": 0.0115,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_IRN_GAME__026m54_England_Mount/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__026m54_England_Mount/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__026m54_England_Mount/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__026m54_England_Mount/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__026m54_England_Mount/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__026m54_England_Mount/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__026m54_England_Mount/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__026m54_England_Mount/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__026m54_England_Mount/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_IRN_GAME__026m54_England_Mount_masked.png",
+    "player_map": "eval/prepped/ENG_IRN_GAME__026m54_England_Mount_anon_map.png"
+  },
+  "options": {
+    "A": 0.0053,
+    "B": 0.0092,
+    "C": 0.0099,
+    "SHOOT": 0.0102
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=75, y=51, driving into space in a counter-attack situation. Let me read the defensive shape and available options.\n\n**Situation:** This is a fast break. The star has just carried the ball forward and defenders are scrambling to recover. Several red opponents (E, G, H, I, J, K) are around, but importantly the ball carrier has broken through the initial pressure.\n\n**Options:**\n- **A** (x≈67, y≈44): Behind the ball, trailing the play. Passing here goes backward/sideways and kills the momentum of the counter. Not ideal with defenders recovering.\n- **B** (x≈89, y≈55): Advanced, near the top of the box, but has red defenders J and K right beside/around him. Tightly marked.\n- **C** (x≈88, y≈60): Also advanced, wide right, in the attacking third with more separation. C appears to have gotten in behind on the right channel.\n\n**Reading the defence:** The reds H, I, J, K are collapsing centrally and toward B. C is higher and wider on the right with space beyond the last line — a ball played into his path continues the attack and exploits the disorganized recovery. B is more crowded.\n\n**Shooting?** The star is still ~25-30m from goal at an angle with defenders (K, J) between him and goal. Low-percentage shot — not better than continuing the break.\n\n**Best choice:** C is the most advanced free-running teammate on the right, matching the run-up where the wide runner is breaking beyond the defensive line. A pass into that channel keeps the counter alive with an overload against scrambling defenders, and beats the crowded B and the backward A.\n\nANSWER: C"
+}

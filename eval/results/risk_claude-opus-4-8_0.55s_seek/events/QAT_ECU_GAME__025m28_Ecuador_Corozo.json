@@ -1,0 +1,53 @@
+{
+  "uid": "QAT_ECU_GAME__025m28_Ecuador_Corozo",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "25:28",
+  "answer": "A",
+  "astar": "C",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 6,
+  "V_model": 0.0166,
+  "V_optimal": 0.0419,
+  "V_chance": 0.018,
+  "pct_of_optimal": 0.396,
+  "skill": -0.059,
+  "regret": 0.0253,
+  "human_regret": 0.0294,
+  "beat_player": true,
+  "margin": 0.0183,
+  "sd": 0.0115,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__025m28_Ecuador_Corozo_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__025m28_Ecuador_Corozo_anon_map.png"
+  },
+  "options": {
+    "E": 0.0037,
+    "D": 0.01,
+    "C": 0.0419,
+    "B": 0.0236,
+    "A": 0.0166,
+    "SHOOT": 0.0123
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation carefully.\n\n**Reading the situation:**\nThe on-ball player (gold star, yellow team) is at approximately x=29, y=21, in a dangerous central position near the edge of the box, attacking right-to-left toward the goal at x=0.\n\n**Teammates available:**\n- A: at (15, 25) - very close to goal, near the penalty spot area, but surrounded by defenders G, I, H\n- B: at (18, 19) - close to goal, but tightly marked between defenders\n- C: at (18, 34) - to the side, marked by H and near K\n- D: at (24, 43) - wide right, fairly open but far from goal at a wide angle\n- E: at (34, 15) - trailing behind the ball, deeper, but in space\n\n**Defensive shape:**\nThe red defenders are packed heavily around the box: F (keeper area/deep), G, H, I, K, and A/B are crowded. There's a cluster of defenders (G, I, J) right in front of the goal area near teammates A and B.\n\n**Assessing options:**\n- A and B are closest to goal but both are heavily surrounded by defenders — a pass there is high risk of being cut out or immediately closed down.\n- A shot from (29,21) is possible but there's traffic (L, O nearby, defenders in the lane) — low percentage.\n- E is in space but going backward, low upside.\n- D is wide and open but at a poor angle, far.\n\n**Best ambitious option:**\nTeammate A is at the penalty spot, closest to goal. Though there are defenders nearby, if the ball threads through to A, that's a near-certain scoring chance. However, the density there is very high.\n\nLooking again, B at (18,19) sits in a pocket just inside the box on the near side, slightly less congested than A's zone, and a ball played into that space toward goal creates a shooting chance from close range.\n\nGiven the payoff — a teammate breaking into the box for a shot on goal — the penetrating pass to A at the penalty spot offers the highest goal value despite the risk. That's where the game breaks open.\n\nANSWER: A"
+}

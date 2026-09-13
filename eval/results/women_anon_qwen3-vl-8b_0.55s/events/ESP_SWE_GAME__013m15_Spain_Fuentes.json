@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_SWE_GAME__013m15_Spain_Fuentes",
+  "game": "ESP_SWE_GAME",
+  "stratum": "high_vaep",
+  "minute": "13:15",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0423,
+  "V_optimal": 0.086,
+  "V_chance": 0.0484,
+  "pct_of_optimal": 0.492,
+  "skill": -0.162,
+  "regret": 0.0437,
+  "human_regret": 0.0715,
+  "beat_player": true,
+  "margin": 0.032,
+  "sd": 0.0256,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__013m15_Spain_Fuentes/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__013m15_Spain_Fuentes/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__013m15_Spain_Fuentes/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__013m15_Spain_Fuentes/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__013m15_Spain_Fuentes/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__013m15_Spain_Fuentes/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__013m15_Spain_Fuentes/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__013m15_Spain_Fuentes/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__013m15_Spain_Fuentes_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__013m15_Spain_Fuentes_anon_map.png"
+  },
+  "options": {
+    "A": 0.01,
+    "C": 0.0496,
+    "D": 0.0541,
+    "E": 0.0423,
+    "SHOOT": 0.086
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a crowded, high-pressure area inside the penalty box. The immediate defensive shape is tight, with multiple opponents (red circles) surrounding him. Specifically, players K, L, M, and N are in close proximity, forming a wall that blocks direct passing lanes to the near post or the far post. The only viable passing options are A, C, D, and E, but all are either tightly marked or in positions that require a difficult, risky pass.\n\nPlayer A is positioned centrally but is being shadowed by opponent I, making a pass to A a high-risk option that could be intercepted. Player C is in a good position near the top of the box, but is also under pressure from opponent O. Player D is centrally located but is being covered by opponent K, who is positioned to intercept any pass. Player E is the most promising option, as they are positioned slightly outside the immediate defensive cluster, near the near post, and appear to have a clear path to the goal if the ball is delivered accurately.\n\nA shot from this position is highly unlikely to succeed. The goalkeeper is positioned to cover the near post, and the defensive wall is compact, making it difficult to find space or angle for a shot that would beat the keeper. Any shot would be a long-range attempt, likely to be saved or blocked.\n\nThe best option is to pass to E. E is the only teammate who is relatively unmarked and positioned in a space that can be exploited. A well-placed pass to E would allow them to either shoot or take a quick shot on goal, creating a scoring opportunity. This is a more controlled and higher-percentage option than attempting a shot or passing to any of the other teammates, who are all under significant defensive pressure.\n\nANSWER: E"
+}

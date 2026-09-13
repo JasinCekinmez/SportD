@@ -1,0 +1,42 @@
+{
+  "uid": "POR_SUI_GAME__093m45_Portugal_Dias",
+  "game": "POR_SUI_GAME",
+  "stratum": "high_vaep",
+  "minute": "93:45",
+  "answer": "SHOOT",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.1059,
+  "V_optimal": 0.3472,
+  "V_chance": 0.2256,
+  "pct_of_optimal": 0.305,
+  "skill": -0.984,
+  "regret": 0.2413,
+  "human_regret": 0.2412,
+  "beat_player": false,
+  "margin": 0.0621,
+  "sd": 0.0979,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_SUI_GAME__093m45_Portugal_Dias_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/POR_SUI_GAME/high_vaep/labeled_image/093m45_Portugal_Dias.png",
+    "player_map": "annotation_videos/POR_SUI_GAME/high_vaep/labeled_image/093m45_Portugal_Dias.png"
+  },
+  "options": {
+    "B": 0.164,
+    "C": 0.2851,
+    "D": 0.3472,
+    "SHOOT": 0.1059
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Based on the position of the ball and the players inside the penalty area at the moment the corner kick arrives:\n\n* **SHOOT:** The player on the ball (**G**) is in a prime position in the center of the box to win the header. The goalkeeper (**O**) is positioned on his line, leaving plenty of the goal to aim for. A direct header towards goal is the most dangerous and immediate threat to score.\n* **PASS to B:** **B** is closely surrounded by Swiss defenders (**J**, **I**, **L**), making a pass to him highly contested and risky.\n* **PASS to D:** **D** is right next to **G** but is tightly marked by **H** and has no better angle than **G**.\n* **PASS to C:** **C** is completely free at the edge of the area, but heading the ball backward to him significantly reduces the immediate goalscoring opportunity compared to a direct header on target.\n\nTherefore, the best decision is to head the ball directly at goal.\n\nANSWER: SHOOT"
+}

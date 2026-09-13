@@ -1,0 +1,42 @@
+{
+  "uid": "NGA_CAN_GAME__040m32_Nigeria_Oshoala",
+  "game": "NGA_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:32",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.063,
+  "V_optimal": 0.121,
+  "V_chance": 0.0648,
+  "pct_of_optimal": 0.521,
+  "skill": -0.032,
+  "regret": 0.058,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.058,
+  "sd": 0.0379,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/NGA_CAN_GAME__040m32_Nigeria_Oshoala_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/NGA_CAN_GAME__040m32_Nigeria_Oshoala_masked.png",
+    "player_map": "eval/prepped_women/NGA_CAN_GAME__040m32_Nigeria_Oshoala_anon_map.png"
+  },
+  "options": {
+    "B": 0.0408,
+    "C": 0.063,
+    "D": 0.0343,
+    "SHOOT": 0.121
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball, L (gold star), is in an extremely tight position, practically on the goal line inside the 6-yard box. He has just received a cross.\n\n1.  **SHOOT:** A direct shot from this angle is highly improbable. The angle to the goal is almost zero, the goalkeeper (GK) is well-positioned at the near post, and defenders F and M are directly in front of L, blocking any immediate path to goal. Attempting a shot here would almost certainly result in a block, a save, or the ball going wide, thus giving possession away cheaply.\n\n2.  **PASS to B:** Teammate B is slightly behind L, also inside the 6-yard box, and is marked. A backward pass under pressure might be difficult to execute and would put B under immediate defensive pressure without significantly improving the team's scoring probability. B's angle would still be tight, although slightly better than L's.\n\n3.  **PASS to D:** Teammate D is at the far post, marked by J. While a pass across the goal to the far post can be very effective, the passing lane from L to D is heavily congested with multiple defenders (F, M, I) positioned directly between them. This pass carries a very high risk of interception or deflection, making it likely to give the ball away cheaply.\n\n4.  **PASS to C:** Teammate C is positioned more centrally, near the penalty spot area. Although C is marked, a cut-back pass from the byline to a central player is a common strategy in football. The defenders F and M are tightly focused on L and the immediate goalmouth, which might create a small window for a pass further back to C. If C receives the ball, his central position offers a much better angle for a shot on goal than L's current position. Even if C is under pressure, his ability to control, turn, or lay the ball off would create a higher-percentage scoring opportunity compared to L's shot or the other passing options. This pass, while still challenging, offers the best balance of creating a dangerous opportunity without being as high-risk for an immediate turnover as the shot or the pass to D.\n\nGiven the extreme angle for L, a direct shot is the least effective option. The best way to create a higher-percentage scoring chance is to cut the ball back to a teammate in a more central position. C fits this description best among the available options.\n\nANSWER: C"
+}

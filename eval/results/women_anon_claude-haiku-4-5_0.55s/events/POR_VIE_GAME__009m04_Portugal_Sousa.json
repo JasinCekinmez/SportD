@@ -1,0 +1,52 @@
+{
+  "uid": "POR_VIE_GAME__009m04_Portugal_Sousa",
+  "game": "POR_VIE_GAME",
+  "stratum": "low_vaep",
+  "minute": "9:04",
+  "answer": "C",
+  "astar": "E",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 7,
+  "V_model": 0.0439,
+  "V_optimal": 0.2198,
+  "V_chance": 0.0508,
+  "pct_of_optimal": 0.2,
+  "skill": -0.041,
+  "regret": 0.1759,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0883,
+  "sd": 0.0656,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_VIE_GAME__009m04_Portugal_Sousa/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__009m04_Portugal_Sousa/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__009m04_Portugal_Sousa/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__009m04_Portugal_Sousa/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__009m04_Portugal_Sousa/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__009m04_Portugal_Sousa/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_VIE_GAME__009m04_Portugal_Sousa_masked.png",
+    "player_map": "eval/prepped_women/POR_VIE_GAME__009m04_Portugal_Sousa_anon_map.png"
+  },
+  "options": {
+    "A": 0.0138,
+    "B": 0.0685,
+    "C": 0.0439,
+    "D": 0.0259,
+    "E": 0.1315,
+    "F": 0.0457,
+    "SHOOT": 0.0265
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Field State:**\n\nFrom the player map, the on-ball player (gold star) is positioned around x=88, y=48 on the right side of the field. His team (blue) is attacking left-to-right toward the goal at x=105.\n\n**Opponent Shape:**\nThe red defenders are clustered heavily in the central and right areas:\n- Defenders N, M, E, K are tightly packed in the box\n- Defender I is inside the near post area\n- Defender J is directly between the ball and goal\n- Defender H is pressing toward the ball carrier\n\n**Available Teammates:**\n- **A** (x=70, y=23): Deep left, far from play, heavily marked by opponent\n- **B** (x=75, y=45): Central, moderate distance, with defender C nearby\n- **C** (x=80, y=52): Advanced, in space above the box\n- **D** (x=80, y=32): Central, deeper, less immediately useful\n- **E** (x=90, y=45): Right wing, but closely marked by M\n- **F**: Not visible on the map (likely off-screen or not in play)\n\n**The Critical Issue - Defensive Compression:**\nThe defense has collapsed tightly into the box with 5+ defenders in close proximity. The ball carrier is on the right flank but squeezed by defender H. A direct shot from this angle (wide right, x≈88) would be extremely difficult—likely blocked or requiring a tight angle.\n\n**Pass Analysis:**\n\n**C** stands out immediately: He's at x=80, y=52 (higher up the field), in genuine space away from immediate defenders. He's in an advanced, dangerous position where he can receive and either:\n- Take a first-time shot with space\n- Cut inside with the ball\n- Create a secondary passing option\n\n**B** is central but marked by C.\n**E** is marked tightly by M.\n**A** is too deep and isolated.\n**D** doesn't offer immediate threat.\n\n**Why Not Shoot?**\nFrom the right flank at this distance with tight defense, a shot is low-probability and likely blocked. The goalkeeper has multiple defenders between him and the shot.\n\n**Why C?**\nC has clear space in a more dangerous attacking position—higher up and less crowded. A pass to C relocates the threat to an area with more room to operate, creating either a shooting opportunity or a better passing lane than exists from the current position.\n\nANSWER: C"
+}

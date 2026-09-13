@@ -1,0 +1,53 @@
+{
+  "uid": "NED_ARG_GAME__034m04_Argentina_Molina",
+  "game": "NED_ARG_GAME",
+  "stratum": "low_vaep",
+  "minute": "34:04",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0125,
+  "V_optimal": 0.1773,
+  "V_chance": 0.0702,
+  "pct_of_optimal": 0.071,
+  "skill": -0.539,
+  "regret": 0.1648,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0812,
+  "sd": 0.0686,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ARG_GAME__034m04_Argentina_Molina_masked.png",
+    "player_map": "eval/prepped/NED_ARG_GAME__034m04_Argentina_Molina_anon_map.png"
+  },
+  "options": {
+    "D": 0.0467,
+    "C": 0.0186,
+    "B": 0.0125,
+    "A": 0.0961,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Run-Up:**\nThe frames show the on-ball team (white/light shirts) building possession on the left side of the field. The player on the ball (gold star) is being fed the ball in the attacking third, with teammates moving into advanced positions around him.\n\n**Current Position Analysis:**\n- The gold star (player on ball) is at approximately (17m, 37m) - in the left attacking corridor\n- He's attacking RIGHT to LEFT (toward x=0), so he's facing the opponent's goal on the left side\n\n**Defensive Shape:**\nLooking at the opponent (red/orange) positioning:\n- There's a goalkeeper clearly visible on the left\n- Defenders are clustered around the ball carrier and in the immediate vicinity\n- The defense is compressed and actively marking\n\n**Teammate Positioning:**\n- **A**: Far back, around (5m, 43m) - too deep, not useful for immediate attacking phase\n- **B**: Around (18m, 21m) - making a run into space below the ball carrier, relatively unmarked\n- **C**: Around (20m, 32m) - closely marked by opponents, tight space\n- **D**: Around (30m, 25m) - deeper field positioning, away from the main action\n- **E**: Around (10m, 35m) - relatively isolated on the flank\n\n**Key Observations:**\n1. The immediate area around the ball carrier is crowded with defenders (C, G, H, I, J, K visible on the map)\n2. **B** is making a forward run into space with daylight between him and the nearest defender\n3. A shot from this position (left flank, 17m out) would be taken under pressure with defenders closing in\n4. **B's** run appears to be timing into the box with space to receive and either shoot or create\n\n**Decision:**\nThe crowded left flank makes an immediate shot difficult and low-percentage. **B** is clearly the escape option - he's peeling away from the congestion into open space with a forward run. This allows the on-ball player to thread a pass into a teammate who can either take a higher-quality shot or create a clearer chance. Passing to B maintains attacking momentum and gives the team a better chance to score than forcing a low-quality shot from a contested position.\n\nANSWER: B"
+}

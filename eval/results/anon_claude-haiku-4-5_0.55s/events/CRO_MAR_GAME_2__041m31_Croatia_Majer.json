@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_MAR_GAME_2__041m31_Croatia_Majer",
+  "game": "CRO_MAR_GAME_2",
+  "stratum": "high_vaep",
+  "minute": "41:31",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0803,
+  "V_optimal": 0.0803,
+  "V_chance": 0.036,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0397,
+  "beat_player": true,
+  "margin": 0.0459,
+  "sd": 0.0213,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_MAR_GAME_2__041m31_Croatia_Majer_masked.png",
+    "player_map": "eval/prepped/CRO_MAR_GAME_2__041m31_Croatia_Majer_anon_map.png"
+  },
+  "options": {
+    "A": 0.0159,
+    "B": 0.0184,
+    "C": 0.0312,
+    "D": 0.0344,
+    "SHOOT": 0.0803
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the Situation:**\n\nFrom the player map, player G (on the ball) is positioned just outside the right side of the penalty box at approximately (85, 35). The team is attacking left-to-right toward x=105.\n\n**Defensive Shape:**\n- Red defenders are clustered around the penalty area\n- Key opponents: F, H, I, K are positioned defensively\n- The goalkeeper is visible on the right side\n\n**Teammate Positioning:**\n- **A** (~87, 48): High and deep, moving toward the sideline - not well-positioned for an immediate scoring chance\n- **B** (~55, 20): Deep in midfield, far from the action and goal\n- **C** (~90, 48): Similar to A, high but not in a dangerous zone\n- **D** (~93, 52): Highest positioned, but still deep and wide - not in the box yet\n- **P** (~93, 52): Appears to be near D in attacking space\n\n**Analysis of Options:**\n\n1. **PASS to A/C/D**: All are positioned too high and deep relative to the goal. They're in support positions rather than finishing positions. A pass to any of them would move the ball backward or sideways without creating an immediate threat.\n\n2. **PASS to B**: Completely disconnected from the play, deep in midfield. Poor option.\n\n3. **SHOOT**: G is positioned approximately 15-17 yards from goal, just outside the right side of the box. This is within shooting range. The defenders (F, H, I, K) are congested in the middle/center of the box. There appears to be a sight line to goal on the right side with defenders not blocking a direct shot attempt.\n\n**Decision:**\n\nGiven that:\n- All passing options involve moving the ball to players not yet in dangerous positions\n- The current position is within reasonable shooting range\n- There's space to shoot on the right side of the goal\n- A shot here is more likely to create an immediate scoring opportunity than any available pass\n\nThe best option is to take a shot. G has an angle and range from which a shot is more threatening than repositioning with deeper teammates.\n\nANSWER: SHOOT"
+}

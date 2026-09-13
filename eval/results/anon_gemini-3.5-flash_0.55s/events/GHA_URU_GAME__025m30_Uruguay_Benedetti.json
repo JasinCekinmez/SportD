@@ -1,0 +1,42 @@
+{
+  "uid": "GHA_URU_GAME__025m30_Uruguay_Benedetti",
+  "game": "GHA_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "25:30",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.5135,
+  "V_optimal": 0.5135,
+  "V_chance": 0.1508,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.4802,
+  "sd": 0.2369,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/GHA_URU_GAME__025m30_Uruguay_Benedetti_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/GHA_URU_GAME__025m30_Uruguay_Benedetti_masked.png",
+    "player_map": "eval/prepped/GHA_URU_GAME__025m30_Uruguay_Benedetti_anon_map.png"
+  },
+  "options": {
+    "D": 0.0301,
+    "C": 0.0333,
+    "B": 0.0264,
+    "SHOOT": 0.5135
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in an extremely high-value position, just two meters from the opponent's goal line. \n\n* **Why a shot is the best option:** At point-blank range, any direct attempt on goal has an incredibly high probability of scoring. Even with the goalkeeper (F) in close proximity, a quick shot or header is the most effective way to exploit this golden opportunity.\n* **Why passing is suboptimal:** Teammate B is positioned further back (around 8 meters out) and is closely guarded by defenders H and I. Teammates C and D are positioned outside the penalty area and are too far away to pose an immediate threat. Any pass backward would waste a clear-cut goalscoring chance and allow the goalkeeper and defenders to reorganize.\n\nTherefore, the player must shoot immediately.\n\nANSWER: SHOOT"
+}

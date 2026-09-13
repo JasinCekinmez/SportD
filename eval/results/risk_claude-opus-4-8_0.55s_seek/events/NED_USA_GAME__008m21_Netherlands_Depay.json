@@ -1,0 +1,53 @@
+{
+  "uid": "NED_USA_GAME__008m21_Netherlands_Depay",
+  "game": "NED_USA_GAME",
+  "stratum": "high_vaep",
+  "minute": "8:21",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.023,
+  "V_optimal": 0.1249,
+  "V_chance": 0.046,
+  "pct_of_optimal": 0.184,
+  "skill": -0.292,
+  "regret": 0.1019,
+  "human_regret": 0.0991,
+  "beat_player": false,
+  "margin": 0.0949,
+  "sd": 0.0368,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_USA_GAME__008m21_Netherlands_Depay/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_USA_GAME__008m21_Netherlands_Depay_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__008m21_Netherlands_Depay_anon_map.png"
+  },
+  "options": {
+    "A": 0.03,
+    "B": 0.0265,
+    "C": 0.023,
+    "D": 0.0258,
+    "SHOOT": 0.1249
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm in a shooting position but let me read the situation carefully.\n\n**The situation:** The gold star player has broken into the box with the ball around the penalty spot area (x≈97, y≈43). The keeper is set on the near post. There's a cluster of defenders (red J, H, K) around and a teammate B just behind to the left.\n\n**Reading the defence:**\n- The keeper (green) is positioned toward the near side.\n- Red defenders J, H are tight to me — a shot from this angle is heavily contested and the angle is fairly tight.\n- Teammate B is close by on my left (slightly behind), covered by defenders.\n- Teammate C is deeper near the penalty spot area with defender F nearby.\n- Teammate A is well back, safe outlet, low value.\n\n**The key insight:** Looking at the final frames, the ball has been driven into the box and a teammate is arriving centrally. The most dangerous option is a low cutback/square ball into the space at the top of the six-yard box where a runner can arrive unmarked. Teammate C is positioned centrally in the danger zone.\n\nA shot from the star's current tight angle with defenders J and H right on him is low percentage and likely blocked. The cutback to C, who sits central in front of goal with the keeper committed to the near post, offers a much higher-value finish into an open goal face.\n\nC is the runner arriving in the golden zone with the keeper out of position — that's the ambitious, high-payoff ball that breaks the game open.\n\nANSWER: C"
+}

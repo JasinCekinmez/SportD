@@ -1,0 +1,53 @@
+{
+  "uid": "POR_URU_GAME__002m59_Portugal_Carvalho",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:59",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.023,
+  "V_optimal": 0.1058,
+  "V_chance": 0.0307,
+  "pct_of_optimal": 0.217,
+  "skill": -0.103,
+  "regret": 0.0828,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0828,
+  "sd": 0.0447,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/POR_URU_GAME/low_vaep/labeled_image/002m59_Portugal_Carvalho.png",
+    "player_map": "annotation_videos/POR_URU_GAME/low_vaep/labeled_image/002m59_Portugal_Carvalho.png"
+  },
+  "options": {
+    "A": 0.0051,
+    "B": 0.0037,
+    "C": 0.016,
+    "E": 0.023,
+    "SHOOT": 0.1058
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, E. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information and images.\n\nThe sequence of images (RUN-UP) shows the development of the play leading up to the moment the decision is made. By examining these frames, we can understand the movement and positioning of both the players on the team with the ball (Portugal, in red) and their opponents (Uruguay, in white).\n\n1. Initially, the player with the ball (gold dot, D) is seen receiving the ball in a relatively open area.\n2. As the play progresses, we see the movement of the Uruguayan defenders and the positioning of the Portuguese players.\n3. The labeled frame provides a snapshot at the exact moment of the decision, with each player labeled.\n\nFrom the labeled frame:\n- The player on the ball is D.\n- The available teammates to pass to are A, B, C, and E.\n\nAnalyzing the labeled frame:\n- D has the ball and is being closed down by a Uruguayan defender (J).\n- A is quite far away and doesn't seem to be in a more advantageous position than D.\n- B is also distant and appears to be marked.\n- C is closer and seems to have some space, but is being approached by a defender (F).\n- E is positioned centrally and appears to have a significant amount of space in front of him, with no immediate defender.\n\nConsidering the options:\n- **PASS to A**: A is far from the goal and doesn't seem to have a clear advantage over D's current position.\n- **PASS to B**: B is also far away and appears to be under pressure or marked.\n- **PASS to C**: C is being closed down by F, making this pass risky.\n- **PASS to E**: E has space and is in a more advanced position, potentially creating a scoring opportunity.\n- **SHOOT**: D is relatively close to the goal, but there are defenders in the way, and the goalkeeper is positioned to block a shot.\n\nGiven the analysis, the best option is to pass to E, as E is in a more advanced position with space to maneuver and potentially create a scoring chance. This pass beats the obvious alternatives because it progresses the ball forward into a more dangerous area while avoiding immediate pressure.\n\nANSWER: E"
+}

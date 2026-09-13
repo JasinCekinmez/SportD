@@ -1,0 +1,43 @@
+{
+  "uid": "SUI_NOR_GAME__042m21_Switzerland_Crnogorčević",
+  "game": "SUI_NOR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "42:21",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0142,
+  "V_optimal": 0.0383,
+  "V_chance": 0.0166,
+  "pct_of_optimal": 0.371,
+  "skill": -0.112,
+  "regret": 0.0241,
+  "human_regret": 0.0231,
+  "beat_player": false,
+  "margin": 0.024,
+  "sd": 0.0102,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic_masked.png",
+    "player_map": "eval/prepped_women/SUI_NOR_GAME__042m21_Switzerland_Crnogorčević_anon_map.png"
+  },
+  "options": {
+    "A": 0.0142,
+    "B": 0.0089,
+    "C": 0.0074,
+    "D": 0.0143,
+    "SHOOT": 0.0383
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (the gold star) is in a wide position near the edge of the penalty box, but with a tight angle and defender **N** blocking the direct line to the goal, **SHOOT** is a low-probability option. \n\nLooking at the passing options:\n- **D** is too close to the ball carrier and heavily congested by defenders **N** and **J**.\n- **C** is too wide and deep near the touchline, which would take all momentum out of this promising attack.\n- **B** is in a decent position but is closely watched by defender **J**, who is positioned to intercept or pressure immediately.\n- **A** is positioned centrally around the \"D\" at the edge of the penalty area and has a significant pocket of space. The nearest defenders (**G** and **E**) are several yards away. A cutback pass to **A** gives her the time and space to take a touch and either shoot or play a key pass.\n\nANSWER: A"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_CAN_GAME__024m24_Belgium_Bruyne",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "24:24",
+  "answer": "B",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0169,
+  "V_optimal": 0.0633,
+  "V_chance": 0.0183,
+  "pct_of_optimal": 0.267,
+  "skill": -0.031,
+  "regret": 0.0464,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0275,
+  "sd": 0.0191,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__024m24_Belgium_Bruyne_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__024m24_Belgium_Bruyne_anon_map.png"
+  },
+  "options": {
+    "A": 0.012,
+    "B": 0.0169,
+    "C": 0.0358,
+    "D": 0.0203,
+    "SHOOT": 0.0065
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "This is a fast counter-attack situation. The player on the ball (De Bruyne, based on the frames) is carrying the ball through midfield with red defenders converging around him (G, I, H, J close by, plus K deep near goal).\n\nLet me assess the options:\n\n- **Shoot**: Far too far from goal (around x=65, roughly 40m out) with defenders in front. Not viable.\n- **Pass to C**: C is at x~78, y~42, but is tightly marked by red G and I. Risky ball into congestion.\n- **Pass to B**: B is at x~67, y~56, wide left and behind the play. It's a safe retention pass but doesn't advance the counter meaningfully and slows momentum.\n- **Pass to A**: A is at x~65, y~12, on the far side, but surrounded by reds E and F. Risky diagonal.\n- **Pass to D**: Not on the map.\n\nThe star player is driving forward with space directly ahead of him on the right (toward the box, x rising toward 90+). K is the only deep defender. The immediate teammates (C) are covered.\n\nGiven the reds are collapsing around him but the space ahead-right is open, and the safest advancing option that keeps possession while maintaining the counter is the ball that doesn't get intercepted. C is marked tightly. B is the secure retention outlet but backward.\n\nHowever, the whole value of this moment is the counter — carrying is still on, but among passing options, C is the one advancing the attack, and De Bruyne can slip it as he's drawing defenders. Still, C has two reds on him — that's a giveaway risk.\n\nThe high-percentage ball that keeps possession and keeps the attack alive is B, who is free with space and can recycle. But it kills the counter.\n\nWeighing it: the counter's payoff (numbers forward) justifies feeding the advanced runner. C is the forward option but covered. Given the instruction to favor secure retention over forced ambition, and C being double-covered, B is the safe free man.\n\nANSWER: B"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_BEL_GAME__050m35_Belgium_Menama",
+  "game": "CRO_BEL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "50:35",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0267,
+  "V_optimal": 0.0877,
+  "V_chance": 0.0517,
+  "pct_of_optimal": 0.304,
+  "skill": -0.693,
+  "regret": 0.061,
+  "human_regret": 0.0502,
+  "beat_player": false,
+  "margin": 0.0173,
+  "sd": 0.0222,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__050m35_Belgium_Menama_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__050m35_Belgium_Menama_anon_map.png"
+  },
+  "options": {
+    "D": 0.0267,
+    "C": 0.0419,
+    "B": 0.0315,
+    "A": 0.0705,
+    "SHOOT": 0.0877
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is deep in the box, very close to goal, but completely surrounded by red defenders — H, I, J, and L are all right on top of him. This is a congested, high-pressure situation inside the six-yard/penalty area.\n\nLet me assess the options:\n\n- **SHOOT**: The star is close to goal, but he's crowded by at least three defenders (H, I, L) plus J immediately behind. The keeper is set on the right side. A shot from here would almost certainly be blocked by the wall of bodies. Low percentage.\n\n- **Pass to A**: A is up near the top of the box (x≈13, y≈41), but there are red defenders (F, K) between the star and A. Difficult passing lane, and A is not in a clean shooting position.\n\n- **Pass to B**: B is right beside the star (x≈13, y≈19), also swarmed by defenders (I, J). No improvement — just as congested.\n\n- **Pass to C**: C is at roughly (x≈17, y≈28), slightly back and to the side, but K is nearby. Still somewhat crowded.\n\n- **Pass to D**: D is at about (x≈18, y≈26), out toward the penalty spot area, with a bit more separation. However L is close to D.\n\nThe key issue: the star is being swallowed by defenders and a shot is blocked. The best chance to create a clean look is to slip the ball to a teammate with a fraction more space and a better angle. D is positioned just outside the immediate scrum, with an angle toward goal and a clearer line than the tightly-marked B. A quick lay-off to D gives a teammate a shooting opportunity with the keeper still adjusting.\n\nGiven the star cannot shoot cleanly through four bodies, and B/A are covered, the short pass to D — who has the most room to strike or drive — is the most productive, low-risk option that keeps the attack alive near goal.\n\nANSWER: D"
+}

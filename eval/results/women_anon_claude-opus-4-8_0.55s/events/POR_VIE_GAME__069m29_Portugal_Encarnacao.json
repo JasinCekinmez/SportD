@@ -1,0 +1,53 @@
+{
+  "uid": "POR_VIE_GAME__069m29_Portugal_Encarnação",
+  "game": "POR_VIE_GAME",
+  "stratum": "medium_vaep",
+  "minute": "69:29",
+  "answer": "D",
+  "astar": "D",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 6,
+  "V_model": 0.0652,
+  "V_optimal": 0.0652,
+  "V_chance": 0.028,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0044,
+  "beat_player": true,
+  "margin": 0.0278,
+  "sd": 0.021,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_VIE_GAME__069m29_Portugal_Encarnacao/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__069m29_Portugal_Encarnacao/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__069m29_Portugal_Encarnacao/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__069m29_Portugal_Encarnacao/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__069m29_Portugal_Encarnacao/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__069m29_Portugal_Encarnacao/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__069m29_Portugal_Encarnacao/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__069m29_Portugal_Encarnacao/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_VIE_GAME__069m29_Portugal_Encarnacao_masked.png",
+    "player_map": "eval/prepped_women/POR_VIE_GAME__069m29_Portugal_Encarnação_anon_map.png"
+  },
+  "options": {
+    "A": 0.0158,
+    "B": 0.0097,
+    "C": 0.0374,
+    "D": 0.0652,
+    "E": 0.0266,
+    "SHOOT": 0.0135
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the situation. The gold star (player on ball, labeled J) is at roughly x=74, y=21, attacking left to right toward goal at x=105.\n\nLet me look at the teammates:\n- A: x~64, y~32 (behind, left)\n- B: x~77, y~37 (up and to the right, but O players G and H are right there)\n- C: x~80, y~15 (ahead and to the right, lower channel)\n- D: x~84, y~25 (ahead, central)\n- E: not clearly on map... \n\nThe defenders (red): F, G, H are up-left/central. L is deep right (~93,42). N, M are near the box (~88,30 and 89,26). K is close (~82,23), I is close (~78,17).\n\nThe gold star is around 30m from goal, central-ish. A shot from here is quite far (~31m) and there are defenders (I, K) very close, plus goalkeeper. Not a clean shot.\n\nLooking at the run-up frames, the last frame shows an attacker (white) making a run into the box down the right, with the ball carrier in red... wait, let me re-read. The on-ball team is blue = T.\n\nTeammate D at x=84, y=25 is ahead and central, in the box area, but defenders M, N, K are around there. \n\nTeammate C at x=80, y=15 is ahead in the lower right channel. Defender I is at (78,17) close by.\n\nThe final frames show a player breaking through on the right with space. Teammate D is the most advanced central option and closer to goal. However K (red) at 82,23 is right next to D.\n\nLooking at the last broadcast frame, there's a white player making a run in behind on the right side with separation. That corresponds to D pushing forward into space toward goal.\n\nD is the furthest forward, into a threatening central position closer to goal. A pass to D advances into the box despite K nearby. Given the shot is too far and covered, and B is crowded by G/H, D offers the best penetration.\n\nANSWER: D"
+}

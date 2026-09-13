@@ -1,0 +1,42 @@
+{
+  "uid": "FRA_POL_GAME__054m04_France_Dembélé",
+  "game": "FRA_POL_GAME",
+  "stratum": "low_vaep",
+  "minute": "54:04",
+  "answer": "B",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0167,
+  "V_optimal": 0.1303,
+  "V_chance": 0.0129,
+  "pct_of_optimal": 0.128,
+  "skill": 0.032,
+  "regret": 0.1136,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.108,
+  "sd": 0.0474,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/FRA_POL_GAME__054m04_France_Dembele_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/FRA_POL_GAME/low_vaep/labeled_image/054m04_France_Dembélé.png",
+    "player_map": "annotation_videos/FRA_POL_GAME/low_vaep/labeled_image/054m04_France_Dembélé.png"
+  },
+  "options": {
+    "A": 0.0093,
+    "B": 0.0167,
+    "C": 0.0224,
+    "SHOOT": 0.0034
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Based on the defensive positioning and the run of the attacking players:\n\n- **A (Olivier Giroud)** is making a central run but is surrounded by several recovering Polish defenders (H and J), making a direct pass high-risk.\n- **C** is running into the left half-space but is closely tracked by defender G and has defender I in his path.\n- **B (Kylian Mbappé)** is completely unmarked on the opposite flank with a vast amount of open space in front of him. A diagonal cross-field pass to him switches the play and allows him to run directly at the defense in a 1v1 situation.\n\nThus, the best option is to pass to **B**.\n\nANSWER: B"
+}

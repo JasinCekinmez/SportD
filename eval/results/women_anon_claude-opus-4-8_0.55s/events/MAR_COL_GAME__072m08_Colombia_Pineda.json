@@ -1,0 +1,52 @@
+{
+  "uid": "MAR_COL_GAME__072m08_Colombia_Pineda",
+  "game": "MAR_COL_GAME",
+  "stratum": "high_vaep",
+  "minute": "72:08",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1782,
+  "V_optimal": 0.1782,
+  "V_chance": 0.1128,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.043,
+  "beat_player": true,
+  "margin": 0.0285,
+  "sd": 0.0474,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/MAR_COL_GAME__072m08_Colombia_Pineda/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__072m08_Colombia_Pineda/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__072m08_Colombia_Pineda/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__072m08_Colombia_Pineda/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__072m08_Colombia_Pineda/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__072m08_Colombia_Pineda/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__072m08_Colombia_Pineda/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__072m08_Colombia_Pineda/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__072m08_Colombia_Pineda/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__072m08_Colombia_Pineda_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__072m08_Colombia_Pineda_anon_map.png"
+  },
+  "options": {
+    "C": 0.0604,
+    "B": 0.0631,
+    "A": 0.1497,
+    "SHOOT": 0.1782
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold-star player is right in front of goal, inside the six-yard area, having beaten the keeper's positioning.\n\n**Reading the scene:**\n- The ball carrier (star) is at roughly x=10, y=32 — extremely close to goal, essentially on the doorstep.\n- The keeper (blue at far left) is committed and out of position, and there are defenders (red D, E, F) crowding but the shooting angle is open.\n- Teammate B is behind/wide, C is essentially on top of the star, A is deeper near the penalty spot — none offers a cleaner finish than what the star already has.\n\n**Evaluating the pass options:**\n- **A** is behind and to the side, still tightly marked and further from goal — a pass backward wastes a golden position.\n- **B** is out wide/behind, no better angle.\n- **C** is right next to the star inside a cluster of red defenders — a pass there risks being cut out and gives up the immediate chance.\n\n**Shot vs. pass:**\nFrom this range, inside the six-yard box with the keeper beaten and a visible gap to goal, hesitating to pass only lets defenders D/E/F recover and block. This is a point-blank finishing opportunity. Any lateral pass invites a block or loses the tempo. The correct, highest-value action is to shoot immediately before the collapsing defenders close the frame.\n\nANSWER: SHOOT"
+}

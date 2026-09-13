@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_BEL_GAME__077m07_Belgium_Doku",
+  "game": "CRO_BEL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "77:07",
+  "answer": "D",
+  "astar": "A",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.029,
+  "V_optimal": 0.058,
+  "V_chance": 0.0332,
+  "pct_of_optimal": 0.5,
+  "skill": -0.17,
+  "regret": 0.029,
+  "human_regret": 0.0037,
+  "beat_player": false,
+  "margin": 0.0041,
+  "sd": 0.0196,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__077m07_Belgium_Doku_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__077m07_Belgium_Doku_anon_map.png"
+  },
+  "options": {
+    "D": 0.029,
+    "C": 0.054,
+    "B": 0.0148,
+    "A": 0.058,
+    "SHOOT": 0.0103
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the situation carefully.\n\n**Reading the map:**\n- Gold star (on-ball player) is at roughly (24, 10), attacking right-to-left toward goal at x=0.\n- Teammates (blue): B at (17, 44), C at (18, 4), D at (32, 31).\n- Opponents (red) are swarming near the goal: G (15, 40), E (15, 33), F (17, 25), H (18, 12), I (22, 15), J (24, 21), K (27, 34), L (35, 42).\n\n**The situation:**\nThe on-ball player is deep in the attacking third near the byline area, but is heavily surrounded by red defenders. This is a Belgium attack (red #9 Lukaku type situation) against Croatia (white) — actually the on-ball team is blue.\n\nLooking at the run-up frames, the ball carrier (Belgium red #9 in broadcast) is driving down the left flank into the box area. Defenders H and I are right in front, F covering the near post area.\n\n**Evaluating options:**\n- **SHOOT**: The player is at ~x=24 (about 24m from goal), but at a very tight angle near the touchline with multiple defenders (H, I, F) directly between him and goal. Low-percentage.\n- **Pass to C** (18, 4): C is further wide/behind near the byline — cramped, no clear advantage, near the corner.\n- **Pass to B** (17, 44): far on the opposite side, across a crowd of defenders — dangerous cross-field.\n- **Pass to D** (32, 31): D is central, higher up, relatively free — K is nearby but D has space. However D is behind the play (further from goal in x).\n\nThe ball carrier has defenders H and I collapsing on him. The best supported option is to lay it back/square to a teammate who's free. D at (32, 31) is the most open — a pullback into central space where D can shoot or pick a pass, away from the congestion.\n\nC is stuck in the corner. B is too far across through traffic. Shooting from this crowded tight angle is poor.\n\n**Decision:** Pull it back to D, who has time and space centrally to attack the box.\n\nANSWER: D"
+}

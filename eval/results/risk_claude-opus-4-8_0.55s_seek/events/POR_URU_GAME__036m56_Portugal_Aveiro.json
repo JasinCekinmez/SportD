@@ -1,0 +1,53 @@
+{
+  "uid": "POR_URU_GAME__036m56_Portugal_Aveiro",
+  "game": "POR_URU_GAME",
+  "stratum": "high_vaep",
+  "minute": "36:56",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0583,
+  "V_optimal": 0.0994,
+  "V_chance": 0.0604,
+  "pct_of_optimal": 0.587,
+  "skill": -0.054,
+  "regret": 0.0411,
+  "human_regret": 0.0411,
+  "beat_player": false,
+  "margin": 0.0146,
+  "sd": 0.0258,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__036m56_Portugal_Aveiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m56_Portugal_Aveiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m56_Portugal_Aveiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m56_Portugal_Aveiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m56_Portugal_Aveiro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m56_Portugal_Aveiro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m56_Portugal_Aveiro/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m56_Portugal_Aveiro/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m56_Portugal_Aveiro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__036m56_Portugal_Aveiro_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__036m56_Portugal_Aveiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.0286,
+    "B": 0.031,
+    "C": 0.0583,
+    "D": 0.0848,
+    "SHOOT": 0.0994
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is right on the goal line at a very tight angle, surrounded by red defenders and the keeper. Shooting from here is nearly impossible — the angle is closed and bodies are in the way.\n\nLooking at the map, the ball carrier is at the byline. The most dangerous option is a cutback into the space where teammates are arriving centrally. Teammate C is positioned centrally around the penalty spot area (x~97, y~36), in prime shooting position but somewhat marked. Teammate D is also central but deeper. Teammate B is at the edge of the box, more of a safe recycle option.\n\nThe classic and highest-value play from this exact position — a low cutback from the byline to a teammate arriving centrally in front of goal — points to C, who is closest to goal in a central finishing position. This pulls the ball back away from the keeper into a shooting zone, breaking the game open far better than a wasted shot from zero angle or a safe ball back to B.\n\nC is the penetrating, goal-oriented choice.\n\nANSWER: C"
+}

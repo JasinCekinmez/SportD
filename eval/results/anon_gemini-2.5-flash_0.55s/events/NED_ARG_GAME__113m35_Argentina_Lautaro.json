@@ -1,0 +1,43 @@
+{
+  "uid": "NED_ARG_GAME__113m35_Argentina_Lautaro",
+  "game": "NED_ARG_GAME",
+  "stratum": "high_vaep",
+  "minute": "113:35",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0182,
+  "V_optimal": 0.0914,
+  "V_chance": 0.0346,
+  "pct_of_optimal": 0.199,
+  "skill": -0.289,
+  "regret": 0.0732,
+  "human_regret": 0.0732,
+  "beat_player": false,
+  "margin": 0.0574,
+  "sd": 0.0276,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/NED_ARG_GAME__113m35_Argentina_Lautaro_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/NED_ARG_GAME__113m35_Argentina_Lautaro_masked.png",
+    "player_map": "eval/prepped/NED_ARG_GAME__113m35_Argentina_Lautaro_anon_map.png"
+  },
+  "options": {
+    "D": 0.0088,
+    "C": 0.0207,
+    "B": 0.0182,
+    "A": 0.034,
+    "SHOOT": 0.0914
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (I) is in a very tight position, deep on the left side of the penalty area, almost on the goal line. Opponent E is directly in front, blocking any clear path to goal and making a shot from this angle extremely difficult and low-percentage.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** A shot from player I's current position is highly unlikely to succeed. The angle is incredibly tight, and opponent E is perfectly positioned to block. The goalkeeper will also have an easy save if the shot isn't blocked. This would almost certainly result in giving the ball away cheaply.\n\n2.  **PASS to A:** Teammate A is positioned centrally but is tightly marked by opponents G and J. A pass to A would be risky and likely intercepted or lead to A losing possession immediately under pressure.\n\n3.  **PASS to C:** Teammate C is outside the box, wide on the left, and very deep. Passing to C would be a backward pass that takes the ball away from a dangerous attacking position, losing the immediate threat and momentum. This doesn't help the team score soon.\n\n4.  **PASS to D:** Teammate D is on the opposite side of the pitch, outside the box. This would be a long cross-field pass, which, while finding an unmarked player, would allow the defense ample time to regroup and would remove the ball from the immediate goal-scoring zone. This also doesn't help the team score soon.\n\n5.  **PASS to B:** Teammate B is positioned centrally, just inside the penalty area, around the penalty spot. While opponent L is marking B closely, B is facing the goal, and a well-timed pass could allow B to take a first-time shot or quickly turn. Player I's position is very deep, and a cut-back pass to a central player is a common and effective tactic to create a better shooting opportunity. B is in a much more advantageous shooting position (better angle, more central) than I. Despite the marking, the potential reward of a clear shot for B is significantly higher than I attempting a shot from their current angle. The pass itself is relatively short and can be played accurately.\n\nConsidering the severe lack of a shooting angle for player I and the congestion around other teammates, a cut-back pass to B, despite B being marked, offers the best chance to create a high-value scoring opportunity. B is in a much better position to either shoot or make a quick play that could lead to a goal.\n\nANSWER: B"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "QAT_ECU_GAME__068m35_Ecuador_Jiménez",
+  "game": "QAT_ECU_GAME",
+  "stratum": "high_vaep",
+  "minute": "68:35",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0142,
+  "V_optimal": 0.054,
+  "V_chance": 0.028,
+  "pct_of_optimal": 0.263,
+  "skill": -0.533,
+  "regret": 0.0398,
+  "human_regret": 0.0376,
+  "beat_player": false,
+  "margin": 0.0381,
+  "sd": 0.0167,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__068m35_Ecuador_Jimenez_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__068m35_Ecuador_Jiménez_anon_map.png"
+  },
+  "options": {
+    "B": 0.0159,
+    "A": 0.0142,
+    "SHOOT": 0.054
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball is deep in the box near the byline (x≈2, y≈49), attacking right to left toward the goal on the left.\n\nLet me read the situation:\n\n- The star is at a very tight angle near the goal line. The goalkeeper is covering the near post, and shooting from this position with defender D right on top of him (x≈4, y≈51) is extremely low-percentage — tight angle, keeper set, defender pressuring.\n\n- Teammate A is at (x≈7, y≈55) — that's actually behind/level with the ball carrier, slightly back and toward the far side. A is being tracked by G nearby but has some separation.\n\n- Teammate B is at (x≈9, y≈32) — this is the classic pullback/cutback position, central, arriving at the top of the six-yard box / penalty spot area. However, B has E (x≈7, y≈38), C (x≈4, y≈35), F (x≈10, y≈31) all clustered around that zone — that's heavily congested.\n\nLooking at the final frame and run-up: the ball carrier has beaten the line to the byline. The highest-value action from the byline is the cutback. A is positioned to receive a square/negative pass in space at the top corner of the box with a shooting angle, but that's away from goal.\n\nB is central in the danger zone but surrounded by three red defenders — a cutback there is contested.\n\nThe cutback to B is the textbook high-value chance (central, facing goal), but it's crowded. A is freer with more time but a poorer position. Given the shot is nearly impossible from this angle and B is swarmed, the cleaner ball is the pullback to A who has separation and can pick out the arriving runners or shoot.\n\nWeighing it: a shot is wasteful, B is congested and risky. A offers a safer, controlled option in space to sustain the attack and set up a better strike.\n\nANSWER: A"
+}

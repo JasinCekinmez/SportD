@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_CAN_GAME__066m41_Belgium_Tunga",
+  "game": "BEL_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "66:41",
+  "answer": "A",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0958,
+  "V_optimal": 0.146,
+  "V_chance": 0.1074,
+  "pct_of_optimal": 0.656,
+  "skill": -0.302,
+  "regret": 0.0502,
+  "human_regret": 0.0136,
+  "beat_player": false,
+  "margin": 0.0136,
+  "sd": 0.033,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__066m41_Belgium_Tunga_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__066m41_Belgium_Tunga_anon_map.png"
+  },
+  "options": {
+    "A": 0.0958,
+    "B": 0.0556,
+    "C": 0.146,
+    "SHOOT": 0.1324
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Run-Up:**\nThe sequence shows the attacking team moving the ball forward from left to right. The player on the ball is progressing toward the opponent's goal. Defensive pressure is building, with opponent's (red) closing in.\n\n**Analyzing the Final Frame & Player Map:**\n\nPosition of the ball carrier (gold star):\n- Located at approximately x=92, y=32\n- In the right half of the field, but still well outside the penalty area\n- Has just received the ball and is in space\n\nTeammate positions:\n- **A** (top right, x≈90, y≈43): Positioned high and wide, appears to be ahead but still outside the box\n- **B** (bottom right, x≈90, y≈17): Positioned wide and deep on the opposite flank\n- **C** (x≈95, y≈37): Very close, slightly ahead and to the right - appears to be in close proximity\n\nOpponent shape:\n- **Red defenders F, H, G** are clustered around x≈93-96, y≈32-37 - directly in front of the ball carrier\n- **Red D** (x≈87, y≈25): Central defender\n- Goalkeeper visible in net\n\n**Key Observations:**\n1. The ball carrier has space and time - not under immediate pressure\n2. **C** is very close and appears to be making a forward run, but is tightly marked by defenders F and H\n3. **A** is making a wide run in space to the upper right - clearly in yards of space\n4. The defense is compact around the ball and near the box\n5. Distance to goal from current position: approximately 13m - reasonable shooting range, but the angle is tight and defenders are blocking\n\n**Decision Logic:**\n- **SHOOT**: From 13m out with tight angle and defenders in the way - low probability of quality chance\n- **PASS to C**: Tightly marked, high turnover risk\n- **PASS to A**: Making a clear run into space on the flank. Wide position allows either a cutback opportunity or a better attacking position with time to process options. This creates numerical advantage and keeps the attack alive with better positioning.\n- **PASS to B**: Lateral pass, doesn't advance the attack meaningfully\n\nThe best option is to release **A** on the flank run. He has created space through intelligent movement and a pass here maintains possession while creating a better platform for a subsequent chance.\n\nANSWER: A"
+}

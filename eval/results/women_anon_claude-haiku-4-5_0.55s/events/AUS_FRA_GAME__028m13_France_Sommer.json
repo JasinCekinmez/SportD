@@ -1,0 +1,51 @@
+{
+  "uid": "AUS_FRA_GAME__028m13_France_Sommer",
+  "game": "AUS_FRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "28:13",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.004,
+  "V_optimal": 0.0285,
+  "V_chance": 0.0117,
+  "pct_of_optimal": 0.14,
+  "skill": -0.461,
+  "regret": 0.0245,
+  "human_regret": 0.0231,
+  "beat_player": false,
+  "margin": 0.0245,
+  "sd": 0.0106,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__028m13_France_Sommer_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__028m13_France_Sommer_anon_map.png"
+  },
+  "options": {
+    "B": 0.004,
+    "A": 0.0027,
+    "SHOOT": 0.0285
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Map & Field Position:**\n\nThe player on the ball (gold star) is positioned at approximately (10m, 6m) - very deep in the left side of the field, near the sideline and well below the halfway line. The team is attacking right to left (toward x=0).\n\n**Defensive Shape Analysis:**\n\nLooking at the opponent positions (red circles):\n- Multiple defenders (E, F, G, H, I, J) are clustered in the central and mid-field areas\n- The defense appears relatively compact and organized\n- There are no immediate defenders directly pressing the ball carrier\n\n**Available Passing Options:**\n\n1. **Player A** - positioned at approximately (5m, 2m) - deeper, further toward goal line, very narrow passing lane\n2. **Player B** - positioned at approximately (12m, 10m) - slightly forward and infield, more space around him\n\n**Space & Movement Analysis:**\n\nFrom the run-up frames, I can see:\n- The ball carrier has time and space to operate\n- Player B is in a more advanced position with better angles\n- The defensive block is concentrated in the middle of the field\n- There's no immediate shooting opportunity from this deep, narrow position (10m from goal, wide position, defenders between ball and goal)\n\n**Evaluation:**\n\nA shot from here would be:\n- Low-probability (very acute angle, 10+ meters from goal, wide position)\n- Easily blocked or wide\n- Wastes possession in a poor position\n\n**Pass to B:**\n- B is closer to goal, more centrally positioned\n- Better platform to create/shoot from\n- Maintains attacking momentum\n- B has space ahead with less pressure\n\n**Pass to A:**\n- Too narrow, doesn't advance the ball meaningfully\n- Retreats toward own goal line\n- Limits attacking options\n\n**Conclusion:**\n\nPlayer B is in the best position to receive and advance the attack. He's forward, infield, and can continue the play with purpose toward goal. A shot is premature and low-percentage from this deep, wide position.\n\nANSWER: B"
+}

@@ -1,0 +1,43 @@
+{
+  "uid": "JPN_CRC_GAME__037m13_Japan_Tanaka",
+  "game": "JPN_CRC_GAME",
+  "stratum": "medium_vaep",
+  "minute": "37:13",
+  "answer": "SHOOT",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0942,
+  "V_optimal": 0.1101,
+  "V_chance": 0.0769,
+  "pct_of_optimal": 0.856,
+  "skill": 0.521,
+  "regret": 0.0159,
+  "human_regret": 0.016,
+  "beat_player": true,
+  "margin": 0.016,
+  "sd": 0.0282,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/JPN_CRC_GAME__037m13_Japan_Tanaka_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/JPN_CRC_GAME__037m13_Japan_Tanaka_masked.png",
+    "player_map": "eval/prepped_women/JPN_CRC_GAME__037m13_Japan_Tanaka_anon_map.png"
+  },
+  "options": {
+    "A": 0.1101,
+    "B": 0.0729,
+    "C": 0.022,
+    "D": 0.0853,
+    "SHOOT": 0.0942
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a good, central position just inside the penalty area. Defender G is very close to her, but the player appears to have control of the ball.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The player is centrally located, about 12-15 yards from goal. While defender G is nearby, a quick shot to the far corner could bypass the keeper, who seems positioned to cover the near post. This is a direct attempt to score and doesn't require an additional pass through traffic.\n\n2.  **PASS to A:** Player A is to the left of the player on the ball, slightly deeper. However, there's a red defender (G) between the player on the ball and A, making a pass difficult and risky. Even if it reaches A, A would have to turn and shoot through a congested area.\n\n3.  **PASS to B:** Player B is much wider and deeper on the right side. A pass to B would take the ball away from the dangerous central area and reduce the immediate goal threat.\n\n4.  **PASS to C:** Player C is high and wide on the left, marked by defender F. A pass here would likely result in a cross or a very tight-angled shot, which is less optimal than a central shot.\n\n5.  **PASS to D:** Player D is deeper and to the right of the player on the ball, also marked by defender H. A pass to D would also move the ball away from the goal and involve D shooting through traffic.\n\nConsidering the immediate proximity to the goal, the central position, and the challenge of passing through a congested defense, the best option is for the player on the ball to take a direct shot. A quick strike could catch the goalkeeper and defense off guard.\n\nANSWER: SHOOT"
+}

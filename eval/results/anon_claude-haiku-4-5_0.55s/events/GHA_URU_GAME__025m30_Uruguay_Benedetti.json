@@ -1,0 +1,52 @@
+{
+  "uid": "GHA_URU_GAME__025m30_Uruguay_Benedetti",
+  "game": "GHA_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "25:30",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0333,
+  "V_optimal": 0.5135,
+  "V_chance": 0.1508,
+  "pct_of_optimal": 0.065,
+  "skill": -0.324,
+  "regret": 0.4802,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.4802,
+  "sd": 0.2369,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/GHA_URU_GAME__025m30_Uruguay_Benedetti/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__025m30_Uruguay_Benedetti/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__025m30_Uruguay_Benedetti/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__025m30_Uruguay_Benedetti/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__025m30_Uruguay_Benedetti/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__025m30_Uruguay_Benedetti/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__025m30_Uruguay_Benedetti/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__025m30_Uruguay_Benedetti/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__025m30_Uruguay_Benedetti/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/GHA_URU_GAME__025m30_Uruguay_Benedetti_masked.png",
+    "player_map": "eval/prepped/GHA_URU_GAME__025m30_Uruguay_Benedetti_anon_map.png"
+  },
+  "options": {
+    "D": 0.0301,
+    "C": 0.0333,
+    "B": 0.0264,
+    "SHOOT": 0.5135
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation systematically.\n\n**Reading the Defensive Shape:**\n- The on-ball player (gold star) is positioned around x=37, y=37 on the left side of the field\n- The defending team (red) has clustered defenders in the left channel: G, K at the top, and H, I, J in a tight pocket in the middle/lower area\n- The goalkeeper is positioned centrally\n\n**Assessing Available Passing Options:**\n\n**Option B:** Located at approximately x=3, y=37 - this is FAR back toward the goal line we're attacking FROM. This would be a backward pass that kills momentum and doesn't advance the attack. Poor choice.\n\n**Option C:** Located at approximately x=15, y=38 - still on the left flank but slightly deeper. The player appears relatively open compared to the congestion around the ball, but this is still a lateral/slightly backward movement that doesn't create immediate danger.\n\n**Option D:** Located at approximately x=18, y=27 - this player is deeper and appears to be in a more central position. However, D is still not in an advanced attacking position and would require further play development.\n\n**Shooting Analysis:**\nFrom x=37, y=37, the shot would be from approximately 27-30 meters from goal (x=0). This is long range and the goalkeeper has a clear view. The shot doesn't appear high-percentage given the distance and goalkeeper positioning.\n\n**The Key Insight:**\nLooking at the defensive setup, the congestion on the left (where the ball is) is significant with defenders G, K, H, I, J all tightly packed. However, none of the passing options (B, C, D) are in truly advanced positions that would create an immediate scoring threat.\n\nThat said, **C is the most progressive option**. C is:\n- The only option moving toward the goal (left/forward trajectory)\n- Positioned to receive in a relatively open pocket compared to the chaos around the current ball position\n- Could potentially continue the attack with a better angle after receiving\n\nThe alternatives (B is backward, D is too deep) and shooting (low percentage from distance with goalkeeper ready) are inferior.\n\n**ANSWER: C**"
+}

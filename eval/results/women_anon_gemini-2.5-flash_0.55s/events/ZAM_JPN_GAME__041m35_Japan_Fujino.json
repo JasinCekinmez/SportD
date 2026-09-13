@@ -1,0 +1,43 @@
+{
+  "uid": "ZAM_JPN_GAME__041m35_Japan_Fujino",
+  "game": "ZAM_JPN_GAME",
+  "stratum": "low_vaep",
+  "minute": "41:35",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0091,
+  "V_optimal": 0.073,
+  "V_chance": 0.0091,
+  "pct_of_optimal": 0.125,
+  "skill": -0.0,
+  "regret": 0.0639,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0604,
+  "sd": 0.0239,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ZAM_JPN_GAME__041m35_Japan_Fujino_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ZAM_JPN_GAME__041m35_Japan_Fujino_masked.png",
+    "player_map": "eval/prepped_women/ZAM_JPN_GAME__041m35_Japan_Fujino_anon_map.png"
+  },
+  "options": {
+    "D": 0.0096,
+    "C": 0.0071,
+    "B": 0.0126,
+    "A": 0.0072,
+    "SHOOT": 0.0091
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is positioned just outside the penalty area on the left side, slightly wide but with a clear sight of the goal. There is no immediate defender pressing him directly, giving him a moment of space to make a decision.\n\nLet's evaluate the passing options:\n*   **PASS to A:** Player A is inside the box but heavily marked by opponent K and F. The passing lane is tight and there's a high risk of interception or immediate loss of possession upon receiving the ball in such a congested area.\n*   **PASS to B:** Player B is inside the box but is marked by opponent H, who is directly between the ball handler and B. Opponent L is also nearby, making a pass to B very risky and likely to be intercepted.\n*   **PASS to C:** Player C is deep inside the box near the goal line, in a very acute and crowded position. Passing to C would be difficult and even if successful, it's unlikely to lead to a clear scoring chance. Opponent G is also marking C.\n*   **PASS to D:** Player D is centrally located but is directly marked by opponent J. The passing lane is completely blocked, making a pass to D impossible.\n\nGiven that all immediate passing options are either heavily marked, have blocked lanes, or lead to a low-probability scoring situation, the most direct and potentially effective option is to shoot. The player on the ball has a moment of space and a relatively clear path to goal, albeit from a slightly acute angle. A well-placed shot could trouble the goalkeeper and offers the best chance to score or force a save/rebound, without giving away possession cheaply to the defense.\n\nANSWER: SHOOT"
+}

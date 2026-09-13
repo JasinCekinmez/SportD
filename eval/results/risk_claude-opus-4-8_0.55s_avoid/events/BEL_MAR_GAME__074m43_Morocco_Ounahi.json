@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_MAR_GAME__074m43_Morocco_Ounahi",
+  "game": "BEL_MAR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "74:43",
+  "answer": "B",
+  "astar": "A",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0305,
+  "V_optimal": 0.0357,
+  "V_chance": 0.0201,
+  "pct_of_optimal": 0.854,
+  "skill": 0.667,
+  "regret": 0.0052,
+  "human_regret": 0.0051,
+  "beat_player": false,
+  "margin": 0.0051,
+  "sd": 0.0125,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__074m43_Morocco_Ounahi_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__074m43_Morocco_Ounahi_anon_map.png"
+  },
+  "options": {
+    "C": 0.0077,
+    "B": 0.0305,
+    "A": 0.0357,
+    "SHOOT": 0.0065
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this counter-attacking situation carefully.\n\n**Reading the situation:**\n- The player on the ball (star) is at about x=35, y=53, attacking right-to-left toward goal at x=0.\n- This is a fast Spanish counter-attack (the run-up shows a player carrying the ball through midfield with defenders scrambling back).\n- The team is heavily outnumbered in the attacking third right now — red defenders (D, E, F, G, I, H, J, M) are dense around the box.\n\n**Teammates available:**\n- **A** is at x=23, y=43 — advanced, near the top of the box, but tightly surrounded by red D, E, F, I. Passing there is into heavy traffic.\n- **B** is at x=24, y=28 — advanced and to the left, near red H, but has some space to his side. He's the deepest-advanced attacker with room to receive.\n- **C** is at x=33, y=68 — wide, roughly level with the ball carrier, near red J. A safe lateral/backward outlet but doesn't progress much.\n\n**Assessment:**\nThe star is still around midfield/just inside the attacking half. The defence is compact and numerically superior. Playing to A means threading into a cluster of four defenders — high turnover risk. Shooting is impossible from ~35m with bodies everywhere.\n\nC is the secure retention ball — wide, keeps possession, lets the attack reset. But B is more progressive: he's further forward with space on the left flank, and only H is near him. A pass into B's channel keeps the move alive and stretches a compact block toward the wing where there's more room, without the crowded risk of the A pass.\n\nGiven B has space and is an advancing runner on the counter, and the ball can be played into his path away from the congested central cluster, that's the better balance of security and progression.\n\nANSWER: B"
+}

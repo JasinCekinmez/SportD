@@ -1,0 +1,42 @@
+{
+  "uid": "ZAM_JPN_GAME__074m47_Japan_Endo",
+  "game": "ZAM_JPN_GAME",
+  "stratum": "high_vaep",
+  "minute": "74:47",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0834,
+  "V_optimal": 0.0834,
+  "V_chance": 0.0399,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0481,
+  "beat_player": true,
+  "margin": 0.0481,
+  "sd": 0.0232,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ZAM_JPN_GAME__074m47_Japan_Endo_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ZAM_JPN_GAME__074m47_Japan_Endo_masked.png",
+    "player_map": "eval/prepped_women/ZAM_JPN_GAME__074m47_Japan_Endo_anon_map.png"
+  },
+  "options": {
+    "C": 0.0202,
+    "B": 0.0352,
+    "A": 0.0208,
+    "SHOOT": 0.0834
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (E) is in a prime scoring position, just outside the six-yard box, with a good, central angle to the goal. While there are two defenders (D and G) directly in front of him, and other defenders (H, F) also centrally located, E has a moment of space to take a shot.\n\nLet's analyze the options:\n\n1.  **SHOOT:**\n    *   **Pros:** E is very close to goal, offering the most direct and immediate threat. A powerful or well-placed shot could still find a path through the defenders, lead to a deflection, or be too quick for the goalkeeper. Even if blocked, it could result in a rebound for a teammate, a corner kick, or simply create chaos in the defense. This option aligns with \"score soon.\"\n    *   **Cons:** The presence of defenders D and G in the direct shooting lane means there's a high chance of the shot being blocked, potentially leading to a loss of possession if the opponents clear effectively.\n\n2.  **PASS to B:**\n    *   **Pros:** Teammate B is also inside the penalty area, in a good, slightly wider, but still central position. If the pass reaches B, B would have a good opportunity to shoot.\n    *   **Cons:** The passing lane from E to B is highly congested. Multiple defenders (D, G, I, J) are in the vicinity, making a successful pass through traffic very risky. An intercepted pass would be \"giving the ball away cheaply.\"\n\n3.  **PASS to A:**\n    *   **Pros:** Teammate A is completely unmarked and in a lot of space outside the penalty area. A successful pass to A is highly probable, ensuring possession is retained.\n    *   **Cons:** Passing to A moves the ball further away from the goal and to a wider angle, making a direct shot on goal less threatening than E's current position. While safe for possession, it would likely delay a scoring opportunity and might not lead to a goal \"soon,\" as A would need to advance or make another pass/cross.\n\n**Conclusion:**\n\nGiven the objective to \"score soon without giving the ball away cheaply,\" E's position demands an immediate, direct threat. While the shot is not guaranteed to score due to the defenders, it represents the highest immediate scoring potential compared to the alternatives. A pass to B is too risky due to the crowded passing lane, and a pass to A, while safe, moves the ball away from the immediate danger zone, reducing the chance to score \"soon.\" A direct shot, even through traffic, carries a higher expected value in terms of an immediate goal attempt (either directly, via deflection, or rebound) than attempting a risky pass or a less threatening pass.\n\nThe most aggressive and direct approach to \"score soon\" from this highly threatening position is to take the shot.\n\nANSWER: SHOOT"
+}

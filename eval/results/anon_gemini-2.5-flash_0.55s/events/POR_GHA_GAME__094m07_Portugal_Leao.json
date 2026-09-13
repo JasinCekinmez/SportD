@@ -1,0 +1,42 @@
+{
+  "uid": "POR_GHA_GAME__094m07_Portugal_Leão",
+  "game": "POR_GHA_GAME",
+  "stratum": "high_vaep",
+  "minute": "94:07",
+  "answer": "A",
+  "astar": "B",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0625,
+  "V_optimal": 0.2452,
+  "V_chance": 0.1287,
+  "pct_of_optimal": 0.255,
+  "skill": -0.568,
+  "regret": 0.1827,
+  "human_regret": 0.0978,
+  "beat_player": false,
+  "margin": 0.0978,
+  "sd": 0.0683,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_GHA_GAME__094m07_Portugal_Leao_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_GHA_GAME__094m07_Portugal_Leao_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__094m07_Portugal_Leão_anon_map.png"
+  },
+  "options": {
+    "A": 0.0625,
+    "B": 0.2452,
+    "C": 0.1474,
+    "SHOOT": 0.0597
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (C, gold star) is under immediate and heavy pressure from two opponents (F and H) directly in front and slightly to his left. A shot from this position is highly likely to be blocked, resulting in a cheap turnover.\n\nLet's evaluate the passing options:\n*   **Pass to B:** Teammate B is tightly marked by opponent I and is in a very wide and deep position, close to the byline. A pass to B would be high risk, likely intercepted or going out of play, and would offer a very poor angle for B to score if he did receive it.\n*   **Pass to A:** Teammate A is positioned wider left, outside the immediate congested area. While he is further from the goal than C, he is relatively unmarked and has space to receive the ball. A pass to A would relieve the immediate pressure on C, retain possession, and allow the team to recycle the attack from a less crowded area. From A's position, he could then look to cross, dribble, or play a pass back into a more central attacking zone. This option prioritizes maintaining possession and building a quality chance over a low-percentage shot or high-risk pass.\n\nGiven the immediate pressure on C, taking a shot would be a low-percentage play that risks turning over possession. Passing to B is too risky and doesn't improve the team's scoring chances significantly. Passing to A is the safest option that keeps the ball in a dangerous area and allows the team to continue developing their attack.\n\nANSWER: A"
+}

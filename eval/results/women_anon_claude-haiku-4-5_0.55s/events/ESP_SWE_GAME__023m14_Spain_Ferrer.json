@@ -1,0 +1,51 @@
+{
+  "uid": "ESP_SWE_GAME__023m14_Spain_Ferrer",
+  "game": "ESP_SWE_GAME",
+  "stratum": "medium_vaep",
+  "minute": "23:14",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0211,
+  "V_optimal": 0.0555,
+  "V_chance": 0.0423,
+  "pct_of_optimal": 0.38,
+  "skill": -1.599,
+  "regret": 0.0344,
+  "human_regret": 0.0026,
+  "beat_player": false,
+  "margin": 0.0053,
+  "sd": 0.0139,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__023m14_Spain_Ferrer/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__023m14_Spain_Ferrer/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__023m14_Spain_Ferrer/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__023m14_Spain_Ferrer/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__023m14_Spain_Ferrer/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__023m14_Spain_Ferrer/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__023m14_Spain_Ferrer/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__023m14_Spain_Ferrer/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__023m14_Spain_Ferrer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__023m14_Spain_Ferrer_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__023m14_Spain_Ferrer_anon_map.png"
+  },
+  "options": {
+    "A": 0.0502,
+    "B": 0.0211,
+    "SHOOT": 0.0555
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Situation:**\n\nFrom the player map, the on-ball player (gold star marked as G) is positioned in the right side of the attacking third, approximately at x=100, y=18.\n\n**Defensive Shape:**\n- Red defenders D, E, P, C, F, H are clustered around the penalty area\n- The defense is compact and organized around the goal\n- Defenders are positioned between the ball and goal\n\n**Analyzing Available Passes:**\n\n**Option A (blue circle, left-center area around x=55, y=23):**\n- A is deep in midfield, well behind the ball\n- Passing to A would move the ball backward/sideways\n- This breaks momentum and allows defenders to reset\n- Not a progressive option for immediate scoring\n\n**Option B (blue circle, upper right around x=95, y=35):**\n- B is positioned higher up the field, outside the penalty area\n- B appears to have some space but is still marked/covered by defenders\n- A pass to B would need to travel laterally\n- B would then need another touch to create a shot - gives defenders time to close\n\n**Shooting Option:**\n- The ball is at the right side of the box (x≈100)\n- The goalkeeper is positioned in goal\n- Multiple defenders (C, F, H, G) are between the shooter and goal\n- The angle is tight and tight-side is well-defended\n- Defenders are actively blocking shooting lanes\n\n**Key Observation:**\nLooking at the run-up frames, the attacking movement has created a crowded penalty box. The defenders have compressed the space well. However, the player on the ball is in a dangerous advanced position on the right side - this is typically a shooting opportunity when well-positioned.\n\nBut the problem is clear: defenders F, H, and others are tightly packed and blocking direct shooting lines. Neither pass option (A or B) offers a clear, immediate high-probability chance either.\n\nGiven the congested penalty area and tight defensive shape, **passing to B** is the better option because:\n- B is in a more advanced position than A\n- B has potential space to receive and create space for a subsequent action\n- A is too deep and would waste the attacking momentum\n\nHowever, if forced to evaluate realistically: **B** offers the best chance to maintain attacking pressure with ball retention.\n\nANSWER: B"
+}

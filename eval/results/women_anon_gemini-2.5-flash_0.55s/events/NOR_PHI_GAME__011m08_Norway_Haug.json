@@ -1,0 +1,43 @@
+{
+  "uid": "NOR_PHI_GAME__011m08_Norway_Haug",
+  "game": "NOR_PHI_GAME",
+  "stratum": "low_vaep",
+  "minute": "11:08",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1658,
+  "V_optimal": 0.1658,
+  "V_chance": 0.0586,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1137,
+  "sd": 0.0644,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/NOR_PHI_GAME__011m08_Norway_Haug_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/NOR_PHI_GAME__011m08_Norway_Haug_masked.png",
+    "player_map": "eval/prepped_women/NOR_PHI_GAME__011m08_Norway_Haug_anon_map.png"
+  },
+  "options": {
+    "A": 0.0298,
+    "C": 0.0361,
+    "D": 0.0521,
+    "E": 0.0091,
+    "SHOOT": 0.1658
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in an extremely dangerous position, practically on the goal line, slightly to the right of the center of the goal. While there are a significant number of red defenders swarming the immediate area around the ball, the proximity to the goal is paramount.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The player is at point-blank range. Even with multiple defenders in the way (G, H, I, K, L are all very close), a powerful shot might find a gap, deflect off a defender and go in, or create a rebound for a follow-up shot. Given the chaotic nature of the situation and the extreme closeness to goal, this is the most direct attempt to score. The shot would be aimed at the goal, and while there's a high chance of it being blocked, it also has the highest potential for an immediate goal in a scramble.\n\n2.  **PASS to A:** Player A is inside the penalty area on the left side, slightly less congested than the gold star's position, but still has red players between her and the goal. A pass to A would be a difficult, horizontal pass across a very crowded six-yard box. If it reaches A, A would still need to take a shot from a tight angle or attempt a cut-back through more traffic. It's not a clearly superior scoring opportunity.\n\n3.  **PASS to C or D:** Both C and D are much deeper, outside the penalty area, and relatively open. A pass to either C or D would be a layoff, moving the ball *away* from the immediate danger zone and retreating the attack. While they would have space, any shot from C or D would be from a much greater distance, making it a lower percentage chance than the gold star's current position. This would abandon a prime scoring chance.\n\n4.  **PASS to E:** Player E is too far upfield to be relevant for an immediate scoring play.\n\nConsidering the chaos and the very close proximity to the goal, the best option is to take the shot. Despite the congestion, the player is practically on the goal line, and a quick, powerful strike is the most direct way to attempt to score or create a dangerous rebound. Any pass would be difficult to execute and would likely not lead to a better immediate scoring opportunity, or it would retreat the attack from a high-leverage position.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,43 @@
+{
+  "uid": "BRA_SRB_GAME__045m35_Brazil_Belloli",
+  "game": "BRA_SRB_GAME",
+  "stratum": "low_vaep",
+  "minute": "45:35",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1392,
+  "V_optimal": 0.1392,
+  "V_chance": 0.0451,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1054,
+  "sd": 0.0563,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BRA_SRB_GAME__045m35_Brazil_Belloli_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BRA_SRB_GAME__045m35_Brazil_Belloli_masked.png",
+    "player_map": "eval/prepped/BRA_SRB_GAME__045m35_Brazil_Belloli_anon_map.png"
+  },
+  "options": {
+    "A": 0.0103,
+    "B": 0.0089,
+    "C": 0.0338,
+    "D": 0.0331,
+    "SHOOT": 0.1392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (H) is in a central attacking position, just inside the penalty area. However, he is immediately under pressure from opponent E, who is closing down his space for a shot.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** H is in a shooting zone. While opponent E is closing in and likely to block, a quick shot could still find a way through the congested area or catch the goalkeeper off guard. This is the most direct path to scoring *soon*. The risk of it being blocked is high, but the potential reward is immediate.\n\n2.  **PASS to A:** Teammate A is wide on the left and deeper, marked by opponent F. A pass here would move the ball away from the goal and a dangerous central area. It wouldn't lead to scoring *soon* and might allow the defense to regroup.\n\n3.  **PASS to B:** Teammate B is very close to the goal, but appears to be in an offside position relative to the last defender (G). Even if not offside, B is tightly marked by G, making a clean reception and shot extremely difficult. A pass here carries a very high risk of being called offside or intercepted/blocked, thus giving the ball away cheaply.\n\n4.  **PASS to C:** Teammate C is also very close to the goal and appears to be in an offside position, tightly marked by G. Similar to B, a pass to C is high risk for offside or interception, leading to a cheap turnover.\n\n5.  **PASS to D:** Teammate D is slightly behind H, to his right, and is marked by opponent I. A pass to D would be backwards or sideways, moving the ball away from the most dangerous area. It wouldn't create an immediate scoring opportunity and is not a \"score soon\" option.\n\n**Conclusion:**\nGiven the immediate pressure on H and the lack of clear passing options to teammates who are both onside and in a position to score *soon* without being tightly marked, a shot is the best choice. While opponent E is closing in to block, H's position inside the box makes a quick shot the most direct and aggressive option to help the team score soon. The passes to B and C are too risky due to offside and tight marking. Passes to A and D move the ball away from danger and do not fulfil the \"score soon\" criteria.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,50 @@
+{
+  "uid": "BRA_PAN_GAME__072m36_Brazil_Ferraz",
+  "game": "BRA_PAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "72:36",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0071,
+  "V_optimal": 0.0736,
+  "V_chance": 0.0273,
+  "pct_of_optimal": 0.096,
+  "skill": -0.436,
+  "regret": 0.0665,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0506,
+  "sd": 0.0279,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/BRA_PAN_GAME__072m36_Brazil_Ferraz/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__072m36_Brazil_Ferraz/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__072m36_Brazil_Ferraz/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__072m36_Brazil_Ferraz/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__072m36_Brazil_Ferraz/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__072m36_Brazil_Ferraz/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped_women/BRA_PAN_GAME__072m36_Brazil_Ferraz_masked.png",
+    "player_map": "eval/prepped_women/BRA_PAN_GAME__072m36_Brazil_Ferraz_anon_map.png"
+  },
+  "options": {
+    "A": 0.0103,
+    "B": 0.0071,
+    "C": 0.0223,
+    "D": 0.0231,
+    "SHOOT": 0.0736
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The star player is at roughly x=88, y=25, inside the penalty area but surrounded by defenders (F, I, J, H all very close). Let me assess.\n\n**Shooting:** The star is heavily crowded — F, I, J are right on top of the ball, and H is just below. There's a keeper (L) on the goal line. A shot from here would almost certainly be blocked by the ring of red shirts immediately around the ball. Poor option.\n\n**Passes available (A, B, C, D):**\n- **A and B** are back around x=76–80, y=32–35, near the top of the box. They're free of immediate pressure but facing away from goal and would receive a backward/square pass under no immediate threat — safe but not incisive.\n- **C** is right beside the star at x=85, y=26, but also inside the cluster of defenders — a pass there just transfers the same crowded problem.\n- **D** isn't clearly plotted / not a strong option.\n\nGiven the star is boxed in and can't shoot cleanly or turn, the smart choice is to relieve pressure by laying the ball back to a supporting teammate in space who can then pick a better angle or switch play. **B** (or A) is open at the top of the box. B is slightly more central and better positioned to receive, keep possession, and reset the attack with vision of the whole box.\n\nPassing back to B keeps the ball, avoids the near-certain block/turnover from shooting into a wall of defenders, and lets Brazil attack a still-disorganized defense from a cleaner angle.\n\nANSWER: B"
+}

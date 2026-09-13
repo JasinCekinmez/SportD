@@ -1,0 +1,53 @@
+{
+  "uid": "ENG_FRA_GAME__076m23_France_Giroud",
+  "game": "ENG_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "76:23",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.2512,
+  "V_optimal": 0.2512,
+  "V_chance": 0.0968,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1399,
+  "sd": 0.0951,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_FRA_GAME__076m23_France_Giroud_masked.png",
+    "player_map": "eval/prepped/ENG_FRA_GAME__076m23_France_Giroud_anon_map.png"
+  },
+  "options": {
+    "D": 0.019,
+    "C": 0.0582,
+    "B": 0.0441,
+    "A": 0.1113,
+    "SHOOT": 0.2512
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball, marked by the gold star, is in a tight, congested area just outside the penalty box, with multiple defenders (red circles) surrounding him. The key is to identify the most dangerous and available option immediately.\n\n**Analysis of the Situation:**\n- **Defensive Pressure:** There are at least 4-5 defenders (red circles) in close proximity, forming a compact wall. Players E, F, G, H, I, J are all within 5 meters of the ball carrier, indicating heavy pressure. The defenders are not in a predictable, static formation; they are actively closing in, which makes a simple pass risky.\n- **Available Teammates (Blue Circles):** \n    - **A, B, C, D** are all relatively far away, positioned in the midfield or beyond the penalty area. The closest teammate, **D**, is about 15 meters away and not in a position to receive a through ball or make an immediate run into space.\n    - **E, F, G, H, I, J** are the closest teammates, but they are all either already covered by defenders or are themselves in a position to be tackled if the ball is passed to them. For example, **F** is directly in front of the ball carrier and is being covered by **H** and **I**. **E** is to the side but is also under pressure from **G** and **H**.\n- **Space and Opportunity:** There is no clear, unmarked space in the penalty area for a teammate to run into. The only viable option is to shoot. The goalkeeper is positioned centrally, but the angle is tight. A shot from this position is likely to be a low, driven shot into the bottom corner, which is the most dangerous option.\n- **Comparison to Passing:** Passing to **A, B, C, D** would likely result in the ball being intercepted by a defender who is already positioned to cut off the pass. Passing to **E, F, G, H, I, J** would likely result in a turnover, as they are all under pressure and would be tackled before they can get the ball.\n\n**Conclusion:**\nThe best option is to **SHOOT**. The defenders are too close to allow for a safe pass, and there are no clear, unmarked spaces for teammates to run into. A shot from this position is the most dangerous option and is likely to beat the goalkeeper.\n\nANSWER: SHOOT"
+}

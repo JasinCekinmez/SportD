@@ -1,0 +1,43 @@
+{
+  "uid": "WAL_IRN_GAME__028m47_Wales_Moore",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "28:47",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0392,
+  "V_optimal": 0.0392,
+  "V_chance": 0.0117,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0133,
+  "beat_player": true,
+  "margin": 0.0304,
+  "sd": 0.0139,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/WAL_IRN_GAME__028m47_Wales_Moore_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__028m47_Wales_Moore_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__028m47_Wales_Moore_anon_map.png"
+  },
+  "options": {
+    "A": 0.0021,
+    "B": 0.0066,
+    "C": 0.0016,
+    "D": 0.0088,
+    "SHOOT": 0.0392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Player K (gold star) is in a prime attacking position, just inside the penalty box, slightly to the right of the center. The team is attacking left to right.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** Player K is well-positioned for a shot. While there are red defenders in the box (J, G, C, I), none are directly blocking K's path to goal at this precise moment. Opponent J is marking D, and the cluster of G, C, I is further back and to the left. The goalkeeper (L) is in position, but K has a reasonable angle to aim for the corners. This is a direct goal-scoring opportunity from a good location.\n\n2.  **PASS to A:** Player A is very far back, near the center circle. A pass to A would be a backward pass, losing all momentum of the attack and moving the ball away from the opponent's goal. This is not a beneficial option for scoring soon.\n\n3.  **PASS to B:** Player B is high and wide on the left flank, outside the penalty area. A pass to B would be a long, cross-field pass. While B appears unmarked, receiving the ball here would require B to either cut inside against retreating defenders or attempt a cross, which would allow the defense to reorganize. This significantly reduces the immediate goal threat.\n\n4.  **PASS to D:** Player D is inside the box, more central than K, but is tightly marked by opponent J. A pass to D would likely result in D being immediately dispossessed or forced to make a difficult play under pressure, and D's angle is not as favorable as K's.\n\n**Conclusion:**\nPlayer K is in the best position among his teammates to take an immediate shot. The shot is direct, from inside the box, and provides the highest chance of scoring without relinquishing possession or allowing the defense to recover. Passing to A or B would slow down the attack, and passing to D would put D under immediate pressure in a less advantageous position.\n\nANSWER: SHOOT"
+}

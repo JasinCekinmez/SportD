@@ -1,0 +1,53 @@
+{
+  "uid": "ENG_FRA_GAME__076m23_France_Giroud",
+  "game": "ENG_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "76:23",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.1113,
+  "V_optimal": 0.2512,
+  "V_chance": 0.0968,
+  "pct_of_optimal": 0.443,
+  "skill": 0.094,
+  "regret": 0.1399,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1399,
+  "sd": 0.0951,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/ENG_FRA_GAME/low_vaep/labeled_image/076m23_France_Giroud.png",
+    "player_map": "annotation_videos/ENG_FRA_GAME/low_vaep/labeled_image/076m23_France_Giroud.png"
+  },
+  "options": {
+    "D": 0.019,
+    "C": 0.0582,
+    "B": 0.0441,
+    "A": 0.1113,
+    "SHOOT": 0.2512
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given images and the labeled frame.\n\n1. **Understanding the Situation**: The images provided show a sequence of events leading up to the moment the player on the ball makes a decision. The labeled frame gives us a clear view of the positions of all players at that instant.\n\n2. **Analyzing the Labeled Frame**: \n   - The player on the ball (gold dot) is labeled as \"I\".\n   - The goalkeeper is \"E\".\n   - The defenders are positioned in front of the goal, with some closer to the goalkeeper and others further away.\n   - Teammates \"A\", \"C\", and \"D\" are visible and potentially in positions to receive a pass.\n\n3. **Assessing Options**:\n   - **PASS to A**: \"A\" is relatively close to the goal and appears to be in a good position to potentially score or create a scoring opportunity. However, there are defenders nearby.\n   - **PASS to C**: \"C\" is further away from the goal but seems to have space. The pass would need to be long and accurate.\n   - **PASS to D**: \"D\" is also further away and appears to be in a less advantageous position compared to \"C\".\n   - **SHOOT**: The player on the ball (\"I\") has a clear sight of the goal and is relatively close. The goalkeeper (\"E\") is positioned but not directly in front of \"I\".\n\n4. **Decision Making**:\n   - The player on the ball is in a central position, relatively close to the goal, and has a clear opportunity to shoot.\n   - The defenders are spread out, but there are several between \"I\" and the goal.\n   - \"A\" is the closest teammate to the goal and is in a potentially scoring position if he can receive the ball.\n\n5. **Choosing the Best Action**:\n   - Shooting directly might not be the best option due to the presence of defenders and the goalkeeper.\n   - Passing to \"A\" could be a good option as \"A\" is closer to the goal and potentially in a better position to score.\n\n6. **Conclusion**:\n   - Given the position of \"A\" and the presence of defenders, passing to \"A\" seems like a viable option. It allows for a potential scoring chance while avoiding a difficult shot through multiple defenders.\n\n7. **Final Decision**:\n   - The best action is to pass to \"A\" because it creates a scoring opportunity with a relatively high degree of control over the outcome.\n\nANSWER: A"
+}

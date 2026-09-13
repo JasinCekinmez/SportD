@@ -1,0 +1,43 @@
+{
+  "uid": "GHA_URU_GAME__003m29_Uruguay_Colmán",
+  "game": "GHA_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "3:29",
+  "answer": "C",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0073,
+  "V_optimal": 0.0516,
+  "V_chance": 0.0085,
+  "pct_of_optimal": 0.141,
+  "skill": -0.028,
+  "regret": 0.0443,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0377,
+  "sd": 0.0163,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/GHA_URU_GAME__003m29_Uruguay_Colman_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/GHA_URU_GAME__003m29_Uruguay_Colman_masked.png",
+    "player_map": "eval/prepped/GHA_URU_GAME__003m29_Uruguay_Colmán_anon_map.png"
+  },
+  "options": {
+    "D": 0.0074,
+    "C": 0.0073,
+    "B": 0.0079,
+    "A": 0.014,
+    "SHOOT": 0.0059
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central position, but very far from the opponent's goal (approximately 43 meters).\n\nLet's evaluate the options:\n\n1.  **SHOOT:** A shot from this distance in open play is highly speculative and has a very low probability of success. It's too far to be considered a viable option for scoring soon without giving the ball away cheaply. The risk of the shot being blocked, going wide, or being easily saved is very high.\n\n2.  **PASS to A:** Teammate A is deep in the box, but is tightly marked by opponent E, with opponent H also in close proximity. Additionally, opponent I is between the ball carrier and A, making a pass difficult and risky. If the pass reaches A, he would be under immediate pressure with a poor angle for a shot or cross. This is a high-risk pass.\n\n3.  **PASS to B:** Teammate B is significantly behind and to the right of the ball carrier, deep in the midfield. A pass to B would be a backward pass, effectively resetting the attack and moving the ball away from the goal. This does not help the team score *soon*.\n\n4.  **PASS to D:** Teammate D is ahead and slightly to the right of the ball carrier, but is tightly marked by opponent K. A pass to D would be risky and could easily be intercepted or lead to D losing possession under pressure.\n\n5.  **PASS to C:** Teammate C is wide on the right flank, ahead of the ball carrier, and crucially, **completely unmarked**. He has significant space to receive the ball and advance. While this pass takes the ball wide, it allows the team to retain possession in an advanced area and build a new attacking move, likely involving a cross or a dribble into a more dangerous position. Given the lack of clear, direct threats to goal from the current position and the tight marking on other central options, passing to the unmarked C is the safest way to continue the attack without giving the ball away cheaply, thereby setting up a potential scoring opportunity soon.\n\nConsidering the objective to \"score soon without giving the ball away cheaply,\" the pass to C, who is unmarked and in space, is the most prudent choice to maintain the attack and create a follow-up opportunity.\n\nANSWER: C"
+}

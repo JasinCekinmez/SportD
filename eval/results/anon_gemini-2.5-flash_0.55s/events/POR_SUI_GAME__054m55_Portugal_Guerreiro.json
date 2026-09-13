@@ -1,0 +1,43 @@
+{
+  "uid": "POR_SUI_GAME__054m55_Portugal_Guerreiro",
+  "game": "POR_SUI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "54:55",
+  "answer": "B",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.1512,
+  "V_optimal": 0.1719,
+  "V_chance": 0.134,
+  "pct_of_optimal": 0.88,
+  "skill": 0.454,
+  "regret": 0.0207,
+  "human_regret": 0.0167,
+  "beat_player": false,
+  "margin": 0.0167,
+  "sd": 0.0312,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_SUI_GAME__054m55_Portugal_Guerreiro_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_SUI_GAME__054m55_Portugal_Guerreiro_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__054m55_Portugal_Guerreiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.082,
+    "B": 0.1512,
+    "C": 0.1719,
+    "D": 0.1097,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, F) is in a central position inside the penalty area but is under immediate pressure from two red defenders (G and H) who are tightly marking him. Another red defender (E) is positioned to block a direct shot towards the goal. Attempting a shot from this congested position is a low-percentage option, likely to be blocked or saved easily by the goalkeeper.\n\nLet's evaluate the passing options:\n*   **PASS to A:** Teammate A is positioned wide on the left, outside the penalty box. A pass to A would be long and would move the ball away from the central attacking zone, likely reducing the immediate goal threat and allowing the defense to regroup. This is not the best option to score soon.\n*   **PASS to C:** Teammate C is deeper than F and B, also inside the box but surrounded by red defenders (G and D are nearby). A backward pass to C would be into a crowded area and further away from the goal, diminishing the attacking momentum.\n*   **PASS to D:** Teammate D is clearly in an offside position, ahead of the last defender (I) and the goalkeeper. A pass to D would result in an offside call and possession loss. This is not a viable option.\n*   **PASS to B:** Teammate B is positioned centrally, slightly behind and to the left of F, also inside the penalty box. While there are red defenders in the vicinity, B has a relative pocket of space compared to F, who is being actively closed down. A short, quick pass to B would put him in a position facing the goal with potentially more time and space to take a shot or make another play. B could receive the ball, turn, and shoot, or attempt to create a better angle. This option maintains possession in a highly dangerous area and offers a better chance of generating a goal-scoring opportunity than F's constrained shot.\n\nConsidering the immediate pressure on F and the low probability of a successful shot, a pass to B is the most strategic choice. It moves the ball away from immediate pressure while keeping it in a threatening area, potentially creating a better opening for B or allowing the attack to develop further.\n\nThe final decision is to pass to B.\n\nANSWER: B"
+}

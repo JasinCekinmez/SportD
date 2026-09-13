@@ -1,0 +1,53 @@
+{
+  "uid": "ENG_FRA_GAME__076m23_France_Giroud",
+  "game": "ENG_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "76:23",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.2512,
+  "V_optimal": 0.2512,
+  "V_chance": 0.0968,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1399,
+  "sd": 0.0951,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_FRA_GAME__076m23_France_Giroud_masked.png",
+    "player_map": "eval/prepped/ENG_FRA_GAME__076m23_France_Giroud_anon_map.png"
+  },
+  "options": {
+    "D": 0.019,
+    "C": 0.0582,
+    "B": 0.0441,
+    "A": 0.1113,
+    "SHOOT": 0.2512
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment carefully.\n\n**Reading the situation:**\nThe gold star player is in the penalty area, roughly 6-8m from goal, in a very congested area. Looking at the map, the ball carrier is surrounded by red opponents (E, F, V, J, I all immediately adjacent) with the goal to the left (x=0).\n\n**Position of the ball carrier:**\nThe star is very close to goal (around x=8, y=34), essentially in the heart of the box. However, he is heavily crowded - opponents E, F, I, J are all within a couple meters.\n\n**Teammate options:**\n- **A** - just behind/beside the star (x~6, y~39), also tightly marked, in the crowd\n- **B** - up near the goal line (x~7, y~45), marked by H, very congested near-post area\n- **C** - lower position (x~9, y~27), on the edge of the crowd but has red G right next to him\n- **D** - furthest out (x~22, y~48), open in space but facing away from goal, further from the action\n\n**Assessing a shot:**\nThe star is central and very close to goal. Despite the congestion, from this distance being in front of goal with the keeper (from the frames) positioned near the far post, a quick shot could find a gap or force a deflection/rebound. The last frame shows the ball just having been struck toward goal with bodies scattered - this appears to be a scramble/goalmouth situation.\n\n**Why shoot beats passing:**\n- Passing to A, B, or C keeps the ball in the same congested cluster with defenders all around - high turnover risk and no cleaner angle.\n- D is open but pulling away from goal, killing the attacking momentum in a moment where the ball carrier is already in a prime shooting position central to goal.\n- From this range, centrally located, the highest-value action is to get a shot away before defenders close the tiny window.\n\nGiven the proximity to goal and central position, despite the traffic, the shot is the correct high-value decision.\n\nANSWER: SHOOT"
+}

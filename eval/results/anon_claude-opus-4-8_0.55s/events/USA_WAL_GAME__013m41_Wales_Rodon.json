@@ -1,0 +1,53 @@
+{
+  "uid": "USA_WAL_GAME__013m41_Wales_Rodon",
+  "game": "USA_WAL_GAME",
+  "stratum": "high_vaep",
+  "minute": "13:41",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 8,
+  "V_model": 0.0804,
+  "V_optimal": 0.0804,
+  "V_chance": 0.0211,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0632,
+  "beat_player": true,
+  "margin": 0.0601,
+  "sd": 0.0216,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/USA_WAL_GAME__013m41_Wales_Rodon/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__013m41_Wales_Rodon/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__013m41_Wales_Rodon/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__013m41_Wales_Rodon/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__013m41_Wales_Rodon/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__013m41_Wales_Rodon/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped/USA_WAL_GAME__013m41_Wales_Rodon_masked.png",
+    "player_map": "eval/prepped/USA_WAL_GAME__013m41_Wales_Rodon_anon_map.png"
+  },
+  "options": {
+    "G": 0.0085,
+    "F": 0.0064,
+    "E": 0.0091,
+    "D": 0.012,
+    "C": 0.0202,
+    "B": 0.0171,
+    "A": 0.0151,
+    "SHOOT": 0.0804
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball is the gold star, positioned right at the goalmouth, roughly 8-9 meters out at a tight angle near the near post area (x≈10, y≈44).\n\nLet me read the situation:\n\n- This is clearly a corner/cross situation that has fallen inside the six-yard box area, with a crowded penalty area (many red defenders clustered around: H, I, J, K, M, N, P, Q).\n- The star player is very close to goal. The goalkeeper (H, red) is over toward the far side/near post (x≈4, y≈35).\n- The gold star has essentially gotten a touch/loose ball right in front of goal.\n\nLooking at the teammates:\n- D and E are at the edge of the box (x≈17-20), further out and surrounded by defenders.\n- F is deeper (x≈25), G is out at x≈28.\n- These are all further from goal than the star, and passing backward/outward wastes a golden position.\n\nThe star is inside the six-yard box in front of goal. The keeper is not perfectly set and is toward the near post. Any pass here surrenders a point-blank scoring chance in a chaotic box where defenders are packed - a pass risks being cut out and there's no teammate in a better position closer to goal.\n\nFrom this range, in front of an open net area with the keeper displaced, the highest-value action by far is to shoot. Nobody is better placed. Delaying to pass invites a block or clearance from the crowd of red defenders.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "AUS_DEN_GAME__054m37_Denmark_Harder",
+  "game": "AUS_DEN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "54:37",
+  "answer": "B",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0509,
+  "V_optimal": 0.0597,
+  "V_chance": 0.0338,
+  "pct_of_optimal": 0.853,
+  "skill": 0.66,
+  "regret": 0.0088,
+  "human_regret": 0.0013,
+  "beat_player": false,
+  "margin": 0.0088,
+  "sd": 0.0218,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_DEN_GAME__054m37_Denmark_Harder/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__054m37_Denmark_Harder/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__054m37_Denmark_Harder/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__054m37_Denmark_Harder/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__054m37_Denmark_Harder/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__054m37_Denmark_Harder/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__054m37_Denmark_Harder/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__054m37_Denmark_Harder/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__054m37_Denmark_Harder_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__054m37_Denmark_Harder_anon_map.png"
+  },
+  "options": {
+    "C": 0.0123,
+    "B": 0.0509,
+    "A": 0.0597,
+    "SHOOT": 0.0124
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation.\n\nThe player on the ball (gold star) is at roughly x=30, y=20, attacking right to left toward the goal at x=0.\n\n**Reading the defence:**\nThe opponents (red) are swarming heavily around the ball. Players D, E, F, G, H, I form a tight cluster between the ball and the goal. The star is surrounded and heavily pressured on the left side (toward goal). Any dribble forward runs straight into this red wall.\n\n**Teammate options:**\n- **A** (x≈17, y≈13): Advanced toward goal but has red defenders D and F right beside/around him. He's marked tightly and closer to the byline. A pass there is contested.\n- **B** (x≈25, y≈9): Sitting behind the play, in open space to the lower right. He's free with room to receive and advance. This is a safe outlet that retains possession and lets the team reset/switch.\n- **C** (x≈41, y≈41): Further back and to the right, marked by opponent J right next to him. Contested and going backward/sideways away from goal.\n\n**Shooting:** From x=30 (about 30m out) with six defenders packed in front, a shot is low-percentage and likely blocked. Not the choice.\n\n**Decision:**\nThe star is under heavy pressure with a red cluster ahead. A is closely marked, C is marked by J. B is the free man in space, offering a clean, safe pass to retain possession and keep building the attack without giving the ball away cheaply. Given the congestion, B is the sensible outlet.\n\nANSWER: B"
+}

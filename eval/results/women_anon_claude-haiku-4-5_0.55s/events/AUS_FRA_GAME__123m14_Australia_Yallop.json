@@ -1,0 +1,53 @@
+{
+  "uid": "AUS_FRA_GAME__123m14_Australia_Yallop",
+  "game": "AUS_FRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "123:14",
+  "answer": "E",
+  "astar": "E",
+  "human": "E",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.4571,
+  "V_optimal": 0.4571,
+  "V_chance": 0.2575,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.1767,
+  "beat_player": true,
+  "margin": 0.1509,
+  "sd": 0.1255,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__123m14_Australia_Yallop_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__123m14_Australia_Yallop_anon_map.png"
+  },
+  "options": {
+    "A": 0.2371,
+    "B": 0.2564,
+    "D": 0.3062,
+    "E": 0.4571,
+    "SHOOT": 0.0309
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**READING THE SITUATION:**\n\nFrom the player map, the on-ball player (gold star) is positioned around x=75, y=35 - roughly in the right half of the pitch, slightly above the halfway line vertically.\n\n**OPPONENT DEFENSE SHAPE:**\nThe red opponents are clustered heavily around the ball area and slightly deeper:\n- H, B, F, I, G are tightly packed in the middle and slightly left of where the ball carrier stands\n- E, J, D, K are positioned to the right and lower\n- This creates a compact defensive block rather than a spread shape\n\n**TEAMMATE POSITIONS:**\n- **A**: Far up the pitch at approximately x=75, y=48 - highest and most advanced, relatively isolated\n- **B**: x=72, y=41 - between the ball and the goal, marked but not tightly\n- **D**: x=88, y=27 - to the right and deeper, relatively free\n- **E**: x=90, y=39 - far right, highest position after A, appears free of immediate pressure\n\n**SPACE ANALYSIS:**\nThe right flank (towards E and D) is notably less congested. The opponents have compressed toward the center where the ball currently is. E in particular is in an advanced, free position in space on the right wing.\n\n**SHOOTING OPTION:**\nFrom x=75, y=35, this is still roughly 30 meters from goal with multiple defenders between the shooter and goal. The shot would need to navigate through the compact defensive block. Low-probability, rushed shot.\n\n**PASS ANALYSIS:**\n- **Pass to A**: Very advanced but isolated - risky, could lead to turnover\n- **Pass to B**: Congested area with multiple defenders nearby - low quality\n- **Pass to D**: Right area, but deeper/more passive positioning\n- **Pass to E**: Free, advanced on the right wing with space to operate. Can receive and drive forward with momentum into better attacking positions\n\n**DECISION:**\nE is the highest-quality option. He's free of immediate pressure, positioned on the advancing right flank where space exists, and can receive the ball with room to create - either driving forward or combining with teammates in better-developed attacking positions. This avoids the congested center and moves the ball into space.\n\nANSWER: E"
+}

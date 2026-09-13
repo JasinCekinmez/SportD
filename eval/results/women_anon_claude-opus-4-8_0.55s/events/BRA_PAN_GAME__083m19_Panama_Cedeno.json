@@ -1,0 +1,49 @@
+{
+  "uid": "BRA_PAN_GAME__083m19_Panama_Cedeno",
+  "game": "BRA_PAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "83:19",
+  "answer": "C",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0505,
+  "V_optimal": 0.0603,
+  "V_chance": 0.0326,
+  "pct_of_optimal": 0.837,
+  "skill": 0.647,
+  "regret": 0.0098,
+  "human_regret": 0.0331,
+  "beat_player": true,
+  "margin": 0.0098,
+  "sd": 0.0158,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/BRA_PAN_GAME__083m19_Panama_Cedeno/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__083m19_Panama_Cedeno/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__083m19_Panama_Cedeno/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__083m19_Panama_Cedeno/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "eval/prepped_women/BRA_PAN_GAME__083m19_Panama_Cedeno_masked.png",
+    "player_map": "eval/prepped_women/BRA_PAN_GAME__083m19_Panama_Cedeno_anon_map.png"
+  },
+  "options": {
+    "E": 0.0234,
+    "D": 0.0139,
+    "C": 0.0505,
+    "B": 0.02,
+    "A": 0.0603,
+    "SHOOT": 0.0272
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation for the blue team (Brazil) attacking right to left toward the goal at x=0.\n\n**Reading the situation:**\n\nThe gold star (on-ball player) is at approximately x=15, y=50, right at the edge of the penalty area. The goal is at x=0.\n\n**Looking at teammates:**\n- **B** - far up at x=11, y=65, near the byline area but wide and surrounded by red (G is close)\n- **C** - at x=18, y=45, just behind/beside the ball carrier, deeper (more central-right)\n- **D** - at x=25, y=64, wide and further back\n- **E** - at x=25, y=46, further back to the right\n- **A** - not clearly visible on map\n\n**Reading the defense:**\nThe red defenders are heavily concentrated around the ball carrier and the box: G, M, H, K are all clustered near x=8-15, y=45-60. F is on the goal line area (x=3), I and J are deeper. The goalkeeper is in position.\n\n**Analysis:**\nThe ball carrier is very congested - surrounded by H, K, M immediately. From the final frame and broadcast, the ball carrier is in the box with defenders tight. \n\nA shot from x=15, y=50 is at a very tight angle (y=50 is well off-center; the goal center is around y=34). This is a poor shooting angle and there are bodies blocking.\n\nTeammate C at x=18, y=45 is close, slightly more central and provides a safe outlet but is marked closely by K nearby - risky and doesn't advance the attack.\n\nB is up near the byline but heavily covered by G and offers a difficult forward option.\n\nThe safest constructive option that keeps possession and can create a better angle is E, who is free at x=25, y=46 - back and to the right, unmarked, able to recycle and switch play. But that's backward.\n\nGiven the congestion and poor shooting angle, laying it off to **C**, who is close and can shift the ball centrally for a better attempt, is the cleanest option to avoid losing it cheaply while staying dangerous.\n\nANSWER: C"
+}

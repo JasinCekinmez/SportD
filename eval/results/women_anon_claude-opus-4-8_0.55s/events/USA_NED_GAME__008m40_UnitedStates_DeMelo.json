@@ -1,0 +1,53 @@
+{
+  "uid": "USA_NED_GAME__008m40_UnitedStates_DeMelo",
+  "game": "USA_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "8:40",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0066,
+  "V_optimal": 0.1718,
+  "V_chance": 0.0563,
+  "pct_of_optimal": 0.038,
+  "skill": -0.431,
+  "regret": 0.1652,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1325,
+  "sd": 0.0689,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__008m40_UnitedStates_DeMelo_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__008m40_UnitedStates_DeMelo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0066,
+    "B": 0.038,
+    "D": 0.0258,
+    "E": 0.0394,
+    "SHOOT": 0.1718
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, L) is at roughly x=97, y=28, just inside the box on the right side, with the goal at x=105. Let me read the situation.\n\nThe star is being closely pressured by defender I (red) right beside/behind, and there are multiple orange defenders packed in front of goal (J, K, D-area). The keeper is on the far post.\n\nOptions:\n- **SHOOT**: The star is at a very tight angle near the byline area, and there's a wall of red defenders (K, J, and the cluster near the six-yard box) between the ball and goal, plus a defender (I) closing right on the star. A shot from here would likely be blocked or is a poor angle.\n- **PASS A**: A is far back at x=85, y=20, near the edge of the box - a backward pass, safe but not immediately dangerous.\n- **PASS B**: B is at x=90, y=13, wide and deep on the right - also not threatening.\n- **PASS D**: D is a blue teammate at x=98, y=37, central and slightly ahead near the penalty spot area, but heavily surrounded by orange (K, J right there). Risky - defenders are on top of D.\n- **PASS E**: E is at x=100, y=42, the most advanced attacker, but tightly marked by K and near the goal line - a difficult pass through traffic.\n\nLooking at the final frames, the star has just cut inside past one defender and there's a defender lunging in. The cleanest immediate value comes from squaring/laying it to a supporting runner. B is wide open on the right with space, but too deep. \n\nGiven the congestion centrally and the pressure, the best play that doesn't cough up the ball cheaply and keeps a scoring move alive is a low square/cutback. D is central near the spot but crowded. The pass to A recycles safely to a player with a clear look and time to shift the attack, but that kills momentum.\n\nActually the danger man arriving into space is D near the penalty spot with a shooting chance if reached, but he's marked. The safest productive option is the cutback to A who is arriving unmarked with the whole picture in front of him.\n\nANSWER: A"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "WAL_ENG_GAME__038m12_Wales_Allen",
+  "game": "WAL_ENG_GAME",
+  "stratum": "high_vaep",
+  "minute": "38:12",
+  "answer": "A",
+  "astar": "G",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 8,
+  "n_options": 8,
+  "V_model": 0.0081,
+  "V_optimal": 0.0909,
+  "V_chance": 0.0349,
+  "pct_of_optimal": 0.089,
+  "skill": -0.479,
+  "regret": 0.0828,
+  "human_regret": 0.0497,
+  "beat_player": false,
+  "margin": 0.0497,
+  "sd": 0.0221,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_ENG_GAME__038m12_Wales_Allen/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__038m12_Wales_Allen/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__038m12_Wales_Allen/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__038m12_Wales_Allen/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "annotation_videos/WAL_ENG_GAME/high_vaep/labeled_image/038m12_Wales_Allen.png의 사본.png",
+    "player_map": "annotation_videos/WAL_ENG_GAME/high_vaep/labeled_image/038m12_Wales_Allen.png의 사본.png"
+  },
+  "options": {
+    "A": 0.0081,
+    "B": 0.0381,
+    "C": 0.0168,
+    "D": 0.0279,
+    "E": 0.0303,
+    "F": 0.0261,
+    "G": 0.0909,
+    "SHOOT": 0.0411
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E, F, G. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the player on the ball (gold dot) and the labeled teammates in the final frame.\n\nLooking at the sequence: This is a Wales attack (red shirts) building around the England (white) penalty area. In the run-up frames, the ball moves from midfield toward the left edge of the box, and by the final frame a Wales player near the top-left of the box is on the ball preparing to cross or shoot.\n\nLet me assess the situation from the labeled frame perspective. The player on the ball appears to be a Wales attacker positioned near the left side of the penalty area, with the goal to the right side of the frame.\n\nReading the defensive shape:\n- England have packed the box with white shirts covering the central and near-post zones.\n- The goalkeeper (yellow) is positioned near his line.\n- There are Wales teammates spread across the box, but most are tightly marked in the crowded central area.\n\nFrom this position on the left corner of the box, a direct shot would be from a very tight angle with defenders and the keeper well-positioned — low percentage.\n\nThe better option is to deliver the ball into a dangerous area. Looking for a teammate who is in space or arriving late. A cutback or ball to a supporting Wales player who has space to run onto is preferable to forcing a low-value shot through a crowded box.\n\nThe teammate arriving in space — one of the deeper/wider red players (like the player supporting near the top of the box, providing a passing option away from the congestion) — gives the best chance to create a cleaner attempt rather than losing possession by shooting into bodies.\n\nGiven the crowded defense and poor shooting angle, the smart play is to lay it off to a supporting teammate to reset the attack and find a better shooting lane.\n\nANSWER: A"
+}

@@ -1,0 +1,43 @@
+{
+  "uid": "ESP_SWE_GAME__020m36_Spain_Conca",
+  "game": "ESP_SWE_GAME",
+  "stratum": "high_vaep",
+  "minute": "20:36",
+  "answer": "B",
+  "astar": "B",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0494,
+  "V_optimal": 0.0494,
+  "V_chance": 0.0372,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0315,
+  "beat_player": true,
+  "margin": 0.0013,
+  "sd": 0.0134,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_SWE_GAME__020m36_Spain_Conca_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__020m36_Spain_Conca_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__020m36_Spain_Conca_anon_map.png"
+  },
+  "options": {
+    "A": 0.0173,
+    "B": 0.0494,
+    "C": 0.0427,
+    "D": 0.0481,
+    "SHOOT": 0.0285
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold Star / G) is in a dangerous position just inside the penalty area, approximately 8-10 meters from goal. However, two immediate defenders (E and H) are closing in rapidly, making a clean shot difficult to execute without being blocked. The goalkeeper is also well-positioned.\n\nLet's evaluate the passing options:\n\n*   **PASS to A:** Player A is far wide on the left, outside the penalty box. A pass to A would take the ball away from an immediate goal-scoring opportunity and likely lead to a cross or a less direct attack, reducing the chance of scoring *soon*.\n*   **PASS to D:** Player D is inside the box but slightly to G's left and further from goal than G. A pass to D would keep the ball in a central area but doesn't significantly improve the angle or reduce defensive pressure compared to G's current position, and D would still need to navigate defenders.\n*   **PASS to B:** Player B is in an *extremely dangerous position* directly in front of goal, inside the 6-yard box, slightly to the right of G. While there are red defenders in the vicinity (K and I), a quick, incisive pass to B would put B in a prime position for a first-time shot or tap-in, circumventing the immediate pressure on G. B is closer to goal than any other teammate or G, and a short pass could lead to a very high-probability goal.\n\nComparing the options, a shot from G would be difficult due to the immediate defenders. Passing to A or D moves the ball to less dangerous areas or positions. Passing to B, who is practically on the goal line, presents the highest probability of scoring a goal immediately, provided the pass is accurate and well-weighted.\n\nANSWER: B"
+}

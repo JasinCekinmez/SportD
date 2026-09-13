@@ -1,0 +1,51 @@
+{
+  "uid": "KSA_MEX_GAME__077m12_Mexico_Romero",
+  "game": "KSA_MEX_GAME",
+  "stratum": "low_vaep",
+  "minute": "77:12",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0595,
+  "V_optimal": 0.1773,
+  "V_chance": 0.0891,
+  "pct_of_optimal": 0.336,
+  "skill": -0.336,
+  "regret": 0.1178,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1178,
+  "sd": 0.0669,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KSA_MEX_GAME__077m12_Mexico_Romero_masked.png",
+    "player_map": "eval/prepped/KSA_MEX_GAME__077m12_Mexico_Romero_anon_map.png"
+  },
+  "options": {
+    "B": 0.0305,
+    "A": 0.0595,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the situation:**\n\nFrom the player map, I can see:\n- The on-ball team (Blue) is attacking LEFT (toward x=0)\n- The player on the ball (gold star) is positioned around x=12, y=31\n- Opponents (Red circles) are clustered in the defensive area around x=5-15, y=20-32\n\n**Evaluating the available options:**\n\n**Teammate A** (around x=7, y=25): \n- Positioned deeper/wider to the left\n- Appears to have some space but is in a congested defensive area\n- A pass here keeps possession but doesn't create immediate danger\n\n**Teammate B** (around x=12, y=32):\n- Very close to the on-ball player\n- Also in the crowded defensive zone\n- A pass would be lateral/backwards and doesn't advance the attack significantly\n\n**The SHOT option:**\n- Current position is approximately 12m from goal (x=0 line)\n- The player is outside the penalty area with multiple defenders between him and goal\n- Angles are poor - the defensive cluster is dense\n- From this range and angle, shooting would likely be blocked or go wide\n\n**Critical observation from the sequence:**\nLooking at the run-up frames, the player has just received the ball in a congested area with defenders closing in quickly. The defensive shape is compact and organized around the goal.\n\n**Analysis:**\nNeither pass option creates a high-quality chance - both keep the ball in a crowded area. However, the player is being pressed and needs to move the ball quickly. A shot from here (12m out, outside the box, with poor angles) has very low success probability.\n\n**The better choice:** \nThis is actually a difficult moment. However, **PASS to A** is the best option because:\n- It moves the ball away from immediate pressure\n- A has slightly more space on the wing\n- It maintains possession and can create a better angle for a subsequent action\n- Shooting has minimal chance of success given the defensive blockade\n\nANSWER: A"
+}

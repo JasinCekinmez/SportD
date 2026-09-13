@@ -1,0 +1,51 @@
+{
+  "uid": "CHN_HAI_GAME__090m58_Haiti_Dumornay",
+  "game": "CHN_HAI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "90:58",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.071,
+  "V_optimal": 0.0871,
+  "V_chance": 0.0648,
+  "pct_of_optimal": 0.815,
+  "skill": 0.278,
+  "regret": 0.0161,
+  "human_regret": 0.0161,
+  "beat_player": false,
+  "margin": 0.0161,
+  "sd": 0.0185,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_HAI_GAME__090m58_Haiti_Dumornay/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__090m58_Haiti_Dumornay/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__090m58_Haiti_Dumornay/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__090m58_Haiti_Dumornay/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__090m58_Haiti_Dumornay/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__090m58_Haiti_Dumornay/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__090m58_Haiti_Dumornay/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__090m58_Haiti_Dumornay/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__090m58_Haiti_Dumornay/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_HAI_GAME__090m58_Haiti_Dumornay_masked.png",
+    "player_map": "eval/prepped_women/CHN_HAI_GAME__090m58_Haiti_Dumornay_anon_map.png"
+  },
+  "options": {
+    "B": 0.071,
+    "A": 0.0363,
+    "SHOOT": 0.0871
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=5, y=21 — extremely close to the goal line, tucked in a tight angle near the left edge of the six-yard box. Attacking right to left, the goal is behind (x=0).\n\nLet me read the defensive shape:\n- Opponents C, D are right on top of the ball carrier (x~2-5, y~26-30), collapsing the near post/angle.\n- H, F, G are covering the central and higher zones.\n- The goalkeeper (from the frames) has come off the line to cover the near angle.\n\nNow the passing options:\n- **Teammate A** is at x~6, y~35 — just outside the six-yard box, central, in front of goal. But A is surrounded by red (F directly on him at x~6, y~33, C at x~2 y~30). A is heavily marked and a pass there is cluttered.\n- **Teammate B** is at x~9, y~23 — slightly higher and wider, in a pocket. Looking at the map, B is relatively free: the nearest defenders (G at x~16 y~25, D at x~5 y~26) are not tight on him. B has a lane and is in a good central-to-near shooting position with a better angle on goal than the star currently has.\n\nA shot from the star's position is very poor: the angle is extremely tight against the near post, the keeper has narrowed it, and defenders C/D are blocking. Low-percentage, likely blocked or saved.\n\nPassing to A puts the ball into a crowd of red shirts — high risk of being cut out immediately.\n\nB is the cleanest option: he's in space, has a better angle, and can either shoot or attack the box with defenders scrambling. It moves the ball to a teammate who can generate a much higher-quality chance without the tight-angle risk.\n\nANSWER: B"
+}

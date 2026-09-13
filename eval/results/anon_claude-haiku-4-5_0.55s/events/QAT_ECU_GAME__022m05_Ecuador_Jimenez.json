@@ -1,0 +1,52 @@
+{
+  "uid": "QAT_ECU_GAME__022m05_Ecuador_Jiménez",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "22:05",
+  "answer": "M",
+  "astar": "C",
+  "human": "B",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0115,
+  "V_optimal": 0.0419,
+  "V_chance": 0.027,
+  "pct_of_optimal": 0.274,
+  "skill": -1.04,
+  "regret": 0.0304,
+  "human_regret": 0.0304,
+  "beat_player": false,
+  "margin": 0.001,
+  "sd": 0.0126,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__022m05_Ecuador_Jimenez/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__022m05_Ecuador_Jimenez/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__022m05_Ecuador_Jimenez/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__022m05_Ecuador_Jimenez/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__022m05_Ecuador_Jimenez/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__022m05_Ecuador_Jimenez/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__022m05_Ecuador_Jimenez/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__022m05_Ecuador_Jimenez/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__022m05_Ecuador_Jimenez_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__022m05_Ecuador_Jiménez_anon_map.png"
+  },
+  "options": {
+    "D": 0.0219,
+    "C": 0.0419,
+    "B": 0.0115,
+    "A": 0.0187,
+    "SHOOT": 0.041
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Defensive Shape\nThe ball is on the left wing, roughly 15m from goal. The opponent's defense is clustered around the penalty area in a compact, reactive shape. They have several players (H, I, J, F, G, D) marking tightly in the box.\n\n## Player Positioning (Blue team attacking left to right on the map, but the arrow indicates they attack RIGHT to LEFT - so they're attacking toward x=0)\n\nLooking at the map:\n- **Gold star (on-ball player)**: Around x=15, y=42 - left wing area\n- **Player A**: x≈5, y≈28 (deep left, possibly wide defender in recovery)\n- **Player B**: x≈18, y≈43 (very close to ball carrier, lateral positioning)\n- **Player C**: x≈23, y≈31 (central, slightly advanced)\n- **Player D**: x≈21, y≈29 (central, deeper than C)\n- **Player M**: x≈32, y≈33 (isolated on right side, significant space around him)\n\n## Space Assessment\n- **M is critically free** on the right side of the field with daylight around him - this is a high-quality passing lane\n- **C and D** are in congested areas already occupied by defenders\n- **B** is tight to the ball carrier, offering no real separation\n- **A** is too deep and disconnected\n\n## Shot Assessment\nFrom x=15, y=42 (20+ meters out at a tight angle), a shot would need to beat the goalkeeper through a crowded box. The distance and angle make this a low-probability attempt.\n\n## Decision\n**M** represents a clear progression - he's in space, higher up the field, and can either take a shot or create from a better position. This is a textbook switch to the free player that stretches the defense and creates immediate attacking threat.\n\nANSWER: M"
+}

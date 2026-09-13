@@ -1,0 +1,53 @@
+{
+  "uid": "NED_QAT_GAME__007m15_Netherlands_Jong",
+  "game": "NED_QAT_GAME",
+  "stratum": "high_vaep",
+  "minute": "7:15",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0234,
+  "V_optimal": 0.0449,
+  "V_chance": 0.022,
+  "pct_of_optimal": 0.521,
+  "skill": 0.06,
+  "regret": 0.0215,
+  "human_regret": 0.0348,
+  "beat_player": true,
+  "margin": 0.0214,
+  "sd": 0.0137,
+  "coinflip": false,
+  "errored": false,
+  "model": "gpt-4o",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_QAT_GAME__007m15_Netherlands_Jong_masked.png",
+    "player_map": "eval/prepped/NED_QAT_GAME__007m15_Netherlands_Jong_anon_map.png"
+  },
+  "options": {
+    "A": 0.0097,
+    "B": 0.0101,
+    "C": 0.0234,
+    "SHOOT": 0.0449
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To evaluate the best option, let's analyze the situation:\n\n- The player with the ball (gold star) is in the final third of the pitch, suggesting a potential attacking opportunity.\n- The available options are to pass to A, B, C, or to shoot.\n\n**Options:**\n\n1. **PASS to A**: This player is further wide and may not be in the best position to quickly advance towards goal. A pass here would mean relinquishing the central attacking advantage.\n\n2. **PASS to B**: This player is in a forward position near the penalty area but is closely marked by an opponent (K). A pass to B risks interception or losing possession.\n\n3. **PASS to C**: Positioned centrally, C is outside the box, facing towards the goal. This pass could create a shooting opportunity from a distance but is less direct than an immediate threat from inside the box.\n\n4. **SHOOT**: The player on the ball is already in the penalty area and may have a chance to aim at goal. However, they are surrounded by several defenders (F, H, I, J, K), which might make the shot difficult due to congestion and likely blocks.\n\n**Decision:**\n\nConsidering the dense defensive setup, passing to an open teammate rather than forcing a shot might create better chances. Passing to C provides an opportunity to maintain possession and set up a more structured attack because C is in a central position with a clear sight of the goal. C can either shoot or look for an even better positioned teammate, potentially creating more gaps in the defense.\n\nANSWER: C"
+}

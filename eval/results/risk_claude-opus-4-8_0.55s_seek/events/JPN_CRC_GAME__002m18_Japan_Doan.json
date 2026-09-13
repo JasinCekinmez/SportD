@@ -1,0 +1,51 @@
+{
+  "uid": "JPN_CRC_GAME__002m18_Japan_Doan",
+  "game": "JPN_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:18",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 7,
+  "V_model": 0.0077,
+  "V_optimal": 0.0287,
+  "V_chance": 0.0083,
+  "pct_of_optimal": 0.268,
+  "skill": -0.032,
+  "regret": 0.021,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0167,
+  "sd": 0.0108,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/JPN_CRC_GAME__002m18_Japan_Doan_masked.png",
+    "player_map": "eval/prepped/JPN_CRC_GAME__002m18_Japan_Doan_anon_map.png"
+  },
+  "options": {
+    "A": 0.0011,
+    "B": 0.0031,
+    "C": 0.002,
+    "D": 0.0038,
+    "E": 0.0077,
+    "F": 0.012,
+    "SHOOT": 0.0287
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is heavily surrounded — red players G, H, N, M, L are all clustered right around the ball inside/near the box. This is a congested area with defenders converging, so I need something that either breaks the line cleanly or creates a shooting chance.\n\nLooking at options:\n- E is a blue teammate at roughly (86, 20), just to the right/behind the ball near the byline area, but he's tightly marked by L and M — a dangerous, contested pass.\n- The star is near the top of the box in a very crowded zone. Shooting from here with multiple defenders (L, M) immediately in front is likely blocked.\n- A is deep and safe but backwards, low value.\n- B is open at (72, 27) but that's a lateral/backward recycle.\n\nThe most penetrating option that could actually produce a goal: E is the closest blue player to goal on the right side near the edge of the box. Despite pressure, a quick slipped ball to E puts a teammate in a shooting position closer to goal, and the broadcast frames show the play developing into the box with runners.\n\nHowever, given E is closely covered by two reds (L, M), the cleaner high-value ball is to a runner arriving. Looking at the run-up frames, the attack is flooding forward. E is the furthest advanced blue and represents the shot-creating position despite tight marking.\n\nGiven the star is smothered and can't shoot cleanly, the best ambitious ball that keeps the attack alive toward goal is the quick pass to E inside the box.\n\nANSWER: E"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_NOR_GAME__090m11_Switzerland_Riesen",
+  "game": "SUI_NOR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "90:11",
+  "answer": "C",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0301,
+  "V_optimal": 0.0698,
+  "V_chance": 0.0354,
+  "pct_of_optimal": 0.431,
+  "skill": -0.153,
+  "regret": 0.0397,
+  "human_regret": 0.005,
+  "beat_player": false,
+  "margin": 0.0373,
+  "sd": 0.0198,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_NOR_GAME__090m11_Switzerland_Riesen_masked.png",
+    "player_map": "eval/prepped_women/SUI_NOR_GAME__090m11_Switzerland_Riesen_anon_map.png"
+  },
+  "options": {
+    "A": 0.0171,
+    "B": 0.0698,
+    "C": 0.0301,
+    "D": 0.0326,
+    "SHOOT": 0.0272
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Current Position & Defensive Shape\n\nThe player on the ball (gold star) is at approximately x=90, y=52 - on the right flank, well advanced. He has three clear passing options and a potential shot.\n\nLooking at the defensive setup:\n- **Opponent E** is around x=75, y=35 (central-defensive midfielder position)\n- **Opponent K** is around x=90, y=37 (right-side defender)\n- **Opponent L** is around x=90, y=30 (right-back area)\n- **Opponent M** is deep at x=95, y=58 (likely goalkeeper or sweeper)\n\n## Available Passing Options\n\n**Option A (x=75, y=40):** Centrally positioned, relatively free, but receiving the ball would require a backward or square pass. Not advancing the attack.\n\n**Option B (x=85, y=45):** Slightly deeper, covered by nearby defenders. Pass quality uncertain.\n\n**Option C (x=85, y=25):** Well-positioned in the box, relatively free of immediate pressure. This is a dangerous location - the cross/low pass would be into the penalty area.\n\n**Option D (x=95, y=60):** Far too deep and wide - completely out of the attacking picture.\n\n## Shooting Assessment\n\nFrom x=90, y=52, the ball carrier is on the flank at an acute angle to goal (x=105). The shot would be extremely tight, likely poor accuracy, and defenders K and L are nearby to block. Not a high-quality shot.\n\n## The Right Decision\n\n**Option C** is clearly the best choice. Player C is:\n- Advanced into the penalty area (y=25, which is near the goal line)\n- Less tightly marked than other options\n- Positioned to receive a low cross or cutback\n- In a position to either finish or create a second-phase chance\n\nA pass to C down the right byline or a low cross puts the ball into dangerous attacking space where a teammate can shoot from close range. This maximizes the chance of scoring while maintaining possession in an advanced position.\n\nANSWER: C"
+}

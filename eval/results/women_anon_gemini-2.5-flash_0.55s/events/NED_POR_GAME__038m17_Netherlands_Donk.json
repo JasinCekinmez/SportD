@@ -1,0 +1,43 @@
+{
+  "uid": "NED_POR_GAME__038m17_Netherlands_Donk",
+  "game": "NED_POR_GAME",
+  "stratum": "low_vaep",
+  "minute": "38:17",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1879,
+  "V_optimal": 0.1879,
+  "V_chance": 0.1188,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0604,
+  "sd": 0.0458,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/NED_POR_GAME__038m17_Netherlands_Donk_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/NED_POR_GAME__038m17_Netherlands_Donk_masked.png",
+    "player_map": "eval/prepped_women/NED_POR_GAME__038m17_Netherlands_Donk_anon_map.png"
+  },
+  "options": {
+    "A": 0.1267,
+    "B": 0.1275,
+    "C": 0.0773,
+    "D": 0.0744,
+    "SHOOT": 0.1879
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (J) is in a very central and dangerous position, just inside the penalty area. They have just controlled the ball with a defender (F) closing in from behind.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** Player J is in a prime shooting position, about 10-12 yards from goal. While there are several defenders in the box, they are largely marking teammates or reacting to the ball's movement. J has the ball at their feet and a direct view of the goal. A quick, well-placed shot could bypass the defenders and challenge the goalkeeper. This is a high-percentage scoring opportunity from this location.\n\n2.  **PASS to A:** Teammate A is wide on the left, but the angle to goal is very tight. A pass to A would require A to take a touch and then attempt a shot from a difficult angle, or attempt a cross into a crowded box. This doesn't seem to create a better scoring chance than J's current position.\n\n3.  **PASS to B:** Teammate B is tightly marked by opponent K and G. The passing lane is partially obstructed, and a pass to B would likely be intercepted or put B under immediate pressure, resulting in a low-percentage shot or loss of possession.\n\n4.  **PASS to C:** Teammate C is further back and wide, not in an immediate goal-scoring threat position. Passing to C would move the ball away from the most dangerous area.\n\n5.  **PASS to D:** Teammate D is in a fantastic position directly in front of goal, but is extremely tightly marked by opponent G, who is practically between J and D. This passing lane is completely blocked, making a pass to D very risky and likely to be intercepted.\n\n**Conclusion:**\nConsidering the player's central location, the ball at their feet, and the immediate pressure from behind, a direct shot offers the best chance to score without risking a turnover on a difficult pass. The passes to tightly marked teammates (B, D) are too risky, and passes to wide teammates (A, C) would move the ball away from the most dangerous area or lead to a shot from a less advantageous angle. J's current position allows for a powerful and quick shot.\n\nANSWER: SHOOT"
+}

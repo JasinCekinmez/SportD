@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_MAR_GAME__034m54_Belgium_Bruyne",
+  "game": "BEL_MAR_GAME",
+  "stratum": "low_vaep",
+  "minute": "34:54",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.01,
+  "V_optimal": 0.0494,
+  "V_chance": 0.0172,
+  "pct_of_optimal": 0.202,
+  "skill": -0.224,
+  "regret": 0.0394,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0374,
+  "sd": 0.0192,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__034m54_Belgium_Bruyne_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__034m54_Belgium_Bruyne_anon_map.png"
+  },
+  "options": {
+    "A": 0.0028,
+    "B": 0.0118,
+    "C": 0.01,
+    "D": 0.012,
+    "SHOOT": 0.0494
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this decision point carefully.\n\n**The situation:** The gold star player is on the ball at roughly x=83, y=32, just outside the penalty area edge, surrounded by defenders. This looks like a counter-attack that has been slowed as defenders recovered.\n\n**The defensive shape:** The star is heavily surrounded - J is right next to him (almost on top), L is just behind/beside at the box edge, K is up and to the right, and M is deep near the goal. This is a congested area. Multiple red defenders (J, L, K) are within a few meters.\n\n**Teammate options:**\n- **A** - deep and wide left at x=68, y=16, well behind play. A safe recycle backward but kills the attack.\n- **B** - wide on the right at x=83, y=53, in space but out wide and level, would need a difficult cross-field ball through/over traffic.\n- **C** - at x=85, y=19, advanced and to the right of the star, near the box edge in a promising area but marked closely by H (red at x=84, y=21).\n- **D** - not clearly available on the map.\n\n**Reading it:** The star is being closed down by J immediately with L and K nearby. Shooting from here is difficult - crowded, not a clean angle, defenders blocking, and the keeper (M) is set. \n\nC is the most advanced forward option, positioned near the box on the right side. Although H is close to C, a quick slipped pass to C could get a shot away in the danger zone. However, C is tightly marked.\n\nB is genuinely free in space on the far side, but the ball would have to travel across the congested top of the box - risky and slow.\n\nGiven the star is about to be dispossessed by J's pressure, the highest-value ball that keeps the attack alive and finds a teammate in a threatening position is **C**, who is closest to goal on the right and can immediately threaten if the pass beats H. It penetrates rather than recycles.\n\nANSWER: C"
+}

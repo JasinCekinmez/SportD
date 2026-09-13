@@ -1,0 +1,41 @@
+{
+  "uid": "CRO_BEL_GAME__012m56_Belgium_Mertens",
+  "game": "CRO_BEL_GAME",
+  "stratum": "low_vaep",
+  "minute": "12:56",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0423,
+  "V_optimal": 0.1392,
+  "V_chance": 0.0696,
+  "pct_of_optimal": 0.304,
+  "skill": -0.392,
+  "regret": 0.0969,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0969,
+  "sd": 0.0525,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_BEL_GAME__012m56_Belgium_Mertens_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__012m56_Belgium_Mertens_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__012m56_Belgium_Mertens_anon_map.png"
+  },
+  "options": {
+    "B": 0.0272,
+    "A": 0.0423,
+    "SHOOT": 0.1392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball is in a tight angle inside the penalty area, closely closed down by the defender (F) and the goalkeeper (C) who is narrowing the angle. A direct shot from here is a low-probability option.\n\nInstead, teammate **A** is positioned completely unmarked in the center of the penalty area with an open net in front of him. Because **A** is at $x \\approx 15$ while the ball is at $x \\approx 13$, he is behind the line of the ball and therefore in an onside position. \n\nFurthermore, the recovering defenders (D and E) are positioned closer to the goal line ($x \\approx 13$). A diagonal cutback pass to **A** will travel behind these defenders, meaning they cannot easily intercept it while running back toward their own goal. \n\nPassing to **A** sets up an easy tap-in and is the highest-percentage play.\n\nANSWER: A"
+}

@@ -1,0 +1,43 @@
+{
+  "uid": "POR_SUI_GAME__052m32_Portugal_Sequeira",
+  "game": "POR_SUI_GAME",
+  "stratum": "low_vaep",
+  "minute": "52:32",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0597,
+  "V_optimal": 0.0597,
+  "V_chance": 0.0386,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0165,
+  "sd": 0.0151,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_SUI_GAME__052m32_Portugal_Sequeira_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_SUI_GAME__052m32_Portugal_Sequeira_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__052m32_Portugal_Sequeira_anon_map.png"
+  },
+  "options": {
+    "A": 0.0154,
+    "B": 0.0431,
+    "C": 0.0373,
+    "D": 0.0373,
+    "SHOOT": 0.0597
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, J) is in a prime central attacking position, just outside the penalty box, with a direct line of sight to the goal.\n\nLet's analyze the options:\n\n1.  **SHOOT:**\n    *   **Pros:** J is in a central shooting zone, ideal for a powerful shot. While red defender I is in front, there is enough distance for J to get a shot away before a block, or to place it past the defender. A direct shot is the most straightforward way to score and maintains the momentum of the attack. Other defenders are either wide or deeper, not immediately threatening to block a central shot.\n    *   **Cons:** The shot could be blocked by I, or saved by the goalkeeper.\n\n2.  **PASS to C (blue player to the left of J):**\n    *   **Pros:** C is inside the box and could potentially take a shot or lay it off.\n    *   **Cons:** A pass to C would move the ball slightly backward and to the left, resulting in a tighter, less central angle for C to shoot. Red defender E is also close to C, ready to apply pressure. This pass doesn't obviously improve the scoring chance over a direct shot from J.\n\n3.  **PASS to D (blue player to the right of J):**\n    *   **Pros:** D is deeper in the box, closer to the goal.\n    *   **Cons:** D is quite tightly marked by red defender G, with another red defender B also nearby. A pass to D would need to be threaded through G, carrying a high risk of interception. Even if it reached D, he would be under immediate pressure and unlikely to get a clean shot away.\n\n**Conclusion:**\nConsidering the central position of the player on the ball, the relatively clear shooting lane (despite the presence of I), and the more difficult or less advantageous passing options, a shot is the best choice. It offers the most direct and highest-percentage route to scoring quickly, without risking a turnover on a complex pass.\n\nANSWER: SHOOT"
+}

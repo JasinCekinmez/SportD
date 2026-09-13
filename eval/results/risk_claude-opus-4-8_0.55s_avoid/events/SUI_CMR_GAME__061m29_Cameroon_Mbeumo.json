@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__061m29_Cameroon_Mbeumo",
+  "game": "SUI_CMR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "61:29",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0093,
+  "V_optimal": 0.0378,
+  "V_chance": 0.0161,
+  "pct_of_optimal": 0.246,
+  "skill": -0.313,
+  "regret": 0.0285,
+  "human_regret": 0.01,
+  "beat_player": false,
+  "margin": 0.01,
+  "sd": 0.0123,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__061m29_Cameroon_Mbeumo_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__061m29_Cameroon_Mbeumo_anon_map.png"
+  },
+  "options": {
+    "E": 0.0045,
+    "D": 0.0039,
+    "C": 0.0093,
+    "B": 0.0133,
+    "A": 0.0278,
+    "SHOOT": 0.0378
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this moment carefully.\n\nThe gold star player is on the ball attacking right to left (toward x=0). Looking at the map, the on-ball team is deep in their own defensive third/attacking buildup near their own goal area (x around 20).\n\nWait - attacking RIGHT to LEFT means their goal is at x=0. So this is deep in their OWN defensive area, near their own goal. This is a buildup/possession situation, not an attacking one.\n\nLet me assess the options:\n- The gold star is at roughly (20, 46), surrounded by red opponents L (25, 50), M (27, 44), G (18, 40) close by.\n- **A** (20, 37) - teammate close by but surrounded by reds (F, G, H, K nearby). Risky - lots of pressure.\n- **B** (20, 24) - teammate near own goal, close to red I. Risky.\n- **C** (30, 17) - teammate wide, more space around, further forward (higher x = away from own goal). Safer outlet.\n- **D** (36, 59) - teammate high and wide, open space, further forward. Good outlet away from pressure.\n- **E** (36, 44) - teammate at midfield, red N nearby but has some space, forward direction.\n\nThe star is under heavy pressure from L and M closing down. Passing to A or B keeps ball near own goal in congested areas - dangerous giveaway risk near goal.\n\nC and D are better - they move the ball away from the pressure and forward (toward safer territory). D is quite far and high but very open. E is central with N nearby.\n\nC is wide and has the most space, moving away from the congested zone and forward toward safety. This is a secure retention option that relieves pressure.\n\nGiven the congestion around the star and the risk near own goal, the safest ball that keeps possession and progresses is to **C**, who is open in space wide.\n\nANSWER: C"
+}

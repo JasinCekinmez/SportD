@@ -1,0 +1,52 @@
+{
+  "uid": "QAT_ECU_GAME__048m53_Ecuador_Lastra",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "48:53",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 6,
+  "V_model": 0.0001,
+  "V_optimal": 0.0363,
+  "V_chance": 0.0089,
+  "pct_of_optimal": 0.003,
+  "skill": -0.32,
+  "regret": 0.0362,
+  "human_regret": 0.0265,
+  "beat_player": false,
+  "margin": 0.0265,
+  "sd": 0.0117,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__048m53_Ecuador_Lastra_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__048m53_Ecuador_Lastra_anon_map.png"
+  },
+  "options": {
+    "E": 0.0001,
+    "D": 0.0025,
+    "C": 0.0021,
+    "B": 0.0026,
+    "A": 0.0097,
+    "SHOOT": 0.0363
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball, represented by the gold star, is part of the team attacking from right to left. The team is in yellow, and their opponents are in red.\n\n2. **Analyzing the Player Map**: The map shows the positions of the players at the moment the decision is made. The gold star (player on the ball) is near the left edge of the map, relatively close to the opponent's goal. The blue circles represent the teammates, and the red circles represent the opponents.\n\n3. **Identifying Teammates and Opponents**: The teammates available for a pass are labeled A, B, C, D, and E. We need to assess their positions relative to the player on the ball and the opponents.\n\n4. **Assessing the Positions**: \n   - The player on the ball (gold star) is positioned near the halfway line but closer to the left sideline.\n   - Teammate A is not visible on the map, suggesting they are outside the frame or not considered for a pass at this moment.\n   - Teammate B is positioned further to the left and slightly behind the player on the ball, near the sideline.\n   - Teammate C is closer to the opponent's goal and more centrally located than the player on the ball.\n   - Teammate D is positioned more centrally and slightly ahead of the player on the ball.\n   - Teammate E is the closest to the opponent's goal and appears to be in a relatively advanced position.\n\n5. **Evaluating the Opponents' Positions**: The opponents are spread out across the field, with some closer to the player on the ball and others further away. Notably, there are opponents between the player on the ball and some of their teammates.\n\n6. **Considering the Options**:\n   - **PASS to Teammate B**: B is near the sideline and might be under pressure or have limited options for a next pass.\n   - **PASS to Teammate C**: C is centrally located and closer to the goal but might be under pressure or marked by an opponent.\n   - **PASS to Teammate D**: D is centrally located and ahead, potentially offering a good passing option if not heavily marked.\n   - **PASS to Teammate E**: E is very close to the opponent's goal and appears to be in a good position to score or create a scoring opportunity.\n   - **SHOOT**: The player on the ball is not extremely close to the goal, and there are opponents between them and the goal.\n\n7. **Making the Decision**: Given the positions, passing to **E** appears to be the most promising option as E is closest to the goal and potentially in a good position to score or create a chance. However, it's crucial to consider the pressure on E and the likelihood of successfully completing the pass.\n\n8. **Conclusion**: The decision should be based on the most reliable and potentially rewarding action. Passing to E is risky due to the distance and potential opposition pressure but offers a high reward if successful.\n\nANSWER: E"
+}

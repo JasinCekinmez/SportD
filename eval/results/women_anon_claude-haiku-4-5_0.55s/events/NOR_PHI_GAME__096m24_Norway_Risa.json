@@ -1,0 +1,53 @@
+{
+  "uid": "NOR_PHI_GAME__096m24_Norway_Risa",
+  "game": "NOR_PHI_GAME",
+  "stratum": "high_vaep",
+  "minute": "96:24",
+  "answer": "D",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0882,
+  "V_optimal": 0.0882,
+  "V_chance": 0.0386,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0605,
+  "beat_player": true,
+  "margin": 0.0552,
+  "sd": 0.0233,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/NOR_PHI_GAME__096m24_Norway_Risa_masked.png",
+    "player_map": "eval/prepped_women/NOR_PHI_GAME__096m24_Norway_Risa_anon_map.png"
+  },
+  "options": {
+    "A": 0.033,
+    "B": 0.0196,
+    "C": 0.0245,
+    "D": 0.0882,
+    "SHOOT": 0.0277
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Defensive Shape & Positioning\nLooking at the player map, the opposing defense (red circles) is structured around the ball carrier:\n- **E** is closest to the ball, directly in front\n- **F, G, K** form a central cluster near the goal area\n- **H, I, J** are scattered across the right side and higher up\n- The goalkeeper is in position\n\n## Blue Team's Movement\nThe on-ball player (with gold star) is at approximately (80, 19) on the pitch. Let me evaluate each passing option:\n\n- **A** at (~75, 31): Positioned deeper/backward - not an advancing option\n- **B** at (~80, 8): Deep, near the goal line - potentially isolated\n- **C** at (~70, 20): Near the ball, roughly level or slightly deeper\n- **D** at (~90, 43): Far up the pitch on the right flank - extremely advanced\n\n## The Critical Issue: Space & Pressure\nFrom the run-up frames, the defense is compact and well-organized. The ball carrier is being closely marked. The shot from this position (~80m) is well outside the penalty box with multiple defenders between the ball and goal (F, G, K, H form a defensive wall).\n\n## Evaluation of Options\n\n**SHOOT**: From 80m out with a congested penalty box and goalkeeper set - extremely low success probability. This gives away possession without creating genuine danger.\n\n**PASS to A**: Moving backward, not progressive.\n\n**PASS to B**: Isolated position near goal line, surrounded by defenders - high turnover risk.\n\n**PASS to C**: Minimal progression, crowded area.\n\n**PASS to D**: This is the standout option. Player D is massively advanced (~90m) on the right flank, well clear of defenders. The spacing to D is open. This creates a genuine attacking overload on the wing with D potentially one-on-one or in a 2v1 situation with clear space to operate and cross/cut back.\n\nThe ball carrier should use his central position to switch play/pass wide to the far-advanced D, who can attack down the flank with space and numbers.\n\nANSWER: D"
+}

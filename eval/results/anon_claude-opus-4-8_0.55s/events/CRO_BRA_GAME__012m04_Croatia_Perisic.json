@@ -1,0 +1,51 @@
+{
+  "uid": "CRO_BRA_GAME__012m04_Croatia_Perišić",
+  "game": "CRO_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "12:04",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0111,
+  "V_optimal": 0.2512,
+  "V_chance": 0.104,
+  "pct_of_optimal": 0.044,
+  "skill": -0.631,
+  "regret": 0.2401,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.2015,
+  "sd": 0.1112,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__012m04_Croatia_Perisic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__012m04_Croatia_Perisic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__012m04_Croatia_Perisic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__012m04_Croatia_Perisic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__012m04_Croatia_Perisic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__012m04_Croatia_Perisic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__012m04_Croatia_Perisic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__012m04_Croatia_Perisic/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__012m04_Croatia_Perisic/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__012m04_Croatia_Perisic_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__012m04_Croatia_Perišić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0111,
+    "B": 0.0496,
+    "SHOOT": 0.2512
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is inside the box, very close to goal (x≈100, y≈31), but completely swarmed by red defenders. Looking at the map: F is right in front, L and J are to the right blocking the near-side angle, D is left, and H is just below. The player is essentially surrounded, with the keeper set at the near post.\n\nA shot from here would have to go through a wall of defenders (F, L, J all clustered between the ball and goal) — very likely blocked, and the angle is tight against a set keeper.\n\nNow the passing options:\n- **A** is behind and slightly left (x≈89, y≈33), at the edge of the box, marked closely by D. Passing back there loses the penetration already achieved and puts A under immediate pressure.\n- **B** is not clearly shown among the near clutter but is the other blue teammate.\n\nGiven the final frames, the ball is being played across the face/toward the far side where a Croatian teammate is arriving. The star is jammed with no clean shooting lane. The intelligent move is to lay it off to the supporting teammate who can attack the space rather than force a blocked shot into bodies.\n\nBetween A and B: A is tightly covered by D right behind. The cutback to the trailing/supporting runner (B) preserves the attack and opens a cleaner look, whereas a shot is smothered and a pass to the marked A invites a turnover.\n\nSince a shot is blocked by three defenders and A is marked, the better option is the pass that keeps the ball alive with a teammate in a more open position.\n\nANSWER: A"
+}

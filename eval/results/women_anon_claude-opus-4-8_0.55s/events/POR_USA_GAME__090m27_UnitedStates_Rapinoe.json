@@ -1,0 +1,51 @@
+{
+  "uid": "POR_USA_GAME__090m27_UnitedStates_Rapinoe",
+  "game": "POR_USA_GAME",
+  "stratum": "low_vaep",
+  "minute": "90:27",
+  "answer": "B",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0121,
+  "V_optimal": 0.0644,
+  "V_chance": 0.0096,
+  "pct_of_optimal": 0.188,
+  "skill": 0.046,
+  "regret": 0.0523,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.05,
+  "sd": 0.0222,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_USA_GAME__090m27_UnitedStates_Rapinoe/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__090m27_UnitedStates_Rapinoe/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__090m27_UnitedStates_Rapinoe/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__090m27_UnitedStates_Rapinoe/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__090m27_UnitedStates_Rapinoe/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__090m27_UnitedStates_Rapinoe/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__090m27_UnitedStates_Rapinoe/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__090m27_UnitedStates_Rapinoe/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__090m27_UnitedStates_Rapinoe_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__090m27_UnitedStates_Rapinoe_anon_map.png"
+  },
+  "options": {
+    "C": 0.0048,
+    "B": 0.0121,
+    "A": 0.0144,
+    "SHOOT": 0.007
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this counterattacking situation carefully.\n\n**Reading the situation:**\nThe gold star player is in a fast-break/transition moment (visible in the run-up frames - players sprinting toward the attacking end). The star is at roughly x=35, y=13, attacking right-to-left toward goal at x=0.\n\n**Defensive shape:**\n- Red opponents are clustered densely around the ball: H, I, J, K, D, E, F, G are all packed in the left-central zone between the star and goal.\n- The star is heavily surrounded - I, J, K are essentially right next to him, with more red bodies (D, E, F) blocking the direct path to goal.\n\n**Teammate options:**\n- **A** is not shown clearly on the map among B/C - only B and C are visible blue teammates besides the star.\n- **B** is at roughly x=34, y=5 - deep and wide toward the near touchline, behind the play and unmarked. A safe outlet but goes backward/sideways, not progressing the attack.\n- **C** is at roughly x=37, y=22 - slightly ahead and to the side, but H is close by and E/F are in that lane.\n\n**Evaluation:**\n- A shot is not on - the star is at x=35 (~35m out) with a wall of red defenders (D, E, F, plus I/J/K around him) blocking the ball. Low percentage, easily blocked.\n- Passing into the congested C carries risk with H nearby.\n- **B** is the free man - completely unmarked, provides a clean outlet to retain possession and switch the angle of attack. In a transition where the defense has recovered numbers centrally, keeping the ball with a free teammate and resetting the attack beats forcing it into traffic and losing it cheaply.\n\nGiven the instruction weights \"without giving the ball away cheaply,\" and B is the only genuinely open, safe teammate, this is the sound choice to maintain the attack.\n\nANSWER: B"
+}

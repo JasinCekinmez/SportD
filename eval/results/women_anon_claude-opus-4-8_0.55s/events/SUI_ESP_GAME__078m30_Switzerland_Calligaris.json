@@ -1,0 +1,51 @@
+{
+  "uid": "SUI_ESP_GAME__078m30_Switzerland_Calligaris",
+  "game": "SUI_ESP_GAME",
+  "stratum": "high_vaep",
+  "minute": "78:30",
+  "answer": "D",
+  "astar": "A",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0615,
+  "V_optimal": 0.1547,
+  "V_chance": 0.0784,
+  "pct_of_optimal": 0.398,
+  "skill": -0.221,
+  "regret": 0.0932,
+  "human_regret": 0.1257,
+  "beat_player": true,
+  "margin": 0.0058,
+  "sd": 0.0536,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_ESP_GAME__078m30_Switzerland_Calligaris/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__078m30_Switzerland_Calligaris/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__078m30_Switzerland_Calligaris/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__078m30_Switzerland_Calligaris/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__078m30_Switzerland_Calligaris/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__078m30_Switzerland_Calligaris/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__078m30_Switzerland_Calligaris_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__078m30_Switzerland_Calligaris_anon_map.png"
+  },
+  "options": {
+    "A": 0.1547,
+    "B": 0.1489,
+    "C": 0.0632,
+    "D": 0.0615,
+    "E": 0.029,
+    "SHOOT": 0.0128
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation carefully.\n\nThe gold star player is at approximately x=88, y=61, near the right side of the attacking third, close to the opponent's goal (which is at x=105).\n\nLooking at the defensive shape:\n- Red opponents G (right on top of the ball carrier), H, K, J, I, F surround the right side and central penalty area area\n- The ball carrier is heavily marked with G immediately adjacent\n\nLooking at teammates:\n- **A** (x=75, y=48) - deep, far from goal, safe but not progressive\n- **B** (x=90, y=50) - fairly advanced, but surrounded by reds (H, K nearby)\n- **C** (x=86, y=35) - central, near edge of box, has some space but J and I are near\n- **D** (x=88, y=25) - wide right, lower, but appears to have space around him\n- **E** - not clearly visible on map\n\nThe ball carrier is in a tight spot with G right on top. A shot is not realistic from this wide/deep angle at x=88, y=61 - too tight an angle and covered.\n\nThe key observation: teammate **D** at (x=88, y=25) is in an advanced position on the far side with relatively open space around him - the defenders are clustered centrally and to the top. A pass to D would open up a much better shooting/crossing angle from the other side of the box.\n\nHowever, that's a long diagonal pass across the face of the defense - risky with the reds clustered centrally who could intercept.\n\n**B** is advanced but tightly covered by H and K.\n\n**C** is central at the edge of the box with a decent angle to goal, though J and I are nearby.\n\nGiven the immediate pressure from G and the cluster of defenders, D offers the cleanest option - he's arriving into space on the weak side with a good angle, and the defense is ball-side heavy. The pass shifts play to the less congested area.\n\nANSWER: D"
+}

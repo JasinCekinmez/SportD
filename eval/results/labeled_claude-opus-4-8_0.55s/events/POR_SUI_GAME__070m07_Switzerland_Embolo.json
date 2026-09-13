@@ -1,0 +1,50 @@
+{
+  "uid": "POR_SUI_GAME__070m07_Switzerland_Embolo",
+  "game": "POR_SUI_GAME",
+  "stratum": "high_vaep",
+  "minute": "70:07",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 8,
+  "V_model": 0.0017,
+  "V_optimal": 0.0374,
+  "V_chance": 0.0065,
+  "pct_of_optimal": 0.045,
+  "skill": -0.155,
+  "regret": 0.0357,
+  "human_regret": 0.0343,
+  "beat_player": false,
+  "margin": 0.0323,
+  "sd": 0.0112,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f03.jpg"
+    ],
+    "final_frame": "annotation_videos/POR_SUI_GAME/high_vaep/labeled_image/070m07_Switzerland_Embolo.png",
+    "player_map": "annotation_videos/POR_SUI_GAME/high_vaep/labeled_image/070m07_Switzerland_Embolo.png"
+  },
+  "options": {
+    "G": -0.0005,
+    "F": 0.0005,
+    "E": 0.0005,
+    "D": 0.0033,
+    "C": 0.0051,
+    "B": 0.0017,
+    "A": 0.004,
+    "SHOOT": 0.0374
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 3 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E, F, G. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the situation. The player on the ball (gold dot) is a Portuguese player near the edge of the box, being closely challenged by a Swiss defender (O).\n\nLet me identify the teammates: A, B, C, D, E, F, G are the passing options. Looking at the colors:\n- Portugal wears red, Switzerland wears white.\n\nWait, I need to determine which team the ball carrier is on. The gold dot player appears to be in white/being surrounded by red Portuguese players (J, L, O nearby). Actually the ball carrier looks to be a Swiss player under heavy pressure.\n\nLet me reconsider. The listed teammates A, B, C, D, E, F, G:\n- A, B - white shirts (Switzerland) on the left\n- E - white shirt (Switzerland) center\n- F, G - white shirts (Switzerland) on right\n- C - white shirt (Switzerland) upper area\n- D - appears to be on far right\n\nSo the ball carrier is Swiss, deep in their own defensive third under intense pressure from Portuguese attackers (J, L, O, P surrounding). This is a dangerous area near their own goal.\n\nThe priority is to get out of pressure and not give the ball away cheaply in front of goal. The player is being closed down by O (Portugal). \n\nLooking at options:\n- E is a teammate in central position but also has Portuguese players nearby (Q, E is fairly open in center).\n- B is far left, safe but back corner.\n- G, F are wide right, further from danger.\n\nE is relatively central and could be a passing option but is in traffic. The safest escape from the immediate press near own goal is to play back/wide away from the goal to a free teammate. B is isolated on the left touchline, fairly free, providing a safe outlet away from the congested central goal area.\n\nGiven the extreme pressure and proximity to own goal, playing safely wide to B to escape the press is the low-risk option that avoids giving the ball away cheaply in a dangerous spot.\n\nANSWER: B"
+}

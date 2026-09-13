@@ -1,0 +1,51 @@
+{
+  "uid": "QAT_ECU_GAME__040m48_Qatar_Abdullah",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "40:48",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0117,
+  "V_optimal": 0.0437,
+  "V_chance": 0.0184,
+  "pct_of_optimal": 0.268,
+  "skill": -0.264,
+  "regret": 0.032,
+  "human_regret": 0.0324,
+  "beat_player": true,
+  "margin": 0.032,
+  "sd": 0.0135,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__040m48_Qatar_Abdullah_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__040m48_Qatar_Abdullah_anon_map.png"
+  },
+  "options": {
+    "A": 0.0068,
+    "B": 0.0113,
+    "C": 0.0117,
+    "SHOOT": 0.0437
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is heavily surrounded—red opponents E, F, G, H, I are all pressing tightly around him near the top of the box, with the ball roughly at x=87, y=44.\n\nLet me assess the options:\n\n- **Teammate A** (x≈78, y≈50): behind the ball to the left, marked closely by E. A pass back there is safe-ish but backward, and E is right on top—risky.\n- **Teammate B** (x≈88, y≈47): essentially right next to the star, buried in the same cluster of defenders. Passing here just moves the ball into the same congested trap—low value.\n- **Teammate C** (x≈89, y≈27): wide right, near the top of the box, with only J nearby. This is the most open teammate and offers a chance to attack the space on the right flank near the byline.\n\nThe star is completely swarmed and cannot dribble out cleanly. Shooting is out—he's crowded and not in a clean shooting posture. The secure yet progressive option is to release the ball wide to **C**, who is in space on the right with only one defender (J) close, and would receive with room to attack the box. This escapes the congestion while keeping possession and creating an attacking angle.\n\nANSWER: C"
+}

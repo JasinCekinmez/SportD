@@ -1,0 +1,52 @@
+{
+  "uid": "DEN_TUN_GAME__002m02_Tunisia_Msakni",
+  "game": "DEN_TUN_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:02",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0132,
+  "V_optimal": 0.0329,
+  "V_chance": 0.0167,
+  "pct_of_optimal": 0.401,
+  "skill": -0.214,
+  "regret": 0.0197,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0197,
+  "sd": 0.0106,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/DEN_TUN_GAME/low_vaep/labeled_image/002m02_Tunisia_Msakni (1).png",
+    "player_map": "annotation_videos/DEN_TUN_GAME/low_vaep/labeled_image/002m02_Tunisia_Msakni (1).png"
+  },
+  "options": {
+    "C": 0.0105,
+    "B": 0.0101,
+    "A": 0.0132,
+    "SHOOT": 0.0329
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information.\n\nFirst, we examine the sequence of still frames (the \"RUN-UP\") to understand the dynamics of the play. The images show a soccer match with players in red and white jerseys. The player with the gold dot is in white and has possession of the ball. As we follow the sequence, we see that this player receives the ball and is being closely marked by a red player.\n\nNext, we look at the \"LABELED FRAME,\" which provides a snapshot of the game at the exact moment the decision needs to be made. The player with the gold dot (J) is in possession of the ball. The labeled teammates around him are A, B, and C.\n\nAnalyzing the positions and movements:\n- The player on the ball (J) is being pressured by a red defender.\n- Teammate A is positioned more centrally and appears to be relatively free, although not necessarily in a more advantageous position than J.\n- Teammate B is closer to J but is being closely marked by a red defender and is also in an offside position, making them an illegal passing option.\n- Teammate C is further away and not as directly involved in the immediate play as A.\n\nConsidering the options:\n- **PASS to A**: A is a viable option as they are relatively free and closer to the goal than J. Passing to A could create a scoring opportunity, especially if A can receive the ball in a more advantageous position.\n- **PASS to B**: B is offside, making this an illegal and thus incorrect answer.\n- **PASS to C**: C is further away and might not be in as good a position to create an immediate scoring chance as A.\n- **SHOOT**: J has the ball in a relatively central position and is being pressured. Shooting could be an option if J has a clear path to goal and is within shooting range.\n\nGiven the information and analysis, the best option is to pass to A. A is relatively free, and passing to them could create a scoring opportunity. While J is being pressured, shooting might not be the best option if there's a teammate in a better position. Between A and C, A is the more viable option due to their closer proximity to the goal and relatively freer position compared to other teammates.\n\nANSWER: A"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "AUS_DEN_GAME__024m29_Australia_Gorry",
+  "game": "AUS_DEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "24:29",
+  "answer": "D",
+  "astar": "D",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1042,
+  "V_optimal": 0.1042,
+  "V_chance": 0.046,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0901,
+  "beat_player": true,
+  "margin": 0.0404,
+  "sd": 0.0332,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__024m29_Australia_Gorry_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__024m29_Australia_Gorry_anon_map.png"
+  },
+  "options": {
+    "A": 0.0114,
+    "B": 0.0637,
+    "C": 0.0224,
+    "D": 0.1042,
+    "SHOOT": 0.0282
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this moment carefully.\n\n**Reading the situation:**\n\nThe gold star (G's position on the map, blue team on the ball) is at roughly x=82, y=47, just outside the box near the top of the penalty area. The team is attacking left to right toward the goal at x=105.\n\n**Looking at the defensive shape:**\n- Red H is right next to the star at (87, 51) - immediate pressure\n- Red I is at (91, 45) - covering the lane to goal\n- Red C is a teammate at (90, 49)\n- Red K is at (99, 36) - deeper defender\n- Red J at (91, 22), Red F at (79, 29), Red E at (75, 16) - all on the far side\n\n**Evaluating teammates:**\n- **A** at (83, 56) - level with/behind the star, wide left, no immediate advantage\n- **B** at (85, 36) - central, slightly ahead, but F is nearby and it's toward defenders\n- **C** at (90, 49) - closest to goal, but H and I are right there, tightly marked, risky\n- **D** at (103, 48) - far right, deep, but he's near the byline at x=103 with space around him. He looks free on the right side with only K somewhat nearby\n\n**Considering a shot:**\nFrom x=82, the star is outside/on the edge of the box with H right on him and I blocking the direct line. The angle is decent but two defenders are between the ball and goal. A shot would likely be blocked or rushed. Not the best option.\n\n**The key read:**\nLooking at the run-up frames, the ball is being carried into the box area with the goalkeeper having come out earlier. D is positioned wide right near the byline (x=103) with space. A pass to D would open a cutback or shooting chance from close range, but the ball would need to travel across defenders I and K.\n\nC is close to goal but heavily marked by H and I - a pass there is high-risk of turnover in a crowded area.\n\nD is the most advanced and has the most space, deep on the right flank near the endline, creating a dangerous position for a cross/cutback. The lane from the star to D at (103, 48) passes above the defenders clustered lower.\n\nGiven D is free, advanced, and in a threatening position with room to attack the goal line, this beats a contested shot or a crowded pass to C.\n\nANSWER: D"
+}

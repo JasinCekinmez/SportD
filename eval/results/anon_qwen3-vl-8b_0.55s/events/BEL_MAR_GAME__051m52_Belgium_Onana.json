@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_MAR_GAME__051m52_Belgium_Onana",
+  "game": "BEL_MAR_GAME",
+  "stratum": "low_vaep",
+  "minute": "51:52",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0607,
+  "V_optimal": 0.1394,
+  "V_chance": 0.0571,
+  "pct_of_optimal": 0.435,
+  "skill": 0.044,
+  "regret": 0.0787,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0788,
+  "sd": 0.0508,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__051m52_Belgium_Onana_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__051m52_Belgium_Onana_anon_map.png"
+  },
+  "options": {
+    "A": 0.0607,
+    "B": 0.0193,
+    "D": 0.0483,
+    "G": 0.0178,
+    "SHOOT": 0.1394
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, D, G.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a crowded penalty area, surrounded by multiple defenders (red circles) who are tightly packed and actively closing down. The defenders are positioned to block any simple through balls or shots. The key is to identify a free man who can exploit space or create a shot opportunity.\n\nLooking at the player map, the most viable option is to pass to teammate **A**. Player A is positioned on the left side of the penalty box, near the edge of the six-yard box. This area is relatively unguarded compared to the center. A pass to A would be a diagonal, low-risk option that could either:\n1.  Create a one-on-one situation for A against the goalkeeper, as A is closer to the goal line and the goalkeeper is likely to be drawn out.\n2.  Allow A to cut inside or take a shot from a more favorable angle.\n\nThe alternatives are less attractive:\n- Passing to **B** or **D** is risky because they are closer to the center of the penalty area, where the defensive pressure is heaviest. The defenders are already tightly packed, and a pass to these players would likely be intercepted.\n- **G** is too far away and not in a position to make an immediate impact.\n- **SHOOT** is not advisable at this moment. The goalkeeper is in a good position, and the angle is too tight. A shot from this position would likely be blocked or saved, and it would give the opponent a chance to clear the ball.\n\nTherefore, the best immediate decision is to pass to **A** to create a scoring opportunity.\n\nANSWER: A"
+}

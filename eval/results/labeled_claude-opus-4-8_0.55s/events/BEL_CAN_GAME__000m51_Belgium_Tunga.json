@@ -1,0 +1,51 @@
+{
+  "uid": "BEL_CAN_GAME__000m51_Belgium_Tunga",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "0:51",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0103,
+  "V_optimal": 0.0339,
+  "V_chance": 0.0178,
+  "pct_of_optimal": 0.304,
+  "skill": -0.463,
+  "regret": 0.0236,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0236,
+  "sd": 0.0121,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/BEL_CAN_GAME/low_vaep/labeled_image/000m51_Belgium_Tunga (1).png",
+    "player_map": "annotation_videos/BEL_CAN_GAME/low_vaep/labeled_image/000m51_Belgium_Tunga (1).png"
+  },
+  "options": {
+    "A": 0.0103,
+    "B": 0.0091,
+    "SHOOT": 0.0339
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the situation. The gold dot player is a red-shirted player (Belgium/Morocco - actually this is Croatia in red vs Canada in white... wait, scoreboard says CAN and the opponent).\n\nLet me reconsider. The scoreboard shows \"CAN\" and the opponent. The player on the ball (gold dot) is in RED, which is the opponent of Canada (white). So the ball carrier is an attacker driving toward the Canadian goal (goalkeeper I on the right in green).\n\nLegal passes are A and B. Looking at the labeled frame:\n- A is behind/beside the ball carrier (red teammate, deep left)\n- The white players F, G, H, E are Canadian defenders\n- I is the Canadian goalkeeper far right\n\nThe ball carrier (gold) is driving into the box area with defenders G, F, H, E around. A is a red teammate trailing behind on the left.\n\nSince only A and B are legal, and B isn't clearly visible, A is the trailing red teammate. The ball carrier is advancing into a crowd of white defenders (F, G, H, E) - he's fairly surrounded but has momentum toward goal. However, he's still quite central-left with the keeper set.\n\nThe trailing red teammate A is in space behind, could be a safe outlet but doesn't advance the attack much. Given the ball carrier is driving at the defense with the goal open beyond, but is not yet in clear shooting range and is surrounded, laying it to a supporting runner isn't productive here since A is behind him.\n\nThe player has beaten the line and is charging toward goal with defenders scrambling. The best continuation given the crowd is to keep driving - but that's not an option. Between passing to A (backward, kills momentum) and shooting, from this distance surrounded, a shot isn't ideal either.\n\nGiven the momentum and that A offers a supporting option to continue the move without losing the ball to the pressure of F/G/H, A is the safer retention play.\n\nANSWER: A"
+}

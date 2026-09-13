@@ -1,0 +1,41 @@
+{
+  "uid": "ARG_RSA_GAME__017m40_SouthAfrica_Seoposenwe",
+  "game": "ARG_RSA_GAME",
+  "stratum": "low_vaep",
+  "minute": "17:40",
+  "answer": "A",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0215,
+  "V_optimal": 0.0702,
+  "V_chance": 0.0196,
+  "pct_of_optimal": 0.306,
+  "skill": 0.038,
+  "regret": 0.0487,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0475,
+  "sd": 0.0221,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ARG_RSA_GAME__017m40_SouthAfrica_Seoposenwe_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ARG_RSA_GAME__017m40_SouthAfrica_Seoposenwe_masked.png",
+    "player_map": "eval/prepped_women/ARG_RSA_GAME__017m40_SouthAfrica_Seoposenwe_anon_map.png"
+  },
+  "options": {
+    "B": 0.0227,
+    "A": 0.0215,
+    "SHOOT": 0.0145
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is just outside the penalty box, under immediate pressure from opponent C who is closing in rapidly.\n\nLet's analyze the options:\n\n1.  **SHOOT:** The player is approximately 25-30 meters from goal. Crucially, opponent C is lunging directly into the shooting lane. A shot from this distance, under such tight pressure, has a very high probability of being blocked by C. A blocked shot would be a cheap giveaway and unlikely to lead to a goal \"soon.\"\n\n2.  **PASS to B:** Teammate B is well outside the penalty box, further from goal. While B appears to be relatively free, a pass to B would move the ball away from the most dangerous area and reset the attack. This option prioritizes possession retention but does not \"best help his team score soon\" as it delays the immediate goal threat.\n\n3.  **PASS to A:** Teammate A is positioned inside the penalty box, near the left corner of the 6-yard box. This is a very dangerous area. A is tightly marked by opponent E, who is directly behind A, preventing an easy turn towards goal. Opponent D is also in the vicinity, slightly to the left and higher than the direct passing lane to A. However, despite the marking, a quick, precise ground pass to A's feet, threaded through the small gap between C and D, could potentially bypass the immediate defenders. If A receives the ball, even with E on his back, A is in a prime scoring position, capable of a quick shot, flick, or drawing a foul. The difficulty of this pass is high, but the potential reward (scoring soon) is also the highest among the available options. Given the alternatives, trying to exploit the dangerous position of A, even with risk, offers the best chance to score \"soon\" without resorting to a low-percentage shot that is almost guaranteed to be blocked.\n\nConsidering the trade-off between scoring soon and not giving the ball away cheaply, the shot is almost certainly a cheap giveaway with minimal reward. Passing to B is safe but moves away from goal. The pass to A is risky due to the tight marking, but if successful, it creates the highest-value scoring opportunity, making it the option that \"best helps his team score soon.\"\n\nANSWER: A"
+}

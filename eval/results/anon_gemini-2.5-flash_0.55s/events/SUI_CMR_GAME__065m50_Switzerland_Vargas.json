@@ -1,0 +1,43 @@
+{
+  "uid": "SUI_CMR_GAME__065m50_Switzerland_Vargas",
+  "game": "SUI_CMR_GAME",
+  "stratum": "low_vaep",
+  "minute": "65:50",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1671,
+  "V_optimal": 0.1671,
+  "V_chance": 0.0832,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.082,
+  "sd": 0.0512,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/SUI_CMR_GAME__065m50_Switzerland_Vargas_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__065m50_Switzerland_Vargas_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__065m50_Switzerland_Vargas_anon_map.png"
+  },
+  "options": {
+    "A": 0.0467,
+    "B": 0.0704,
+    "C": 0.0852,
+    "D": 0.0468,
+    "SHOOT": 0.1671
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in an extremely dangerous central position, just outside the 6-yard box.\n\nLet's analyze the options:\n\n*   **SHOOT:** The player is practically in front of goal, only a few yards out. While defender G is directly in front, the player on the ball has a direct line to goal. From this range, a powerful and accurate shot is a very high-percentage scoring opportunity, even with a defender trying to block. The angle is excellent.\n\n*   **PASS to A:** Teammate A is also inside the 6-yard box, but is very closely marked by defender E, with defender H also nearby. A pass to A would likely result in immediate pressure and a contested shot or loss of possession. The player on the ball is in a better position than A.\n\n*   **PASS to B:** Teammate B is further out and to the left, and is marked by defender F. This is a less advantageous position than the player on the ball's current position, both in terms of distance and marking.\n\n*   **PASS to C:** Teammate C is wide on the right, near the byline, and quite a distance from the goal. While not immediately marked, a pass to C would take the ball away from the most dangerous central area and would require C to then create a new chance (e.g., a cross or a dribble into a tighter space).\n\n*   **PASS to D:** Teammate D is even wider and deeper than C, well outside the penalty area. Passing to D would be a reset of the attack and would eliminate any immediate goal threat.\n\nConsidering the proximity to goal, the central position, and the directness of the threat, the shot is the best option here. Despite the presence of defender G, the player has the best opportunity to score directly from this position compared to any passing option. The goal is within striking distance, and a quick shot could bypass the defender or be powerful enough to go through.\n\nANSWER: SHOOT"
+}

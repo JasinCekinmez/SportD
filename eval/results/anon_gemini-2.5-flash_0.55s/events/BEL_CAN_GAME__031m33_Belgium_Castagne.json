@@ -1,0 +1,42 @@
+{
+  "uid": "BEL_CAN_GAME__031m33_Belgium_Castagne",
+  "game": "BEL_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "31:33",
+  "answer": "SHOOT",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0108,
+  "V_optimal": 0.0374,
+  "V_chance": 0.0128,
+  "pct_of_optimal": 0.289,
+  "skill": -0.079,
+  "regret": 0.0266,
+  "human_regret": 0.015,
+  "beat_player": false,
+  "margin": 0.0266,
+  "sd": 0.0137,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_CAN_GAME__031m33_Belgium_Castagne_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__031m33_Belgium_Castagne_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__031m33_Belgium_Castagne_anon_map.png"
+  },
+  "options": {
+    "A": 0.0005,
+    "B": 0.0023,
+    "C": 0.0374,
+    "SHOOT": 0.0108
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is just outside the penalty area, slightly to the right of the center. The team is attacking left to right.\n\nLet's evaluate the options:\n\n1.  **PASS to A:** Teammate A is behind and to the left of the player on the ball, and is marked by opponent E. A pass here would be safe but would move the ball away from the attacking zone and likely slow down the build-up, giving the opponent time to reset their defense. It does not immediately help the team score.\n\n2.  **PASS to B:** Teammate B is far up the left wing, very wide and high up the pitch. This would be a very long and low-percentage pass, prone to interception or going out of bounds. Even if completed, B would still need to make a significant play (e.g., cross) into a box that isn't heavily populated by attacking players at this moment. This pass does not create an immediate scoring opportunity.\n\n3.  **PASS to C:** Teammate C is inside the penalty box, near the goal, which is a dangerous area. However, C is very tightly marked by two red defenders, I and J. A pass to C would be difficult to execute without being intercepted, and even if C receives the ball, they would be under immediate, intense pressure from multiple defenders, making it hard to control, turn, and shoot effectively. The risk of losing possession cheaply is high.\n\n4.  **SHOOT:** The player on the ball is just outside the penalty box, a reasonable shooting distance. While there are defenders in front (I, J), there isn't a solid wall directly blocking the shot path, and the player has some space to get a shot away. Given the difficulties and low immediate threat posed by the available passing options, a shot from this position offers the most direct and potentially surprising path to goal. It's an opportunity to test the goalkeeper, force a save, or create a rebound.\n\nConsidering the immediate options, the lack of a clear, high-percentage pass into a dangerous, unmarked area, and the player's position just outside the box, a shot is the most direct attempt to score without giving the ball away cheaply on a risky pass.\n\nANSWER: SHOOT"
+}

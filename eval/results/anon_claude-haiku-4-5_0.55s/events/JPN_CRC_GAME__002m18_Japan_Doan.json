@@ -1,0 +1,51 @@
+{
+  "uid": "JPN_CRC_GAME__002m18_Japan_Doan",
+  "game": "JPN_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:18",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 7,
+  "V_model": 0.0287,
+  "V_optimal": 0.0287,
+  "V_chance": 0.0083,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0167,
+  "sd": 0.0108,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/JPN_CRC_GAME__002m18_Japan_Doan_masked.png",
+    "player_map": "eval/prepped/JPN_CRC_GAME__002m18_Japan_Doan_anon_map.png"
+  },
+  "options": {
+    "A": 0.0011,
+    "B": 0.0031,
+    "C": 0.002,
+    "D": 0.0038,
+    "E": 0.0077,
+    "F": 0.012,
+    "SHOOT": 0.0287
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me read this situation carefully.\n\n## Positioning Assessment\n\n**On-ball player (M - marked with gold star):** Located at approximately x=85, y=24, in the right attacking third, just outside the penalty area.\n\n**Blue team shape:**\n- A (x=60, y=12): Deep midfield, not in attacking position\n- B (x=75, y=27): Midfield, central area\n- C (x=70, y=23): Nearby, also midfield\n- D (x=90, y=33): Right side, slightly deeper\n- E (x=90, y=21): Right side, level with or slightly deeper than M\n- F (x=95, y=31): Far right, deepest position\n\n**Red defenders:**\n- Clustered heavily around M in the right attacking third\n- Multiple defenders (H, N, O, P) converging on the ball carrier\n- Strong defensive shape blocking direct runs and passes\n\n## Space and Movement Analysis\n\nFrom the run-up frames, the attacking team has moved the ball into a crowded right-side area. The red defense has compressed well, with defenders very close to M.\n\n**Key observations:**\n1. **Shot possibility:** From x=85, y=24 (approximately 20m from goal, slightly right of center), a shot is technically possible but the angle is narrow and acute. The goalkeeper is positioned to cover this space.\n\n2. **Pass options:**\n   - **E (x=90, y=21):** Very close to M, likely in a tight marking situation with the defender. Not a clear passing lane.\n   - **D (x=90, y=33):** Also nearby on the right, but in a similar congested area.\n   - **B/C (x=70-75, y=23-27):** These players are deeper and behind the main congestion. However, passing backward loses attacking momentum in a promising position.\n   - **F (x=95, y=31):** Far right corner, very deep—passing here is too lateral and loses penetration.\n   - **A (x=60, y=12):** Too deep, too far from goal—completely loses attacking momentum.\n\n## Decision Rationale\n\nThe defense is tightly compressed around M. The red team has effectively squeezed the space, making clean passing lanes to the advanced attackers (D, E) difficult. Passing backward (to B, C, or A) surrenders the advanced position without creating a clear numerical advantage or better shooting opportunity.\n\n**Shooting** from this position (approximately 20m out, slightly right of center) is a reasonable option:\n- It's taken from the edge/just inside the penalty area\n- The ball is at feet in an advanced position\n- Direct action can surprise a compressed defense\n- A well-struck shot from this range on a World Cup stage could be dangerous\n\nThis is a genuine scoring attempt moment rather than a clear passing opportunity. The congestion actually makes a shot more viable than trying to thread a pass through tight marking.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_BRA_GAME__119m45_Croatia_Majer",
+  "game": "CRO_BRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "119:45",
+  "answer": "A",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 6,
+  "V_model": 0.0049,
+  "V_optimal": 0.1524,
+  "V_chance": 0.0612,
+  "pct_of_optimal": 0.032,
+  "skill": -0.618,
+  "regret": 0.1475,
+  "human_regret": 0.1258,
+  "beat_player": false,
+  "margin": 0.0307,
+  "sd": 0.0537,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__119m45_Croatia_Majer/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__119m45_Croatia_Majer/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__119m45_Croatia_Majer/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__119m45_Croatia_Majer/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__119m45_Croatia_Majer/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__119m45_Croatia_Majer/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__119m45_Croatia_Majer/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__119m45_Croatia_Majer/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__119m45_Croatia_Majer_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__119m45_Croatia_Majer_anon_map.png"
+  },
+  "options": {
+    "A": 0.0049,
+    "B": 0.1524,
+    "C": 0.0089,
+    "D": 0.053,
+    "E": 0.1217,
+    "SHOOT": 0.0265
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this moment carefully.\n\n**Reading the situation:**\n- The gold star (ball carrier) is at roughly x=79, y=21, being pressured by red defender H right next to him.\n- He's a Croatian player (white shirt) who has just carried the ball forward through midfield, surrounded by Brazilian (blue) defenders.\n\n**Wait - let me re-check the map.** Blue = on-ball team (T). The star is the on-ball player. The available teammates are A, B, C, D, E (blue circles).\n\nLooking at the blue teammates:\n- **A** (x=68, y=37) - behind and to the left, safe outlet in midfield\n- **B** (x=79, y=3) - wide left, near the touchline, safe but deep\n- **C** (x=91, y=10) - advanced on the right, but surrounded by red I nearby\n- **L, K** appear blue too but aren't listed as pass options\n\n**Assessing the defensive shape:**\nThe star is heavily congested - red H is immediately marking him, with G, J, K, I all clustered around goal side. This is a dangerous area to hold the ball; a turnover here is costly.\n\n**Options:**\n- **SHOOT** - He's at x=79, roughly 26m from goal but with defender H right on him and multiple bodies (J, K, I) between him and goal. Poor shooting angle and blocked. Bad choice.\n- **C** - advanced but tightly covered by red I and near red C/K congestion. Risky pass into traffic.\n- **B** - wide and open on the left flank, but very deep (y=3), retreating the play.\n- **A** - the cleanest, safest outlet. He's open in space at x=68, no red defender tight on him, giving time to recycle and switch the attack.\n\nGiven the heavy congestion and immediate pressure from H, forcing a shot or a pass into the crowded right side risks a cheap turnover. The best value is retaining possession with the free man. **A** is genuinely open and lets the team reset and attack the space.\n\nANSWER: A"
+}

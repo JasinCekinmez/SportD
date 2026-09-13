@@ -1,0 +1,42 @@
+{
+  "uid": "CRO_CAN_GAME__019m50_Croatia_Kramarić",
+  "game": "CRO_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "19:50",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0726,
+  "V_optimal": 0.0726,
+  "V_chance": 0.0297,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0621,
+  "beat_player": true,
+  "margin": 0.0513,
+  "sd": 0.0237,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_CAN_GAME__019m50_Croatia_Kramaric_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__019m50_Croatia_Kramaric_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__019m50_Croatia_Kramarić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0102,
+    "B": 0.0149,
+    "C": 0.0213,
+    "SHOOT": 0.0726
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Based on the positioning of the players at the moment the ball is received:\n\n* **Pass options:** \n  * Passing to **A** is a backward/sideways option that would waste a highly promising attacking position and lose momentum.\n  * Passing to **B** is difficult as the passing lane is well-covered by defenders **D** and **E**.\n  * Passing to **C** inside the box is high-risk as he is tightly marked by defenders **G** and **I**.\n\n* **The Shooting option:**\n  * The player on the ball (Croatia's Marko Livaja) is in a central position at the edge of the penalty area with a clear sight of goal.\n  * The defenders are dropping back and cannot close him down quickly enough to block a prompt shot. \n\nTherefore, taking a shot from this high-probability zone is the best option.\n\nANSWER: SHOOT"
+}

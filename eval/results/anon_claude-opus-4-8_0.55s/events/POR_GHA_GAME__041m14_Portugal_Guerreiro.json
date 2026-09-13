@@ -1,0 +1,52 @@
+{
+  "uid": "POR_GHA_GAME__041m14_Portugal_Guerreiro",
+  "game": "POR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "41:14",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0261,
+  "V_optimal": 0.0551,
+  "V_chance": 0.0319,
+  "pct_of_optimal": 0.474,
+  "skill": -0.247,
+  "regret": 0.029,
+  "human_regret": 0.0132,
+  "beat_player": false,
+  "margin": 0.0258,
+  "sd": 0.0133,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__041m14_Portugal_Guerreiro_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__041m14_Portugal_Guerreiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.0169,
+    "B": 0.0261,
+    "C": 0.0293,
+    "SHOOT": 0.0551
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The star player is right on the edge of the six-yard box area, but is completely surrounded by red opponents (F, E, I, H, K, J all immediately adjacent). Any attempt to turn and shoot will be smothered instantly - too many bodies in the way, and the angle is being closed.\n\nLet me assess the passing options:\n\n- **A**: Far left, well outside the box near the top of the D. Safe but backward/sideways, and no immediate threat.\n- **B**: Central, just inside the arc at roughly x=88, y=32. Surrounded by K (red) close by, and H nearby. Congested.\n- **C**: Deeper and wider right, at roughly x=95, y=27, near the goal line/byline. Marked by J (red) directly adjacent.\n\nShooting: The star is packed in traffic with the goalkeeper set and defenders blocking. A shot here is very likely to be charged down - low percentage.\n\nLooking at the run-up frames, the ball carrier has just cut inside and the defense has collapsed onto him. The cleanest release is a quick lay-off before the pressure fully arrives. B is the most central option and keeps the ball in a dangerous shooting/creating zone, but he's tightly marked by K. C is near the byline and could pull it back, but J is on him.\n\nGiven the density around B and the potential to reset, but recognizing C is close to goal for a cutback - still J is right there. Between the marked options, B offers the best central platform to keep an attack alive without the immediate loss risk of forcing it into the byline scramble.\n\nANSWER: B"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "JAM_BRA_GAME__012m12_Brazil_Silva",
+  "game": "JAM_BRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "12:12",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0552,
+  "V_optimal": 0.0552,
+  "V_chance": 0.0269,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0417,
+  "beat_player": true,
+  "margin": 0.0302,
+  "sd": 0.0161,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/JAM_BRA_GAME__012m12_Brazil_Silva/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__012m12_Brazil_Silva/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__012m12_Brazil_Silva/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__012m12_Brazil_Silva/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__012m12_Brazil_Silva/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__012m12_Brazil_Silva/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__012m12_Brazil_Silva/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__012m12_Brazil_Silva/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__012m12_Brazil_Silva/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/JAM_BRA_GAME__012m12_Brazil_Silva_masked.png",
+    "player_map": "eval/prepped_women/JAM_BRA_GAME__012m12_Brazil_Silva_anon_map.png"
+  },
+  "options": {
+    "C": 0.0135,
+    "B": 0.0138,
+    "A": 0.025,
+    "SHOOT": 0.0552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the gold star's position and options.\n\nLooking at the map, the gold star is near the left edge (around x=5, y=17), very close to the opponent's goal (x=0). The star is in a dangerous position inside the penalty area.\n\nLet me identify the teammates:\n- **A** is a blue circle at roughly (x=6, y=34) - near the goal but in a crowded area\n- **B** and **C** are the other blue teammates. Looking at the map, C is at approximately (x=9, y=21) - very close to the star. B appears to be near the cluster on the right side.\n\nWait, let me re-read. The passable teammates are A, B, C. On the map I see A at (6,34) and C at (9,21). B isn't clearly labeled but should be in the cluster.\n\nThe gold star is at (5,17), essentially right in front of goal on the left. The star is in an excellent shooting position - very close to goal, on the left side of the penalty area.\n\nLooking at the final frame and annotated image: the ball (yellow dot) is near player C who is Brazilian, close to the goal. The goalkeeper (D, red) is at the far post/right side. There's heavy traffic of Jamaican defenders (H, J, K).\n\nThe star is extremely close to goal but surrounded by defenders H, J, K, G right around them. A shot from here would be blocked immediately by the wall of defenders.\n\nPlayer A is a teammate near the goal on the right side (x=6, y=34), but is crowded by opponents I and E. \n\nGiven the star is heavily surrounded by red defenders (G, H, J, K all adjacent), and the goalkeeper D is positioned, threading a pass is risky. However, the star's position is genuinely close to goal.\n\nThe defenders are packed tightly around the star. A shot risks immediate block. Passing to A puts it in another crowded zone. C is right next to the star also crowded.\n\nGiven the extreme proximity to goal and that hesitating lets defenders close down, but the shooting lane is blocked - the best move is to lay it to a supporting teammate. A is closer to goal center. However A is marked tightly.\n\nGiven the congestion and the star's proximity, taking the shot before more defenders arrive is best - even from a tight angle, being this close to goal.\n\nANSWER: SHOOT"
+}

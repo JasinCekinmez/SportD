@@ -1,0 +1,52 @@
+{
+  "uid": "POL_KSA_GAME__040m16_Poland_Lewandowski",
+  "game": "POL_KSA_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:16",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0365,
+  "V_optimal": 0.0493,
+  "V_chance": 0.0341,
+  "pct_of_optimal": 0.74,
+  "skill": 0.157,
+  "regret": 0.0128,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0128,
+  "sd": 0.0117,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POL_KSA_GAME__040m16_Poland_Lewandowski/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__040m16_Poland_Lewandowski/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__040m16_Poland_Lewandowski/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__040m16_Poland_Lewandowski/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__040m16_Poland_Lewandowski/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__040m16_Poland_Lewandowski/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__040m16_Poland_Lewandowski/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__040m16_Poland_Lewandowski/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__040m16_Poland_Lewandowski/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POL_KSA_GAME__040m16_Poland_Lewandowski_masked.png",
+    "player_map": "eval/prepped/POL_KSA_GAME__040m16_Poland_Lewandowski_anon_map.png"
+  },
+  "options": {
+    "A": 0.0327,
+    "B": 0.0365,
+    "C": 0.018,
+    "SHOOT": 0.0493
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=100, y=20 — inside the box, near the byline area but at a tight angle to the goal (goal center at x=105, y=34).\n\nLet me read the situation:\n\n- The ball carrier is close to the goal but at a very tight angle, with defender G (red) right beside him and H (red) covering the near post/central area.\n- A shot from x=100, y=20 is at a severe angle with defenders and the keeper positioned; low percentage.\n- Teammate A (blue) is behind at x=85, y=19 — trailing, safe but not a scoring position.\n- Teammate B (blue) is at x=90, y=40 — arriving at the top of the box on the far side, but surrounded/marked by D (red at x=91,y=34) nearby.\n- No teammate is genuinely in the six-yard box for a cutback except the covered area.\n\nLooking at the final frame: the runner (white #9) is at the far post/back-post area on the right. There's a teammate arriving centrally too. The best option is a cutback/pass into the danger zone rather than forcing a bad-angle shot.\n\nGiven the map, B is making the run into the box (top of the arc area) and is the most advanced attacking option in a central position, whereas A is trailing safely. A cutback to B attacks the space the defenders have vacated as they collapse toward the ball carrier and near post.\n\nA shot from this tight angle with G and H covering and the keeper set is low-value. Passing to B, who is centrally positioned entering the box, gives a better shooting chance.\n\nANSWER: B"
+}

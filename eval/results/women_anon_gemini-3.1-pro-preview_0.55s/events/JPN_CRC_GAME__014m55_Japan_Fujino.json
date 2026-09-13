@@ -1,0 +1,41 @@
+{
+  "uid": "JPN_CRC_GAME__014m55_Japan_Fujino",
+  "game": "JPN_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "14:55",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0187,
+  "V_optimal": 0.214,
+  "V_chance": 0.0877,
+  "pct_of_optimal": 0.087,
+  "skill": -0.546,
+  "regret": 0.1953,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1835,
+  "sd": 0.0948,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.1-pro-preview",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/JPN_CRC_GAME__014m55_Japan_Fujino_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/JPN_CRC_GAME__014m55_Japan_Fujino_masked.png",
+    "player_map": "eval/prepped_women/JPN_CRC_GAME__014m55_Japan_Fujino_anon_map.png"
+  },
+  "options": {
+    "A": 0.0187,
+    "B": 0.0304,
+    "SHOOT": 0.214
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball faces a very tight angle, with the near post blocked by a sliding defender (J) and the rest of the goal covered by the advancing goalkeeper (I). A direct shot is a low-percentage choice. Meanwhile, teammate A is arriving unmarked near the penalty spot. A cutback to A exploits the defenders' momentum toward their own goal and provides a clear, high-quality scoring opportunity from a central position. \n\nANSWER: A"
+}

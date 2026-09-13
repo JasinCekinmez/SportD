@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_BRA_GAME__102m01_Brazil_Militão",
+  "game": "CRO_BRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "102:01",
+  "answer": "B",
+  "astar": "D",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.022,
+  "V_optimal": 0.0602,
+  "V_chance": 0.0259,
+  "pct_of_optimal": 0.365,
+  "skill": -0.113,
+  "regret": 0.0382,
+  "human_regret": 0.008,
+  "beat_player": false,
+  "margin": 0.0319,
+  "sd": 0.0181,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__102m01_Brazil_Militao/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m01_Brazil_Militao/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m01_Brazil_Militao/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m01_Brazil_Militao/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m01_Brazil_Militao/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m01_Brazil_Militao/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m01_Brazil_Militao/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m01_Brazil_Militao/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__102m01_Brazil_Militao_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__102m01_Brazil_Militão_anon_map.png"
+  },
+  "options": {
+    "E": 0.0164,
+    "D": 0.0602,
+    "C": 0.0227,
+    "B": 0.022,
+    "A": 0.0283,
+    "SHOOT": 0.0056
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me read the situation.\n\nThe gold star has the ball around x=33, y=57, attacking right to left (toward x=0). This is a Brazilian counter-attack in the middle third.\n\n**Defensive shape:**\n- Red I is right beside the ball carrier (x=27, y=59), immediate pressure to the left.\n- Red J (x=33, y=53) is just below/behind.\n- Red F (x=24, y=47), Red H (x=27, y=38), Red G (x=25, y=31) form a defensive block in front of goal on the left side.\n- Red L (x=43, y=36) is behind the play.\n\n**Teammates:**\n- A (x=30, y=39) - central, but surrounded by red F, H, and G nearby. Congested.\n- B (x=30, y=66) - wide right, high up, but has red I between the ball and him partially, and he's near the touchline with no immediate threat but limited space toward goal.\n- C (x=28, y=21) - wide left/bottom, fairly isolated but deep and would need a long diagonal.\n- D (x=32, y=36) - central, but red L and H are close.\n- E (x=40, y=60) - behind the ball carrier, safe but backward.\n\nThe counter is developing. The key is to keep it moving forward without running into the red block. A is central but heavily marked (F, H, G all around). D is also into traffic.\n\nB is advanced and wide with space ahead down the flank — Red I is the nearest defender but B is past/beside him with room to attack the left channel. A ball to B keeps the attack progressing on the outside, away from the congested center, and B can run at the retreating defense.\n\nC is very deep and isolated; a long diagonal risks turning over possession.\n\nGiven the pressure from I right next to the star, a quick release to B (who has space wide and is level/ahead) beats forcing it into the crowded middle (A/D) or going backward (E). B can carry into the space the retreating defenders are conceding.\n\nANSWER: B"
+}

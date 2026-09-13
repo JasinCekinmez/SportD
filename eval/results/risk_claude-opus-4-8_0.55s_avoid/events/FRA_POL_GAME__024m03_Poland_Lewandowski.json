@@ -1,0 +1,53 @@
+{
+  "uid": "FRA_POL_GAME__024m03_Poland_Lewandowski",
+  "game": "FRA_POL_GAME",
+  "stratum": "high_vaep",
+  "minute": "24:03",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1671,
+  "V_optimal": 0.1671,
+  "V_chance": 0.0893,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.122,
+  "beat_player": true,
+  "margin": 0.0547,
+  "sd": 0.0551,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/FRA_POL_GAME__024m03_Poland_Lewandowski/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__024m03_Poland_Lewandowski/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__024m03_Poland_Lewandowski/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__024m03_Poland_Lewandowski/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__024m03_Poland_Lewandowski/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__024m03_Poland_Lewandowski/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__024m03_Poland_Lewandowski/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__024m03_Poland_Lewandowski/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__024m03_Poland_Lewandowski/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__024m03_Poland_Lewandowski/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/FRA_POL_GAME__024m03_Poland_Lewandowski_masked.png",
+    "player_map": "eval/prepped/FRA_POL_GAME__024m03_Poland_Lewandowski_anon_map.png"
+  },
+  "options": {
+    "C": 0.0078,
+    "B": 0.0698,
+    "A": 0.1124,
+    "SHOOT": 0.1671
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at this moment carefully.\n\nThe gold star player is in a crowded penalty area, surrounded by red defenders (D, F, E on his left/behind, and the goalkeeper area to the left). This is a chaotic scramble in the box after the ball has come across.\n\nLet me assess the options:\n\n**SHOOT** - The player is very close to goal (around x=10), in a central-to-left position. However, the frames show the goalkeeper is set and there are multiple defenders (D, F, E) clustered right around him. A shot from this congested position could easily be blocked. But the ball appears to be right in the six-yard/penalty area with the keeper committed.\n\n**PASS to A** - Teammate A is just behind/beside the star (around x=13, y=24), slightly deeper and to the right. A is fairly central and in space, with fewer immediate red defenders directly on him. This could be a lay-off to a supporting player in a shooting position.\n\n**PASS to B** - B is up near the goal line area (x=13, y=41), tightly marked by red players G and K on either side. Heavily covered - risky.\n\n**PASS to C** - C is far away (x=27, y=10), out wide and deep, next to a red defender L. Passing there kills the attack and is a lateral/backward escape.\n\nLooking at the final frames, this is a genuine goalmouth scramble. The star has the ball in a shooting position with the keeper down/scrambling. In these situations, the surrounding defenders make control difficult, and the highest-value action when you're this close with the goal in front is to get a shot away before the defenders (D, E, F) close down and block.\n\nGiven the extreme proximity to goal and the keeper being beaten/out of position in these frames, a quick shot is the highest-payoff option. A is a safe lay-off but delays and A isn't clearly better positioned. B is marked, C wastes it.\n\nThe star is essentially in front of goal in a scramble — this is the moment to strike.\n\nANSWER: SHOOT"
+}

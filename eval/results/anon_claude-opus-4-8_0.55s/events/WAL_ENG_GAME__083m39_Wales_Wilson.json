@@ -1,0 +1,52 @@
+{
+  "uid": "WAL_ENG_GAME__083m39_Wales_Wilson",
+  "game": "WAL_ENG_GAME",
+  "stratum": "high_vaep",
+  "minute": "83:39",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 7,
+  "V_model": 0.0035,
+  "V_optimal": 0.068,
+  "V_chance": 0.016,
+  "pct_of_optimal": 0.051,
+  "skill": -0.241,
+  "regret": 0.0645,
+  "human_regret": 0.0564,
+  "beat_player": false,
+  "margin": 0.0549,
+  "sd": 0.0202,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_ENG_GAME__083m39_Wales_Wilson_masked.png",
+    "player_map": "eval/prepped/WAL_ENG_GAME__083m39_Wales_Wilson_anon_map.png"
+  },
+  "options": {
+    "A": 0.0026,
+    "B": 0.0035,
+    "C": 0.008,
+    "D": 0.0054,
+    "E": 0.013,
+    "F": 0.0116,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in the penalty area at roughly x=88, y=41, tightly surrounded. Let me read the situation.\n\n**Position and pressure:** The star is inside the box but heavily congested. Red defenders J, M, and N are all very close, with the goalkeeper (Q) covering the near side at x=104. A shot from here (~17m out) at a tight angle with multiple bodies (M, J) directly in the shooting lane would almost certainly be blocked. SHOOT is not the answer.\n\n**Teammate options:**\n- **A** (x=75, y=40): behind the ball, backward pass, no immediate threat.\n- **B** (x=83, y=48): supporting but marked by C/K area, also slightly behind and to the side.\n- **C** (x=87, y=50): central but has defender K right on him.\n- **D** (x=88, y=57): wide, high, surrounded by reds (O, K).\n- **E** (x=82, y=23): open on the far side, but distance and would need a difficult cross-field ball through traffic.\n- **F** (x=91, y=45): closest teammate, but red M is right on top of him.\n\n**The key read:** Looking at the run-up frames, the ball is being worked in the box and there's a teammate arriving. F is the most advanced blue player, level with the star and slightly closer to goal at x=91, but he's marked by M. However, the danger is that most forward options are covered.\n\nE is genuinely free on the far post area but the ball would have to travel across the whole box through defenders — high turnover risk.\n\nGiven the congestion, laying it to **B** who is in space at x=83, y=48 with room to shoot or drive isn't bad, but K/C are near. The cleanest immediate option that keeps possession and offers a shooting chance is a quick slip to **F** who is closest and pointing at goal — but M is tight.\n\nRealistically, the safest value-preserving progressive option that opens a shot is B, who has a pocket of space to receive and strike.\n\nANSWER: B"
+}

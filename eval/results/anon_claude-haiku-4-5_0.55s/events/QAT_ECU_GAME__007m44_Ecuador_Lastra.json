@@ -1,0 +1,51 @@
+{
+  "uid": "QAT_ECU_GAME__007m44_Ecuador_Lastra",
+  "game": "QAT_ECU_GAME",
+  "stratum": "high_vaep",
+  "minute": "7:44",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0124,
+  "V_optimal": 0.165,
+  "V_chance": 0.06,
+  "pct_of_optimal": 0.075,
+  "skill": -0.454,
+  "regret": 0.1526,
+  "human_regret": 0.1525,
+  "beat_player": false,
+  "margin": 0.1525,
+  "sd": 0.0676,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__007m44_Ecuador_Lastra_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__007m44_Ecuador_Lastra_anon_map.png"
+  },
+  "options": {
+    "B": 0.0027,
+    "A": 0.0124,
+    "SHOOT": 0.165
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Situation\n\nLooking at the run-up frames, I can see:\n- The blue team (gold star player) is in possession in the left half\n- The team is building an attack moving left toward the opponent's goal\n- Defenders (red) are positioned between the ball and goal\n- Several teammates have made forward runs\n\n## Final Frame & Player Map Assessment\n\n**Current position of E (on the ball):** Around x=16, y=31 - left side of the field, roughly 30m from goal\n\n**Teammate Positions:**\n- **A**: x≈25, y≈24 - Making a forward run into dangerous territory, central and slightly deeper\n- **B**: x≈31, y≈2 - Far advanced but critically positioned near the right sideline, very deep and stretched\n\n**Opponent Shape:**\n- Multiple red defenders (C, G, H, I) are positioned between the ball and goal\n- The defense is not in a compact line but reasonably organized\n- No massive gaps for a direct shot\n\n## Decision Logic\n\n**Shooting from here:** E is ~30m from goal with defenders between him and the target. This is not a high-percentage shot - the angle is poor and the path is congested.\n\n**Pass to A:** A has made an intelligent run into the box area (y≈24), moving into more dangerous attacking space. This pass threads through the defense into an advanced position where A can either shoot or continue the attack. A is active and moving toward goal.\n\n**Pass to B:** B is extremely wide and deep (x≈31, y≈2) - too stretched and removed from the immediate play. This would be a lateral pass to the flank rather than progressing the attack toward goal.\n\n## Conclusion\n\n**A** is in the best position: he's made a forward run, is in a more advanced attacking area, and a pass to him maintains attacking momentum in central/attacking zones. This is superior to both a poor-quality shot from distance and a lateral pass to an isolated flank player.\n\nANSWER: A"
+}

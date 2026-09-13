@@ -1,0 +1,53 @@
+{
+  "uid": "ENG_IRN_GAME__092m51_England_Bellingham",
+  "game": "ENG_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "92:51",
+  "answer": "SHOOT",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0128,
+  "V_optimal": 0.1223,
+  "V_chance": 0.0317,
+  "pct_of_optimal": 0.105,
+  "skill": -0.209,
+  "regret": 0.1095,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0639,
+  "sd": 0.0368,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_IRN_GAME__092m51_England_Bellingham/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__092m51_England_Bellingham/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__092m51_England_Bellingham/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__092m51_England_Bellingham/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__092m51_England_Bellingham/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__092m51_England_Bellingham/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__092m51_England_Bellingham/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__092m51_England_Bellingham/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__092m51_England_Bellingham/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_IRN_GAME__092m51_England_Bellingham_masked.png",
+    "player_map": "eval/prepped/ENG_IRN_GAME__092m51_England_Bellingham_anon_map.png"
+  },
+  "options": {
+    "A": 0.0337,
+    "B": 0.0177,
+    "C": 0.0584,
+    "D": 0.0359,
+    "SHOOT": 0.0128
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star player is on the ball at approximately x=88, y=47 - right at the edge of the penalty area, but heavily surrounded. Defenders I (right next to him), H, and G are tightly packing the space in front and around him. He's under immediate pressure with limited room to shoot cleanly, and the angle isn't ideal.\n\nLooking at the options:\n- **A** is well-positioned at x=78, y=37 - relatively free, but that's a backward/sideways ball that doesn't threaten.\n- **B** is at x=80, y=18 - out wide and deep, safe but low value.\n- **C** is far back at x=83, y=64 - a retreat pass.\n- **D** is right beside the star at x=87, y=33, but tightly marked by G and H.\n\nA shot from here is contested by defender I immediately, poor payoff.\n\nThe best combination of penetration and value is **D** - he's just inside the box area, slightly lower and central. Though marked, a quick lay-off to D could open a shooting chance closer to goal. However, D is very tightly covered by G and H.\n\nReconsidering - the star is jammed against I with defenders converging. The cleanest ambitious option that keeps the attack alive with a genuine chance is releasing to **A**, who is free and can drive at the retreating defense or feed runners, but that's lateral.\n\nGiven the star is genuinely at the box edge with a sliver of angle, and defenders are turned/scrambling, the highest-upside action that breaks the game open is to take the shot before I fully closes.\n\nANSWER: SHOOT"
+}

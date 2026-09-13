@@ -1,0 +1,52 @@
+{
+  "uid": "HAI_DEN_GAME__028m29_Haiti_Mondesir",
+  "game": "HAI_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "28:29",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0198,
+  "V_optimal": 0.0876,
+  "V_chance": 0.0302,
+  "pct_of_optimal": 0.226,
+  "skill": -0.182,
+  "regret": 0.0678,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0678,
+  "sd": 0.0378,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__028m29_Haiti_Mondesir_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__028m29_Haiti_Mondesir_anon_map.png"
+  },
+  "options": {
+    "A": 0.0068,
+    "B": 0.0067,
+    "C": 0.0198,
+    "SHOOT": 0.0876
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (H) is on the right side, deep in the attacking third near the byline, surrounded by red defenders (F, G above, I behind). H is not in a good shooting position—it's a tight angle from wide, with defenders closing.\n\nLooking at the teammates:\n- A is way back near the center circle (x≈78, y≈28), too far and behind play.\n- C is high up near the top (x≈88, y≈52), but surrounded/covered by red defenders G and F.\n- The key threat is the space centrally. Defenders D, E are clustered around H's supporting teammate on the left.\n\nH is being pressured with defenders G and F between him and the goal. C is marked closely. A cutback into the central area is the classic dangerous option here—the run-up frames show blue teammates arriving centrally (around the penalty spot area) while defenders are ball-watching and turned.\n\nGiven the map, C is the most advanced teammate in a central/goal-side position, but she has red G and F right on her. Still, a quick pass/cutback toward the arriving central runner is far better than a poor-angle shot or a hopeless pass back to A.\n\nBetween the available options (A, B, C), C is the only one in an attacking, goal-threatening location. A shot from H's tight angle with defenders in front is low-percentage. C offers a better goal chance despite pressure.\n\nANSWER: C"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_BRA_GAME__065m21_Brazil_Silva",
+  "game": "CRO_BRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "65:21",
+  "answer": "A",
+  "astar": "C",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 6,
+  "V_model": 0.0239,
+  "V_optimal": 0.0419,
+  "V_chance": 0.0215,
+  "pct_of_optimal": 0.57,
+  "skill": 0.119,
+  "regret": 0.018,
+  "human_regret": 0.0289,
+  "beat_player": true,
+  "margin": 0.0044,
+  "sd": 0.0136,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "annotation_videos/CRO_BRA_GAME/medium_vaep/labeled_image/065m21_Brazil_Silva.png",
+    "player_map": "annotation_videos/CRO_BRA_GAME/medium_vaep/labeled_image/065m21_Brazil_Silva.png"
+  },
+  "options": {
+    "E": 0.0072,
+    "D": 0.0143,
+    "C": 0.0419,
+    "B": 0.0375,
+    "A": 0.0239,
+    "SHOOT": 0.004
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (E) is in a deep, wide position on the left flank, approximately 30-40 yards from goal. The opposition’s defensive line is compact and well-organized, with players A, D, and H forming a solid wall across the center and right. The closest defender to E is B, who is positioned to cut off any direct crossing or in-swinging pass into the box.\n\nPassing to A (the central striker) is the most viable option. A is in a central, forward position, creating a clear target in the box. A is not marked by a defender in the immediate vicinity, and the angle from E to A is relatively direct. A is not offside and is clearly in a position to receive the ball and potentially finish.\n\nPassing to B is not an option. B is the closest defender and is actively closing down E, making a pass to B a high-risk, low-reward play that would likely result in a turnover.\n\nPassing to C is not an option. C is positioned far too wide on the right flank, and there is no clear space or teammate to exploit for a cross or a through-ball to C.\n\nPassing to D is not an option. D is positioned centrally and is well-covered by the defensive line, making it difficult for D to receive the ball and create a scoring opportunity.\n\nPassing to E is not an option. E is the player on the ball and cannot pass to himself.\n\nSHOOTING is not an option. The shot from E’s current position is too long and too wide. The angle is poor, and the distance is too great for a shot to be effective without a clear run on goal.\n\nTherefore, the best option is to pass to A. A is the only teammate in a clear, central position to receive the ball and potentially score.\n\nANSWER: A"
+}

@@ -1,0 +1,42 @@
+{
+  "uid": "ENG_SEN_GAME__038m00_England_Henderson",
+  "game": "ENG_SEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "38:00",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.021,
+  "V_optimal": 0.1671,
+  "V_chance": 0.0771,
+  "pct_of_optimal": 0.126,
+  "skill": -0.624,
+  "regret": 0.1461,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0656,
+  "sd": 0.0659,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_SEN_GAME__038m00_England_Henderson_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_SEN_GAME__038m00_England_Henderson_masked.png",
+    "player_map": "eval/prepped/ENG_SEN_GAME__038m00_England_Henderson_anon_map.png"
+  },
+  "options": {
+    "A": 0.0189,
+    "B": 0.1016,
+    "C": 0.021,
+    "SHOOT": 0.1671
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a challenging position. There are multiple opposition defenders (D, E, F, G, H) directly between him and the goal, making a shot a low-percentage option with a high chance of being blocked. The goalkeeper is also well-positioned.\n\nLet's evaluate the passing options:\n*   **PASS to A:** Player A is wide on the far left. A pass across the goal to A would be long and potentially difficult, and A's position is too far from the goal to be an immediate threat. He would likely have to cross, giving the defense time to reorganize.\n*   **PASS to B:** Player B is deep on the right wing, near the goal line, and is being marked by opponent I. A pass to B would put him in a very tight angle, making a shot difficult, and a cross from that position might be blocked.\n*   **PASS to C:** Player C is positioned centrally, just outside the immediate cluster of defenders. He appears to have more space and time than the player on the ball. A pass to C would give him a good opportunity to take a shot, potentially with a clearer path to goal, or to set up another attacking move. This pass would also draw defenders out, creating new angles.\n\nConsidering the congested area around the player on the ball, the immediate shooting lane is blocked. Passing to C shifts the ball to a teammate in a dangerous central area with more space, increasing the likelihood of a successful shot or further penetration into the box. This option seems to offer the best balance of creating a scoring opportunity without giving the ball away cheaply.\n\nANSWER: C"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "ZAM_JPN_GAME__074m47_Japan_Endo",
+  "game": "ZAM_JPN_GAME",
+  "stratum": "high_vaep",
+  "minute": "74:47",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0352,
+  "V_optimal": 0.0834,
+  "V_chance": 0.0399,
+  "pct_of_optimal": 0.422,
+  "skill": -0.108,
+  "regret": 0.0482,
+  "human_regret": 0.0481,
+  "beat_player": false,
+  "margin": 0.0481,
+  "sd": 0.0232,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ZAM_JPN_GAME__074m47_Japan_Endo/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__074m47_Japan_Endo/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__074m47_Japan_Endo/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__074m47_Japan_Endo/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__074m47_Japan_Endo/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__074m47_Japan_Endo/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__074m47_Japan_Endo/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__074m47_Japan_Endo/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__074m47_Japan_Endo/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ZAM_JPN_GAME__074m47_Japan_Endo_masked.png",
+    "player_map": "eval/prepped_women/ZAM_JPN_GAME__074m47_Japan_Endo_anon_map.png"
+  },
+  "options": {
+    "C": 0.0202,
+    "B": 0.0352,
+    "A": 0.0208,
+    "SHOOT": 0.0834
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (E) is very close to the goal line, at roughly x=4, y=21 - almost level with the near post but at a very tight angle. Let me read the situation.\n\n**Position of E:** Deep in the box, near the goal line at a tight angle. Red defenders D, G, F are clustered right in front, and the keeper is set on the near post. A shot from this angle, with the keeper covering the near post and defenders packed in front, is very low percentage - the angle is nearly impossible and there are bodies to block it.\n\n**Passing options:**\n- **A (blue):** Positioned centrally around x=8, y=42, but surrounded/near red H and with F, G in the area. A pass here goes back into a crowded zone.\n- **B (blue):** At roughly x=17, y=25, just outside the six-yard box on the edge of the D. This player is in space - the reds are all pulled toward E and the near-post area. B is arriving into a central pocket with a clear sight of goal.\n- **C (blue):** At x=17, y=39, top of the box, more centrally but with red J/I nearby.\n\nLooking at the final frame and map, the defenders and keeper have all collapsed toward the near post to deal with E's threat. The most dangerous option is to cut the ball back to a teammate arriving centrally with the goal opening up. B is the cleanest - positioned in space just outside the six-yard area, central, with defenders facing the wrong way (goal-side pressure on E). A cut-back to B gives a much better shooting angle than E's near-impossible one.\n\nA shot from E is a poor choice given the acute angle and covered near post. The cutback to the free central runner is the classic, high-value play here.\n\nANSWER: B"
+}

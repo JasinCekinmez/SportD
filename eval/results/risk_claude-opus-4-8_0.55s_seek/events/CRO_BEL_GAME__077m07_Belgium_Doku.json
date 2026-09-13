@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_BEL_GAME__077m07_Belgium_Doku",
+  "game": "CRO_BEL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "77:07",
+  "answer": "D",
+  "astar": "A",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.029,
+  "V_optimal": 0.058,
+  "V_chance": 0.0332,
+  "pct_of_optimal": 0.5,
+  "skill": -0.17,
+  "regret": 0.029,
+  "human_regret": 0.0037,
+  "beat_player": false,
+  "margin": 0.0041,
+  "sd": 0.0196,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__077m07_Belgium_Doku/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__077m07_Belgium_Doku_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__077m07_Belgium_Doku_anon_map.png"
+  },
+  "options": {
+    "D": 0.029,
+    "C": 0.054,
+    "B": 0.0148,
+    "A": 0.058,
+    "SHOOT": 0.0103
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this situation carefully.\n\n**Reading the situation:**\nThe gold star (on-ball player) is near his own defensive third, at around x=25, y=10, deep in his own half. His team attacks RIGHT to LEFT, so their goal is at x=0. Wait - they're attacking toward x=0, meaning they're building out from deep near their own goal.\n\nActually, looking again: the on-ball team defends the LEFT side (x=0 is their goal per the label). The arrow points left, so they attack toward x=0... but x=0 is their goal. Let me re-read: \"attacking RIGHT to LEFT (their goal: x=0).\"\n\nThis is contradictory unless they're building out from the back. The player is surrounded by RED opponents (E, F, G, H, I, J, K, L) - he's under heavy pressure near his own goal.\n\n**Assessing the danger:**\nThe star at (25,10) is swarmed by red defenders H (17,12), I (22,15), J (24,21), F (17,25). This is a dangerous zone near their own goal. Losing the ball here means a clear scoring chance for opponents.\n\n**Teammate options:**\n- B (17,44) - far up field, on the left flank, marked near G\n- C (18,4) - close, behind and to the left near the touchline, relatively open\n- D (34,31) - further away, upfield toward midfield, somewhat open\n\n**Best choice:**\nGiven the pressure, this is about escaping the trap safely first. D at (34,31) is toward midfield with space around him - a pass that relieves pressure and moves play forward/out. C is safe but pinned near the touchline in a corner, risking being trapped.\n\nD offers a genuine progressive escape into open midfield space, breaking the press and relieving the danger while advancing.\n\nANSWER: D"
+}

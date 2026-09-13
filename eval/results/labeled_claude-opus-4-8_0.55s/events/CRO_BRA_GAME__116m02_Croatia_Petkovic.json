@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_BRA_GAME__116m02_Croatia_Petković",
+  "game": "CRO_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "116:02",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.01,
+  "V_optimal": 0.1263,
+  "V_chance": 0.0429,
+  "pct_of_optimal": 0.079,
+  "skill": -0.394,
+  "regret": 0.1163,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0906,
+  "sd": 0.0497,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/CRO_BRA_GAME/low_vaep/labeled_image/116m02_Croatia_Petković.png",
+    "player_map": "annotation_videos/CRO_BRA_GAME/low_vaep/labeled_image/116m02_Croatia_Petković.png"
+  },
+  "options": {
+    "A": 0.01,
+    "C": 0.0235,
+    "D": 0.0357,
+    "E": 0.0188,
+    "SHOOT": 0.1263
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, C, D, E. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the player on the ball (gold dot) - this is a Croatian player (B is in white) on the right side near the touchline. Wait, let me reconsider the team colors.\n\nLooking carefully: the gold-dotted player is in WHITE (Croatia). But my legal passes are A, C, D, E - let me check their colors.\n\nActually, the gold-dotted player appears to be attacking toward the goal. Brazil (yellow) is attacking this goal defended by Croatia's keeper (L). Let me re-examine.\n\nThe keeper (L) is in dark kit in the goal. Brazil players are in yellow: J, H, I, K, F. Croatia in white: E, C, A, D, B, G.\n\nThe gold dot is on the far right - and my legal teammates are A, C, D, E. Since A, C, D, E are all in WHITE (Croatia), the ball carrier is Croatian, defending/counterattacking away from this goal... but that doesn't fit the goal-mouth scene.\n\nRe-reading: this is Croatia attacking (they need a goal, 0-1 down at 116:00). The gold player is Croatian near the byline on the right. Teammates A, C, D, E are Croatians positioned in and around the box.\n\n- E is at the far post area, near a Brazilian defender (I) - contested.\n- C is central, top of box, marked loosely.\n- D is near the penalty spot area with Brazilian H nearby.\n- A is at the top of the box, most open, facing goal.\n\nThe ball carrier is wide right near the endline - a crossing position. The keeper (L) is at his near post. A low cutback/cross to a player arriving centrally is the classic high-value play.\n\nD is closest to goal in a central shooting position but tightly tracked. E is at far post but has defender I right there. A is arriving late at the top of box with space - a cutback to A gives a clean shooting chance with the defense facing the wrong way.\n\nGiven the keeper is committed near, a cutback to the free man arriving centrally beats a difficult near-post cross. A has the most time and space in a dangerous central zone.\n\nANSWER: A"
+}

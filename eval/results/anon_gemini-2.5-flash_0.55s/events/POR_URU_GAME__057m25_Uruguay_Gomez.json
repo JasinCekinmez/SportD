@@ -1,0 +1,41 @@
+{
+  "uid": "POR_URU_GAME__057m25_Uruguay_Gómez",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "57:25",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0201,
+  "V_optimal": 0.1263,
+  "V_chance": 0.0532,
+  "pct_of_optimal": 0.159,
+  "skill": -0.452,
+  "regret": 0.1062,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1061,
+  "sd": 0.0549,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_URU_GAME__057m25_Uruguay_Gomez_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_URU_GAME__057m25_Uruguay_Gomez_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__057m25_Uruguay_Gómez_anon_map.png"
+  },
+  "options": {
+    "B": 0.0201,
+    "A": 0.0131,
+    "SHOOT": 0.1263
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a good position just inside the box, but he is under immediate and heavy pressure from several red defenders (D, E, F) who are closing in and directly in front of him. A shot from this position is very likely to be blocked.\n\nLet's evaluate the passing options:\n\n*   **PASS to A:** Teammate A is wide on the left flank, well outside the penalty area. While he is relatively free, a pass to A would take the ball away from a central scoring position and require him to deliver a cross or dribble into a more dangerous area. This is a safe pass for possession but does not create an immediate scoring threat.\n*   **PASS to B:** Teammate B is positioned centrally, slightly deeper than the player on the ball, just outside the penalty box. He has more space than the player on the ball and is relatively unmarked, with Red player H not directly pressuring him. A pass to B would shift the point of attack, potentially drawing defenders out of position and opening up new angles for a shot or a through ball. B could receive the ball, turn, and either shoot from a better angle or play a killer pass. This option maintains attacking momentum and offers a higher probability of creating a better scoring opportunity than a contested shot.\n\nConsidering the immediate pressure on the player with the ball and the congested space directly in front of the goal, a pass to B offers the best chance to retain possession in a dangerous area and create a clearer scoring opportunity. It avoids a low-percentage shot into a crowded defense.\n\nANSWER: B"
+}

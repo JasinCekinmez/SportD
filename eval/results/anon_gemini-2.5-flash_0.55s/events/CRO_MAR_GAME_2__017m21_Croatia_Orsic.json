@@ -1,0 +1,43 @@
+{
+  "uid": "CRO_MAR_GAME_2__017m21_Croatia_Oršić",
+  "game": "CRO_MAR_GAME_2",
+  "stratum": "low_vaep",
+  "minute": "17:21",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1407,
+  "V_optimal": 0.1407,
+  "V_chance": 0.0743,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0507,
+  "sd": 0.0434,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_MAR_GAME_2__017m21_Croatia_Orsic_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CRO_MAR_GAME_2__017m21_Croatia_Orsic_masked.png",
+    "player_map": "eval/prepped/CRO_MAR_GAME_2__017m21_Croatia_Oršić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0298,
+    "B": 0.0669,
+    "C": 0.0438,
+    "D": 0.0901,
+    "SHOOT": 0.1407
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very dangerous central position, roughly at the penalty spot. Defender E is closing in directly, attempting to block a shot. However, the player is in prime real estate for a direct attempt on goal.\n\nLet's evaluate the options:\n*   **PASS to A:** Teammate A is very far out wide on the left, deep in their own half. A pass here would be completely unproductive for an immediate scoring chance.\n*   **PASS to B:** Teammate B is just behind and slightly to the left of the player on the ball. A pass to B would be a layoff. While B has some space, they would still need to turn and shoot through a congested area, or look for another pass, adding an extra step to the attack. The gold star is in a more direct shooting position.\n*   **PASS to C:** Teammate C is further back than B, just outside the box. A pass to C would move the ball away from the goal and diminish the immediate scoring threat.\n*   **PASS to D:** Teammate D is very tightly marked by multiple defenders (F, H, I) near the goal line, in a highly congested and low-percentage area. A pass to D is highly likely to be intercepted or result in D losing possession. It's a very risky pass that would almost certainly give the ball away cheaply.\n*   **SHOOT:** The player on the ball is in a central position, directly in front of the goal, which is a high-percentage shooting zone. While defender E is attempting to block, a quick, well-struck shot can still find its way through. This is the most direct and immediate way to threaten the goal from this position. Given the tight marking on other potential passing options (especially D) and the slight disadvantage of passing back to B (who would then still need to create a shot), a direct shot is the best option for scoring soon.\n\nThe player on the ball has earned this central position and should capitalize on it with a shot before the defense fully collapses or moves into a stronger blocking position.\n\nANSWER: SHOOT"
+}

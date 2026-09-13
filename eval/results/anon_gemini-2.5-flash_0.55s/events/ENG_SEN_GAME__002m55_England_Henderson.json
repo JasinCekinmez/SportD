@@ -1,0 +1,43 @@
+{
+  "uid": "ENG_SEN_GAME__002m55_England_Henderson",
+  "game": "ENG_SEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "2:55",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0055,
+  "V_optimal": 0.0578,
+  "V_chance": 0.0191,
+  "pct_of_optimal": 0.095,
+  "skill": -0.353,
+  "regret": 0.0523,
+  "human_regret": 0.0462,
+  "beat_player": false,
+  "margin": 0.0448,
+  "sd": 0.018,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_SEN_GAME__002m55_England_Henderson_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_SEN_GAME__002m55_England_Henderson_masked.png",
+    "player_map": "eval/prepped/ENG_SEN_GAME__002m55_England_Henderson_anon_map.png"
+  },
+  "options": {
+    "A": 0.0078,
+    "B": 0.0055,
+    "C": 0.013,
+    "D": 0.0116,
+    "SHOOT": 0.0578
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a tight situation, just inside the penalty box on the right side. He is surrounded by several red defenders, making a direct shot or dribble extremely difficult.\n\nLet's analyze the options:\n\n1.  **SHOOT:** While he is in the penalty box, the angle is tight, and there are multiple defenders directly in the shooting path (G, H, I, L, J). This would be a low-percentage shot with a high chance of being blocked or saved, likely giving away possession cheaply.\n\n2.  **PASS to A:** Player A is far wide on the left, almost off-screen. A pass to A would be a backward pass, moving the ball away from a dangerous area and killing the attacking momentum. This does not help the team score soon.\n\n3.  **PASS to C:** Player C is slightly behind the ball carrier and heavily marked by opponent K. A pass to C would be into a very congested area, making it difficult for C to control or make a meaningful play without losing possession.\n\n4.  **PASS to D:** Player D is closest to the goal but is completely swarmed by multiple red defenders (H, I, L, J). A pass to D would be incredibly risky and almost certain to be intercepted or lead to an immediate turnover.\n\n5.  **PASS to B:** Player B is positioned higher up on the right wing, near the corner of the penalty box. Crucially, B is relatively unmarked and has a significant amount of space around him. A pass to B would move the ball out of the congested central area, stretch the defense, and allow B to receive the ball with time to assess options. From this position, B could deliver a cross into the box, drive towards the goal for a shot, or look for a cut-back pass. This option maintains possession in a dangerous area, creates a new attacking angle, and significantly increases the team's chances of scoring soon without giving the ball away cheaply.\n\nConsidering the defensive density around the ball carrier and the other central options, a pass to the more open teammate B is the best strategic choice to continue the attack effectively.\n\nANSWER: B"
+}

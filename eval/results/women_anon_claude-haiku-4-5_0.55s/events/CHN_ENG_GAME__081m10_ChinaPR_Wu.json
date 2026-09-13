@@ -1,0 +1,53 @@
+{
+  "uid": "CHN_ENG_GAME__081m10_ChinaPR_Wu",
+  "game": "CHN_ENG_GAME",
+  "stratum": "medium_vaep",
+  "minute": "81:10",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0221,
+  "V_optimal": 0.0411,
+  "V_chance": 0.0173,
+  "pct_of_optimal": 0.538,
+  "skill": 0.202,
+  "regret": 0.019,
+  "human_regret": 0.0216,
+  "beat_player": true,
+  "margin": 0.019,
+  "sd": 0.0115,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_ENG_GAME__081m10_ChinaPR_Wu/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__081m10_ChinaPR_Wu/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__081m10_ChinaPR_Wu/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__081m10_ChinaPR_Wu/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__081m10_ChinaPR_Wu/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__081m10_ChinaPR_Wu/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__081m10_ChinaPR_Wu/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__081m10_ChinaPR_Wu/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_ENG_GAME__081m10_ChinaPR_Wu_masked.png",
+    "player_map": "eval/prepped_women/CHN_ENG_GAME__081m10_ChinaPR_Wu_anon_map.png"
+  },
+  "options": {
+    "A": 0.0043,
+    "B": 0.0065,
+    "C": 0.0104,
+    "D": 0.0193,
+    "E": 0.0221,
+    "SHOOT": 0.0411
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n**Reading the Defence:**\nThe on-ball player (G, marked with gold star) is positioned on the right wing at approximately x=88, y=38. Let me map the defensive shape:\n\n- Red defenders are clustered around the box and central areas\n- Defenders E, M, K, H, J, L are positioned between the ball and goal\n- Defender N is isolated on the far right at x=105\n- The opposing goalkeeper appears set in the box\n\n**Examining Passing Options:**\n\n1. **A** (x=75, y=28) - Central midfielder, appears to have some space but is relatively deep and not in an advanced position\n2. **B** (x=75, y=8) - Far too deep, very poor option\n3. **C** (x=80, y=47) - Upper left area, away from goal, backwards movement\n4. **D** (x=82, y=25) - Central area, relatively close but surrounded by defensive pressure\n5. **E** (x=92, y=48) - Upper right, appears closest to G and relatively high up the pitch\n\n**Space Analysis:**\n- The right flank is relatively open behind the defensive line\n- E is positioned high and wide, offering a potential underlap/cutback option\n- The box is congested with defenders (J, L, K, M, H visible)\n- A shooting opportunity from G's current position (x=88, wide right) would be at a difficult angle with multiple defenders between ball and goal\n\n**The Decision:**\nFrom this wide right position at x=88, a shot is low-percentage given the congested box and the player's wide angle. However, **E at x=92, y=48** is the most advanced teammate in a dangerous area. Passing to E would either:\n- Allow E to take a higher-quality shot from a better angle\n- Create a cutback opportunity from a more central position\n- Maintain possession while advancing the attack into the box area\n\nE is better positioned to finish or create immediately than taking a speculative wide shot.\n\nANSWER: E"
+}

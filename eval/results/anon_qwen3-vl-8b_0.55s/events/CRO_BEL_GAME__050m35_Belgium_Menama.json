@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_BEL_GAME__050m35_Belgium_Menama",
+  "game": "CRO_BEL_GAME",
+  "stratum": "high_vaep",
+  "minute": "50:35",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0419,
+  "V_optimal": 0.0877,
+  "V_chance": 0.0517,
+  "pct_of_optimal": 0.478,
+  "skill": -0.271,
+  "regret": 0.0458,
+  "human_regret": 0.0502,
+  "beat_player": true,
+  "margin": 0.0173,
+  "sd": 0.0222,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__050m35_Belgium_Menama/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__050m35_Belgium_Menama_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__050m35_Belgium_Menama_anon_map.png"
+  },
+  "options": {
+    "D": 0.0267,
+    "C": 0.0419,
+    "B": 0.0315,
+    "A": 0.0705,
+    "SHOOT": 0.0877
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball, marked by the gold star, is in a very tight and crowded area just outside the penalty box. The immediate defensive pressure is intense, with multiple red circles (opponents) surrounding him and closing in from all angles. The space for a simple pass to teammates A, B, C, or D is minimal and likely to be intercepted. The defenders are positioned to cut off passing lanes and to immediately challenge any shot.\n\nA shot from this position is not viable. The goalkeeper is not in a position to be beaten, and the angle is too narrow and the distance too close for a powerful, accurate shot to beat the keeper. The defenders are positioned to block any shot, and the player is surrounded, making a shot a high-risk, low-reward option that would likely result in a turnover or a blocked shot.\n\nThe best option is to pass to a teammate who is in space and can receive the ball in a position to continue the attack. Looking at the map, player C is the most viable option. C is positioned just inside the penalty area, to the left of the player on the ball, and is not immediately covered by a defender. The space between the player on the ball and C is relatively open, and C is in a position to receive the ball and immediately turn to shoot or pass to a teammate in the box.\n\nPassing to C is the best option because it allows the team to maintain possession, move the ball into a more dangerous area, and create a scoring opportunity. The other teammates are either too far away, covered by defenders, or in positions that would make a pass less effective.\n\nANSWER: C"
+}

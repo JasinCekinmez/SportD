@@ -1,0 +1,50 @@
+{
+  "uid": "HAI_DEN_GAME__099m03_Denmark_Jensen",
+  "game": "HAI_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "99:03",
+  "answer": "A",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.0458,
+  "V_optimal": 0.0458,
+  "V_chance": 0.0143,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0199,
+  "sd": 0.0155,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__099m03_Denmark_Jensen_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__099m03_Denmark_Jensen_anon_map.png"
+  },
+  "options": {
+    "B": 0.0108,
+    "A": 0.0259,
+    "SHOOT": 0.0061
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this counter-attacking situation.\n\n**Reading the situation:**\nThe on-ball player (gold star, F) has just intercepted/won the ball in central midfield, around the halfway line. This is a fast-breaking transition moment - the run-up frames clearly show a rapidly developing counter-attack.\n\n**The defensive shape:**\n- Opponents D, C, E are close by, with D right next to the ball carrier\n- H is positioned centrally, and G is wide/low\n- The team is attacking right to left, toward their goal at x=0\n\n**Available teammates:**\n- **A** (x≈35, y≈36): Positioned ahead and slightly to the left of the ball carrier, in advanced space toward the attacking direction. This is progressive.\n- **B** (x≈47, y≈28): Positioned slightly behind/level and to the right (away from attacking direction). Passing here goes backward relative to the attack.\n\n**Reasoning:**\nThis is a counter-attack where speed and progression matter. The ball carrier is surrounded by opponents C, D, E right in the immediate vicinity - holding the ball invites a tackle or losing possession.\n\nA shot is off the table - the player is at the halfway line, roughly 55 meters from goal, with defenders everywhere. That's not a scoring option.\n\nBetween the passes: B is a safer but backward/lateral option that doesn't advance the counter. A is positioned forward in the direction of attack, into space beyond the immediate cluster of defenders. On a break, you want to move the ball into that advanced zone quickly before the defense recovers its shape. A carries the attack forward and exploits the transition moment.\n\nThe risk with A is defender E is nearby, but A is ahead of the play in the attacking direction, which is exactly where you want to feed the ball on a fast break to keep momentum going toward goal.\n\nANSWER: A"
+}

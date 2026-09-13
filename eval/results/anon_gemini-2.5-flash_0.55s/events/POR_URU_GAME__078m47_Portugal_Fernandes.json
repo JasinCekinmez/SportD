@@ -1,0 +1,42 @@
+{
+  "uid": "POR_URU_GAME__078m47_Portugal_Fernandes",
+  "game": "POR_URU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "78:47",
+  "answer": "SHOOT",
+  "astar": "C",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0124,
+  "V_optimal": 0.0741,
+  "V_chance": 0.0363,
+  "pct_of_optimal": 0.167,
+  "skill": -0.631,
+  "regret": 0.0617,
+  "human_regret": 0.0237,
+  "beat_player": false,
+  "margin": 0.0411,
+  "sd": 0.0214,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_URU_GAME__078m47_Portugal_Fernandes_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_URU_GAME__078m47_Portugal_Fernandes_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__078m47_Portugal_Fernandes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0256,
+    "B": 0.033,
+    "C": 0.0741,
+    "SHOOT": 0.0124
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is just outside the penalty box, in a central-right attacking position. The goal is to score soon without giving the ball away cheaply.\n\nLet's analyze the available options:\n\n1.  **PASS to A:** Teammate A is positioned deep on the right flank, behind the player on the ball. A pass to A would be a backward or lateral pass, moving the ball away from the goal and reducing the immediate scoring threat. While it would maintain possession, it does not \"best help his team score soon.\"\n\n2.  **SHOOT:** The player on the ball is in a decent shooting position just outside the box. Although there are several red defenders (D, E, F) in front of him, there is a potential lane for a shot if struck with power and accuracy. The goalkeeper (J) is well-positioned, but a well-executed shot from this range can beat him. This action directly attempts to \"score soon.\"\n\nConsidering the options, passing to A would move the ball away from the scoring zone. There are no other lettered teammates on the map to pass to that would create a better immediate scoring opportunity. While the shot is challenging, it is the most direct and aggressive option to score soon from the current position. A shot from just outside the box, even with defenders present, is not necessarily \"giving the ball away cheaply\" if it's a legitimate attempt to score.\n\nTherefore, shooting is the most effective action to help the team score soon.\n\nANSWER: SHOOT"
+}

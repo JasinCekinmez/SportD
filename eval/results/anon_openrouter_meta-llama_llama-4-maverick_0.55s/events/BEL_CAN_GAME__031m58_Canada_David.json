@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_CAN_GAME__031m58_Canada_David",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "31:58",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1139,
+  "V_optimal": 0.1139,
+  "V_chance": 0.0582,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0626,
+  "sd": 0.0378,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__031m58_Canada_David/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__031m58_Canada_David/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__031m58_Canada_David/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__031m58_Canada_David/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__031m58_Canada_David/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__031m58_Canada_David/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__031m58_Canada_David/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__031m58_Canada_David/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__031m58_Canada_David/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__031m58_Canada_David_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__031m58_Canada_David_anon_map.png"
+  },
+  "options": {
+    "C": 0.047,
+    "B": 0.0206,
+    "A": 0.0513,
+    "SHOOT": 0.1139
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball, marked by a gold star, is part of the team attacking from right to left. The team is represented by blue circles (T), and their opponents are represented by red circles (O).\n\n2. **Analyzing the Player Map**: The map shows the positions of the players at the moment the decision is made. The gold star (player on the ball) is positioned near the opponent's goal, with several teammates and opponents around them.\n\n3. **Identifying Teammates and Opponents**: The teammates available for a pass are labeled A, B, and C. We need to assess their positions relative to the player on the ball and the opponents.\n\n4. **Assessing the Positions**:\n   - The player on the ball (gold star) is at approximately (7, 32) on the x-y coordinates.\n   - Teammate A is at about (10, 37), relatively close to the player on the ball and slightly ahead.\n   - Teammate B is at around (14, 51), positioned further forward and higher up the field than A.\n   - Teammate C is at approximately (22, 28), positioned more centrally and further away from the goal than A and B.\n\n5. **Analyzing the Defence**: The opponents are clustered around the goal, with some marking the blue teammates. Notably, there are opponents close to A and C, potentially marking them.\n\n6. **Evaluating Options**:\n   - **PASS to A**: A is relatively close to the player on the ball and is in a promising position near the goal. However, there are opponents nearby, which could intercept the pass or block a subsequent shot.\n   - **PASS to B**: B is further forward and appears to be in a good position to potentially score or create a scoring opportunity. However, B is also closer to the offside line and might be offside or closely marked.\n   - **PASS to C**: C is more centrally located and might have more space to maneuver. However, C is further from the goal and may need to navigate through more defenders to create a scoring chance.\n   - **SHOOT**: The player on the ball has a relatively clear sight of the goal, and shooting could be a viable option if they are within range and have a clear path to the goal.\n\n7. **Decision Making**: Given the positions and the dynamics observed in the run-up frames, the player on the ball is in a good position to shoot. The opponents are not directly in front of them, and there is a potential gap to exploit. Shooting from this position could be more effective than passing to a teammate who might be marked or have to work harder to create a scoring opportunity.\n\n8. **Conclusion**: The best action for the player on the ball is to shoot at the goal, as it presents a direct scoring opportunity without the risk of losing possession through a pass.\n\nANSWER: SHOOT"
+}

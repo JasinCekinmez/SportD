@@ -1,0 +1,52 @@
+{
+  "uid": "POR_GHA_GAME__041m14_Portugal_Guerreiro",
+  "game": "POR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "41:14",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0293,
+  "V_optimal": 0.0551,
+  "V_chance": 0.0319,
+  "pct_of_optimal": 0.532,
+  "skill": -0.11,
+  "regret": 0.0258,
+  "human_regret": 0.0132,
+  "beat_player": false,
+  "margin": 0.0258,
+  "sd": 0.0133,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/POR_GHA_GAME/medium_vaep/labeled_image/041m14_Portugal_Guerreiro.png",
+    "player_map": "annotation_videos/POR_GHA_GAME/medium_vaep/labeled_image/041m14_Portugal_Guerreiro.png"
+  },
+  "options": {
+    "A": 0.0169,
+    "B": 0.0261,
+    "C": 0.0293,
+    "SHOOT": 0.0551
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the player on the ball (gold dot) - this is player A/F area, a Portuguese attacker just outside the box on the left side.\n\nLet me read the situation:\n- The player on the ball is at position A/F, near the top-left of the penalty area.\n- Teammate A is right there, B is a Portuguese player deeper in the box (near H), and C is a Portuguese player at the far right, near the back post.\n\nLooking at the defensive shape:\n- Ghana defenders (white) are spread across the box: E, G, I, H, J, K, plus the keeper L.\n- Player C is a Portuguese attacker positioned at the back post/far side, near defender K and the goal line - he appears to be in a very dangerous position but is closely marked and possibly level with the last line.\n- Player B is centrally in the box around the penalty spot, surrounded by defenders H and others.\n\nLet me evaluate:\n- **SHOOT**: The player is at a tight angle on the left side, well outside comfortable range with defender E/G right in front. Low percentage shot.\n- **PASS to A**: A is immediately adjacent, essentially the same spot, no advantage.\n- **PASS to B**: B is central near the penalty spot but tightly surrounded by defenders (H nearby). Congested.\n- **PASS to C**: C is at the far post area. A cross/cutback across the face of goal to C would be dangerous - he's arriving at the back post where the keeper (L) is committed near-side. However, C is deep and closely tracked by K.\n\nThe best option is a low ball across the box. C is arriving at the far post in a threatening position with the keeper on the near side. A ball across the six-yard area to C offers the highest-value chance versus a tight-angle shot or a congested central pass to B.\n\nGiven the keeper is positioned near-side and C is beyond the defensive line at the back post, a driven cross/pass to C is the highest-probability goal-scoring option.\n\nANSWER: C"
+}

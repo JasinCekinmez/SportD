@@ -1,0 +1,52 @@
+{
+  "uid": "KSA_MEX_GAME__075m39_Mexico_Alvarado",
+  "game": "KSA_MEX_GAME",
+  "stratum": "low_vaep",
+  "minute": "75:39",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0429,
+  "V_optimal": 0.0885,
+  "V_chance": 0.0622,
+  "pct_of_optimal": 0.485,
+  "skill": -0.737,
+  "regret": 0.0456,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0294,
+  "sd": 0.0181,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KSA_MEX_GAME__075m39_Mexico_Alvarado_masked.png",
+    "player_map": "eval/prepped/KSA_MEX_GAME__075m39_Mexico_Alvarado_anon_map.png"
+  },
+  "options": {
+    "C": 0.0591,
+    "B": 0.0429,
+    "A": 0.0585,
+    "SHOOT": 0.0885
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense and Space:**\n\nFrom the player map, the on-ball team (blue) is attacking left (toward x=0). The current ball carrier is at approximately (18, 28).\n\n**Defensive Shape:**\n- Red opponent (I) is positioned centrally around (35, 38) - ahead of play\n- Red opponents (D, E, F, G, H) are clustered on the left side around (5-15, 20-35)\n- The defense is compact and well-organized on the left flank\n\n**Available Teammates:**\n- **A & C** are at approximately (12, 15) - they're deep and wide on the left, but seem to be in congested defensive space with multiple red opponents nearby\n- **B** is at approximately (18, 35) - positioned higher up the field, slightly ahead and to the left of the ball carrier\n\n**Analyzing the Options:**\n\n1. **PASS to A or C**: Both are in the left side, but the area is heavily populated with defenders (D, E, F, G, H all clustered there). Passing into this congestion risks losing possession cheaply. The defenders have good shape to intercept.\n\n2. **PASS to B**: B is relatively free, positioned at (18, 35) - slightly ahead and outside the main defensive cluster. This would be a safer pass into better space.\n\n3. **SHOOT**: From approximately 18m out with several defenders between the ball and goal, and no clear shooting lane, this is low percentage and likely blocked.\n\n**The Key Issue:**\nThe left flank (where A and C are) is heavily defended. However, **B is in a more advanced, clearer position** - further from the defensive cluster. B could receive the ball in space to progress the attack more effectively.\n\nThat said, looking more carefully at the positioning, B is fairly close to defenders and this is a difficult attacking situation overall. But between the three passing options, B offers the best combination of being free from immediate pressure AND in a position to advance the attack.\n\nANSWER: B"
+}

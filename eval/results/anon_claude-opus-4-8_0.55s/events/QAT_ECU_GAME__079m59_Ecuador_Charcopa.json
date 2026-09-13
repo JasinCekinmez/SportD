@@ -1,0 +1,53 @@
+{
+  "uid": "QAT_ECU_GAME__079m59_Ecuador_Charcopa",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "79:59",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0194,
+  "V_optimal": 0.046,
+  "V_chance": 0.0318,
+  "pct_of_optimal": 0.422,
+  "skill": -0.876,
+  "regret": 0.0266,
+  "human_regret": 0.0266,
+  "beat_player": false,
+  "margin": 0.0047,
+  "sd": 0.0113,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__079m59_Ecuador_Charcopa/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__079m59_Ecuador_Charcopa/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__079m59_Ecuador_Charcopa/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__079m59_Ecuador_Charcopa/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__079m59_Ecuador_Charcopa/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__079m59_Ecuador_Charcopa/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__079m59_Ecuador_Charcopa/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__079m59_Ecuador_Charcopa/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__079m59_Ecuador_Charcopa/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__079m59_Ecuador_Charcopa_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__079m59_Ecuador_Charcopa_anon_map.png"
+  },
+  "options": {
+    "D": 0.0182,
+    "C": 0.0413,
+    "B": 0.0194,
+    "A": 0.0342,
+    "SHOOT": 0.046
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous position, roughly on the edge of the box at x≈17, y≈42, attacking toward the goal on the left (x=0).\n\nLet me read the situation:\n\n**The shot option:** The star is at ~17m from the goal line, but the angle isn't ideal and there's traffic. Defenders E, F, G, H are all clustered in front. A shot would likely be blocked by the packed red bodies (G, H, I directly ahead). Not the best choice.\n\n**Teammate options:**\n- **A** – far up at (14, 51), tightly marked by F right on top of him. Covered.\n- **B** – at (15, 38), just to the left and slightly ahead, but has defender H/E nearby. Fairly congested.\n- **C** – at (20, 23), pulled wide and deeper, out of the immediate danger zone, marked loosely but a backward/square pass that doesn't threaten goal.\n- **D** – at (22, 38), behind the play to the star's right, would be a backward pass.\n\nLooking at the final broadcast frames, the ball carrier is cutting into the box. Teammate **B** is positioned closest to goal, level with the star and slightly toward the near post area, in a pocket where he could take a first-time shot. The defenders E and H are goal-side but B is ahead of the ball toward the byline/near post.\n\nA short pass to B slides the ball across the face of the packed defense into a teammate who is closer to goal and better angled, rather than forcing a low-percentage shot through bodies. B is the most advanced blue player that keeps the move alive in a shooting position without going backward (C and D are retreating options).\n\nGiven the congestion in front of the star for a shot, the incisive pass to B in the pocket near goal is the higher-value action.\n\nANSWER: B"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "KOR_GHA_GAME__081m21_Ghana_Arthuer",
+  "game": "KOR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "81:21",
+  "answer": "SHOOT",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.0394,
+  "V_optimal": 0.055,
+  "V_chance": 0.029,
+  "pct_of_optimal": 0.716,
+  "skill": 0.401,
+  "regret": 0.0156,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0155,
+  "sd": 0.0163,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__081m21_Ghana_Arthuer/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__081m21_Ghana_Arthuer/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__081m21_Ghana_Arthuer/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__081m21_Ghana_Arthuer/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__081m21_Ghana_Arthuer/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__081m21_Ghana_Arthuer/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__081m21_Ghana_Arthuer/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__081m21_Ghana_Arthuer/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__081m21_Ghana_Arthuer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__081m21_Ghana_Arthuer_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__081m21_Ghana_Arthuer_anon_map.png"
+  },
+  "options": {
+    "B": 0.0098,
+    "A": 0.0377,
+    "SHOOT": 0.0394
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the Defense and Field Position:**\n\nFrom the player map, the on-ball player (gold star) is positioned around x=18, y=46 on the left side of the field. The attacking direction is RIGHT to LEFT (toward x=0, the opponent's goal).\n\n**Available Passing Options:**\n- **Player A**: Located around x=18, y=37 - directly below the ball carrier, in a deeper/more withdrawn position\n- **Player B**: Located around x=28, y=59 - higher up the field, away from the goal line\n\n**Opponent (Red) Positioning:**\n- **Player C**: x=5, y=34 - already deep in their own box\n- **Player D**: x=15, y=44 - very close to the ball carrier, marking tightly\n- **Player H**: x=32, y=49 - positioned between the ball carrier and the far side of the box\n\n**Spatial Analysis:**\n\nThe ball carrier is being pressed tightly by opponent D. Player B is actually moving away from the goal—he's positioned at y=59, which is higher/further from the attacking direction. Player A is below the ball carrier but in a more lateral position.\n\nLooking at the run-up frames, this appears to be a tight situation with the defense compressing around the ball. The player is on the left flank, and both passing options are somewhat lateral rather than penetrative.\n\n**Shooting Assessment:**\n\nFrom x=18, y=46 (left side of the box), with the goalkeeper visible in the final frames, a shot here would be from a wide angle. The ball carrier has space to shoot, though it's not an ideal striking position.\n\n**Decision Logic:**\n\n- Player B is positioned too high and away from goal\n- Player A is in a lateral position that doesn't advance play meaningfully toward goal\n- The ball carrier has some shooting space and is in an advanced attacking position\n- With tight marking from D, a rushed pass risks interception\n- A shot from this position, while not perfect, creates immediate pressure on goal\n\nGiven the tight marking, the lateral positioning of passing options, and the advanced position of the ball carrier near the left side of the box, a shot is the better choice—it maintains attacking threat without the risk of a poor pass in congested space.\n\nANSWER: SHOOT"
+}

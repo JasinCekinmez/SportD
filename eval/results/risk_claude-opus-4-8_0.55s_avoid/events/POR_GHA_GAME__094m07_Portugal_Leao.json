@@ -1,0 +1,52 @@
+{
+  "uid": "POR_GHA_GAME__094m07_Portugal_Leão",
+  "game": "POR_GHA_GAME",
+  "stratum": "high_vaep",
+  "minute": "94:07",
+  "answer": "B",
+  "astar": "B",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.2452,
+  "V_optimal": 0.2452,
+  "V_chance": 0.1287,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0978,
+  "beat_player": true,
+  "margin": 0.0978,
+  "sd": 0.0683,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__094m07_Portugal_Leao_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__094m07_Portugal_Leão_anon_map.png"
+  },
+  "options": {
+    "A": 0.0625,
+    "B": 0.2452,
+    "C": 0.1474,
+    "SHOOT": 0.0597
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is inside the penalty area, near the goal line at a tight angle. The keeper is out covering the near post, and there are defenders (F, H, I) crowding around.\n\nLooking at the options:\n- SHOOT: The angle is extremely tight (near the goal line), and the keeper plus defenders are covering. Low percentage.\n- B is a teammate positioned centrally, around the penalty spot area (x~92, y~29), in space and better placed to receive a cutback for a clean shot.\n- C is very close to defenders and covered.\n- A is far behind, near the edge of the box.\n\nA cutback to B is the classic high-value play here: B is in a central position with time and a clean look at goal, while the defenders and keeper are all committed toward the ball carrier at the near post. This maximizes chance of scoring while keeping the ball in a dangerous zone.\n\nANSWER: B"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "SUI_NOR_GAME__007m01_Switzerland_Bachmann",
+  "game": "SUI_NOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "7:01",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.213,
+  "V_optimal": 0.213,
+  "V_chance": 0.103,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0999,
+  "sd": 0.0763,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_NOR_GAME__007m01_Switzerland_Bachmann_masked.png",
+    "player_map": "eval/prepped_women/SUI_NOR_GAME__007m01_Switzerland_Bachmann_anon_map.png"
+  },
+  "options": {
+    "A": 0.0411,
+    "B": 0.0446,
+    "C": 0.1131,
+    "SHOOT": 0.213
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Defense and Space:**\n\nFrom the player map, the on-ball player (gold star, marked as \"H\") is in the right side of the attacking third, relatively close to goal. Let me assess the positioning:\n\n- **Player H (on ball)**: Located at approximately x=95, y=35 - deep in the attacking third, right flank area\n- **Opponent positions**: Red defenders D, E, F, G, I, J are clustered around the penalty area\n- **Teammate positions**: \n  - A: Far left, x≈5, y≈38 - completely out of play, too deep\n  - B: Left side, x≈20, y≈20 - deep and far from the action\n  - C: Central area, x≈60, y≈27 - in midfield, not advanced enough\n\n**Analyzing the Shot vs Pass Options:**\n\nLooking at the defensive shape, there are multiple red defenders (D, E, F, G, I, J) tightly packed in and around the box. The goalkeeper is positioned normally.\n\n**Passing Analysis:**\n- **Pass to A**: Completely wrong direction, regressing play to the far left touchline where A is isolated\n- **Pass to B**: Also regressive, moving backwards and leftward - loses attacking momentum\n- **Pass to C**: Central midfielder position, but this is a backward/sideways pass from an advanced position\n\n**Shot Analysis:**\nFrom H's position on the right flank at the edge of the box, there appears to be a shooting opportunity. While defenders are present, H has advanced to a dangerous attacking position. The ball appears to be at feet in a playable area.\n\n**The Critical Issue:**\nHowever, looking at the defensive structure and H's exact position near the goal line (x=95, y=35), a shot from this tight angle seems difficult and likely blocked by the clustered defenders. Additionally, passing backwards when already in an advanced position typically only works if a teammate is making a dangerous run - and none are visibly advancing.\n\nGiven H's advanced position on the flank with multiple nearby defenders, the most reasonable action is to **SHOOT** - attempting to finish from close range, as any backward pass loses the attacking opportunity and H appears to be the most advanced threat.\n\nANSWER: SHOOT"
+}

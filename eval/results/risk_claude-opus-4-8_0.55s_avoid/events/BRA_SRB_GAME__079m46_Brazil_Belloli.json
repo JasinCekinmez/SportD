@@ -1,0 +1,53 @@
+{
+  "uid": "BRA_SRB_GAME__079m46_Brazil_Belloli",
+  "game": "BRA_SRB_GAME",
+  "stratum": "low_vaep",
+  "minute": "79:46",
+  "answer": "D",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 6,
+  "V_model": 0.0282,
+  "V_optimal": 0.0637,
+  "V_chance": 0.0242,
+  "pct_of_optimal": 0.443,
+  "skill": 0.101,
+  "regret": 0.0355,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.033,
+  "sd": 0.0151,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/BRA_SRB_GAME__079m46_Brazil_Belloli_masked.png",
+    "player_map": "eval/prepped/BRA_SRB_GAME__079m46_Brazil_Belloli_anon_map.png"
+  },
+  "options": {
+    "A": 0.0126,
+    "B": 0.0292,
+    "C": 0.0308,
+    "D": 0.0282,
+    "E": 0.0182,
+    "SHOOT": 0.0263
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is near the byline on the right side, at approximately x=87, y=13, having driven down the wing.\n\nLet me assess the options:\n\n- **SHOOT**: The angle is extremely tight (near the byline), and the goalkeeper (M) is well-positioned. A shot from this acute angle is low-percentage.\n\n- **PASS A**: Teammate A is far back at x=80, y=32, in midfield — a safe but backward/lateral option that kills the attack.\n\n- **PASS B**: Teammate B is deeper at x=82, y=24 — also a retreat.\n\n- **PASS C**: Teammate C is behind the ball carrier at x=91, y=6, near the byline — a backward pass into a poor area.\n\n- **PASS D**: Teammate D is in the center of the box at approximately x=90, y=32, between defenders I and K. This is a dangerous central area, but D is tightly marked (I and K flanking).\n\n- **PASS E**: Teammate E is at x=91, y=46, at the far post area, marked by defender L. Also crowded.\n\nLooking at the final frame and map: the ball carrier has beaten his man and is in the box near the byline. The most dangerous and high-value option is a cutback into the central area. D is positioned centrally around the penalty spot — the classic cutback zone. Although D has defenders nearby (I, K), the cutback across the face of goal is the highest-payoff play, and a low pull-back is hard for defenders facing their own goal to deal with.\n\nGiven the ball carrier is in a shooting-poor angle but a great crossing/cutback position, feeding the central runner D offers the best chance to score while the defenders are turned toward their own goal.\n\nANSWER: D"
+}

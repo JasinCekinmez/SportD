@@ -1,0 +1,52 @@
+{
+  "uid": "SUI_CMR_GAME__069m51_Switzerland_Widmer",
+  "game": "SUI_CMR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "69:51",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0181,
+  "V_optimal": 0.0482,
+  "V_chance": 0.028,
+  "pct_of_optimal": 0.376,
+  "skill": -0.493,
+  "regret": 0.0301,
+  "human_regret": 0.0075,
+  "beat_player": false,
+  "margin": 0.0075,
+  "sd": 0.0133,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "annotation_videos/SUI_CMR_GAME/medium_vaep/labeled_image/069m51_Switzerland_Widmer.png",
+    "player_map": "annotation_videos/SUI_CMR_GAME/medium_vaep/labeled_image/069m51_Switzerland_Widmer.png"
+  },
+  "options": {
+    "A": 0.0181,
+    "B": 0.0156,
+    "C": 0.0176,
+    "D": 0.0407,
+    "SHOOT": 0.0482
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the player on the ball (gold dot) and assess the situation.\n\n**Reading the situation:**\n- Switzerland (red) is attacking. The player with the gold dot (marked \"N\" area, near the top right) is in the penalty box area, on the right side, with the ball.\n- The score is SUI 1-0 CMR at 69:48.\n- Cameroon (green) is defending deep with numerous defenders back.\n\n**Identifying teammates (red):**\n- A (#10) is central, around the top of the box arc, in space\n- B is near the right edge, close to the gold-dot player, marked but with defenders around\n- C (#7) is on the left side near the goal, tightly marked by defender I (#20)\n- D (#8) is central in the box, with defender J (#green) nearby\n\n**Reading the defense:**\n- The gold-dot player is in a tight area near the byline/right edge of the box with defenders (N in green, H, B nearby). The angle to goal is poor from here.\n- Player C is at the far post but tightly marked.\n- Player D is central but has a defender close.\n- Player A is at the top of the box in space, unmarked, facing goal.\n\n**Decision:**\nShooting from the gold-dot position is a poor angle - too wide and defenders are closing. Player C is heavily marked at the near post. Player D is central but marked by J.\n\nPlayer A (#10) is arriving at the top of the box in clear space, unmarked, with a clean view of goal - a cutback to A would set up a strong shooting opportunity as defenders are focused goal-side. This is the classic cutback to the arriving midfielder.\n\nThe pass to A beats a low-percentage shot from a tight angle and avoids the crowded near-post options.\n\nANSWER: A"
+}

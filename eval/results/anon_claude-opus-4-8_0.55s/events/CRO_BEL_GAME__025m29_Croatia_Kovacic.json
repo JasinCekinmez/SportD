@@ -1,0 +1,51 @@
+{
+  "uid": "CRO_BEL_GAME__025m29_Croatia_Kovačić",
+  "game": "CRO_BEL_GAME",
+  "stratum": "low_vaep",
+  "minute": "25:29",
+  "answer": "D",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 6,
+  "V_model": 0.043,
+  "V_optimal": 0.043,
+  "V_chance": 0.0098,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0182,
+  "sd": 0.0133,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__025m29_Croatia_Kovacic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__025m29_Croatia_Kovacic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__025m29_Croatia_Kovacic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__025m29_Croatia_Kovacic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__025m29_Croatia_Kovacic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__025m29_Croatia_Kovacic/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__025m29_Croatia_Kovacic_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__025m29_Croatia_Kovačić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0058,
+    "B": 0.0074,
+    "C": 0.0039,
+    "D": 0.0116,
+    "E": 0.0248,
+    "SHOOT": 0.0055
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this counter-attacking situation.\n\n**The situation:** The gold star player is on the ball at roughly x=65, in the attacking half, carrying forward on a counter. This is a break with Belgium (red) defending back and the blue team attacking left-to-right.\n\n**Reading the defence:**\n- The star is being pressured, with red defenders F, H, J, I clustered ahead and to his right in the central/right channel\n- Red I is right next to blue teammate I position - that teammate is heavily marked and central (x=78, y=32), surrounded by reds\n- Red G is marking blue C down the right (x=71, y=18)\n- Blue D is high and wide right (x=75, y=58) but has red J nearby closing\n\n**Teammate options:**\n- **A** (x=57, y=57): Trailing, level and slightly behind on the left. Safe but backwards - kills the counter momentum.\n- **B** (x=52, y=14): Far back left, way behind. Wrong direction entirely.\n- **C** (x=71, y=18): Ahead on the right but red G is right on top of him. Risky.\n- **D** (x=75, y=58): Most advanced, wide right, driving forward. Red J is near but D is running into space ahead.\n- **E**: not clearly available.\n\n**Shooting:** Far too early - the star is around 40m from goal with defenders and the keeper not even in frame. Not an option.\n\n**Decision:** The counter needs to keep going forward. Blue D is the furthest advanced and running into the space on the right flank. A pass to D releases him into the channel behind the defensive line while the reds are still recovering and facing their own goal. C is too tightly marked by G, and A/B are backwards passes that let Belgium reset. D keeps the attack alive and stretches the defence into space.\n\nANSWER: D"
+}

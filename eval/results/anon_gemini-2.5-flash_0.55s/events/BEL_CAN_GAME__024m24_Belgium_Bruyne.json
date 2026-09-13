@@ -1,0 +1,43 @@
+{
+  "uid": "BEL_CAN_GAME__024m24_Belgium_Bruyne",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "24:24",
+  "answer": "B",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0169,
+  "V_optimal": 0.0633,
+  "V_chance": 0.0183,
+  "pct_of_optimal": 0.267,
+  "skill": -0.031,
+  "regret": 0.0464,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0275,
+  "sd": 0.0191,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_CAN_GAME__024m24_Belgium_Bruyne_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__024m24_Belgium_Bruyne_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__024m24_Belgium_Bruyne_anon_map.png"
+  },
+  "options": {
+    "A": 0.012,
+    "B": 0.0169,
+    "C": 0.0358,
+    "D": 0.0203,
+    "SHOOT": 0.0065
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (the gold star, Kevin De Bruyne) is in the central attacking third, slightly to the right, facing pressure from opponents H, I, and J. He needs to make a decision that progresses the attack effectively while maintaining possession.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The player is approximately 25-30 meters from the goal, with several defenders (H, I, J) between him and the goal. A shot from this distance, through traffic, has a very low probability of success and a high risk of being blocked or going off target, thus cheaply conceding possession.\n\n2.  **PASS to A:** Teammate A is deep on the right flank, almost in his own half. A pass to A would be safe but would completely sacrifice attacking momentum and force the team to restart their build-up from a very deep position. This does not help \"score soon.\"\n\n3.  **PASS to D:** Teammate D is behind and to the left of the ball carrier, also in a deep position. Similar to A, a pass to D would be safe but would not progress the attack and would slow down the play.\n\n4.  **PASS to C:** Teammate C is in a promising central attacking position, just outside the penalty area. However, he is very tightly marked by opponent G, and opponent I is also nearby. A pass to C would require extremely precise weighting and timing to get through the defensive block, and there's a high risk of interception or C losing possession immediately after receiving the ball. This is a high-risk, potentially high-reward option, but the immediate pressure on C makes it very dangerous.\n\n5.  **PASS to B:** Teammate B is positioned high up on the left flank, in the attacking third. He has significant space around him, with opponent G tracking back but not immediately closing him down. A long diagonal pass from the star player to B would switch the play, stretch the opponent's defense horizontally, and put B in a good position to either drive towards the goal line for a cross or cut inside towards the penalty area. Given the ball carrier's known passing ability, this pass is feasible, and B's open position offers the best chance to create a dangerous situation without risking immediate loss of possession in a central, congested area. This option effectively combines progression of the attack with a reasonable chance of retaining possession and creating a scoring opportunity.\n\nConsidering the need to \"score soon\" without \"giving the ball away cheaply,\" the pass to B is the optimal choice. It utilizes the width, creates space, and relies on the star player's distribution quality to initiate a dangerous attacking move.\n\nANSWER: B"
+}

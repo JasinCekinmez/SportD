@@ -1,0 +1,53 @@
+{
+  "uid": "URU_KOR_GAME__026m44_Uruguay_Miramontes",
+  "game": "URU_KOR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "26:44",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0419,
+  "V_optimal": 0.0553,
+  "V_chance": 0.0302,
+  "pct_of_optimal": 0.758,
+  "skill": 0.467,
+  "regret": 0.0134,
+  "human_regret": 0.0134,
+  "beat_player": false,
+  "margin": 0.0134,
+  "sd": 0.015,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/URU_KOR_GAME__026m44_Uruguay_Miramontes_masked.png",
+    "player_map": "eval/prepped/URU_KOR_GAME__026m44_Uruguay_Miramontes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0147,
+    "B": 0.0192,
+    "C": 0.0419,
+    "D": 0.0198,
+    "SHOOT": 0.0553
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation systematically.\n\n**Reading the Run-Up:**\nThe sequence shows the blue team building play through the center-right area of the field. The on-ball player (gold star, marked as H on the map) is receiving the ball in a dangerous attacking zone near the opponent's box. Red defenders are positioned around him, but there's clear movement suggesting space has opened up down the right flank and in behind the defense.\n\n**The Defense Shape:**\nLooking at the final frame and map:\n- Red defenders E, G, J, and I are clustered in the central/box area\n- The goalkeeper appears to be the primary shot-stopper\n- Defender F is relatively close to H but not perfectly positioned to block all options\n- Defender B is deep on the left side, away from the action\n\n**Player Positioning:**\n- **H (on ball)**: Central-right position, approximately 85m on the x-axis, 38-40m on the y-axis\n- **C (teammate)**: Positioned wide right, higher up the field (~90m x, ~46m y) - relatively free\n- **B (teammate)**: Deep left, far from the action (~90m x, ~16m y)\n- **D (teammate)**: Central, inside the box area (~88m x, ~28m y)\n- **A (teammate)**: Not clearly visible but would be further back/left\n\n**Space Assessment:**\nThe key observation is that C is in a wide, advanced position with space around them. The red defense is compressed centrally. A pass to C would:\n1. Move the ball to a player in a wider, less congested area\n2. Create a potential cutback or cross opportunity\n3. Maintain attacking momentum with lower turnover risk\n\n**Shot Assessment:**\nA shot from H's current position (approximately 20m from goal, central-right angle) is possible but:\n- Defenders are closing in\n- The angle is not ideal (not straight on)\n- A defender (F) is nearby and could block\n- Better positioned players exist for a more dangerous delivery\n\n**Best Pass vs. Shoot:**\nA pass to **C** is superior because:\n- C is in space on the wing with room to operate\n- This creates a 2v1+ situation on the right flank\n- Width creates crossing opportunities or space for D to make runs\n- Lower risk than shooting from the current tight central position\n- Maintains the attacking momentum with numerical advantage on the flank\n\n**D** is an alternative but more congested; **B** is too far from the action.\n\nANSWER: C"
+}

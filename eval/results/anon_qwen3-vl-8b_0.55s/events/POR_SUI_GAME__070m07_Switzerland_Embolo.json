@@ -1,0 +1,50 @@
+{
+  "uid": "POR_SUI_GAME__070m07_Switzerland_Embolo",
+  "game": "POR_SUI_GAME",
+  "stratum": "high_vaep",
+  "minute": "70:07",
+  "answer": "F",
+  "astar": "SHOOT",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 6,
+  "n_options": 8,
+  "V_model": 0.0005,
+  "V_optimal": 0.0374,
+  "V_chance": 0.0065,
+  "pct_of_optimal": 0.013,
+  "skill": -0.194,
+  "regret": 0.0369,
+  "human_regret": 0.0343,
+  "beat_player": false,
+  "margin": 0.0323,
+  "sd": 0.0112,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f03.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__070m07_Switzerland_Embolo_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__070m07_Switzerland_Embolo_anon_map.png"
+  },
+  "options": {
+    "G": -0.0005,
+    "F": 0.0005,
+    "E": 0.0005,
+    "D": 0.0033,
+    "C": 0.0051,
+    "B": 0.0017,
+    "A": 0.004,
+    "SHOOT": 0.0374
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 3 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, player O) is in a very tight defensive situation. The opposition is compact and well-positioned, with multiple defenders (red circles) surrounding him and closing in from all angles. The key is to identify the *only* viable passing option that creates a clear, immediate scoring opportunity without being intercepted.\n\nLet’s analyze the options:\n\n- **SHOOT**: This is a high-risk, low-reward option. The goalkeeper is in position, and the angle is narrow and exposed. There is no clear space to shoot into, and the defenders are closing in. A shot from this position would likely be easily saved or blocked.\n\n- **PASS to A, B, C, D, E, F, G**: We need to evaluate which pass creates the most immediate threat.\n\n  - **A, B, C, D, E, F, G** are all teammates, but their positions are critical. Looking at the map, the most promising option is **F**. Player F is positioned just outside the penalty box, in the space between the defensive line and the midfield. He is not being actively marked by a defender and is in a clear passing lane. A pass to F would immediately create a one-on-one situation with the goalkeeper, as F is in a position to shoot or cross into the box. The defenders are focused on the ball carrier, leaving F unmarked and with a clear path to the goal.\n\n  - Other options like **C, D, E, G** are either too far away, too tightly marked, or not in a position to create a clear scoring opportunity. **A and B** are too close to the goal line and are under heavy pressure from defenders. **E** is too far away and not in a position to receive the ball and attack.\n\nTherefore, the best option is to pass to **F**. This pass is the most direct way to exploit the space and create a clear scoring opportunity. It beats the obvious alternatives because it creates a clear, immediate threat that a shot from this position cannot.\n\nANSWER: F"
+}

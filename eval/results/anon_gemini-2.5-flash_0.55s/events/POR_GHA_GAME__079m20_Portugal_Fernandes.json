@@ -1,0 +1,43 @@
+{
+  "uid": "POR_GHA_GAME__079m20_Portugal_Fernandes",
+  "game": "POR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "79:20",
+  "answer": "A",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0829,
+  "V_optimal": 0.2258,
+  "V_chance": 0.086,
+  "pct_of_optimal": 0.367,
+  "skill": -0.022,
+  "regret": 0.1429,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1159,
+  "sd": 0.0541,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_GHA_GAME__079m20_Portugal_Fernandes_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_GHA_GAME__079m20_Portugal_Fernandes_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__079m20_Portugal_Fernandes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0829,
+    "B": 0.06,
+    "C": 0.1099,
+    "D": 0.0889,
+    "SHOOT": 0.0885
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central attacking position, just inside the penalty area. However, the path to goal is heavily congested with at least three to four red defenders (F, H, I, G) forming a dense block directly between him and the goalkeeper, who is also well-positioned.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** While the player is in a shooting zone, the sheer number of defenders in his immediate path makes a successful shot highly improbable. It's almost certain to be blocked, leading to a cheap turnover and a loss of attacking momentum. This does not align with \"without giving the ball away cheaply.\"\n\n2.  **PASS to B:** Teammate B is extremely tightly marked by opponent F, who is right on his shoulder. A pass to B in this congested area would be very risky and highly likely to be intercepted, again resulting in a cheap turnover.\n\n3.  **PASS to D:** Teammate D is in an advanced position, very close to the goal, but is also tightly marked by opponent H. Opponent H is positioned almost directly in the passing lane from the player on the ball to D. Attempting to thread a pass through such a narrow and obstructed channel is a high-risk play that is likely to be intercepted, giving the ball away cheaply.\n\n4.  **PASS to C:** Teammate C is in space, but is deeper and wider than the player on the ball. While this pass would be safe for possession, it would move the ball backward and away from the most dangerous area, sacrificing attacking momentum and making it difficult to \"score soon.\"\n\n5.  **PASS to A:** Teammate A is positioned slightly deeper and to the left, outside the penalty area, but crucially, he is in some space. While opponent E is in the vicinity, A is not directly marked as tightly as B or D. A pass to A would be a safer option for retaining possession. From A's position, the team can regroup, perhaps look for a cross, a through ball, or a shot from a better angle, or even switch the play. While this might not lead to a goal \"soon\" in the immediate next second, it offers the best balance of maintaining possession and setting up a *more likely* scoring opportunity in the near future, without giving the ball away cheaply on a low-percentage attempt. Given the complete lack of a clear direct path to goal, retaining possession and recycling the attack is the most prudent choice.\n\nTherefore, the best option is to pass to A, as it preserves possession and allows the team to rebuild a more promising attack.\n\nANSWER: A"
+}

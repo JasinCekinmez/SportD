@@ -1,0 +1,43 @@
+{
+  "uid": "ESP_ZAM_GAME__002m42_Spain_Segura",
+  "game": "ESP_ZAM_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:42",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0384,
+  "V_optimal": 0.1285,
+  "V_chance": 0.0482,
+  "pct_of_optimal": 0.299,
+  "skill": -0.122,
+  "regret": 0.0901,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0715,
+  "sd": 0.0503,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_ZAM_GAME__002m42_Spain_Segura_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_ZAM_GAME__002m42_Spain_Segura_masked.png",
+    "player_map": "eval/prepped_women/ESP_ZAM_GAME__002m42_Spain_Segura_anon_map.png"
+  },
+  "options": {
+    "A": 0.005,
+    "B": 0.0121,
+    "C": 0.0384,
+    "D": 0.057,
+    "SHOOT": 0.1285
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, #11 red) is in a dangerous position inside the penalty area, slightly to the right of the center. However, the path to goal is heavily congested with multiple red defenders (F, H, I, J) positioned directly in front and around the ball carrier. A shot from this position would be very difficult to get through the defensive block and is highly likely to be blocked, potentially leading to a cheap turnover.\n\nLet's evaluate the passing options:\n*   **PASS to A:** Player A (#19 white) is wide on the right flank, almost at the byline, and is marked by opponent E (#10 red). This pass would move the ball further away from the goal and into a crossing position, with A already under pressure. Not an optimal direct scoring chance.\n*   **PASS to B:** Player B (#17 white) is also inside the penalty area but is surrounded by several red defenders (F, H, I). Passing to B would put them under immediate and intense pressure in an even more congested area.\n*   **PASS to D:** Player D (#9 white) is closely marked by J (#14 red) and L (#6 red) in a very tight space inside the box. A pass to D would likely result in a turnover due to the close marking.\n*   **PASS to C:** Player C (#11 white) is positioned outside the penalty area, further back and to the left of the gold star. Crucially, C is completely unmarked and has significant space and time. A pass to C would allow the team to retain possession, alleviate immediate pressure, and reset the attack. While it moves the ball away from the most advanced position, it prevents a low-percentage shot that is likely to be blocked and keeps possession in a secure manner. From this position, C could take a controlled touch, look for another pass to exploit a shifting defense, or even attempt a shot from range with a clearer view. This option best balances the objective of scoring soon with avoiding a cheap giveaway.\n\nGiven the heavy defensive presence directly in front of the player on the ball, a shot is a low-percentage option with a high risk of losing possession. Passing to C, who is wide open, is the safest and most intelligent option to maintain possession and build a more effective attack, increasing the overall likelihood of scoring soon without giving the ball away cheaply.\n\nANSWER: C"
+}

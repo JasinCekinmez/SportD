@@ -1,0 +1,50 @@
+{
+  "uid": "CRO_BEL_GAME__004m15_Belgium_Carrasco",
+  "game": "CRO_BEL_GAME",
+  "stratum": "high_vaep",
+  "minute": "4:15",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 6,
+  "V_model": 0.0325,
+  "V_optimal": 0.0554,
+  "V_chance": 0.0309,
+  "pct_of_optimal": 0.587,
+  "skill": 0.064,
+  "regret": 0.0229,
+  "human_regret": 0.0441,
+  "beat_player": true,
+  "margin": 0.005,
+  "sd": 0.0178,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__004m15_Belgium_Carrasco/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__004m15_Belgium_Carrasco/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__004m15_Belgium_Carrasco/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__004m15_Belgium_Carrasco/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__004m15_Belgium_Carrasco/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "annotation_videos/CRO_BEL_GAME/high_vaep/labeled_image/004m15_Belgium_Carrasco.jpg",
+    "player_map": "annotation_videos/CRO_BEL_GAME/high_vaep/labeled_image/004m15_Belgium_Carrasco.jpg"
+  },
+  "options": {
+    "E": 0.011,
+    "D": 0.0087,
+    "C": 0.0325,
+    "B": 0.0276,
+    "A": 0.0504,
+    "SHOOT": 0.0554
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Analyzing the situation at the decision point (labeled frame):\n\nThe player with the gold dot (K) is in possession near the edge of the penalty area, with the ball at his feet. He is facing a relatively compact and well-organized defense. The goalkeeper (F) is positioned centrally, ready to react. The defensive line is solid, with players (G, H, I, J, L) forming a barrier between K and the goal.\n\nThe key to this decision is assessing the available passing lanes and the quality of the shot.\n\nOption 1: SHOOT\n- A shot from this position would be a long-range attempt, likely from a wide angle. The goalkeeper is in a good position to save it. The angle is not ideal, and the shot would be difficult to place accurately. It’s a high-risk, low-reward option given the defensive shape.\n\nOption 2: PASS to a teammate\n- Looking at the options:\n    - A: Is positioned centrally, but is being marked tightly by defender J. A pass to A would likely be intercepted.\n    - B: Is positioned high up the field, but is surrounded by defenders (H, I, J) and is not in a clear channel. Passing to B would be risky and likely result in a turnover.\n    - C: Is positioned in the center of the penalty area, but is covered by defender G. A pass to C would be blocked or intercepted.\n    - D: Is positioned wide on the right, but is being marked by defender L. A pass to D would be intercepted.\n    - E: Is positioned wide on the left, but is being marked by defender N. A pass to E would be intercepted.\n\nNone of the listed teammates (A, B, C, D, E) are in a clear, unmarked position to receive a pass. The closest option is A, but even that is risky.\n\nGiven the lack of clear passing options and the high risk of a shot, the best course of action is to pass to a teammate who is in a better position to advance the play. However, based on the visual evidence, none of the listed teammates are in a clear, unmarked position to receive the ball. Therefore, the best option is to pass to the teammate who is closest to the goal and has the best chance of receiving the ball, which is C. Although C is being marked, he is the closest to the goal and may have the best chance of getting a shot off.\n\nANSWER: C"
+}

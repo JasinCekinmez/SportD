@@ -1,0 +1,52 @@
+{
+  "uid": "NED_QAT_GAME__028m31_Qatar_Mohammad",
+  "game": "NED_QAT_GAME",
+  "stratum": "low_vaep",
+  "minute": "28:31",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0141,
+  "V_optimal": 0.0461,
+  "V_chance": 0.0217,
+  "pct_of_optimal": 0.306,
+  "skill": -0.313,
+  "regret": 0.032,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0249,
+  "sd": 0.0166,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_QAT_GAME__028m31_Qatar_Mohammad_masked.png",
+    "player_map": "eval/prepped/NED_QAT_GAME__028m31_Qatar_Mohammad_anon_map.png"
+  },
+  "options": {
+    "C": 0.0056,
+    "B": 0.0141,
+    "A": 0.0211,
+    "SHOOT": 0.0461
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the Defense and Space:**\n\nFrom the player map, I can see:\n- The on-ball player (gold star, labeled J) is positioned at approximately (33m, 34m)\n- He's attacking left (toward x=0)\n- The defensive shape shows red players (O) clustered around J and in the immediate area\n- Red defenders are positioned at: D (upper left ~5m, 35m), E (center-left ~16m, 42m), F (center ~16m, 38m), G (lower ~16m, 26m), I (right ~40m, 43m), and others further out\n\n**Analyzing Available Passes:**\n\n**Option A** (approximately 18m, 43m): \n- Positioned high and to the left\n- Very close to red defenders E and F\n- Tightly marked, high risk of turnover\n- Would require a pass through congested area\n\n**Option B** (approximately 25m, 17m):\n- Deep and central, well away from immediate pressure\n- Creates significant separation from defenders\n- Good positioning in space behind the initial defensive line\n- Allows team to maintain possession and build\n\n**Option C** (approximately 30m, 16m):\n- Similar depth to B but further right\n- Also in good space but slightly more isolated\n\n**Option SHOOT:**\n- J is approximately 33m from goal (at x=33), outside the box\n- Multiple defenders between him and goal (E, F visible)\n- Not a high-quality shooting opportunity\n- Crowded situation with limited sight lines\n\n**The Decision:**\n\nB is the strongest choice. He's unmarkedly positioned in space, creating clear passing lanes. The pass to B moves the ball away from congestion, maintains possession security, and allows the team to build play methodically toward goal from a structured position. Unlike A (marked and risky) or a poor-percentage shot, B guarantees possession retention while improving the team's attacking shape.\n\nANSWER: B"
+}

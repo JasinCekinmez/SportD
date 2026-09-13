@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_BEL_GAME__041m14_Belgium_Mertens",
+  "game": "CRO_BEL_GAME",
+  "stratum": "low_vaep",
+  "minute": "41:14",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1156,
+  "V_optimal": 0.1156,
+  "V_chance": 0.0585,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0549,
+  "sd": 0.0356,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__041m14_Belgium_Mertens/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__041m14_Belgium_Mertens/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__041m14_Belgium_Mertens/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__041m14_Belgium_Mertens/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__041m14_Belgium_Mertens/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__041m14_Belgium_Mertens/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__041m14_Belgium_Mertens/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__041m14_Belgium_Mertens/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "annotation_videos/CRO_BEL_GAME/low_vaep/labeled_image/041m14_Belgium_Mertens.jpg",
+    "player_map": "annotation_videos/CRO_BEL_GAME/low_vaep/labeled_image/041m14_Belgium_Mertens.jpg"
+  },
+  "options": {
+    "D": 0.0607,
+    "C": 0.0533,
+    "B": 0.0232,
+    "A": 0.0396,
+    "SHOOT": 0.1156
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (G) is in a dangerous, high-pressure situation inside the penalty area, surrounded by multiple defenders. His immediate options are to pass to a teammate or shoot.\n\nLet’s evaluate the alternatives:\n\n1.  **Passing Options (A, B, C, D):**\n    *   **A:** Positioned centrally, but is tightly marked by a defender (I) and is not in a clear passing lane. A pass to A would likely be intercepted.\n    *   **B:** Is a defender (in red) and is not a teammate. This is an invalid option.\n    *   **C:** Is a defender (in red) and is not a teammate. This is an invalid option.\n    *   **D:** Is a defender (in red) and is not a teammate. This is an invalid option.\n    *   **Conclusion:** There are no viable passing options to a teammate (A, B, C, or D). The only teammates in the immediate vicinity are A, but A is covered and not a safe option.\n\n2.  **SHOOTING:**\n    *   The goalkeeper (F) is positioned to the left of the goal. The player on the ball (G) is facing the goal, and the goalkeeper is not in a position to easily block a shot from this angle. The space in front of the goal is relatively open.\n    *   The defenders are focused on G, but the shot is the most direct way to score. The defenders are not in a position to easily block a well-placed shot.\n    *   A shot from here is more likely to result in a goal than a pass, which would likely be intercepted.\n\n**Decision:**\nGiven the lack of viable passing options to a teammate and the fact that the player is in a position to shoot on goal, the best course of action is to shoot. This is the most direct and effective way to score a goal from this position.\n\nANSWER: SHOOT"
+}

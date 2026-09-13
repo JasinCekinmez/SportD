@@ -1,0 +1,53 @@
+{
+  "uid": "POR_URU_GAME__036m45_Portugal_Fernandes",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "36:45",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0075,
+  "V_optimal": 0.0387,
+  "V_chance": 0.0152,
+  "pct_of_optimal": 0.194,
+  "skill": -0.33,
+  "regret": 0.0312,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0243,
+  "sd": 0.014,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__036m45_Portugal_Fernandes/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__036m45_Portugal_Fernandes_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__036m45_Portugal_Fernandes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0075,
+    "B": 0.0078,
+    "C": 0.0078,
+    "D": 0.0144,
+    "SHOOT": 0.0387
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, D) is at roughly x=83, surrounded by opponents. Let me read the situation.\n\n**Immediate pressure:** The ball carrier has red defenders very close — E (75,46) to his left-behind, H (89,37) just ahead-right, F (81,33) below, and a cluster (I, J, L, K, M) sealing off the right/goal side. This is a congested area near the top of the box.\n\n**Teammate options:**\n- **A (76,53):** Behind and to the left, in space. No red defender tight to him. This is a clean, backward/lateral retention pass — very secure.\n- **B (81,24):** Below, but there's traffic (F, K nearby) and it's a diagonal into a crowded area.\n- **C (89,60):** Wide right, advanced. A pass there would need to thread past I and the cluster — risky.\n- **D:** That's the star himself.\n\n**Shooting:** He's ~22m from goal but completely walled off by H and the red cluster between him and the keeper (M is deep). A shot here is low-percentage and likely blocked.\n\nGiven the dribbler is being closed down and hemmed in by multiple opponents, forcing a forward pass into the cluster (C or B) risks a cheap turnover in a dangerous transition zone. The secure ball is **A**, who is open in space behind the play, allowing the team to keep possession and reset the attack from a cleaner angle.\n\nThe upside of C or a shot doesn't justify the high chance of losing the ball against a compact, numerically superior defensive block. Retention with A is clearly the higher-value choice.\n\nANSWER: A"
+}

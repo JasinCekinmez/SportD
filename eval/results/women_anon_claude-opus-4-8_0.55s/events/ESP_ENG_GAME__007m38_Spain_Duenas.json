@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_ENG_GAME__007m38_Spain_Dueñas",
+  "game": "ESP_ENG_GAME",
+  "stratum": "high_vaep",
+  "minute": "7:38",
+  "answer": "D",
+  "astar": "F",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 7,
+  "V_model": 0.0206,
+  "V_optimal": 0.1312,
+  "V_chance": 0.0321,
+  "pct_of_optimal": 0.157,
+  "skill": -0.116,
+  "regret": 0.1106,
+  "human_regret": 0.1147,
+  "beat_player": true,
+  "margin": 0.1091,
+  "sd": 0.0385,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_ENG_GAME__007m38_Spain_Duenas/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__007m38_Spain_Duenas/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__007m38_Spain_Duenas/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__007m38_Spain_Duenas/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__007m38_Spain_Duenas/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__007m38_Spain_Duenas/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_ENG_GAME__007m38_Spain_Duenas_masked.png",
+    "player_map": "eval/prepped_women/ESP_ENG_GAME__007m38_Spain_Dueñas_anon_map.png"
+  },
+  "options": {
+    "A": 0.017,
+    "B": 0.0159,
+    "C": 0.0221,
+    "D": 0.0206,
+    "E": 0.0137,
+    "F": 0.1312,
+    "SHOOT": 0.0043
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is around x=57, y=45 in central midfield, just past halfway. They're under pressure - red H, G, and I are all close by, forming a tight triangle around the ball carrier.\n\nLet me assess the options:\n\n- **A**: Deep and wide left (x=57, y=20), a safe backward/lateral outlet. Free but negative - doesn't advance play.\n- **B**: Up and left (x=60, y=55), fairly close, has some space but K is nearby and it's lateral/slightly back.\n- **C**: Very close (x=63, y=46), but tightly marked by H, G, I - passing here just gives ball into the congested cluster. Dangerous.\n- **D**: Central (x=68, y=32), open space, only J nearby. This is a progressive forward pass into space, breaking the immediate pressure.\n- **E**: Advanced but wide (x=64, y=63), near the touchline with K close.\n- **F**: Furthest forward (x=83, y=37), in space with only L nearby to the right. This is the most advancing option, but it's a long pass through/past several red players - risky through the central zone.\n\nGiven the heavy pressure around the ball, the priority is to escape the press cleanly while progressing. D is open in a central pocket with only J to worry about, and receiving there gives a forward-facing player options to F. A pass to F directly is tempting for progression but travels a long way through traffic and could be intercepted.\n\nD balances safety and progression best - it breaks the immediate press, moves into space, and keeps the ball while advancing centrally toward the free F.\n\nANSWER: D"
+}

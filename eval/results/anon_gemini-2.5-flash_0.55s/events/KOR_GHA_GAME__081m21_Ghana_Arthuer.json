@@ -1,0 +1,41 @@
+{
+  "uid": "KOR_GHA_GAME__081m21_Ghana_Arthuer",
+  "game": "KOR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "81:21",
+  "answer": "SHOOT",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.0394,
+  "V_optimal": 0.055,
+  "V_chance": 0.029,
+  "pct_of_optimal": 0.716,
+  "skill": 0.401,
+  "regret": 0.0156,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0155,
+  "sd": 0.0163,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/KOR_GHA_GAME__081m21_Ghana_Arthuer_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__081m21_Ghana_Arthuer_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__081m21_Ghana_Arthuer_anon_map.png"
+  },
+  "options": {
+    "B": 0.0098,
+    "A": 0.0377,
+    "SHOOT": 0.0394
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous position, just inside the penalty area on the left side, approximately 15-18 yards from goal. He has advanced into this position with the ball at his feet, drawing in defenders.\n\nLet's evaluate the options:\n\n1.  **Pass to A:** Teammate A (Blue A) is located deeper inside the box, closer to the byline. However, he is very tightly marked by an opponent (Red G), who is positioned directly between Blue A and the goal. The angle for A to shoot from this position would be extremely narrow, and a pass to A risks losing possession due to the tight marking and the confined space. This is a low-percentage option.\n\n2.  **Pass to B:** Teammate B (Blue B) is much wider and further from the goal, outside the penalty box on the left flank. While he appears to be in some space, a pass to B would take the ball away from the immediate goal-scoring zone and significantly reduce the attacking team's immediate threat. B would then need to create a new opportunity, allowing the defense time to recover and reorganize. This is a low-reward option in terms of immediate scoring.\n\n3.  **SHOOT:** The player on the ball is in a prime shooting position inside the penalty box. Although two defenders (Red H and Red E) are closing down, Red H is coming in directly in front, and Red E is slightly behind. The player has just taken a touch, suggesting he is setting himself up for a shot. There is a small window of opportunity to get a shot off before the defenders can fully block. A quick, decisive shot towards the far post or low could beat the goalkeeper or create a rebound. Given the directness and the player's position, taking a shot is the most impactful and highest-reward action at this moment, even if it carries the risk of being blocked. Compared to the other options, it offers the best chance to score or create a dangerous situation (e.g., a corner or a rebound).\n\nGiven the immediate threat from his position and the suboptimal options for passing, shooting is the best choice.\n\nANSWER: SHOOT"
+}

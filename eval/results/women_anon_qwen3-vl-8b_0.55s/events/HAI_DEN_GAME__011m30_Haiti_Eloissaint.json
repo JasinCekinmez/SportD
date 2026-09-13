@@ -1,0 +1,53 @@
+{
+  "uid": "HAI_DEN_GAME__011m30_Haiti_Éloissaint",
+  "game": "HAI_DEN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "11:30",
+  "answer": "SHOOT",
+  "astar": "E",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0142,
+  "V_optimal": 0.0338,
+  "V_chance": 0.0185,
+  "pct_of_optimal": 0.42,
+  "skill": -0.278,
+  "regret": 0.0196,
+  "human_regret": 0.0192,
+  "beat_player": false,
+  "margin": 0.0021,
+  "sd": 0.0103,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__011m30_Haiti_Eloissaint/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__011m30_Haiti_Eloissaint/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__011m30_Haiti_Eloissaint/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__011m30_Haiti_Eloissaint/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__011m30_Haiti_Eloissaint/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__011m30_Haiti_Eloissaint/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__011m30_Haiti_Eloissaint/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__011m30_Haiti_Eloissaint/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__011m30_Haiti_Eloissaint_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__011m30_Haiti_Éloissaint_anon_map.png"
+  },
+  "options": {
+    "A": 0.0023,
+    "B": 0.014,
+    "C": 0.0147,
+    "D": 0.0318,
+    "E": 0.0338,
+    "SHOOT": 0.0142
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous, high-pressing situation. The immediate defensive shape is tight, with multiple opponents (red circles) clustered around the penalty area and the goalmouth. The defenders are not just marking; they are in a compact, organized block, with players positioned to cut off passing lanes and intercept.\n\nLooking at the map, the most obvious passing options are:\n- **A**: Positioned very close to the goal, but is being tightly marked by an opponent (red circle J). A pass to A would likely be intercepted.\n- **B**: Further back, but is also under pressure from a defender (red circle K). Passing to B would require a long, risky pass over the top.\n- **C, D, E**: These players are further away from the goal, and the space between them and the goal is heavily contested. Passing to any of them would likely result in a long ball that the defense can easily clear or intercept.\n\nThe key insight is that the defenders are not just in a compact block; they are *overlapping*. The player on the ball (gold star) is positioned in the middle of the penalty area, and the closest defender (red circle J) is directly in front of him. The space behind the defense is limited, and the goal is heavily guarded.\n\nThe best option is to **SHOOT**. Here’s why:\n\n1.  **The Defense is Overlapping**: The defenders are not just marking; they are overlapping, meaning they are positioned to cut off passing lanes. The space between the defenders is very tight, and a pass to any of the teammates would likely be intercepted.\n2.  **The Goal is Heavily Guarded**: The goal is heavily guarded by the goalkeeper and the defenders. A shot from here is the only way to beat the defense.\n3.  **The Player is in a Dangerous Position**: The player on the ball is in a dangerous position, and the best option is to shoot. A pass would likely be intercepted, and a shot is the only way to score.\n\nThe obvious alternative is to pass to a teammate, but the space is too tight, and the defense is too well-organized. A shot is the best option.\n\nANSWER: SHOOT"
+}

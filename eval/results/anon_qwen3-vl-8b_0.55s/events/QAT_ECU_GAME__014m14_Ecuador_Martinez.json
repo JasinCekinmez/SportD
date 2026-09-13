@@ -1,0 +1,52 @@
+{
+  "uid": "QAT_ECU_GAME__014m14_Ecuador_Martínez",
+  "game": "QAT_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "14:14",
+  "answer": "A",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1694,
+  "V_optimal": 0.1694,
+  "V_chance": 0.0091,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1564,
+  "sd": 0.0642,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__014m14_Ecuador_Martinez_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__014m14_Ecuador_Martínez_anon_map.png"
+  },
+  "options": {
+    "C": 0.013,
+    "B": 0.0055,
+    "A": 0.0106,
+    "SHOOT": 0.0073
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, H) is in a very tight, congested area near the center circle, surrounded by multiple opponents (red circles: D, E, F, G, J, I) and only a few teammates (blue circles: A, B, C) nearby. The key is to assess the immediate options for a pass versus a shot.\n\nA shot from this position is highly unlikely to score. The goal is 70+ meters away, and the player is surrounded by defenders. The angle to the goal is obstructed by multiple players, and the distance is too great for a meaningful shot without a clear run or a teammate to draw defenders away. The best chance to score is to create space by moving the ball forward, not to attempt a long-range shot.\n\nThe best option is to pass to a teammate who is in a better position to continue the attack. The available teammates are A, B, and C. Looking at their positions:\n\n- **Teammate A** is positioned directly in front of the player on the ball (H), slightly to the left. This is a very close and immediate option. A short pass to A would allow the ball to be played forward quickly, maintaining possession and momentum.\n- **Teammate B** is positioned further forward and slightly to the right of A. While a pass to B is also viable, it requires a slightly longer and more precise pass than to A, and B is not as directly in line with the next phase of attack.\n- **Teammate C** is positioned further back and to the left. A pass to C would be backward and would likely slow down the attack, giving the opposition more time to organize.\n\nThe optimal choice is to pass to **A**. This is the most direct, safest, and most effective option. It maintains possession, keeps the ball moving forward, and gives the team the best chance to create a scoring opportunity by continuing the attack through the center. Passing to B or C would be less optimal, and shooting is not a viable option given the defensive pressure and distance.\n\nANSWER: A"
+}

@@ -1,0 +1,41 @@
+{
+  "uid": "BEL_CAN_GAME__000m51_Belgium_Tunga",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "0:51",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.0339,
+  "V_optimal": 0.0339,
+  "V_chance": 0.0178,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0236,
+  "sd": 0.0121,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_CAN_GAME__000m51_Belgium_Tunga_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__000m51_Belgium_Tunga_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__000m51_Belgium_Tunga_anon_map.png"
+  },
+  "options": {
+    "A": 0.0103,
+    "B": 0.0091,
+    "SHOOT": 0.0339
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central-right position, just outside the penalty area, having taken a touch forward. This is a reasonable distance for a shot on goal.\n\nLet's evaluate the options:\n\n1.  **Pass to A:** Teammate A is located to the left and slightly behind the gold star, inside the 18-yard box. However, A is extremely tightly marked by Red D, who is practically on his back, and Red E is also close by. A pass to A would be very risky, likely intercepted or lead to A immediately losing possession, failing the \"without giving the ball away cheaply\" criterion.\n\n2.  **Pass to B:** Teammate B is located high and wide on the right flank, inside the penalty box. B is relatively free at this moment, though Red G is moving towards him. A pass to B would require a longer, precise ball. If successful, B would then be in a position to cross or attempt a shot from a very difficult wide angle. While this could create a chance, it's not a direct route to goal and requires a subsequent action, giving the defense more time to react and regroup.\n\n3.  **Shoot:** The gold star is in a good central area, just outside the box. While Red F is positioned between the player and the goal, a quick, powerful, and accurate shot can still find a path to the goal, either around Red F or over if F is stooping. The player has the ball under control and has space to get the shot off. Given the position and the ball control, a shot represents the most direct and immediate threat to score. The other passes are either too risky (to A) or lead to a less immediate scoring opportunity from a wide position (to B).\n\nConsidering the directness and the potential for an immediate goal, shooting from this position is the best option.\n\nANSWER: SHOOT"
+}

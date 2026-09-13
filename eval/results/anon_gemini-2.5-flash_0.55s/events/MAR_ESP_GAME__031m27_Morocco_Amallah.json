@@ -1,0 +1,41 @@
+{
+  "uid": "MAR_ESP_GAME__031m27_Morocco_Amallah",
+  "game": "MAR_ESP_GAME",
+  "stratum": "high_vaep",
+  "minute": "31:27",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0096,
+  "V_optimal": 0.0452,
+  "V_chance": 0.0219,
+  "pct_of_optimal": 0.212,
+  "skill": -0.526,
+  "regret": 0.0356,
+  "human_regret": 0.0344,
+  "beat_player": false,
+  "margin": 0.0344,
+  "sd": 0.0151,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/MAR_ESP_GAME__031m27_Morocco_Amallah_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/MAR_ESP_GAME__031m27_Morocco_Amallah_masked.png",
+    "player_map": "eval/prepped/MAR_ESP_GAME__031m27_Morocco_Amallah_anon_map.png"
+  },
+  "options": {
+    "A": 0.0108,
+    "B": 0.0096,
+    "SHOOT": 0.0452
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very tight position just outside the penalty area, surrounded by three red defenders (D, F, G).\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The gold star player is directly covered by red defender D, who is positioned right in the shooting lane. Defenders F and G are also very close, making a shot extremely likely to be blocked. This is a low-percentage option that risks giving away possession cheaply.\n\n2.  **PASS to A:** Teammate A is inside the box but is tightly marked by red defender E. Furthermore, red defenders D and F are directly in the passing lane between the gold star player and A. A pass to A would be very difficult to complete without being intercepted or blocked, making it a high-risk option.\n\n3.  **PASS to B:** Teammate B is positioned wider and further back, outside the penalty area. While B is marked by red defender C, there is more space around B than around the gold star player or A. The passing lane to B appears to be the clearest, avoiding the immediate cluster of defenders around the gold star player. A pass to B would relieve the intense pressure on the player with the ball, allow the team to retain possession, and move the ball to a wider area from which B could attempt a cross, drive forward, or link up with other teammates. This option prioritizes retaining possession and recycling the attack for a better opportunity, rather than forcing a low-percentage shot or a risky pass.\n\nConsidering the immediate pressure and the congested central area, the safest and most effective option to maintain possession and continue the attack is to pass to B.\n\nANSWER: B"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman",
+  "game": "USA_NED_GAME",
+  "stratum": "medium_vaep",
+  "minute": "97:05",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0141,
+  "V_optimal": 0.0475,
+  "V_chance": 0.0208,
+  "pct_of_optimal": 0.297,
+  "skill": -0.25,
+  "regret": 0.0334,
+  "human_regret": 0.0203,
+  "beat_player": false,
+  "margin": 0.0334,
+  "sd": 0.0142,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman_anon_map.png"
+  },
+  "options": {
+    "A": 0.0082,
+    "B": 0.0133,
+    "C": 0.0141,
+    "SHOOT": 0.0475
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=83, y=37, well inside the box on a fast counterattack. Let me read the situation.\n\n**The defensive shape:** The star is surrounded by a swarm of red defenders - D, E, F, G, I, K, J are all clustered around the star. This is a crowded central position with defenders converging. K and I are right next to the star, G is behind-left, J is on the goal-side.\n\n**The teammates available:**\n- **A** is at x=75, y=53 - trailing behind up on the left flank, marked by D. Passing backward and wide kills the counter momentum.\n- **B** is at x=78, y=46 - also slightly behind the star and to the left, with F and I nearby. A lateral/backward pass into a congested area.\n- **C** is at x=80, y=30 - to the left and slightly behind, but critically J and G are near that channel. Still, C is in space below the defensive cluster on the goal side.\n\n**Shooting:** The star is centrally located just inside/at the edge of the box, but the frames show the keeper is set and there's a wall of orange defenders (K, I, J) directly between the ball and goal. A shot from here would likely be blocked by the collapsing defenders.\n\n**Reasoning:** Looking at the run-up frames, the star has been driving forward and defenders have collapsed centrally. C is positioned in the channel toward the goal on the near side (lower), and while J is near, C offers a passing lane into the box that could open a better shooting angle away from the central congestion. However, C is somewhat covered.\n\nGiven the star is already central and inside the box with the keeper committed to positioning, but with multiple bodies blocking - the best value is to slide C in on the goal-side where there's a gap between the collapsed block and the goal. C is the most advanced/dangerous option that keeps the attack alive rather than firing into a crowd.\n\nANSWER: C"
+}

@@ -1,0 +1,43 @@
+{
+  "uid": "SEN_NED_GAME__072m34_Senegal_Gueye",
+  "game": "SEN_NED_GAME",
+  "stratum": "medium_vaep",
+  "minute": "72:34",
+  "answer": "SHOOT",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.1263,
+  "V_optimal": 0.1421,
+  "V_chance": 0.0737,
+  "pct_of_optimal": 0.889,
+  "skill": 0.769,
+  "regret": 0.0158,
+  "human_regret": 0.0158,
+  "beat_player": false,
+  "margin": 0.0158,
+  "sd": 0.0513,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/SEN_NED_GAME__072m34_Senegal_Gueye_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/SEN_NED_GAME__072m34_Senegal_Gueye_masked.png",
+    "player_map": "eval/prepped/SEN_NED_GAME__072m34_Senegal_Gueye_anon_map.png"
+  },
+  "options": {
+    "A": 0.0179,
+    "B": 0.0211,
+    "C": 0.1421,
+    "D": 0.0609,
+    "SHOOT": 0.1263
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in an incredibly dangerous position, very close to the goal line and only a few yards from the goal itself. He has just dribbled past or between defenders, and is now facing the goal with a clear, though narrow, path.\n\nLet's evaluate the options:\n*   **Pass to A or B:** Both A and B are further from the goal and would require a pass backwards or sideways, reducing the immediate threat and allowing the defense to regroup. Neither is in a better scoring position.\n*   **Pass to C:** C is very tightly marked by multiple defenders (K, L, and J are all close by) and is at an extremely acute angle, practically on the goal line. A pass to C is high risk and unlikely to result in a clean shot.\n*   **Pass to D:** D is marked by I and is further from the goal than the player on the ball. A pass to D would likely result in a contested shot or loss of possession.\n*   **SHOOT:** The player on the ball is within the 6-yard box, almost directly in front of goal. This is a very high-percentage shooting opportunity. While there are many defenders in the box, the player has created space for himself to take a direct shot from extremely close range. The goalkeeper will have very little time to react to a quick shot from this position. Given the close proximity and direct line to goal, shooting is the most effective action to score.\n\nANSWER: SHOOT"
+}

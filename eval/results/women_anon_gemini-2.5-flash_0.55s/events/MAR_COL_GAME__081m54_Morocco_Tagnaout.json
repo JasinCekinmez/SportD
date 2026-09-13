@@ -1,0 +1,41 @@
+{
+  "uid": "MAR_COL_GAME__081m54_Morocco_Tagnaout",
+  "game": "MAR_COL_GAME",
+  "stratum": "low_vaep",
+  "minute": "81:54",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0062,
+  "V_optimal": 0.053,
+  "V_chance": 0.0222,
+  "pct_of_optimal": 0.117,
+  "skill": -0.519,
+  "regret": 0.0468,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0456,
+  "sd": 0.0231,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/MAR_COL_GAME__081m54_Morocco_Tagnaout_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__081m54_Morocco_Tagnaout_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__081m54_Morocco_Tagnaout_anon_map.png"
+  },
+  "options": {
+    "A": 0.0062,
+    "B": 0.0074,
+    "SHOOT": 0.053
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (G) is in an extremely acute angle, almost on the goal line. A shot from this position has a very low probability of success, as the goalkeeper is well-positioned to cover the near post, and the angle is too tight. Attempting a shot here would likely result in the ball hitting the side netting, being saved, or being blocked, leading to a cheap loss of possession.\n\nLooking at the passing options:\n*   **Pass to B:** Teammate B is very tightly marked by opponent E, who is practically on B's back. A pass to B would be highly risky and likely intercepted or blocked.\n*   **Pass to A:** Teammate A is positioned inside the penalty area, slightly behind G, and more centrally. While opponent D is marking A, D is slightly behind A, giving A a potential advantage to receive the ball and turn, or take a first-time shot. A cut-back pass to A would provide A with a much clearer and more dangerous shooting angle than G currently has. A also has more space than B. This pass creates a higher quality scoring opportunity without the high risk associated with a shot from G's position or a pass to the tightly marked B.\n\nTherefore, the best option is to cut the ball back to A.\n\nANSWER: A"
+}

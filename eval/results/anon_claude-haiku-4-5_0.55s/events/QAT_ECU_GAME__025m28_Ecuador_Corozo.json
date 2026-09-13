@@ -1,0 +1,53 @@
+{
+  "uid": "QAT_ECU_GAME__025m28_Ecuador_Corozo",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "25:28",
+  "answer": "E",
+  "astar": "C",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 6,
+  "n_options": 6,
+  "V_model": 0.0037,
+  "V_optimal": 0.0419,
+  "V_chance": 0.018,
+  "pct_of_optimal": 0.088,
+  "skill": -0.599,
+  "regret": 0.0382,
+  "human_regret": 0.0294,
+  "beat_player": false,
+  "margin": 0.0183,
+  "sd": 0.0115,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__025m28_Ecuador_Corozo_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__025m28_Ecuador_Corozo_anon_map.png"
+  },
+  "options": {
+    "E": 0.0037,
+    "D": 0.01,
+    "C": 0.0419,
+    "B": 0.0236,
+    "A": 0.0166,
+    "SHOOT": 0.0123
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense and Space:**\n\nThe on-ball player (L, marked with gold star) is positioned around x=43m, y=21m, roughly 30 meters from goal. I need to assess:\n\n1. **Defensive Shape**: The red team has several defenders positioned between the ball and goal:\n   - M and N are in central defensive positions\n   - O is also nearby defensively\n   - K appears to be the most advanced opponent\n\n2. **Teammate Positioning** (Blue team):\n   - **A**: Deep left wing position (~x=10, y=25) - far from play, unlikely passing lane\n   - **B**: Central-left area (~x=18, y=18) - relatively close, in congested space\n   - **C**: Left side (~x=17, y=34) - further up the left flank\n   - **D**: Higher up (~x=20, y=43) - most advanced option on the left\n   - **E**: Forward-right area (~x=27, y=14) - the furthest forward, most dangerous position\n\n3. **The Critical Observation**: E is positioned ahead of the ball carrier and slightly to the right/forward. This player appears to be:\n   - In a relatively advanced attacking position\n   - Not obviously offside\n   - Closer to goal than the current ball position\n   - Away from the immediate congestion of central defenders\n\n4. **Shot Assessment**: A shot from L's position (outside the box, ~30m from goal) has low probability of success given the defensive congestion and distance.\n\n5. **Pass Assessment**: \n   - **E** represents the most advanced, dangerous option with space to receive and shoot\n   - **D** is also advanced but slightly more congested\n   - **B** and **C** are in more congested areas with defenders nearby\n\n**Decision**: E is in the most threatening position - advanced and free, offering the best chance to create a goalscoring opportunity without losing possession in a dangerous area.\n\nANSWER: E"
+}

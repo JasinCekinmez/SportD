@@ -1,0 +1,52 @@
+{
+  "uid": "POR_USA_GAME__036m07_Portugal_Pinto",
+  "game": "POR_USA_GAME",
+  "stratum": "high_vaep",
+  "minute": "36:07",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0136,
+  "V_optimal": 0.0831,
+  "V_chance": 0.0294,
+  "pct_of_optimal": 0.164,
+  "skill": -0.295,
+  "regret": 0.0695,
+  "human_regret": 0.0694,
+  "beat_player": false,
+  "margin": 0.0625,
+  "sd": 0.0253,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_USA_GAME__036m07_Portugal_Pinto/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__036m07_Portugal_Pinto/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__036m07_Portugal_Pinto/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__036m07_Portugal_Pinto/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__036m07_Portugal_Pinto/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__036m07_Portugal_Pinto/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__036m07_Portugal_Pinto/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__036m07_Portugal_Pinto/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__036m07_Portugal_Pinto_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__036m07_Portugal_Pinto_anon_map.png"
+  },
+  "options": {
+    "A": 0.0136,
+    "B": 0.0206,
+    "C": 0.0161,
+    "D": 0.0137,
+    "SHOOT": 0.0831
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation for the gold star player (in red, the on-ball team attacking left to right).\n\n**Reading the situation:**\n\nThe gold star player is deep in the attacking third, near the byline at approximately x=100, y=20, very close to the goal on the right side. The goalkeeper is positioned in the goal.\n\n**Looking at the defensive shape:**\n- The opponents (blue on the map, white shirts in video) are packed centrally in front of goal - C, D, F, G, J, K, L, N, I, E, H are all clustered in the box.\n- The goalkeeper is on their line.\n\n**Evaluating my teammates (blue circles = A, B, C, D):**\n- Wait - I need to recheck. The map says Blue = on-ball team, but the star is described attacking left to right. The teammates I can pass to are A, B, C, D (blue circles).\n- **A** is at ~x=85, y=19 - a supporting player trailing behind, in space on the left/center, with room.\n- **B** is at ~x=90, y=9 - deeper and wide, in significant open space.\n- **C** is at ~x=97, y=39 - up near goal but surrounded by red defenders.\n- **D** is at ~x=95, y=34 - central, heavily surrounded by defenders.\n\n**Assessment:**\n\nFrom the gold star's position near the byline, the shooting angle is very tight - the goalkeeper covers the near post well and the angle to the far post is narrow with defenders in the way. A shot from this acute angle is low-percentage.\n\nC and D are both crowded by multiple opponents in the congested center - a pass there is risky and likely intercepted.\n\nThe best option is a **cutback pass**. Looking at the run-up frames, a teammate (A) is arriving centrally with space, trailing the play. A is the classic cutback target - arriving at the top of the box/penalty spot area with time and a clear sight of goal, away from the packed defenders on the goal-line.\n\nA cutback to A gives a cleaner shooting opportunity against a defense that is ball-watching and facing their own goal, rather than forcing a tight-angle shot or a pass into a crowd.\n\nANSWER: A"
+}

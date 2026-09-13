@@ -1,0 +1,51 @@
+{
+  "uid": "JPN_CRC_GAME__002m18_Japan_Doan",
+  "game": "JPN_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:18",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 7,
+  "V_model": 0.0077,
+  "V_optimal": 0.0287,
+  "V_chance": 0.0083,
+  "pct_of_optimal": 0.268,
+  "skill": -0.032,
+  "regret": 0.021,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0167,
+  "sd": 0.0108,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/JPN_CRC_GAME__002m18_Japan_Doan_masked.png",
+    "player_map": "eval/prepped/JPN_CRC_GAME__002m18_Japan_Doan_anon_map.png"
+  },
+  "options": {
+    "A": 0.0011,
+    "B": 0.0031,
+    "C": 0.002,
+    "D": 0.0038,
+    "E": 0.0077,
+    "F": 0.012,
+    "SHOOT": 0.0287
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball (gold star, labeled \"L\") is part of the team attacking from left to right. The player map shows the positions of both teams at the moment of interest.\n\n2. **Analyzing the Player Map**: \n   - The on-ball team (T) is in blue, and their opponents (O) are in red.\n   - The gold star \"L\" is positioned near the edge of the penalty area, slightly to the right of center.\n   - The teammates of \"L\" are labeled A, B, E, and others not directly relevant due to their positions.\n\n3. **Assessing the Defence**:\n   - The red team (O) has players positioned defensively, with some closer to the goal and others further out.\n   - Notably, \"H\", \"M\", and \"I\" are red players positioned around \"L\".\n\n4. **Evaluating Options**:\n   - **PASS**: The potential recipients are A, B, and E, as they are the closest and most relevant teammates.\n     - \"A\" is further back and to the left, somewhat isolated but not under immediate pressure.\n     - \"B\" is positioned more centrally and slightly ahead but is closely marked by \"N\".\n     - \"E\" is very close to \"L\" and appears to be in a relatively safe position to receive a pass, though \"M\" is nearby.\n   - **SHOOT**: \"L\" is relatively close to the goal, about 16-18 meters out, and has a potential shooting lane, though the goalkeeper is positioned to block a central shot.\n\n5. **Decision Making**:\n   - \"L\" has the ball in a potentially dangerous area. The closest teammate is \"E\", who is under some pressure from \"M\" but is in a good position to receive a pass and potentially create a scoring opportunity.\n   - Passing to \"E\" is a high-percentage option as it's a short pass to a teammate in a relatively advantageous position.\n   - \"B\" is another option but is more tightly marked.\n   - Shooting is risky due to the presence of the goalkeeper and the defensive players.\n\n6. **Choosing the Best Action**:\n   - Given the proximity and the relative safety of the pass, passing to \"E\" appears to be the most sensible option. It maintains possession, and \"E\" can then decide the next action based on the unfolding situation.\n   - While \"E\" is under some pressure, the pass is short, and \"E\" has options to turn or pass onwards.\n\n7. **Conclusion**: The best action for \"L\" is to pass to \"E\" because it is a safe, short pass that maintains possession in a dangerous area and allows \"E\" to assess the next move.\n\nANSWER: E"
+}

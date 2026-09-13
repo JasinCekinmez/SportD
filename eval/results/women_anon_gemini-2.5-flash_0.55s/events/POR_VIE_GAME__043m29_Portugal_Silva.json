@@ -1,0 +1,43 @@
+{
+  "uid": "POR_VIE_GAME__043m29_Portugal_Silva",
+  "game": "POR_VIE_GAME",
+  "stratum": "medium_vaep",
+  "minute": "43:29",
+  "answer": "A",
+  "astar": "C",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0296,
+  "V_optimal": 0.0378,
+  "V_chance": 0.0234,
+  "pct_of_optimal": 0.783,
+  "skill": 0.429,
+  "regret": 0.0082,
+  "human_regret": 0.0011,
+  "beat_player": false,
+  "margin": 0.0011,
+  "sd": 0.0139,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/POR_VIE_GAME__043m29_Portugal_Silva_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/POR_VIE_GAME__043m29_Portugal_Silva_masked.png",
+    "player_map": "eval/prepped_women/POR_VIE_GAME__043m29_Portugal_Silva_anon_map.png"
+  },
+  "options": {
+    "A": 0.0296,
+    "B": 0.0034,
+    "C": 0.0378,
+    "D": 0.0367,
+    "SHOOT": 0.0097
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (G, gold star) is under immediate pressure from opponent L, who is very close. Opponent K is also in a good defensive position in the central channel. The attacking team is moving from left to right.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** Player G is quite far from the goal, likely outside the penalty box. More critically, opponent L is right on top of G, making a clean shot very difficult and likely to be blocked. Opponent K is also in a position to intercept or block. The chance of scoring is very low, and the risk of losing possession cheaply is very high.\n\n2.  **PASS to C:** Teammate C is in a more advanced central position, but is tightly marked by opponent J. Opponent K is also nearby, potentially blocking a pass to C or putting C under immediate pressure upon receiving the ball. This pass is high-risk and likely to result in a turnover or immediate loss of possession for C.\n\n3.  **PASS to B:** Teammate B is high and wide on the left wing, but is being marked by opponent F. This would be a long diagonal pass, which carries a higher risk of interception. Even if successful, B would be in a wide position, still requiring significant effort to create a goal-scoring opportunity. It doesn't immediately advance the ball into a high-scoring area.\n\n4.  **PASS to A:** Teammate A is deep and wide on the left side of the field. A is completely unmarked. While this would be a backward pass, moving away from the goal, it is the safest option to retain possession. G is under heavy pressure and cannot easily turn or dribble. Passing to A allows the team to reset the attack, maintain possession, and build up another opportunity from a less congested area. Given the lack of good forward options and the immediate pressure, recycling possession is the most responsible decision to avoid a cheap giveaway and ultimately helps the team to score \"soon\" by not ending the attack prematurely.\n\nConsidering the trade-off between scoring soon and not giving the ball away cheaply, the best option is to retain possession in a safe manner. A pass to A achieves this.\n\nANSWER: A"
+}

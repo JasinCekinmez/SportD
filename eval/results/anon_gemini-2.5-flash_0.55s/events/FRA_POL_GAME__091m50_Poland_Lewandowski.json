@@ -1,0 +1,41 @@
+{
+  "uid": "FRA_POL_GAME__091m50_Poland_Lewandowski",
+  "game": "FRA_POL_GAME",
+  "stratum": "low_vaep",
+  "minute": "91:50",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.112,
+  "V_optimal": 0.112,
+  "V_chance": 0.0578,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0679,
+  "sd": 0.0417,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/FRA_POL_GAME__091m50_Poland_Lewandowski_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/FRA_POL_GAME__091m50_Poland_Lewandowski_masked.png",
+    "player_map": "eval/prepped/FRA_POL_GAME__091m50_Poland_Lewandowski_anon_map.png"
+  },
+  "options": {
+    "C": 0.0174,
+    "B": 0.0441,
+    "SHOOT": 0.112
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star), Kylian Mbappe, is positioned centrally just inside the opponent's penalty area, approximately 15 meters from goal. He has just brought the ball under control and is facing the goal.\n\nLet's analyze the options:\n\n1.  **SHOOT:** Mbappe is in a prime central area to shoot. While there are two defenders (E and F) close to him, particularly F who is directly in his path, Mbappe is a world-class striker known for scoring from tight situations. He has the ball at his feet, giving him the ability to quickly unleash a shot or attempt to create a small angle. The goalkeeper (D) is positioned well, but a well-struck shot from this distance can still beat him. This is the most direct way to \"score soon.\"\n\n2.  **PASS to B:** Teammate B is inside the penalty area, closer to the goal line, but is very tightly marked by defender J, with another defender I also closing in. A pass to B would be into a highly congested area and carries a significant risk of interception or B losing possession immediately due to the tight marking. This option is unlikely to lead to a goal soon and is a high-risk pass.\n\n3.  **PASS to C:** Teammate C is much further out on the left wing, well outside the penalty area, and is unmarked. While C has plenty of space and time, passing to him would mean moving the attack away from the immediate goal threat. A pass to C would likely reset the attack, requiring a new build-up, and is therefore unlikely to lead to \"scoring soon.\"\n\n**Conclusion:**\nConsidering Mbappe's position and talent, and the objective of \"scoring soon without giving the ball away cheaply,\" a shot is the best option. While contested, it offers the most direct route to goal. The passes to B and C are either too risky (B) or move the attack away from the goal (C), making a goal less immediate.\n\nANSWER: SHOOT"
+}

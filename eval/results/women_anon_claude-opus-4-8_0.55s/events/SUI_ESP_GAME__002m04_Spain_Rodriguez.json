@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_ESP_GAME__002m04_Spain_Rodríguez",
+  "game": "SUI_ESP_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:04",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0134,
+  "V_optimal": 0.2101,
+  "V_chance": 0.0733,
+  "pct_of_optimal": 0.064,
+  "skill": -0.437,
+  "regret": 0.1967,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1546,
+  "sd": 0.0817,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_ESP_GAME__002m04_Spain_Rodriguez/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__002m04_Spain_Rodriguez/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__002m04_Spain_Rodriguez/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__002m04_Spain_Rodriguez/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__002m04_Spain_Rodriguez/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__002m04_Spain_Rodriguez/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__002m04_Spain_Rodriguez/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__002m04_Spain_Rodriguez/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__002m04_Spain_Rodriguez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__002m04_Spain_Rodriguez_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__002m04_Spain_Rodríguez_anon_map.png"
+  },
+  "options": {
+    "D": 0.0134,
+    "C": 0.0387,
+    "B": 0.0486,
+    "A": 0.0555,
+    "SHOOT": 0.2101
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation in the opponent's box.\n\n**Reading the situation:**\n\nThe gold star player is in a very congested area, surrounded by defenders. Looking at the map:\n- The star is at roughly x=8, y=32, right in a cluster with defenders G, E, I, K, L nearby\n- The goal is at x=0 (to the left)\n- The goalkeeper (M... actually let me check the red circles)\n\n**Teammate positions:**\n- A (blue) at x=8, y=21 - behind the star, deeper, near the byline\n- B (blue) at x=6, y=29 - very close to the star, essentially right next to the ball\n- C (blue) at x=12, y=45 - wide, higher up\n- D (blue) at x=18, y=42 - out toward the edge of the box, marked by defender L\n\n**Analysis of a shot:**\nThe star is being pressured by multiple red defenders (G right on him, E, I, K nearby). The angle to goal is decent (about x=8), but there's heavy traffic between the ball and goal - defenders E and the goalkeeper. A shot from here is very likely to be blocked by the crowd of red shirts directly in the shooting lane.\n\n**Analysis of passes:**\n- **D** is the cleanest option - out at the top of the box with space, but marked by L and further from goal.\n- **C** is wide and high, an escape ball but not immediately dangerous.\n- **A** is deep near the byline, low-value cutback position and marked area.\n- **B** is right next to the star, still in the congested zone - passing here doesn't relieve pressure.\n\n**Decision:**\nThe shooting lane is clogged with bodies. However, in these frames the star has just cut inside past defenders and the space directly ahead is where the keeper is committed. Given the congestion, passing to B keeps it in trouble, A is too deep. D offers the safest ball retention with a teammate who has space to shoot or cross, but it delays the attack.\n\nGiven the star is inside the six-yard area with defenders scrambling and the keeper slightly off her line, the quickest route to a goal is to force the issue - but the block risk is very high. The best value that beats a smothered shot is laying it to **D**, who is free at the top of the box for a clean strike or cutback.\n\nANSWER: D"
+}

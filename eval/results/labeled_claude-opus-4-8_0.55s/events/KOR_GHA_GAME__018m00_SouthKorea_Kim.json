@@ -1,0 +1,53 @@
+{
+  "uid": "KOR_GHA_GAME__018m00_SouthKorea_Kim",
+  "game": "KOR_GHA_GAME",
+  "stratum": "high_vaep",
+  "minute": "18:00",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0363,
+  "V_optimal": 0.0554,
+  "V_chance": 0.0287,
+  "pct_of_optimal": 0.655,
+  "skill": 0.285,
+  "regret": 0.0191,
+  "human_regret": 0.0447,
+  "beat_player": true,
+  "margin": 0.019,
+  "sd": 0.0158,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__018m00_SouthKorea_Kim/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__018m00_SouthKorea_Kim/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__018m00_SouthKorea_Kim/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__018m00_SouthKorea_Kim/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__018m00_SouthKorea_Kim/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__018m00_SouthKorea_Kim/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__018m00_SouthKorea_Kim/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__018m00_SouthKorea_Kim/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__018m00_SouthKorea_Kim/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/KOR_GHA_GAME/high_vaep/labeled_image/018m00_SouthKorea_Kim.png",
+    "player_map": "annotation_videos/KOR_GHA_GAME/high_vaep/labeled_image/018m00_SouthKorea_Kim.png"
+  },
+  "options": {
+    "A": 0.012,
+    "B": 0.0225,
+    "C": 0.0173,
+    "D": 0.0363,
+    "SHOOT": 0.0554
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the player on the ball (gold dot, player H's area on the right side near the edge of the box) and assess his options.\n\n**Reading the situation:**\n- The player on the ball is in a wide-right position, just outside/on the edge of the penalty area, near the byline area.\n- The goalkeeper (L) is positioned at the near post/center of goal.\n- Ghana defenders (white) are packed in the box.\n- Korean attackers (red): A is deep behind, B, C, D are the teammates I can pass to.\n\n**Locating my teammates:**\n- **A** - deep, at the top of the box, safe recycle option but doesn't advance the attack.\n- **B** - up near the penalty arc, congested area with defenders (C, I, G, F nearby).\n- **C** - wide left, marked/covered by defenders around him.\n- **D** - central, in the middle of the box near defender K, in a dangerous scoring position but tightly marked.\n\n**Analysis:**\nThe player on the ball is at a tight angle near the byline. Shooting from here is a poor option - the angle is very narrow and the keeper (L) covers the near post well.\n\nLooking at the run-up frames, the ball was worked down the right side and there's a developing overload. The cutback is the classic and highest-value option here. **D** is positioned centrally in the box - a cutback pass to that central zone is the dangerous ball, though he's marked by K.\n\nBetween the options, a cutback into the central area toward **D** creates the best goal-scoring chance versus the narrow-angle shot or safe recycles to A/B/C. The cutback pulls the ball away from the keeper into the danger zone where a central striker can strike first-time.\n\nThe shot is low-percentage from this tight angle with the keeper set. D offers the genuine scoring threat.\n\nANSWER: D"
+}

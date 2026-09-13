@@ -1,0 +1,53 @@
+{
+  "uid": "NOR_PHI_GAME__024m08_Norway_Haavi",
+  "game": "NOR_PHI_GAME",
+  "stratum": "high_vaep",
+  "minute": "24:08",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0703,
+  "V_optimal": 0.0703,
+  "V_chance": 0.0234,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.052,
+  "beat_player": true,
+  "margin": 0.052,
+  "sd": 0.0218,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/NOR_PHI_GAME__024m08_Norway_Haavi/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__024m08_Norway_Haavi/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__024m08_Norway_Haavi/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__024m08_Norway_Haavi/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__024m08_Norway_Haavi/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__024m08_Norway_Haavi/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__024m08_Norway_Haavi/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__024m08_Norway_Haavi/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__024m08_Norway_Haavi/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/NOR_PHI_GAME__024m08_Norway_Haavi_masked.png",
+    "player_map": "eval/prepped_women/NOR_PHI_GAME__024m08_Norway_Haavi_anon_map.png"
+  },
+  "options": {
+    "A": 0.008,
+    "B": 0.0115,
+    "C": 0.0087,
+    "D": 0.0183,
+    "SHOOT": 0.0703
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense & Space:**\n\nFrom the player map, I can see:\n- The on-ball player (gold star, labeled J) is at approximately x=90, y=47, relatively high and to the right\n- The ball carrier is well advanced toward the opponent's goal (attacking left to right, goal at x=105)\n- Opponents are clustered in the box area and around the ball\n\n**Evaluating Available Passes:**\n\n- **Player A** (x≈60, y≈13): Deep and central, but quite far back. Would require a long pass backward/sideways—not an immediate threat\n- **Player B** (x≈15, y≈54): Far left wing, completely out of the play for an immediate attacking move\n- **Player C** (x≈45, y≈20): Central-left, also retreated and not in an advanced position\n- **Player D** (x≈45, y≈42): Left-center, moderately advanced but still not in immediate scoring position\n\n**Shot Assessment:**\n\nLooking at the run-up frames and final position:\n- J is at the right edge of the penalty area, approximately x=90\n- This is roughly 15m from goal\n- The shot angle is fairly tight from that wide position\n- However, J appears to have space and time to shoot\n- A shot from here is direct and immediate\n\n**The Critical Factor:**\n\nThe defensive shape shows opponents (red circles) are compressed around the central and left areas of the box. J has advanced to a wide position on the right with apparent space. None of the passing options (A, C, D) are in positions that would receive the ball in a more dangerous scoring position than J currently occupies.\n\nA shot now:\n- Takes advantage of J's advanced position\n- Is immediate and direct\n- Exploits the space before defenders can close down\n- Is more likely to result in a shot on target than a pass that requires another touch\n\nAll passing options require the ball to move laterally or backward first, losing the attacking momentum and allowing the defense to reorganize.\n\n**ANSWER: SHOOT**"
+}

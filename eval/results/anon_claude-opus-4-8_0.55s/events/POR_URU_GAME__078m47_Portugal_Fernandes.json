@@ -1,0 +1,52 @@
+{
+  "uid": "POR_URU_GAME__078m47_Portugal_Fernandes",
+  "game": "POR_URU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "78:47",
+  "answer": "C",
+  "astar": "C",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0741,
+  "V_optimal": 0.0741,
+  "V_chance": 0.0363,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0237,
+  "beat_player": true,
+  "margin": 0.0411,
+  "sd": 0.0214,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__078m47_Portugal_Fernandes/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__078m47_Portugal_Fernandes/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__078m47_Portugal_Fernandes/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__078m47_Portugal_Fernandes/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__078m47_Portugal_Fernandes/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__078m47_Portugal_Fernandes/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__078m47_Portugal_Fernandes/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__078m47_Portugal_Fernandes/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__078m47_Portugal_Fernandes/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__078m47_Portugal_Fernandes_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__078m47_Portugal_Fernandes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0256,
+    "B": 0.033,
+    "C": 0.0741,
+    "SHOOT": 0.0124
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=76, y=21, having carried into a dangerous zone but surrounded by red defenders (D, E, F immediately around him, plus C, H, I clustered near the box).\n\nLet me assess the options:\n\n- **Teammate A** is deep, back at x=79, y=10, trailing the play. Passing to A is a safe recycle but goes backwards/square into space with no immediate threat — it kills the momentum of a promising break.\n- **Teammate C** is at x=88, y=28, right on the edge of the box but tightly surrounded by red H, I and near the goal. A pass there is contested and risky.\n- **Teammate B** isn't clearly available on the map.\n\nThe star is heavily crowded — D, E, F are all within a few meters, and any dribble forward runs into I and C's markers. A shot from ~29m out at a tight angle with bodies in front is low percentage.\n\nLooking at the run-up frames, the ball carrier has driven forward with support arriving. Teammate C is the furthest advanced and best positioned to threaten goal despite pressure — but he's genuinely surrounded. However, A trailing offers a controlled outlet to keep possession and switch the attack, but it wastes the advanced position.\n\nGiven the star is about to be swarmed and losing the ball cheaply here is the worst outcome, the value play is to release C, who is the highest and most goal-threatening teammate on the edge of the box, before the defenders (D/E/F) close down completely. That's the pass that keeps the attack alive and dangerous rather than retreating to A.\n\nANSWER: C"
+}

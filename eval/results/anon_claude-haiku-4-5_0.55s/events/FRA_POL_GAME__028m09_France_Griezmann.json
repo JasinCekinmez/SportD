@@ -1,0 +1,53 @@
+{
+  "uid": "FRA_POL_GAME__028m09_France_Griezmann",
+  "game": "FRA_POL_GAME",
+  "stratum": "low_vaep",
+  "minute": "28:09",
+  "answer": "A",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0182,
+  "V_optimal": 0.0864,
+  "V_chance": 0.0291,
+  "pct_of_optimal": 0.211,
+  "skill": -0.19,
+  "regret": 0.0682,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0478,
+  "sd": 0.0239,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/FRA_POL_GAME__028m09_France_Griezmann/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__028m09_France_Griezmann/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__028m09_France_Griezmann/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__028m09_France_Griezmann/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__028m09_France_Griezmann/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__028m09_France_Griezmann/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__028m09_France_Griezmann/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__028m09_France_Griezmann/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__028m09_France_Griezmann/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__028m09_France_Griezmann/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/FRA_POL_GAME__028m09_France_Griezmann_masked.png",
+    "player_map": "eval/prepped/FRA_POL_GAME__028m09_France_Griezmann_anon_map.png"
+  },
+  "options": {
+    "A": 0.0182,
+    "B": 0.0257,
+    "C": 0.0385,
+    "SHOOT": 0.0339
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Defensive Shape\n- The opponent goalkeeper is in position (bright green, far right)\n- Red defenders E, G, I are positioned high and wide on the right flank\n- Red defenders D, F are deeper and central\n- The defensive line appears relatively compact around the penalty area\n\n## On-Ball Team Positioning\n- **H (gold star)** has the ball at approximately x=75, y=24 (right side of the field, fairly advanced)\n- **A** is at roughly x=78, y=41 (higher up, but appears to be in or near an offside position relative to the ball's current location)\n- **B** is at x=77, y=35 (close to H, slightly forward and up)\n- **C** is at x=77, y=20 (directly in line with H, deeper and slightly back)\n\n## Space Analysis\nLooking at the run-up sequence, H has advanced down the right wing with the ball. The attacking direction is left-to-right (toward x=105).\n\n**Pass Options:**\n- **To A**: A appears to be making a forward run into the box area but is positioned quite high (y=41). The angle and positioning suggest A may be offside or at least tightly marked by defender G.\n- **To B**: B is nearby at a similar height. However, B is not significantly forward of H and would not create a clear shooting opportunity from a better position.\n- **To C**: C is deeper (y=20), which moves the ball backward away from goal.\n\n**Shooting Option:**\nFrom x=75, y=24, H is on the right side of the field at a reasonable distance from goal. However, this is a fairly tight angle for a direct shot. The goalkeeper is clearly visible and positioned to defend.\n\n## Key Observation\nThe run-up frames show H has space on the ball and has advanced significantly. Looking at the defensive shape, the right side appears congested with defenders (E, G, I). However, **A is making a penetrating run into the box**, and despite potential offside concerns, if A is onside, a pass creates a far more dangerous situation than a shot from the wing.\n\nThe critical question: Is A onside? Looking at the map, A is at y=41, while the last red defender (F or G) appears to be around y=31-36. Given H is at x=75 and attacking, A at x=78 appears to be slightly ahead but the geometry suggests this may be an onside position or extremely tight.\n\n**If A is onside**, passing to A creates an immediate shooting chance from a much better angle (more central, closer to goal).\n\n**If shooting**: The angle is tight, and the goalkeeper is alert.\n\nGiven the advanced position of A and the fact that a cutback or through-ball to A would create a clearer chance than H shooting from this angle, **the pass to A** is the highest-percentage play IF A is onside.\n\nHowever, looking more carefully at the positioning, **C's deeper position allows for a safer build-up**, but that's not optimal for scoring \"soon.\"\n\nThe best immediate chance comes from engaging **A**, who is deepest in the attacking run into dangerous territory.\n\nANSWER: A"
+}

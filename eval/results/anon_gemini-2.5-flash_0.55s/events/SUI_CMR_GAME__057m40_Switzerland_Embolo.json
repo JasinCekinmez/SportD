@@ -1,0 +1,42 @@
+{
+  "uid": "SUI_CMR_GAME__057m40_Switzerland_Embolo",
+  "game": "SUI_CMR_GAME",
+  "stratum": "low_vaep",
+  "minute": "57:40",
+  "answer": "C",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.308,
+  "V_optimal": 0.308,
+  "V_chance": 0.053,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1963,
+  "sd": 0.1081,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/SUI_CMR_GAME__057m40_Switzerland_Embolo_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__057m40_Switzerland_Embolo_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__057m40_Switzerland_Embolo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0235,
+    "B": 0.1117,
+    "C": 0.0677,
+    "SHOOT": 0.0093
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central attacking position, just outside the penalty box, having just dribbled past an opponent. His team is attacking left to right.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The player is at approximately (72, 26). This is a decent position for a shot outside the box. However, the path to goal is somewhat congested by opposing defenders, particularly G (78, 26) and H (80, 32), who are relatively close to the central axis. A shot from here would need to be powerful and precise to beat the goalkeeper and any potential blocks. While a possibility, it's not a perfectly clear shot.\n\n2.  **PASS to A:** Player A is deep on the right flank (68, 4), almost at the halfway line. Passing to A would be a safe option to retain possession but would lose all attacking momentum and not help the team score soon.\n\n3.  **PASS to B:** Player B is high and wide on the left flank (70, 41), near the edge of the box. A pass to B would be a long, diagonal ball across the field. Opponent H (80, 32) is positioned to cover B, making the pass risky and increasing the chance of interception. Even if B receives it, he'd be in a wide position, likely needing to cross or cut inside, which takes time.\n\n4.  **PASS to C:** Player C is positioned inside the penalty box (78, 28), slightly to the right of the gold star. C is the only teammate in an immediate goal-scoring position (inside the box). While opponent G (78, 26) is marking C tightly, a quick, well-weighted pass from the gold star could allow C to receive the ball, potentially shield it from G, and get a shot off or lay it off to another attacker. The pass itself would be short and firm, reducing the risk of a long interception. Getting the ball inside the box to an attacker, even under pressure, often creates a higher-quality chance than a speculative shot from outside the box, provided the pass is accurate.\n\n**Conclusion:**\nWhile C is tightly marked, getting the ball to him inside the box presents the highest potential for creating a clear goal-scoring opportunity *soon*. A well-executed short pass to C's feet, or into a small pocket of space C can move into, could unlock the defense more effectively than a shot from the current position, which risks being blocked or saved. The pass to C carries some risk due to tight marking, but the reward of getting the ball into such a dangerous area outweighs the risk of a long-range shot or a wide pass to B.\n\nANSWER: C"
+}

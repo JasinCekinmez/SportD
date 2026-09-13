@@ -1,0 +1,52 @@
+{
+  "uid": "QAT_ECU_GAME__022m05_Ecuador_Jiménez",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "22:05",
+  "answer": "D",
+  "astar": "C",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0219,
+  "V_optimal": 0.0419,
+  "V_chance": 0.027,
+  "pct_of_optimal": 0.523,
+  "skill": -0.342,
+  "regret": 0.02,
+  "human_regret": 0.0304,
+  "beat_player": true,
+  "margin": 0.001,
+  "sd": 0.0126,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__022m05_Ecuador_Jimenez/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__022m05_Ecuador_Jimenez/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__022m05_Ecuador_Jimenez/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__022m05_Ecuador_Jimenez/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__022m05_Ecuador_Jimenez/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__022m05_Ecuador_Jimenez/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__022m05_Ecuador_Jimenez/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__022m05_Ecuador_Jimenez/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__022m05_Ecuador_Jimenez_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__022m05_Ecuador_Jiménez_anon_map.png"
+  },
+  "options": {
+    "D": 0.0219,
+    "C": 0.0419,
+    "B": 0.0115,
+    "A": 0.0187,
+    "SHOOT": 0.041
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this crowded penalty box situation.\n\n**Reading the scene:**\n- The player on the ball (gold star) is at roughly x=22, y=41, near the top of the penalty area edge, attacking right to left toward the goal at x=0.\n- This is a scramble in and around the box from a set piece/corner situation.\n- The area is extremely crowded: many red defenders (H, F, G, I, E, J, K) packed around the goal and near the on-ball player.\n\n**Teammates available:**\n- **A** - not clearly visible in the described positions, appears deep near goal\n- **B** - at ~(17, 43), very close but surrounded by reds H and I\n- **C** - at ~(24, 34), just behind/beside the on-ball player, in a pocket of space\n- **D** - at ~(28, 31), further out, more central, with slightly more room\n\n**Assessing the situation:**\n- The on-ball player is at the edge of the box facing a wall of defenders (H, I directly ahead, J, F, G below). A shot from here would be blocked immediately — there are at least 3-4 red bodies between the ball and goal. SHOOT is a poor choice.\n- B is tightly marked between two red defenders — passing there invites an immediate turnover in a dangerous zone.\n- C is nearby at (24,34), slightly behind, but has red M nearby and is still congested.\n- D at (28,31) is the most open — pulled back toward the edge of the box with space around him, giving time to control and either shoot cleanly or pick a cross/pass into the box.\n\n**Decision:**\nA shot is blocked. B is smothered. C is decent but tight. D offers the cleanest option — dropping the ball to a supporting player with time and space to reload the attack, potentially a shot from the D or a better-angled delivery. This keeps possession safely while maintaining the attacking threat.\n\nANSWER: D"
+}

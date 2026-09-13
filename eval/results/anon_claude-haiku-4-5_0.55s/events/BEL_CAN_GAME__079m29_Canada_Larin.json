@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_CAN_GAME__079m29_Canada_Larin",
+  "game": "BEL_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "79:29",
+  "answer": "B",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 6,
+  "V_model": 0.0764,
+  "V_optimal": 0.1349,
+  "V_chance": 0.0654,
+  "pct_of_optimal": 0.566,
+  "skill": 0.158,
+  "regret": 0.0585,
+  "human_regret": 0.0305,
+  "beat_player": false,
+  "margin": 0.0305,
+  "sd": 0.0435,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__079m29_Canada_Larin/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__079m29_Canada_Larin/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__079m29_Canada_Larin/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__079m29_Canada_Larin/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__079m29_Canada_Larin/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__079m29_Canada_Larin/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__079m29_Canada_Larin/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__079m29_Canada_Larin/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__079m29_Canada_Larin_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__079m29_Canada_Larin_anon_map.png"
+  },
+  "options": {
+    "E": 0.0225,
+    "D": 0.0078,
+    "C": 0.0468,
+    "B": 0.0764,
+    "A": 0.1349,
+    "SHOOT": 0.1043
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Looking at this situation, I need to analyze the positioning and movement patterns from the run-up frames through to the final frame.\n\n**Reading the position:**\n\nThe on-ball player (H - gold star) is located in the left side attacking area, approximately 15-20m from the opponent's goal line. From the final frame, I can see:\n\n**Defensive shape analysis:**\n- Multiple opponents (F, I, J, K) are compact and positioned between H and the goal line\n- The defense is narrowed and well-organized in the central/left attacking corridor\n- H has limited shooting angles through traffic\n\n**Teammate availability:**\n- **D (upper left)**: Positioned deep in the back, not involved in the attacking sequence\n- **C (center)**: In midfield, not advanced enough for a dangerous position\n- **B (center area)**: Better positioned than C, has some advancement\n- **A (far left flank)**: Out on the wing, receiving space\n- **E (right)**: Positioned toward the right side, away from immediate pressure\n\n**Run-up analysis:**\nLooking at the frames, the attacking build-up shows movement into the left side. The player on the ball (H) appears to be progressing toward goal but is now constrained by the organized defense.\n\n**Shot assessment:**\nFrom this distance (15-20m) with defenders blocking lanes to goal, a shot through traffic is low-probability and may be blocked.\n\n**Pass options:**\n- **To B**: Advances the ball into a more threatening central position, creates better shooting opportunities\n- **To A**: Moves to the flank but moves away from goal momentum\n- **To C or D**: Regressive passes that lose attacking impetus\n\n**Decision:**\nWith defenders compressed around the left side, the best progression is a pass to **B**, who is positioned to receive in a more advanced central area and can either shoot or continue the attack with better angles.\n\nANSWER: B"
+}

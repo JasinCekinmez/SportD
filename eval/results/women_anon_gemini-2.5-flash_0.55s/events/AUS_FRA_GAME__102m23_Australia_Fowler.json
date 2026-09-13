@@ -1,0 +1,42 @@
+{
+  "uid": "AUS_FRA_GAME__102m23_Australia_Fowler",
+  "game": "AUS_FRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "102:23",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1531,
+  "V_optimal": 0.1531,
+  "V_chance": 0.0966,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.048,
+  "beat_player": true,
+  "margin": 0.048,
+  "sd": 0.0337,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_FRA_GAME__102m23_Australia_Fowler_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__102m23_Australia_Fowler_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__102m23_Australia_Fowler_anon_map.png"
+  },
+  "options": {
+    "A": 0.0528,
+    "B": 0.0755,
+    "C": 0.1051,
+    "SHOOT": 0.1531
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very central and dangerous position, just inside the penalty area. However, there are numerous red defenders (H, J, E, D, I) clustered directly in front of the goal, forming a dense wall, and the goalkeeper (K) is also well-positioned.\n\nLet's analyze the options:\n\n1.  **SHOOT:**\n    *   **Pros:** The player is very close to the goal, making it a high-leverage position. A quick, powerful shot could find a gap, be deflected, or create a rebound opportunity. It's the most direct route to scoring. Given the ball has just arrived, a quick shot might catch the defenders off guard before they fully set.\n    *   **Cons:** The shooting lane is heavily congested with multiple defenders. The chance of a shot being blocked is very high.\n\n2.  **PASS to A:**\n    *   **Pros:** Teammate A is on the left side, slightly deeper and wider than the player on the ball. This area is less congested than the immediate goalmouth. A could potentially receive the ball and have more space to set up a shot or cross.\n    *   **Cons:** Passing to A moves the ball further away from the goal, reducing the immediate scoring threat. The pass would still need to travel through a moderately crowded area, risking interception.\n\n3.  **PASS to B:**\n    *   **Pros:** Teammate B is deeper and more central than A, but also wider than the player on the ball. Similar to A, it moves the ball away from the most congested area.\n    *   **Cons:** B is also relatively deep and wide, not in a prime scoring position. This option is not better than passing to A and still risks interception.\n\n4.  **PASS to C:**\n    *   **Pros:** Teammate C is in an advanced position on the right side, closer to the goal line (x=100) than the player on the ball (x=94) and slightly wider (y=45 vs y=42). C appears to be less tightly marked than the player on the ball, with Red player L being the closest but not directly covering. If the pass reaches C, they would have a good opportunity for a shot, albeit from a slightly wider angle.\n    *   **Cons:** The pass to C would need to travel across the entire goalmouth, through a dense cluster of red defenders (H, J, E) and past the goalkeeper. The risk of interception is very high, which would be a cheap turnover in a critical area. Also, based on the map coordinates, C is not in a \"tap-in\" position (5m from the goal line, and outside the goal frame's direct line from the shooter), but rather a wider, though still dangerous, shooting position.\n\n**Conclusion:**\n\nWhile the direct shot faces a wall of defenders, it is the most immediate attempt on goal. Passing to A or B moves the ball away from the most dangerous area. Passing to C involves a high-risk pass through many defenders for a shot that is not a guaranteed tap-in. Given the immediate pressure on the player on the ball, the proximity to the goal, and the rapid closing of defenders, a quick shot, hoping for a deflection, a save into a dangerous area, or a precise strike through a tiny gap, is often the best option to score *soon* without *cheaply* giving the ball away. A blocked shot might lead to a corner or rebound, while an intercepted risky pass is a definite loss of possession.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "AUS_DEN_GAME__006m01_Denmark_Harder",
+  "game": "AUS_DEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "6:01",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0131,
+  "V_optimal": 0.0453,
+  "V_chance": 0.0191,
+  "pct_of_optimal": 0.289,
+  "skill": -0.229,
+  "regret": 0.0322,
+  "human_regret": 0.0346,
+  "beat_player": true,
+  "margin": 0.0323,
+  "sd": 0.0141,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__006m01_Denmark_Harder_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__006m01_Denmark_Harder_anon_map.png"
+  },
+  "options": {
+    "C": 0.0107,
+    "B": 0.0073,
+    "A": 0.0131,
+    "SHOOT": 0.0453
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball, marked with a gold star, is part of the team attacking from right to left. The team is represented by blue circles on the player map, and the opponents are represented by red circles.\n\n2. **Analyzing the Player Map**: Looking at the player map, we see the positions of all players at the moment the decision is made. The gold star (player on the ball) is positioned near the left edge of the field, relatively close to the opponent's goal. The teammates (A, B, C) are positioned around them.\n\n3. **Identifying Teammates and Opponents**: \n   - Teammate A is closer to the goal and slightly higher up the field than the player on the ball.\n   - Teammate B is in a similar horizontal position to the player on the ball but is being closely marked by an opponent.\n   - Teammate C is positioned lower down the field and further away from the goal compared to the player on the ball.\n\n4. **Assessing the Defence**: The defence is somewhat scattered, with several players clustering around the player on the ball and their immediate vicinity. However, there are gaps, particularly towards the top of the frame.\n\n5. **Evaluating Options**:\n   - **PASS to A**: A is in a more advanced position and potentially has a clearer shooting lane. Passing to A could be advantageous as it advances the ball towards the goal and potentially creates a scoring opportunity.\n   - **PASS to B**: B is closely marked, making this pass risky as it could be intercepted.\n   - **PASS to C**: C is further away from the goal and not in a more advantageous position than the player on the ball, making this pass less likely to create a scoring chance immediately.\n   - **SHOOT**: The player on the ball is relatively close to the goal, and shooting could be a viable option if they have a clear lane or if the goalkeeper is out of position.\n\n6. **Decision Making**: Given the positions and the dynamics observed in the run-up frames and the final frame, the player on the ball is being pressured. The most promising option appears to be passing to a teammate who is in a better position to create a scoring opportunity. Among the available teammates, A is the most advanced and potentially has the best chance of creating a scoring opportunity.\n\n7. **Conclusion**: The best action for the player on the ball is to pass to teammate A, as this maintains possession while advancing towards the goal and potentially creating a scoring chance.\n\nANSWER: A"
+}

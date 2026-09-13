@@ -1,0 +1,49 @@
+{
+  "uid": "DEN_TUN_GAME__050m23_Tunisia_Laïdouni",
+  "game": "DEN_TUN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "50:23",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 2,
+  "V_model": 0.042,
+  "V_optimal": 0.042,
+  "V_chance": 0.0263,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0314,
+  "beat_player": true,
+  "margin": 0.0314,
+  "sd": 0.0148,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/DEN_TUN_GAME__050m23_Tunisia_Laidouni/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__050m23_Tunisia_Laidouni/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__050m23_Tunisia_Laidouni/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__050m23_Tunisia_Laidouni/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__050m23_Tunisia_Laidouni/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__050m23_Tunisia_Laidouni/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__050m23_Tunisia_Laidouni/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__050m23_Tunisia_Laidouni/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/DEN_TUN_GAME__050m23_Tunisia_Laidouni_masked.png",
+    "player_map": "eval/prepped/DEN_TUN_GAME__050m23_Tunisia_Laïdouni_anon_map.png"
+  },
+  "options": {
+    "A": 0.0106,
+    "SHOOT": 0.042
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this counter-attack situation.\n\n**Reading the sequence:**\nThe run-up frames show a fast break developing. A white-shirted player (the on-ball team here shown as blue on the map) is driving toward goal on the right side, with red defenders tracking back and chasing. It's a transition moment where the attacking team is trying to exploit space behind the defense.\n\n**Reading the map:**\n- The gold star (on-ball player) is at roughly x=19, y=22, deep in the attacking third, very close to the opponent's box edge.\n- Teammate A is the only pass option, at x=30, y=35 - behind the ball carrier (further from goal) and centrally.\n- Opponents: B is near the goal (x=5, y=30), C and D are right on top of the ball carrier, E is around x=30 covering the passing lane back to A.\n\n**Assessment:**\n- The ball carrier is being immediately pressured by two defenders (C and D right beside him) and has a defender B near the goal.\n- Teammate A is positioned BEHIND the play, near the halfway line - passing there is a lateral/backward pass that surrenders the attacking momentum and doesn't create a scoring chance. E is also positioned to intercept or contest that lane.\n- However, the ball carrier is under heavy pressure from C and D with a defender ahead near goal. A shot from x=19 is from a wide-ish, tight angle with defenders closing.\n\nThe key issue: passing to A goes backward and kills the counter, plus E is nearby. But the star is being smothered by two defenders. Given he's already close to goal in a fast break and a backward pass concedes the advantage while E lurks, the better aggressive choice is to attack the goal directly. Being at ~19m out with the keeper/defender situation, a shot keeps the pressure on and beats surrendering possession backward into traffic.\n\nANSWER: SHOOT"
+}

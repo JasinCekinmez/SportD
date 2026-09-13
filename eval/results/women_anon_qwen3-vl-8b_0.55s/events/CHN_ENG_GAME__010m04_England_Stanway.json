@@ -1,0 +1,53 @@
+{
+  "uid": "CHN_ENG_GAME__010m04_England_Stanway",
+  "game": "CHN_ENG_GAME",
+  "stratum": "high_vaep",
+  "minute": "10:04",
+  "answer": "C",
+  "astar": "A",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0102,
+  "V_optimal": 0.0452,
+  "V_chance": 0.0139,
+  "pct_of_optimal": 0.226,
+  "skill": -0.118,
+  "regret": 0.035,
+  "human_regret": 0.0369,
+  "beat_player": true,
+  "margin": 0.035,
+  "sd": 0.0133,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_ENG_GAME__010m04_England_Stanway/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__010m04_England_Stanway/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__010m04_England_Stanway/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__010m04_England_Stanway/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__010m04_England_Stanway/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__010m04_England_Stanway/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__010m04_England_Stanway/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__010m04_England_Stanway/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_ENG_GAME__010m04_England_Stanway_masked.png",
+    "player_map": "eval/prepped_women/CHN_ENG_GAME__010m04_England_Stanway_anon_map.png"
+  },
+  "options": {
+    "E": 0.0043,
+    "D": 0.0055,
+    "C": 0.0102,
+    "B": 0.0083,
+    "A": 0.0452,
+    "SHOOT": 0.0098
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, player G) is in a dangerous position, but the immediate defensive pressure is high. The opposition is compact and well-positioned, with multiple players (H, I, J, K) forming a tight defensive wall around the goal area. Player G is near the edge of the penalty box, and the space to shoot directly is minimal and likely to be blocked.\n\nLooking at the teammate positions, the best options are:\n\n- **A**: Positioned near the penalty spot, but is being tightly marked by red player J. A pass to A would be intercepted or blocked immediately.\n- **B**: Is in a good position, but is being covered by red player H. The pass would be risky and likely intercepted.\n- **C**: Is the most viable option. Player C is positioned wide on the left, outside the immediate defensive cluster. The space between C and the defensive line is relatively open. A well-weighted pass to C would allow C to cut inside and have a clear shot on goal or create a cross. This is a high-percentage option compared to shooting or passing to A or B, who are under immediate pressure.\n- **D**: Is too far away and not in a position to receive a pass effectively.\n- **E**: Is positioned centrally, but is being marked by red player I. A pass to E would be risky and likely intercepted.\n\n**Why not shoot?**\nShooting from this position is a very high-risk, low-reward option. The goalkeeper is in position, and the defensive wall is tight. A shot would likely be blocked or saved. The defenders are not leaving space for a shot, and the angle is not ideal.\n\n**Why not pass to A, B, or E?**\nPassing to A or B is risky because they are under immediate pressure and the pass would be intercepted. Passing to E is also risky because E is being marked and would have limited time to react.\n\n**Why pass to C?**\nPassing to C is the best option because C is the only teammate who is in a relatively open space and is not being tightly marked. A pass to C would allow C to cut inside and have a clear shot on goal or create a cross. This is a high-percentage option compared to shooting or passing to A or B, who are under immediate pressure.\n\nANSWER: C"
+}

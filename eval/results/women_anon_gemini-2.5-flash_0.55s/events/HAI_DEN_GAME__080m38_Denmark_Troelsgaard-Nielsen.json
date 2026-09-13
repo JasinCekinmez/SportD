@@ -1,0 +1,43 @@
+{
+  "uid": "HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen",
+  "game": "HAI_DEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "80:38",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0106,
+  "V_optimal": 0.0817,
+  "V_chance": 0.0423,
+  "pct_of_optimal": 0.13,
+  "skill": -0.805,
+  "regret": 0.0711,
+  "human_regret": 0.0474,
+  "beat_player": false,
+  "margin": 0.018,
+  "sd": 0.0244,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen_anon_map.png"
+  },
+  "options": {
+    "D": 0.0106,
+    "C": 0.0214,
+    "B": 0.0636,
+    "A": 0.0342,
+    "SHOOT": 0.0817
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (G) is under immediate pressure from opponent H, who is closing down quickly. A shot from this position is highly likely to be blocked by H, or by the other defenders (E, J, F) who are well-positioned in the box. The goalkeeper also appears to have a good view and is prepared.\n\nLet's evaluate the passing options:\n*   **PASS to A:** Teammate A is tightly marked by opponent E inside the box. A pass to A would be very risky and likely result in a turnover.\n*   **PASS to B:** Teammate B is also in a congested area, with E and H potentially able to cover. While B has slightly more space than A, it's still not a clear opening to create a high-percentage scoring chance immediately.\n*   **PASS to C:** Teammate C is deep and wide. While C is open, a pass to C would take the ball away from the goal and slow down the attack, allowing the defense to regroup. This is a safe option for retaining possession but does not maximize the immediate scoring threat.\n*   **PASS to D:** Teammate D is wide on the right, ahead of G, and has space to receive the ball. Opponent K is covering D but is slightly behind and not marking tightly enough to prevent D from receiving the ball with a bit of space to turn or drive forward. A pass to D would draw the defense wider, potentially creating gaps centrally or allowing D to deliver a dangerous cross into the box for oncoming attackers. This pass maintains attacking momentum and moves the ball to a less congested, wide area where D has time to make a further play.\n\nConsidering the immediate pressure on G and the defensive setup, a pass to D is the most advantageous option. It maintains possession, progresses the attack into a dangerous wide area, and creates a potential crossing or driving opportunity, which is a better chance than a blocked shot or a pass into congestion.\n\nANSWER: D"
+}

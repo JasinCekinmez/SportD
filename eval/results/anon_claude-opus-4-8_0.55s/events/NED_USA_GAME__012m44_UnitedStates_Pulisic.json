@@ -1,0 +1,51 @@
+{
+  "uid": "NED_USA_GAME__012m44_UnitedStates_Pulisic",
+  "game": "NED_USA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "12:44",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.0546,
+  "V_optimal": 0.0546,
+  "V_chance": 0.0366,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0202,
+  "beat_player": true,
+  "margin": 0.0202,
+  "sd": 0.012,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_USA_GAME__012m44_UnitedStates_Pulisic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_USA_GAME__012m44_UnitedStates_Pulisic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_USA_GAME__012m44_UnitedStates_Pulisic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_USA_GAME__012m44_UnitedStates_Pulisic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_USA_GAME__012m44_UnitedStates_Pulisic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_USA_GAME__012m44_UnitedStates_Pulisic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_USA_GAME__012m44_UnitedStates_Pulisic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_USA_GAME__012m44_UnitedStates_Pulisic/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_USA_GAME__012m44_UnitedStates_Pulisic/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_USA_GAME__012m44_UnitedStates_Pulisic_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__012m44_UnitedStates_Pulisic_anon_map.png"
+  },
+  "options": {
+    "B": 0.0209,
+    "A": 0.0344,
+    "SHOOT": 0.0546
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=10, y=20, deep inside the penalty box on the left side. Looking at the situation:\n\n- The star has the ball near the edge of the six-yard box area with a good angle.\n- The final frame confirms this: the ball carrier is in the box, the goalkeeper is out near his line, and there is a clear sight of goal.\n- Defenders (C, F, H) are close but the shooting angle to the goal is open on the near side.\n\nTeammate options:\n- A is at ~x=11, y=32, tightly marked/overlapping with defender D — heavily surrounded by red (D, E, I nearby). A pass there is into congestion.\n- B is at ~x=10, y=42, also right next to defender G, marked and further from goal.\n\nBoth passes go into crowded areas and risk being intercepted, and neither teammate has a better scoring position than the star has right now.\n\nThe star is in the penalty area with the keeper committed and a shooting lane visible in the final broadcast frame. This is exactly the finishing position you attack for — a low-percentage pass sideways into traffic would waste a golden chance. From this range and angle, the shot beats both covered passes.\n\nANSWER: SHOOT"
+}

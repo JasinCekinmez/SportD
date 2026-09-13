@@ -1,0 +1,51 @@
+{
+  "uid": "CRO_BEL_GAME__012m56_Belgium_Mertens",
+  "game": "CRO_BEL_GAME",
+  "stratum": "low_vaep",
+  "minute": "12:56",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1392,
+  "V_optimal": 0.1392,
+  "V_chance": 0.0696,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0969,
+  "sd": 0.0525,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__012m56_Belgium_Mertens/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__012m56_Belgium_Mertens/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__012m56_Belgium_Mertens/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__012m56_Belgium_Mertens/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__012m56_Belgium_Mertens/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__012m56_Belgium_Mertens/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__012m56_Belgium_Mertens/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__012m56_Belgium_Mertens/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__012m56_Belgium_Mertens/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__012m56_Belgium_Mertens_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__012m56_Belgium_Mertens_anon_map.png"
+  },
+  "options": {
+    "B": 0.0272,
+    "A": 0.0423,
+    "SHOOT": 0.1392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold-star player (F) is inside the penalty area, near the top of the six-yard box area, having broken through on a counter-attack. Let me read the situation.\n\nLooking at the final frame and map: the ball carrier (F) is at roughly x=13, y=28 — very close to goal, slightly left of center of the box. The goalkeeper is off his line coming across.\n\nTeammate A is at x=15, y=48 — that's actually a defender in red on the map... no, A is blue, positioned above/behind and to the right. Teammate B is at x=20, y=46 — also blue, further back and wide.\n\nBoth A and B are BEHIND the ball carrier (higher x value means further from goal) and wide to the right. Passing backward/sideways to them here would slow the attack and pull the ball away from goal, allowing the defense (D, E, C, G) to reset.\n\nMeanwhile F is in a prime shooting position — inside the box, defenders (G, D, E) are behind or beside but not directly blocking the shooting lane to the near/far post, and the keeper is caught in no-man's land, having advanced and drifted. The angle is tight-ish but this is a broken defense on a counter; the keeper is not set.\n\nThe passes available (A, B) are both to less dangerous positions and involve giving the ball backward against recovering defenders. A shot from this central penalty-area position, with the keeper off balance, is the higher-value action.\n\nShoot.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "FRA_POL_GAME__054m04_France_Dembélé",
+  "game": "FRA_POL_GAME",
+  "stratum": "low_vaep",
+  "minute": "54:04",
+  "answer": "B",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0167,
+  "V_optimal": 0.1303,
+  "V_chance": 0.0129,
+  "pct_of_optimal": 0.128,
+  "skill": 0.032,
+  "regret": 0.1136,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.108,
+  "sd": 0.0474,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/FRA_POL_GAME__054m04_France_Dembele_masked.png",
+    "player_map": "eval/prepped/FRA_POL_GAME__054m04_France_Dembélé_anon_map.png"
+  },
+  "options": {
+    "A": 0.0093,
+    "B": 0.0167,
+    "C": 0.0224,
+    "SHOOT": 0.0034
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "This is a fast counter-attack situation. Let me read the scene.\n\nThe gold star is on the ball around x=71, y=0, driving forward down the right flank on the counter. France is breaking with numbers but the opponents (red) have gotten bodies back.\n\nTeammates:\n- **A** (x=71, y=32): central, but surrounded — red H is right next to him, red D is close, red J nearby. Heavily marked in a congested central zone.\n- **B** (x=75, y=46): furthest forward on the far side, but there's no immediate red pressure right on him. However, he's a long diagonal ball away across traffic.\n- **C** (x=77, y=11): just ahead of the ball carrier on the right side, but surrounded by reds G, F, I all clustered tightly around him. Very congested.\n\nLooking at the run-up frames, the ball carrier (Mbappé-style break on the right) is carrying into space. The reds are scrambling back and are not yet set. The key detail: C is ahead and slightly infield but has three defenders draped around that pocket.\n\nA is the natural progressive option centrally, but H is tight to him and D/J are collapsing — a pass there risks being intercepted or losing possession in a crowd.\n\nB is the most advanced and least immediately pressured, occupying the far channel. A ball to B keeps the attack flowing into the emptier far side where he has a runway.\n\nThe ball carrier himself still has space directly in front (x=71 to 90 is fairly open on the right touchline), but the question restricts me to PASS or SHOOT, and a shot from ~x=71, y=0 (extreme angle, ~34m out) is a poor decision.\n\nBetween A (crowded), C (very crowded), and B (advanced, freer), B offers the cleanest continuation of the counter into space, though it's a longer riskier diagonal. C is too congested. A is marked but is the shorter, more controlled option that keeps possession and can shift the ball centrally to relaunch.\n\nGiven \"score soon without giving it away cheaply,\" B is well-covered by distance/traffic risk. The safest progressive ball that keeps the counter alive is to A centrally — but he's genuinely swarmed. C is worse. B, being furthest forward with the most space around him relative to defenders, best advances the attack.\n\nANSWER: B"
+}

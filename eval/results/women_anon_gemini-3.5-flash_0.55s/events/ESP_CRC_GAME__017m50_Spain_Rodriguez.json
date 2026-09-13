@@ -1,0 +1,43 @@
+{
+  "uid": "ESP_CRC_GAME__017m50_Spain_Rodríguez",
+  "game": "ESP_CRC_GAME",
+  "stratum": "high_vaep",
+  "minute": "17:50",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0917,
+  "V_optimal": 0.0917,
+  "V_chance": 0.0418,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0494,
+  "beat_player": true,
+  "margin": 0.053,
+  "sd": 0.0234,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_CRC_GAME__017m50_Spain_Rodriguez_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_CRC_GAME__017m50_Spain_Rodriguez_masked.png",
+    "player_map": "eval/prepped_women/ESP_CRC_GAME__017m50_Spain_Rodríguez_anon_map.png"
+  },
+  "options": {
+    "A": 0.0254,
+    "B": 0.0386,
+    "C": 0.0211,
+    "D": 0.0322,
+    "SHOOT": 0.0917
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Based on the positioning of the players and the defensive shape of the opponents at the moment of decision:\n\n1. **Analysis of Passing Options**:\n   - **Pass to D**: Teammate D is heavily congested inside the box, surrounded by four defenders (H, I, J, K), making any pass here highly likely to be intercepted.\n   - **Pass to B**: Teammate B is positioned very wide on the right wing and deep. While she is open, a pass to her would stall the momentum of this central attack.\n   - **Pass to C**: Teammate C is making a run into the left side of the box, but defender L is well-positioned to track and cover her.\n   - **Pass to A**: Teammate A is behind the play. Passing backwards would recycle possession but waste a high-value transition opportunity.\n\n2. **The Case for Shooting**:\n   - The player on the ball (gold star) is centrally located right at the edge of the penalty arc (the D). \n   - The defenders are backing off and dropping deep, which opens up a clear sight of goal and a pocket of space to unleash a shot.\n   - With the defenders failing to step up and pressure, a direct shot is the most high-value option to test the goalkeeper.\n\nANSWER: SHOOT"
+}

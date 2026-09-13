@@ -1,0 +1,41 @@
+{
+  "uid": "CRO_BRA_GAME__075m47_Brazil_Junior",
+  "game": "CRO_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "75:47",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1068,
+  "V_optimal": 0.1068,
+  "V_chance": 0.063,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0486,
+  "sd": 0.035,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_BRA_GAME__075m47_Brazil_Junior_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__075m47_Brazil_Junior_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__075m47_Brazil_Junior_anon_map.png"
+  },
+  "options": {
+    "B": 0.0241,
+    "A": 0.0582,
+    "SHOOT": 0.1068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (the gold star, Neymar) has dribbled into an extremely tight position inside the penalty area, very close to the goal line on the left side.\n\nLet's analyze the options:\n\n1.  **PASS to A:** Teammate A is in a central position, but he is very tightly marked by red opponent G, with red opponent H also in close proximity. The passing lane is congested, making an accurate pass to A very risky and highly susceptible to interception. Even if the pass reaches A, he would still need to control the ball and shoot under immediate pressure. This option carries a significant risk of giving the ball away cheaply.\n\n2.  **PASS to B:** Teammate B is near the far post, almost on the goal line. However, red opponent F is directly in the passing lane, completely blocking any attempt to pass the ball to B. This pass is virtually impossible to complete without being intercepted.\n\n3.  **SHOOT:** The player on the ball is very close to the goal. While the angle is extremely tight, and defenders C and D are closing down rapidly, it's a direct attempt at goal. The goalkeeper is positioned to cover the near post, but a quick, powerful shot or a clever chip could still find the net, especially from a player of Neymar's caliber known for individual brilliance in tight spaces. Compared to the passes, a shot, even if blocked or saved, might result in a corner kick or a rebound, which is less \"cheap\" a turnover than a definite interception on a pass. Given how poorly viable the passing options are due to defensive coverage, the direct shot, despite its difficulty, represents the highest chance of scoring soon without giving away possession cheaply.\n\nConsidering the extreme difficulty and high risk of interception for both passing options, shooting, despite the tight angle, is the most direct and least risky option in terms of potential turnover for a player in this position.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,41 @@
+{
+  "uid": "AUS_FRA_GAME__040m20_Australia_Fowler",
+  "game": "AUS_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:20",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0725,
+  "V_optimal": 0.2073,
+  "V_chance": 0.1105,
+  "pct_of_optimal": 0.35,
+  "skill": -0.392,
+  "regret": 0.1348,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1348,
+  "sd": 0.073,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.1-pro-preview",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_FRA_GAME__040m20_Australia_Fowler_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__040m20_Australia_Fowler_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__040m20_Australia_Fowler_anon_map.png"
+  },
+  "options": {
+    "A": 0.0725,
+    "B": 0.0516,
+    "SHOOT": 0.2073
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball is at a very tight angle, positioned slightly outside the near post, making a direct shot a low-percentage option with the goalkeeper covering well. A pass to teammate B at the far post is obstructed by heavy traffic, including the goalkeeper and covering defenders. \n\nHowever, teammate A is making a late run into a massive pocket of space near the top of the penalty area. The retreating defenders have collapsed toward the six-yard box, leaving the cutback lane completely open. Playing a pass back to A provides a clear, high-quality shooting opportunity from a central position.\n\nANSWER: A"
+}

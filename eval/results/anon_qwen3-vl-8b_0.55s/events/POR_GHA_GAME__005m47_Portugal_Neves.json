@@ -1,0 +1,53 @@
+{
+  "uid": "POR_GHA_GAME__005m47_Portugal_Neves",
+  "game": "POR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "5:47",
+  "answer": "F",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0296,
+  "V_optimal": 0.0811,
+  "V_chance": 0.0286,
+  "pct_of_optimal": 0.365,
+  "skill": 0.019,
+  "regret": 0.0515,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0515,
+  "sd": 0.0292,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__005m47_Portugal_Neves_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__005m47_Portugal_Neves_anon_map.png"
+  },
+  "options": {
+    "A": 0.0113,
+    "B": 0.0093,
+    "C": 0.0249,
+    "D": 0.0155,
+    "F": 0.0296,
+    "SHOOT": 0.0811
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, K) is in a tight, congested area near the penalty area, surrounded by multiple opponents (red circles: J, L, H, N, O, I). The on-ball team's shape is compressed, and the defensive line is well-organized, with players marking the key passing lanes.\n\nLooking at the options:\n- **Passing to A, B, C, D, or F**: All these teammates are either very close to the goal line or positioned in a way that makes them difficult to exploit. For instance, passing to A (left side) would likely be intercepted by the opponent (J) or result in a poor angle. Passing to B or D might be too far for a quick, effective shot. Passing to C or F would require a risky, long pass that the defenders are likely to block or intercept. The space is too tight for a safe, effective pass to any of these teammates.\n- **SHOOT**: The player is in a position to shoot, but the angle is very tight, and the goalkeeper is positioned to cover the near post. A shot from this position would likely be blocked or saved, especially given the pressure from multiple defenders.\n\nThe best option is to **PASS to one of his lettered teammates**. The most viable option is **F**. F is positioned in a relatively open area near the penalty box, and passing to F would allow the on-ball team to maintain possession and create a better scoring opportunity. The pass to F would be a short, quick pass that would likely be difficult for the defenders to intercept, and it would allow F to take a shot on goal from a better angle.\n\nANSWER: F"
+}

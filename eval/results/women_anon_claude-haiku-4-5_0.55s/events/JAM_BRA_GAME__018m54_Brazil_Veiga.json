@@ -1,0 +1,53 @@
+{
+  "uid": "JAM_BRA_GAME__018m54_Brazil_Veiga",
+  "game": "JAM_BRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "18:54",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0304,
+  "V_optimal": 0.1494,
+  "V_chance": 0.0511,
+  "pct_of_optimal": 0.203,
+  "skill": -0.21,
+  "regret": 0.119,
+  "human_regret": 0.119,
+  "beat_player": false,
+  "margin": 0.1086,
+  "sd": 0.0465,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/JAM_BRA_GAME__018m54_Brazil_Veiga/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__018m54_Brazil_Veiga/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__018m54_Brazil_Veiga/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__018m54_Brazil_Veiga/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__018m54_Brazil_Veiga/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__018m54_Brazil_Veiga/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__018m54_Brazil_Veiga/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__018m54_Brazil_Veiga/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__018m54_Brazil_Veiga/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/JAM_BRA_GAME__018m54_Brazil_Veiga_masked.png",
+    "player_map": "eval/prepped_women/JAM_BRA_GAME__018m54_Brazil_Veiga_anon_map.png"
+  },
+  "options": {
+    "D": 0.0088,
+    "C": 0.026,
+    "B": 0.0304,
+    "A": 0.0408,
+    "SHOOT": 0.1494
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Shape of Play\n\nThe on-ball player (gold star, K) is in the left half of the opponent's defensive setup, positioned roughly 35-40m from goal. The attacking team is moving the ball left-to-right on the map (right-to-left in broadcast view), which means they're progressing toward the opponent's goal on the left side of the pitch.\n\n## Defensive Shape\n\nThe opponent (red) has:\n- Heavy congestion in the center-left where K currently is (E, F, H clustered)\n- A goalkeeper positioned centrally\n- Defenders spread across the back line\n\nThe red defense appears compact and organized in K's immediate vicinity, making dribbling or shooting from this position high-risk.\n\n## Available Passing Options\n\n**Player D (deep, right flank):** Too far back and lateral—breaks the rhythm of attack without advancing toward goal.\n\n**Player C (center, moderately advanced):** Positioned in a dangerous central zone already occupied by multiple red defenders (H directly marking). High turnover risk.\n\n**Player B (left flank, moderately advanced):** Moving into space on the left flank with a clearer line of sight to goal. Less immediately marked than C.\n\n**Player A (far right):** Extremely deep and wide—a square/backwards pass that kills momentum.\n\n## The Key Insight\n\nThe run-up frames show movement toward the left flank. **Player B** is in the process of pushing into that space with clearer daylight around him compared to the congested center. A pass to B would:\n- Advance the ball toward goal\n- Find him with space to operate\n- Avoid the well-defended central area\n- Maintain attacking momentum\n\nA shot from K's current position (outside the box, with dense marking) is low-probability and easily defended.\n\n**ANSWER: B**"
+}

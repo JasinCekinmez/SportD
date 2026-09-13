@@ -1,0 +1,53 @@
+{
+  "uid": "QAT_ECU_GAME__093m20_Qatar_Bayati",
+  "game": "QAT_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "93:20",
+  "answer": "E",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0151,
+  "V_optimal": 0.0412,
+  "V_chance": 0.0242,
+  "pct_of_optimal": 0.367,
+  "skill": -0.531,
+  "regret": 0.0261,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0065,
+  "sd": 0.0124,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__093m20_Qatar_Bayati/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m20_Qatar_Bayati/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m20_Qatar_Bayati/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m20_Qatar_Bayati/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m20_Qatar_Bayati/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m20_Qatar_Bayati/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m20_Qatar_Bayati/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m20_Qatar_Bayati/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__093m20_Qatar_Bayati_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__093m20_Qatar_Bayati_anon_map.png"
+  },
+  "options": {
+    "A": 0.03,
+    "B": 0.0412,
+    "C": 0.0347,
+    "D": 0.0145,
+    "E": 0.0151,
+    "SHOOT": 0.0094
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (star at ~x72, y39) is carrying the ball forward in a counter-attack, surrounded by opponents. Let me read the shape.\n\n**Immediate pressure:** Red I is right on top of the ball carrier, and Red K, H, J are all clustered nearby. The central zone is congested.\n\n**Options:**\n- **A** (~x66, y23): Behind and to the left, tightly marked by Red F. A backward, pressured pass — safe-ish but concedes momentum and F is right there.\n- **B** (~x75, y49): Wide, slightly ahead but marked by Red K nearby. Risky lateral ball into traffic.\n- **C** (~x75, y19): Level with the ball, but Red L and M are close on that side.\n- **D/E** (~x84, y0-3): Deep and wide right, hugging the touchline. E is the overlapping runner sprinting up the right flank (visible across the run-up frames making a strong forward burst). Red N (~x89, y33) is the nearest cover but is central, leaving the right channel open ahead of E.\n\n**Assessment:** This is a fast break. The run-up frames clearly show the blue right-back/winger (E) storming forward on the overlap with space ahead down the touchline. A ball released into that channel for E springs the counter behind the defensive line, whereas central options (A, B, C) all run into the congested red block and invite a turnover.\n\nE is the runner with space and momentum; the pass, played early into the right channel ahead of him, is the highest-value ball that also beats the pressure rather than turning back into it. Red N is the only cover and is central, so E can receive and drive at goal.\n\nThe lane to E is slightly diagonal-forward and open past J/L. This is the counter-attacking release that justifies the ambition.\n\nANSWER: E"
+}

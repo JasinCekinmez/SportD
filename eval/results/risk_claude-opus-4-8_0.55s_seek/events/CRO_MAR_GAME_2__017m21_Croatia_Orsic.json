@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_MAR_GAME_2__017m21_Croatia_Oršić",
+  "game": "CRO_MAR_GAME_2",
+  "stratum": "low_vaep",
+  "minute": "17:21",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0438,
+  "V_optimal": 0.1407,
+  "V_chance": 0.0743,
+  "pct_of_optimal": 0.311,
+  "skill": -0.458,
+  "regret": 0.0969,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0507,
+  "sd": 0.0434,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_MAR_GAME_2__017m21_Croatia_Orsic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__017m21_Croatia_Orsic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__017m21_Croatia_Orsic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__017m21_Croatia_Orsic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__017m21_Croatia_Orsic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__017m21_Croatia_Orsic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__017m21_Croatia_Orsic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__017m21_Croatia_Orsic/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_MAR_GAME_2__017m21_Croatia_Orsic_masked.png",
+    "player_map": "eval/prepped/CRO_MAR_GAME_2__017m21_Croatia_Oršić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0298,
+    "B": 0.0669,
+    "C": 0.0438,
+    "D": 0.0901,
+    "SHOOT": 0.1407
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at this moment carefully.\n\nThe gold star player is on the ball just outside/inside the top of the penalty area, roughly at x=90, y=34, attacking toward the goal on the right (x=105).\n\nLet me assess the situation:\n- The ball carrier is surrounded by red defenders (F, H, D nearby, G behind).\n- Teammate D is immediately to the right/goal-side but is tightly marked and in a congested area.\n- Teammate B is just behind and left at x=88, y=30 — a supporting option but not penetrating.\n- Teammate C is deeper at x=95, y=21 — in space to the right side, in the box with a shooting/crossing angle.\n- Teammate A is furthest back at x=85, y=16 — safe recycle option, no immediate threat.\n\nLooking at the frames, the ball carrier has just cut into the box with defenders converging. A shot from this position is heavily crowded — bodies (F, H, D) are directly between the ball and goal, so a shot would likely be blocked.\n\nTeammate C is the most interesting: positioned at x=95, y=21, inside the box on the right, with the goalkeeper committed centrally and defenders drawn toward the ball. A slipped pass to C would open a clear shooting angle from a good position in the box with the keeper out of position. That's the penetrating, high-upside option.\n\nD is too crowded, B is safe/sideways, A is a retreat.\n\nThreading it to C exploits the space the defenders have vacated by collapsing on the ball carrier, giving a much better shooting chance from an unmarked position in the box.\n\nANSWER: C"
+}

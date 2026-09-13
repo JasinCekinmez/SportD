@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_MAR_GAME_2__073m38_Croatia_Oršić",
+  "game": "CRO_MAR_GAME_2",
+  "stratum": "low_vaep",
+  "minute": "73:38",
+  "answer": "D",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.069,
+  "V_optimal": 0.069,
+  "V_chance": 0.0114,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0564,
+  "sd": 0.0215,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_MAR_GAME_2__073m38_Croatia_Orsic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__073m38_Croatia_Orsic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__073m38_Croatia_Orsic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__073m38_Croatia_Orsic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__073m38_Croatia_Orsic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__073m38_Croatia_Orsic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__073m38_Croatia_Orsic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__073m38_Croatia_Orsic/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__073m38_Croatia_Orsic/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_MAR_GAME_2__073m38_Croatia_Orsic_masked.png",
+    "player_map": "eval/prepped/CRO_MAR_GAME_2__073m38_Croatia_Oršić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0114,
+    "B": 0.0101,
+    "C": 0.0119,
+    "D": 0.0126,
+    "SHOOT": 0.0111
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation step by step.\n\n**Reading the positioning:**\n\nFrom the map, the on-ball player (gold star, player G) is at approximately x=75, y=50. The team is attacking left to right toward x=105.\n\n**Where are the teammates?**\n- A: x≈70, y≈38 (slightly deeper, central)\n- B: x≈75, y≈24 (deeper, left-central)\n- C: x≈85, y≈36 (advanced right, central)\n- D: x≈90, y≈47 (far right, advanced)\n\n**Where is the opposing defense?**\nThe red players (opponents) are scattered:\n- H: x≈80, y≈50 (very close to G, marking tightly)\n- F: x≈75, y≈43 (nearby)\n- E: x≈70, y≈35 (deeper)\n- I: x≈85, y≈37 (central-right)\n- J: x≈80, y≈28 (deep right)\n- K: x≈95, y≈32 (far right, deep)\n\n**Analysis:**\n\n1. **G is tightly marked** by H at nearly the same position - shooting here is not viable; H would likely block.\n\n2. **D (far right, x≈90, y≈47)** is in advanced, attacking space with only K (x≈95, y≈32) nearby but positioned deeper/away. D appears relatively free on the right flank and moving into dangerous attacking territory.\n\n3. **C (x≈85, y≈36)** is also advanced but has I (x≈85, y≈37) marking him closely - little separation.\n\n4. **A and B** are deeper and would require passing backward or laterally, slowing the attack.\n\n**The decision:**\n\nD is the clearest passing option - he's in advanced, attacking space on the right wing with the most separation from defenders. This maintains attacking momentum toward goal. A pass to D creates an immediate crossing or shooting opportunity from a dangerous area.\n\nC is marked too tightly, and passing backward to A or B kills the attacking sequence.\n\nANSWER: D"
+}

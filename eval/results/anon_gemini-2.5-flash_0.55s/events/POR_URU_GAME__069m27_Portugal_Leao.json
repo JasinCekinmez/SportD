@@ -1,0 +1,43 @@
+{
+  "uid": "POR_URU_GAME__069m27_Portugal_Leão",
+  "game": "POR_URU_GAME",
+  "stratum": "high_vaep",
+  "minute": "69:27",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0403,
+  "V_optimal": 0.0493,
+  "V_chance": 0.0292,
+  "pct_of_optimal": 0.817,
+  "skill": 0.553,
+  "regret": 0.009,
+  "human_regret": 0.039,
+  "beat_player": true,
+  "margin": 0.009,
+  "sd": 0.0149,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_URU_GAME__069m27_Portugal_Leao_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_URU_GAME__069m27_Portugal_Leao_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__069m27_Portugal_Leão_anon_map.png"
+  },
+  "options": {
+    "A": 0.0291,
+    "B": 0.0102,
+    "C": 0.0403,
+    "D": 0.0169,
+    "SHOOT": 0.0493
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball, J, is in a very tight position near the goal line, under immediate and intense pressure from defender K who is sliding in. The angle for a shot is extremely acute, making a direct shot a low-percentage option likely to be blocked or saved.\n\nLet's evaluate the passing options:\n*   **A and B:** These players are far out on the left wing and too distant to contribute to an immediate scoring opportunity. A pass to them would relieve pressure but move the ball away from goal.\n*   **D:** Player D is in a dangerous central position, around the penalty spot. A cut-back pass to D would set up a potential shot. However, the lane to D is somewhat congested by defenders F, H, and G. Given the immense pressure J is under, making a precise pass through this traffic is risky.\n*   **C:** Player C is positioned slightly wider and further back than D, towards the edge of the penalty area on the far side. C appears to be relatively free, with defenders G and H positioned more centrally. A cut-back pass to C would allow C more time and space to receive the ball, potentially take a touch, and then unleash a shot or make a further play. The passing lane to C seems less obstructed by immediate defenders than the lane to D.\n\nGiven the extreme pressure on J, the best option is to quickly release the ball into space for a teammate. A pass to C provides C with space and a clearer path to goal compared to D, while also avoiding the low-percentage shot from J's current position.\n\nANSWER: C"
+}

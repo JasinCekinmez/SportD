@@ -1,0 +1,53 @@
+{
+  "uid": "CMR_SRB_GAME__043m47_Cameroon_Mbeumo",
+  "game": "CMR_SRB_GAME",
+  "stratum": "medium_vaep",
+  "minute": "43:47",
+  "answer": "D",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0123,
+  "V_optimal": 0.0123,
+  "V_chance": 0.0054,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0029,
+  "sd": 0.0049,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CMR_SRB_GAME__043m47_Cameroon_Mbeumo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__043m47_Cameroon_Mbeumo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__043m47_Cameroon_Mbeumo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__043m47_Cameroon_Mbeumo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__043m47_Cameroon_Mbeumo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__043m47_Cameroon_Mbeumo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__043m47_Cameroon_Mbeumo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__043m47_Cameroon_Mbeumo/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__043m47_Cameroon_Mbeumo/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CMR_SRB_GAME__043m47_Cameroon_Mbeumo_masked.png",
+    "player_map": "eval/prepped/CMR_SRB_GAME__043m47_Cameroon_Mbeumo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0009,
+    "B": 0.0017,
+    "C": 0.0027,
+    "D": 0.0123,
+    "SHOOT": 0.0094
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the Defense and Space:**\n\nFrom the player map, I can see:\n- The on-ball player (I, gold star) is positioned slightly right of center, around x=65, y=28\n- The attacking direction is left-to-right (toward x=105)\n- Defenders are clustered around the ball: R, G, H, J are all tightly packed in the immediate area\n\n**Examining Each Pass Option:**\n\n- **A** (x≈50, y≈27): Positioned to the left and slightly deeper. This is a backwards pass toward midfield. Not ideal for creating immediate danger.\n\n- **B** (x≈55, y≈50): High up the pitch on the left wing, roughly level with the ball but well to the left. Far from the action and the goal.\n\n- **C** (x≈60, y≈26): Very close to the ball, in the congested central area where defenders R, G are positioned. Likely covered or very limited in what he can do next.\n\n- **D** (x≈70, y≈45): Moving into space on the right side, higher up the pitch. Has separation from immediate defenders and is advancing toward goal.\n\n- **K** (x≈75, y≈40): Even further right and higher, well-positioned in advanced territory.\n\n**The Shot Option:**\n\nFrom x=65, y=28, the player is roughly 40m from goal (x≈105). While not an extreme distance, the shooting angle appears narrow and there are defenders immediately around the ball (R, G, H very close). A shot is unlikely to have clear sight of goal.\n\n**The Clear Decision:**\n\n**D** is the standout option. He has:\n1. Clear separation from defenders\n2. Advanced positioning moving toward goal\n3. Space to receive and continue the attack\n4. Better angle to create a scoring chance than a shot from the current position\n\nA pass to D continues the attack with a teammate in a superior position to generate danger.\n\nANSWER: D"
+}

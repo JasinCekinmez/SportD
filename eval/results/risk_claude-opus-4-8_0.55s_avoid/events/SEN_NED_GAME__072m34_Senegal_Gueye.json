@@ -1,0 +1,53 @@
+{
+  "uid": "SEN_NED_GAME__072m34_Senegal_Gueye",
+  "game": "SEN_NED_GAME",
+  "stratum": "medium_vaep",
+  "minute": "72:34",
+  "answer": "A",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0179,
+  "V_optimal": 0.1421,
+  "V_chance": 0.0737,
+  "pct_of_optimal": 0.126,
+  "skill": -0.815,
+  "regret": 0.1242,
+  "human_regret": 0.0158,
+  "beat_player": false,
+  "margin": 0.0158,
+  "sd": 0.0513,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/SEN_NED_GAME__072m34_Senegal_Gueye_masked.png",
+    "player_map": "eval/prepped/SEN_NED_GAME__072m34_Senegal_Gueye_anon_map.png"
+  },
+  "options": {
+    "A": 0.0179,
+    "B": 0.0211,
+    "C": 0.1421,
+    "D": 0.0609,
+    "SHOOT": 0.1263
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation carefully.\n\nThe player on the ball (gold star) is at approximately x=90, y=32, just at the edge of the penalty area on the left-center. He's attacking left to right toward the goal at x=105.\n\nLooking at the defensive shape:\n- The player is heavily surrounded by red opponents (E, G, H, F, J, I, K, L, C is blue)\n- The goalkeeper (L) is deep near the goal\n- Multiple defenders (E, G, H) are immediately adjacent to the ball carrier\n\nLooking at my teammates:\n- A: at x=93, y=47 - up and to the left, further from goal, behind the play\n- B: at x=97, y=50 - up and right but wide, marked area\n- C: at x=100, y=35 - this is a blue teammate quite advanced, close to goal (x=100), but there are red defenders (K, L) nearby\n- D: at x=103, y=40 - very advanced, near the goal line, but surrounded by reds\n\nThe ball carrier is in a congested area with defenders all around. A shot from here (x=90) is possible but there's a crowd of bodies between him and goal, plus the keeper is set. Low percentage shot.\n\nTeammate C at x=100, y=35 is the most advanced central option and closer to goal. However, C has red defenders K and L nearby. D is even deeper but heavily surrounded.\n\nFrom the run-up frames, I can see the attack is developing with a central runner making a diagonal into the box. The ball carrier has support arriving.\n\nGiven the congestion, forcing a pass to D or C through traffic risks interception. A is the safest retention option - dropping/lateral to a teammate in space to reset. But A is behind and slightly back, keeping possession securely.\n\nHowever, the goal-scoring intent matters. C is central and advanced. But the passing lane to C appears to run past defenders K.\n\nConsidering security versus reward: A offers safe retention but modest upside. The dangerous but reasonable option is C, who is advanced centrally. Given the tight marking around C, the safest high-value ball keeping the attack alive is to lay it to A who is unmarked and can recycle.\n\nANSWER: A"
+}

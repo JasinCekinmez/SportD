@@ -1,0 +1,51 @@
+{
+  "uid": "AUS_DEN_GAME__054m37_Denmark_Harder",
+  "game": "AUS_DEN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "54:37",
+  "answer": "A",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0597,
+  "V_optimal": 0.0597,
+  "V_chance": 0.0338,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0013,
+  "beat_player": true,
+  "margin": 0.0088,
+  "sd": 0.0218,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_DEN_GAME__054m37_Denmark_Harder/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__054m37_Denmark_Harder/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__054m37_Denmark_Harder/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__054m37_Denmark_Harder/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__054m37_Denmark_Harder/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__054m37_Denmark_Harder/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__054m37_Denmark_Harder/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__054m37_Denmark_Harder/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__054m37_Denmark_Harder_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__054m37_Denmark_Harder_anon_map.png"
+  },
+  "options": {
+    "C": 0.0123,
+    "B": 0.0509,
+    "A": 0.0597,
+    "SHOOT": 0.0124
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a high-pressing, narrow situation. The defensive line is compact and well-organized, with multiple opponents (red circles) in close proximity, particularly in the central and left channels. The only viable passing options are to A, B, or C, who are all relatively close.\n\nOption A is the most attractive. A is positioned in the left channel, which is the direction of attack. A is not being actively marked by a defender and is in a position to receive the ball and immediately advance towards the goal. This is a direct, high-percentage option that exploits the space in the channel.\n\nOption B is also a viable option, but it is less direct. B is positioned further back and to the side, which would require a longer pass and more time for the ball to reach B, increasing the risk of interception.\n\nOption C is the least attractive. C is positioned centrally and is being closely marked by a defender (J). Passing to C would likely result in an immediate turnover.\n\nSHOOTING is not advisable. The player is not in a position to take a shot on goal. The goal is too far away, and the angle is too wide. A shot from here would be a speculative attempt that is unlikely to beat the goalkeeper.\n\nTherefore, the best option is to PASS to A. This is the most direct and high-percentage option that will get the ball into a better position to score.\n\nANSWER: A"
+}

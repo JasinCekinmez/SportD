@@ -1,0 +1,43 @@
+{
+  "uid": "IRL_NGA_GAME__004m39_RepublicofIreland_Farrelly",
+  "game": "IRL_NGA_GAME",
+  "stratum": "high_vaep",
+  "minute": "4:39",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.033,
+  "V_optimal": 0.1608,
+  "V_chance": 0.0605,
+  "pct_of_optimal": 0.205,
+  "skill": -0.274,
+  "regret": 0.1278,
+  "human_regret": 0.1323,
+  "beat_player": true,
+  "margin": 0.0894,
+  "sd": 0.0505,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/IRL_NGA_GAME__004m39_RepublicofIreland_Farrelly_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/IRL_NGA_GAME__004m39_RepublicofIreland_Farrelly_masked.png",
+    "player_map": "eval/prepped_women/IRL_NGA_GAME__004m39_RepublicofIreland_Farrelly_anon_map.png"
+  },
+  "options": {
+    "A": 0.0153,
+    "B": 0.033,
+    "C": 0.0222,
+    "D": 0.0713,
+    "SHOOT": 0.1608
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in an extremely tight position, practically on the goal line with a very acute angle to the goal. The goalkeeper is well-positioned to cover the near post, and there is an opponent (Red H) close by, making a shot directly on goal highly improbable to succeed and likely to be blocked or saved.\n\nLet's evaluate the pass options:\n\n*   **PASS to A (Blue A):** Player A is far out on the left wing, well outside the penalty area. A pass to A would be a negative pass, moving the ball away from the immediate scoring zone. It would reset the attack but not lead to a goal \"soon.\"\n*   **PASS to D (Blue D):** Player D is in a central position near the penalty spot, which is a prime scoring area. However, D is heavily marked by at least two red defenders (J and I), making a pass to D very risky and likely to be intercepted or result in a low-percentage shot under pressure.\n*   **SHOOT:** As discussed, the angle is too tight, and the keeper has it covered. This is a very low-percentage shot and risks giving the ball away cheaply.\n*   **PASS to B (Blue B):** Player B is positioned inside the penalty area, slightly behind and to the left of the player on the ball. Crucially, B has a much better angle to the goal than the gold star and is relatively unmarked in a pocket of space. A cut-back pass to B would present B with a good opportunity to take a shot on goal from a more central position. This option maximizes the chance of \"scoring soon\" without giving the ball away cheaply.\n\nTherefore, the best action for the player on the ball is to pass to B.\n\nANSWER: B"
+}

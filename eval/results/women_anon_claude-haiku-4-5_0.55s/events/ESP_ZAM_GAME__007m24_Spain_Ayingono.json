@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_ZAM_GAME__007m24_Spain_Ayingono",
+  "game": "ESP_ZAM_GAME",
+  "stratum": "high_vaep",
+  "minute": "7:24",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1113,
+  "V_optimal": 0.1113,
+  "V_chance": 0.042,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0751,
+  "beat_player": true,
+  "margin": 0.0751,
+  "sd": 0.038,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_ZAM_GAME__007m24_Spain_Ayingono_masked.png",
+    "player_map": "eval/prepped_women/ESP_ZAM_GAME__007m24_Spain_Ayingono_anon_map.png"
+  },
+  "options": {
+    "A": -0.0026,
+    "B": 0.0232,
+    "C": 0.0362,
+    "SHOOT": 0.1113
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the situation:**\n\nFrom the player map, the on-ball player (gold star) is positioned at approximately x=90, y=25, in the opponent's penalty area on the right side of the field. The team is attacking left-to-right toward x=105 (the goal line).\n\n**Defensive shape:**\n- Red E is at the top (x≈90, y≈53) - high up the field\n- Red D is central (x≈90, y≈41)\n- Red H, G, J, K, I, F are clustered around the ball in a compact defensive shape\n- The goalkeeper (A - blue) is at the far right near the goal\n\n**Positioning of passing options:**\n- Blue A is at the goal line (x≈105, y≈61) - very high and wide\n- Blue B would be elsewhere (not clearly visible in the immediate area on the map)\n- Blue C would be elsewhere (not clearly visible in the immediate area on the map)\n\n**Analysis:**\n\nThe on-ball player is in a very dangerous attacking position - already in the penalty box with a clear sight line toward goal. Looking at the defensive clustering (H, G, J, K, I, F all tightly packed), the defenders are compressed around the ball.\n\nThe shot option: From this range and angle (approximately 15 yards from goal, slightly to the right of center), with a goalkeeper positioned and defenders closing in, a shot is viable but contested.\n\nThe pass options: Blue A is positioned very high and wide near the goal line. This is an advanced position but it's currently offside or very tight on offside given where the ball is. Passes to B or C would require moving the ball laterally away from the goal.\n\n**The key insight:** The on-ball player has space to shoot and is already in a high-probability scoring position. The compressed defensive shape suggests they've pulled players in tight, which often creates a shooting lane rather than leaving a clear passing option. A shot from here, while not perfectly placed, has a direct path to goal with a reasonable chance of either scoring or creating a dangerous rebound.\n\n**Why this beats the alternatives:**\n- Passing to A would be offside or extremely tight\n- Lateral passes to B/C would move away from the goal when already in a premium position\n- The shot is immediate, from close range, and avoids the turnover risk\n\nANSWER: SHOOT"
+}

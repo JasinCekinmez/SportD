@@ -1,0 +1,53 @@
+{
+  "uid": "KOR_GHA_GAME__027m24_Ghana_Salisu",
+  "game": "KOR_GHA_GAME",
+  "stratum": "high_vaep",
+  "minute": "27:24",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0113,
+  "V_optimal": 0.0944,
+  "V_chance": 0.0582,
+  "pct_of_optimal": 0.12,
+  "skill": -1.293,
+  "regret": 0.0831,
+  "human_regret": 0.0559,
+  "beat_player": false,
+  "margin": 0.0199,
+  "sd": 0.0279,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__027m24_Ghana_Salisu_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__027m24_Ghana_Salisu_anon_map.png"
+  },
+  "options": {
+    "E": 0.0113,
+    "D": 0.0721,
+    "C": 0.0745,
+    "B": 0.0385,
+    "SHOOT": 0.0944
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "This appears to be a free-kick/set-piece situation in a crowded penalty area, with the on-ball team attacking right to left toward the goal at x=0.\n\nLet me read the map carefully:\n\n- The gold star (ball) is at roughly x=4, y=24 — very close to the goal line, deep in the penalty box, near the left touchline side.\n- There's a wall/cluster of red defenders (F, G, H) right around the ball, with the keeper presumably guarding the near post.\n- Teammate C is at ~(5, 30), also very congested among reds F, G, H.\n- Teammate D is at ~(6, 35), slightly further out but still surrounded/marked by K (red).\n- Teammate E is at ~(19, 30), out at the edge of the box with more space, though red N and L are nearby.\n- Teammate B is behind C in the congestion.\n\nThe ball is right on the byline with defenders swarming. A shot from x=4, y=24 is at an extreme angle with bodies in front — very low percentage and likely blocked immediately.\n\nPassing into C, B, D means playing into the thick red cluster — high risk of losing it cheaply.\n\nTeammate E at (19,30) is the most open outlet, positioned at the top of the box with a cleaner angle. Laying it back to E allows a strike or cross from a better position, keeps possession, and doesn't force a hopeless play from the byline into traffic.\n\nThe obvious alternative (shooting) fails because of the terrible angle and the wall of defenders. Passing square into the crowd risks a cheap turnover. E is the free man with the best chance to create a real scoring opportunity.\n\nANSWER: E"
+}

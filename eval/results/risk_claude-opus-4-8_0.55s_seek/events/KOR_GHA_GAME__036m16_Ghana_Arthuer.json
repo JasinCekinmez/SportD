@@ -1,0 +1,53 @@
+{
+  "uid": "KOR_GHA_GAME__036m16_Ghana_Arthuer",
+  "game": "KOR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "36:16",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0207,
+  "V_optimal": 0.0482,
+  "V_chance": 0.0252,
+  "pct_of_optimal": 0.429,
+  "skill": -0.198,
+  "regret": 0.0275,
+  "human_regret": 0.0228,
+  "beat_player": false,
+  "margin": 0.0228,
+  "sd": 0.0116,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__036m16_Ghana_Arthuer/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__036m16_Ghana_Arthuer/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__036m16_Ghana_Arthuer/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__036m16_Ghana_Arthuer/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__036m16_Ghana_Arthuer/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__036m16_Ghana_Arthuer/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__036m16_Ghana_Arthuer/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__036m16_Ghana_Arthuer/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__036m16_Ghana_Arthuer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__036m16_Ghana_Arthuer_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__036m16_Ghana_Arthuer_anon_map.png"
+  },
+  "options": {
+    "D": 0.0254,
+    "C": 0.0223,
+    "B": 0.0207,
+    "A": 0.0096,
+    "SHOOT": 0.0482
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment carefully.\n\n**The situation:** The gold star player is in the penalty area, very close to goal (around x=8, y=49), attacking right-to-left toward the goal at x=0. This is a dangerous position near the goal.\n\n**Reading the defence:**\n- The player on the ball is surrounded by red defenders (F, G, J, K clustered immediately around him)\n- The goalkeeper (E) is off to the side at x=1, y=36 — meaning the shooting angle from the star's current position is actually quite tight/covered, and there's heavy traffic between him and goal.\n- Teammate D is at (20, 44) — behind the play, not advanced.\n- Teammate B is at (13, 34) — near the penalty spot area, in a central position, but marked closely by red I and H.\n- Teammate C is at (18, 17) — wider and deeper, less dangerous.\n- Teammate A is at (7, 67) — far wide, poor angle.\n\n**Assessing the options:**\n\nThe star is heavily crowded by 3-4 defenders. A shot from this congested position with bodies in the way (G, F immediately adjacent) is likely to be blocked. The goalkeeper is positioned to cover the near angle.\n\nLooking at the run-up frames, the ball is being worked into the box from the right, and there's a central runner. Teammate B is central near the penalty spot — the most dangerous scoring position on the pitch. Although B has defenders nearby, a cutback/lay-off into that central zone creates a higher-quality shooting chance than the star forcing a blocked shot from a tight angle amid traffic.\n\n**The ambitious but correct call:** Rather than a low-percentage blocked shot, the penetrating value is a cutback to B in the central penalty-spot area — a classic high-xG cutback that breaks the defensive shape, as the defenders are all facing the ball and ball-watching. B is the central option closest to the best shooting position.\n\nANSWER: B"
+}

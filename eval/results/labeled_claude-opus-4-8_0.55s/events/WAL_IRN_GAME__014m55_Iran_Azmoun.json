@@ -1,0 +1,51 @@
+{
+  "uid": "WAL_IRN_GAME__014m55_Iran_Azmoun",
+  "game": "WAL_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "14:55",
+  "answer": "A",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.2238,
+  "V_optimal": 0.2238,
+  "V_chance": 0.1122,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0846,
+  "sd": 0.0512,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__014m55_Iran_Azmoun/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__014m55_Iran_Azmoun/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__014m55_Iran_Azmoun/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__014m55_Iran_Azmoun/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__014m55_Iran_Azmoun/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__014m55_Iran_Azmoun/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__014m55_Iran_Azmoun/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__014m55_Iran_Azmoun/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__014m55_Iran_Azmoun/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/WAL_IRN_GAME/low_vaep/labeled_image/014m55_Iran_Azmoun.png",
+    "player_map": "annotation_videos/WAL_IRN_GAME/low_vaep/labeled_image/014m55_Iran_Azmoun.png"
+  },
+  "options": {
+    "B": 0.1043,
+    "A": 0.0932,
+    "SHOOT": 0.1392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking moment for the player on the ball (Iran, in white).\n\n**Reading the situation:**\n- The player on the ball (gold dot) is in the box on the right side, near the penalty spot area, with defender D (Wales, red) right beside/behind him.\n- The goalkeeper C is positioned near the near post/center of the goal.\n- Teammate A is central, ahead and slightly to the left, in a prime scoring position but tightly tracked.\n- Teammate B is further left, deeper, being pressured with a defender lunging in.\n- Defenders D, E, F, G, H are all Wales players in significant numbers.\n\n**Evaluating a SHOT:**\nThe angle from the gold dot position is tight - the player is out wide to the right, with the goalkeeper covering the near post. Shooting from this angle across a set goalkeeper is low percentage, and defender D is right on top of the shooter, likely to block.\n\n**Evaluating PASS to A:**\nTeammate A is central, in front of goal, in a much better shooting position. However, A has a defender (B's area shows red pressure) tracking closely, and the pass would need to cut across defenders E and D.\n\n**Evaluating PASS to B:**\nB is deeper and wider left, with a defender actively lunging/sliding in. Passing there invites a tackle and moves the ball away from goal - low value.\n\n**Decision:**\nA shot from this tight angle with the keeper set and a defender closing is a giveaway. B is under pressure and deeper. Teammate A is central, ahead of the ball, in the highest-value area directly in front of goal. A pass across the face to A gives a much better finishing chance even if contested - it relocates the ball to the danger zone.\n\nANSWER: A"
+}

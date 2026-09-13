@@ -1,0 +1,43 @@
+{
+  "uid": "CRO_BRA_GAME__065m31_Brazil_Lima",
+  "game": "CRO_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "65:31",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1773,
+  "V_optimal": 0.1773,
+  "V_chance": 0.1115,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0166,
+  "sd": 0.0601,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_BRA_GAME__065m31_Brazil_Lima_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/CRO_BRA_GAME/low_vaep/labeled_image/065m31_Brazil_Lima.png",
+    "player_map": "annotation_videos/CRO_BRA_GAME/low_vaep/labeled_image/065m31_Brazil_Lima.png"
+  },
+  "options": {
+    "D": 0.0287,
+    "C": 0.0508,
+    "B": 0.1401,
+    "A": 0.1606,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best decision for the player on the ball (Neymar, next to the gold dot):\n\n1. **Analyze the Passing Options:**\n   - **Pass to A:** While teammate A is in a central position, defenders G (Gvardiol) and F (Lovren) are closing in rapidly on Neymar, completely blocking the passing lane to the center of the box.\n   - **Pass to B:** Teammate B is positioned too far back near the edge of the box and is covered by returning midfielders.\n   - **Pass to C:** Teammate C is free on the right side, but Croatia defender H (Sosa) and defender F are positioned directly in the path of any potential pass across the face of goal.\n   - **Pass to D:** Teammate D is too far away on the left flank to be a viable immediate threat.\n\n2. **Analyze the Shooting Option:**\n   - Neymar is inside the six-yard box area, extremely close to the goal. Although goalkeeper E (Livaković) has rushed off his line to close the angle and defender G is putting him under heavy physical pressure, the extremely tight space and lack of open passing lanes mean that taking a quick shot is the only realistic way to create a goal-scoring opportunity before the defense smothers the play.\n\nTherefore, shooting is the best option.\n\nANSWER: SHOOT"
+}

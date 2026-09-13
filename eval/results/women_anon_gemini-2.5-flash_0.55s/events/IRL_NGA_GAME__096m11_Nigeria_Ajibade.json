@@ -1,0 +1,43 @@
+{
+  "uid": "IRL_NGA_GAME__096m11_Nigeria_Ajibade",
+  "game": "IRL_NGA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "96:11",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0467,
+  "V_optimal": 0.0525,
+  "V_chance": 0.0368,
+  "pct_of_optimal": 0.89,
+  "skill": 0.63,
+  "regret": 0.0058,
+  "human_regret": 0.0058,
+  "beat_player": false,
+  "margin": 0.0048,
+  "sd": 0.0142,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/IRL_NGA_GAME__096m11_Nigeria_Ajibade_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/IRL_NGA_GAME__096m11_Nigeria_Ajibade_masked.png",
+    "player_map": "eval/prepped_women/IRL_NGA_GAME__096m11_Nigeria_Ajibade_anon_map.png"
+  },
+  "options": {
+    "D": 0.0191,
+    "C": 0.0181,
+    "B": 0.0525,
+    "A": 0.0477,
+    "SHOOT": 0.0467
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a highly dangerous position, just inside the penalty area, slightly left of center. This is a prime zone for shooting.\n\nLet's analyze the options:\n\n1.  **SHOOT:** The player has a direct line of sight to the goal. While there are defenders (F, G, M, L, K) converging, F is the most immediate blocker, but the player still has possession and can get a shot off quickly. The angle is excellent, and the proximity to the goal makes this a high-percentage shot opportunity. A shot forces the goalkeeper and defense to react immediately and directly threatens the goal.\n\n2.  **PASS to A:** Teammate A is slightly behind and to the left of the gold star, and also has defenders (F, G) very close. Passing to A would likely lead to the ball going backward or sideways, away from the goal, and into more congestion, reducing the immediate scoring threat.\n\n3.  **PASS to B:** Teammate B is wide open on the far left flank, but is very far from the goal. A pass to B would take the ball away from the central danger area and require B to then dribble in, cross, or pass, allowing the defense ample time to regroup. This does not lead to a goal *soon*.\n\n4.  **PASS to C:** Teammate C is inside the box, closer to the goal, but is heavily marked by two defenders (J and H). A pass here would be very risky and likely intercepted or lead to a blocked shot under intense pressure.\n\n5.  **PASS to D:** Teammate D is also inside the box but is marked by defender I. Similar to C, this pass carries a high risk of turnover or a difficult shot, and D's angle is tighter than the gold star's current position.\n\n**Conclusion:** The gold star is in the most advantageous position for an immediate scoring chance. Despite some defensive pressure, a quick shot from this central, close-range position offers the best potential to score without giving the ball away cheaply. The alternative passes either move the ball away from goal or go to heavily marked teammates, which are riskier or less direct routes to scoring.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,43 @@
+{
+  "uid": "GER_JPN_GAME__070m02_Germany_Gnabry",
+  "game": "GER_JPN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "70:02",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.034,
+  "V_optimal": 0.1394,
+  "V_chance": 0.0487,
+  "pct_of_optimal": 0.244,
+  "skill": -0.163,
+  "regret": 0.1054,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.096,
+  "sd": 0.0546,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/GER_JPN_GAME__070m02_Germany_Gnabry_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/GER_JPN_GAME__070m02_Germany_Gnabry_masked.png",
+    "player_map": "eval/prepped/GER_JPN_GAME__070m02_Germany_Gnabry_anon_map.png"
+  },
+  "options": {
+    "A": 0.0066,
+    "B": 0.0203,
+    "C": 0.0434,
+    "D": 0.034,
+    "SHOOT": 0.1394
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold Star - H) is in a very congested area, just inside the penalty box. Let's analyze the options:\n\n1.  **SHOOT:** The most immediate defender, J (red), is positioned directly in front of the gold star player, effectively blocking a clear shot on goal. Attempting a shot here has a very high probability of being blocked, which would be a cheap turnover. The goalkeeper is also well-positioned.\n\n2.  **PASS to A:** Teammate A is very far up the pitch and wide right. A pass to A would be a long, low-threat pass that moves the ball away from the goal, not helping to score soon.\n\n3.  **PASS to B:** Teammate B is outside the box, wide left. Similar to A, a pass to B would move the ball away from the most dangerous area and not contribute to scoring soon.\n\n4.  **PASS to C:** Teammate C is in a central position, but also tightly marked by red defenders G and J. J is directly between the gold star player and C. A pass to C would likely be intercepted or put C under immediate, intense pressure without a clear path to goal.\n\n5.  **PASS to D:** Teammate D is positioned at the far post, almost on the goal line. While D is marked by red defender K, and the path from H to D is obstructed by red defenders J and K, D is in an extremely dangerous area. If the gold star player can thread a precise pass past J and K to D, D would have a tap-in or a very close-range shot, effectively an open net from that position. Given the high probability of the shot from H being blocked by J, and the less advantageous positions of C, A, and B, a high-risk, high-reward pass to D offers the best chance to score if successfully executed. The short distance to D makes a precise, quick pass more feasible, aiming for D to get a first-time touch before K can react fully. This option maximizes the potential for a goal, even if the pass is difficult.\n\nConsidering the immediate blockage of a shot and the less dangerous nature of other passes, the pass to D, despite its difficulty, represents the best chance to score by putting the ball into a critical area for a near-certain goal if it reaches the teammate.\n\nANSWER: D"
+}

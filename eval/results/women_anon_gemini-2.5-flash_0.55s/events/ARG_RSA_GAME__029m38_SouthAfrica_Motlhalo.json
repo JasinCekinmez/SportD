@@ -1,0 +1,41 @@
+{
+  "uid": "ARG_RSA_GAME__029m38_SouthAfrica_Motlhalo",
+  "game": "ARG_RSA_GAME",
+  "stratum": "low_vaep",
+  "minute": "29:38",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.213,
+  "V_optimal": 0.213,
+  "V_chance": 0.0922,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1719,
+  "sd": 0.0908,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ARG_RSA_GAME__029m38_SouthAfrica_Motlhalo_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ARG_RSA_GAME__029m38_SouthAfrica_Motlhalo_masked.png",
+    "player_map": "eval/prepped_women/ARG_RSA_GAME__029m38_SouthAfrica_Motlhalo_anon_map.png"
+  },
+  "options": {
+    "B": 0.0226,
+    "A": 0.0411,
+    "SHOOT": 0.213
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a good position inside the penalty area on the left side, driving towards the goal.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The player is inside the penalty box, relatively close to the goal. While the goalkeeper (C) appears to be well-positioned to cover the near post, and opponent E is closing in from behind, the player is still able to get a shot off. This is a direct attempt on goal from a dangerous area. The player has carried the ball effectively into a scoring zone.\n\n2.  **PASS to A:** Teammate A is closer to the goal, but is tightly marked by opponent D. A pass to A would be very difficult to complete successfully, as D is positioned almost directly in the passing lane and between A and the goal. Even if completed, D would likely prevent A from getting a clean shot.\n\n3.  **PASS to B:** Teammate B is outside the penalty area, further from the goal, and is also marked by opponent F. A pass to B would move the ball away from the immediate scoring threat and reset the attack, which goes against the objective of scoring *soon*.\n\n**Conclusion:**\nGiven the player's position, carrying the ball into the box, and the lack of a clear, advantageous passing option for an immediate scoring opportunity, the best action is to take the shot. Teammate A is too heavily marked to be a reliable option for a better chance, and B is too far back. The player on the ball has created a shooting angle and should exploit it.\n\nANSWER: SHOOT"
+}

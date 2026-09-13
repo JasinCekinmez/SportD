@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__060m58_Switzerland_Shaqiri",
+  "game": "SUI_CMR_GAME",
+  "stratum": "high_vaep",
+  "minute": "60:58",
+  "answer": "B",
+  "astar": "E",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 6,
+  "V_model": 0.026,
+  "V_optimal": 0.0793,
+  "V_chance": 0.0435,
+  "pct_of_optimal": 0.328,
+  "skill": -0.49,
+  "regret": 0.0533,
+  "human_regret": 0.0341,
+  "beat_player": false,
+  "margin": 0.0222,
+  "sd": 0.0191,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__060m58_Switzerland_Shaqiri/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__060m58_Switzerland_Shaqiri/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__060m58_Switzerland_Shaqiri/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__060m58_Switzerland_Shaqiri/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__060m58_Switzerland_Shaqiri/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__060m58_Switzerland_Shaqiri/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__060m58_Switzerland_Shaqiri/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__060m58_Switzerland_Shaqiri/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__060m58_Switzerland_Shaqiri_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__060m58_Switzerland_Shaqiri_anon_map.png"
+  },
+  "options": {
+    "A": 0.0164,
+    "B": 0.026,
+    "C": 0.037,
+    "D": 0.0453,
+    "E": 0.0793,
+    "SHOOT": 0.0571
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defensive Shape:**\n\nLooking at the player map, the red defense is compressed in the right-hand box area (around x=85-105). The defenders are clustered tightly around the goal, with multiple players (J, L, M, K, E, F, G) all in close proximity near the penalty area.\n\n**Assessing the On-Ball Player's Position:**\n\nThe gold star (player on the ball) is at approximately x=82, y=19 - well outside the box on the right flank, at a difficult angle to goal.\n\n**Evaluating Passing Options:**\n\n- **Player A** (x=75, y=49): Far upfield, out of the immediate action. Not useful for the imminent attack.\n- **Player B** (x=85, y=36): Positioned in a more advanced attacking position, between the ball and goal, with space around him.\n- **Player C** (x=85, y=30): Similarly positioned to B, interior to the play.\n- **Player D** (x=85, y=25): In the middle of the defensive cluster - heavily marked.\n- **Player E** (x=88, y=24): Also tightly marked within the congestion.\n\n**Space Analysis:**\n\nPlayer B stands out as relatively free compared to the others in the congested box area. He's positioned at a better angle (x=85, y=36) where he could receive the ball with time and space to either shoot or create.\n\n**Shot Analysis:**\n\nTaking a shot from the ball's current position (extreme right flank, outside the box) would be:\n- Low-probability due to the extreme angle\n- The goalkeeper has a clear view\n- Multiple defenders between the ball and goal\n- A pass creating better positioning is more likely to lead to a quality chance\n\n**Conclusion:**\n\nA pass to **B** gives the teammate a better attacking opportunity with more space to operate than exists in the tightly-packed box. B can receive and either shoot from a better angle or create for an even clearer chance. This is superior to a speculative shot from an unpromising position.\n\nANSWER: B"
+}

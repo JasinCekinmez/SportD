@@ -1,0 +1,42 @@
+{
+  "uid": "AUS_FRA_GAME__027m30_France_Sommer",
+  "game": "AUS_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "27:30",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0052,
+  "V_optimal": 0.0543,
+  "V_chance": 0.0216,
+  "pct_of_optimal": 0.096,
+  "skill": -0.502,
+  "regret": 0.0491,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0366,
+  "sd": 0.0217,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_FRA_GAME__027m30_France_Sommer_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__027m30_France_Sommer_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__027m30_France_Sommer_anon_map.png"
+  },
+  "options": {
+    "C": 0.0052,
+    "B": 0.0093,
+    "A": 0.0176,
+    "SHOOT": 0.0543
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold Star) is under immediate pressure from defender F.\n*   **SHOOT:** A shot from this position is difficult due to the close proximity of F, who is likely to block it, and the distance from goal. The likelihood of scoring is low, and the risk of losing possession is high.\n*   **PASS to A:** Teammate A is tightly marked by defender D inside the penalty area. A pass to A would be very risky and likely intercepted or immediately challenged.\n*   **PASS to B:** Teammate B is in a wide position, running into space. This is a safe pass that would maintain possession, but it moves the ball further from the goal and might slow down the attack. B would then need to create something from a wider, less immediately threatening position.\n*   **PASS to C:** Teammate C is making a run into open space on the left wing, ahead of defender H. A diagonal through-pass to C would bypass the immediate pressure on the ball carrier, advance the ball quickly, and allow C to run onto the ball with momentum. C would then be in a good position to drive towards the goal, cross, or find another teammate. This option creates a new dangerous attacking angle and maintains possession effectively.\n\nConsidering the immediate pressure and the potential for a quick, impactful attack, passing to C is the best choice. It relieves pressure, progresses the ball into a threatening area, and utilizes a teammate's run into space.\n\nANSWER: C"
+}

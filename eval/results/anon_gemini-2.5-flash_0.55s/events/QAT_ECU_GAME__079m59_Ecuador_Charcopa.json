@@ -1,0 +1,43 @@
+{
+  "uid": "QAT_ECU_GAME__079m59_Ecuador_Charcopa",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "79:59",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.046,
+  "V_optimal": 0.046,
+  "V_chance": 0.0318,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0266,
+  "beat_player": true,
+  "margin": 0.0047,
+  "sd": 0.0113,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/QAT_ECU_GAME__079m59_Ecuador_Charcopa_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__079m59_Ecuador_Charcopa_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__079m59_Ecuador_Charcopa_anon_map.png"
+  },
+  "options": {
+    "D": 0.0182,
+    "C": 0.0413,
+    "B": 0.0194,
+    "A": 0.0342,
+    "SHOOT": 0.046
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, H) is in a dangerous central position inside the penalty box, having just received the ball. He is facing the goal, which is directly ahead, slightly to his left.\n\nLet's analyze the options:\n\n1.  **SHOOT:** Player H is in a good, central shooting position. While there are several defenders (F, G, I, K) close by, they are converging on him, and a quick, powerful shot could find a path to goal. The goalkeeper is positioned, but from this range, a shot on target has a good chance, especially if placed well. Given the congestion, H would need to be decisive.\n\n2.  **PASS to A:** Teammate A is to the left of H, also inside the box. However, A is closely marked by defender F and has other defenders (G) also in the vicinity. A pass to A would not significantly improve the shooting angle or reduce defensive pressure; A would likely face a similar, if not more difficult, task of shooting through traffic or beating his marker.\n\n3.  **PASS to B:** Teammate B is very close to the goal, but is extremely tightly marked by defenders E and I. A pass to B is very risky, likely to be intercepted or lead to B being immediately dispossessed in a cramped space.\n\n4.  **PASS to C:** Teammate C is far outside the box, to the left. While C is unmarked, a pass to him would move the ball away from the immediate goal threat and reset the attack from a much less dangerous position, sacrificing the current prime opportunity.\n\n5.  **PASS to D:** Teammate D is very far forward, near the far post. He appears to be in an offside position relative to the last defender, and even if not, the pass would be difficult and risky, with defender K also very close to him.\n\n**Conclusion:**\nPlayer H is in the most threatening position. While surrounded by defenders, no other teammate is in a clearly better position to create a higher-probability scoring chance. Passing to A or B does not open up space or provide a better angle; in fact, it may just shift the defensive problem. Passing to C sacrifices the immediate threat, and D is likely offside or too difficult to pass to. In this situation, the best decision for the player on the ball is to take a decisive shot, aiming to exploit any small gap or overpower the keeper.\n\nThe final frame shows the ball at H's feet, with defenders closing but not yet completely blocking a shot. This is a moment for a quick strike.\n\nANSWER: SHOOT"
+}

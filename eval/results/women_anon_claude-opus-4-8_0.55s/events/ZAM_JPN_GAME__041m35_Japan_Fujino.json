@@ -1,0 +1,53 @@
+{
+  "uid": "ZAM_JPN_GAME__041m35_Japan_Fujino",
+  "game": "ZAM_JPN_GAME",
+  "stratum": "low_vaep",
+  "minute": "41:35",
+  "answer": "C",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0071,
+  "V_optimal": 0.073,
+  "V_chance": 0.0091,
+  "pct_of_optimal": 0.097,
+  "skill": -0.032,
+  "regret": 0.0659,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0604,
+  "sd": 0.0239,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ZAM_JPN_GAME__041m35_Japan_Fujino/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__041m35_Japan_Fujino/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__041m35_Japan_Fujino/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__041m35_Japan_Fujino/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__041m35_Japan_Fujino/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__041m35_Japan_Fujino/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__041m35_Japan_Fujino/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__041m35_Japan_Fujino/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__041m35_Japan_Fujino/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ZAM_JPN_GAME__041m35_Japan_Fujino_masked.png",
+    "player_map": "eval/prepped_women/ZAM_JPN_GAME__041m35_Japan_Fujino_anon_map.png"
+  },
+  "options": {
+    "D": 0.0096,
+    "C": 0.0071,
+    "B": 0.0126,
+    "A": 0.0072,
+    "SHOOT": 0.0091
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this moment carefully.\n\n**Reading the situation:**\nThe gold star (on-ball player) is actually a RED circle at the top of the map (~x=23, y=62). Wait - the star is on a red opponent. Let me re-read. The star marks the player on the ball, and the map shows blue = on-ball team. The star is placed on a red circle, but functionally the star IS the ball carrier for team T.\n\nLooking at the frames, this is a fast break. The attacking team (blue - Japan) is racing toward the goal on the left (x=0). The ball carrier is high up near y=62.\n\n**Available blue teammates:** A, B, C, D\n- **B** (~x=21, y=53) - close, central, but surrounded by red (H right next to it)\n- **A** (~x=22, y=33) - deeper, near goal area, tightly marked by F, K, G\n- **C** (~x=25, y=28) - central, some space around, but N and M nearby\n- **D** (~x=27, y=42) - central midfield area, J right next to it (marked)\n\n**Reading the defence:**\nThe goalkeeper (E) is way out at x=4, y=33 - far to the left near the goal. The defence is scrambling back. In the run-up frames, Japan is breaking with numbers and the keeper is off her line/positioned oddly.\n\nLooking at the final frames, a Japanese player is running into the box on the right side of the frame (bottom right = deep toward goal). Player C is the most advanced central option with relative space, positioned to attack the goal.\n\n**Shooting?** The star is at ~x=23, about 23m from goal but very wide/high and heavily surrounded by red (E is the keeper far off but the angle is poor and there are defenders). Not a good shot.\n\n**Best pass:** B and D are both tightly marked. A is swarmed. C has the most separation and is driving centrally toward goal with the keeper out of position - this continues the momentum of the break into the space behind the scrambling defense.\n\nC is the runner attacking into the dangerous central zone with the keeper displaced.\n\nANSWER: C"
+}

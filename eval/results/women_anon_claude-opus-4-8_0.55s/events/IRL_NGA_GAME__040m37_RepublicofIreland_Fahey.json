@@ -1,0 +1,52 @@
+{
+  "uid": "IRL_NGA_GAME__040m37_RepublicofIreland_Fahey",
+  "game": "IRL_NGA_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:37",
+  "answer": "C",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0234,
+  "V_optimal": 0.0763,
+  "V_chance": 0.0243,
+  "pct_of_optimal": 0.307,
+  "skill": -0.017,
+  "regret": 0.0529,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0443,
+  "sd": 0.022,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey_masked.png",
+    "player_map": "eval/prepped_women/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey_anon_map.png"
+  },
+  "options": {
+    "A": 0.0301,
+    "B": 0.032,
+    "C": 0.0234,
+    "SHOOT": 0.0117
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=82, y=12, in a wide right position advancing into the attacking third.\n\nLet me read the situation:\n\n- The ball carrier is not close enough to the goal, and at a tight angle from wide right — a shot here (still ~25m out and angled) would be low percentage with defenders C and H right in front around the penalty spot.\n- Teammate B is at (~87, 38) but is tightly marked/surrounded by red E, and sits deep in a crowd of opponents. Risky pass into traffic.\n- Teammate A is at (~85, 6) — behind and wide of the ball carrier, essentially a safe recycle/support option going backward. Doesn't advance the attack.\n- Teammate C is at (~90, 31), inside the penalty area, centrally, near the penalty spot — but immediately next to red H, so it's a contested pass.\n\nLooking at the run-up frames: the black-shirted attacker (on-ball team is actually the darker kit here) is driving down the right, and the white defenders are recovering/back-tracking. Teammate C is the most advanced central option inside the box.\n\nHowever, C is marked closely by H. A pass into A keeps possession safely but is negative. The best value comes from feeding a runner into the box. Given C is central inside the area and the ball carrier can slide a ball across the top of the box, C is the highest-value forward option despite the marker — a first-time turn/shot chance.\n\nBut weighing giveaway risk: C is tightly covered. A is the clean, safe retention option to reset and switch play with numbers still building. Given the instruction \"without giving the ball away cheaply,\" and that C is contested while a shot is poor from this angle, the disciplined choice that keeps a promising attack alive is the secure pass.\n\nBetween advancing danger and safety, C offers a genuine goal threat centrally; the marker is level, not ahead. I'll back the forward, penetrating pass.\n\nANSWER: C"
+}

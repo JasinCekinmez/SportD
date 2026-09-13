@@ -1,0 +1,52 @@
+{
+  "uid": "USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman",
+  "game": "USA_NED_GAME",
+  "stratum": "medium_vaep",
+  "minute": "97:05",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0133,
+  "V_optimal": 0.0475,
+  "V_chance": 0.0208,
+  "pct_of_optimal": 0.28,
+  "skill": -0.28,
+  "regret": 0.0342,
+  "human_regret": 0.0203,
+  "beat_player": false,
+  "margin": 0.0334,
+  "sd": 0.0142,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__097m05_UnitedStates_Moyer-Rodman_anon_map.png"
+  },
+  "options": {
+    "A": 0.0082,
+    "B": 0.0133,
+    "C": 0.0141,
+    "SHOOT": 0.0475
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the defense and positioning:**\n\nFrom the player map, the on-ball player (gold star) is at approximately x=85, y=37, deep in the attacking third. Let me identify the key defensive positions:\n\n- D (red) is at roughly x=75, y=52 - high and left\n- E, F, I, K (red defenders) are clustered around x=82-90, y=38-44 - directly in and around the shooting zone\n- J (red) is at x=85, y=30 - slightly deeper\n\n**Available teammates:**\n- A (blue) at x=75, y=52 - overlapping high on the left, but appears to be in a similar advanced position\n- B (blue) at x=80, y=48 - secondary support, slightly deeper than A\n- C (blue) at x=75, y=30 - deeper, more withdrawn\n\n**Shot analysis:**\nThe on-ball player has multiple red defenders tightly packed around him (E, F, I, K form a dense cluster). A shot from this tight angle with such congestion would likely be:\n- Blocked by nearby defenders\n- Low quality given the narrow shooting angle\n- High risk of turnover\n\n**Pass options:**\n\n**Pass to A:** A is in an advanced position (x=75, y=52) but appears to be moving into a congested area where D is already positioned. This would likely result in a poor angle or being marked.\n\n**Pass to B:** B at (x=80, y=48) is in a semi-advanced position with some space around him. This could open up a secondary attacking opportunity.\n\n**Pass to C:** C at (x=75, y=30) is deeper and more withdrawn. This breaks forward momentum and moves laterally/backward.\n\n**The best choice:**\nGiven the defensive congestion immediately around the ball, a direct shot is low-probability. **Pass to B** offers the best balance: B has some space and remains in an advanced position to create a clearer shooting opportunity or further attacking chance. B is also positioned to potentially play a cut-back or find shooting space.\n\nANSWER: B"
+}

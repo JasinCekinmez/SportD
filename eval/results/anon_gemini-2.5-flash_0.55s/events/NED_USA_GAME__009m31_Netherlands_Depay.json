@@ -1,0 +1,43 @@
+{
+  "uid": "NED_USA_GAME__009m31_Netherlands_Depay",
+  "game": "NED_USA_GAME",
+  "stratum": "low_vaep",
+  "minute": "9:31",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1407,
+  "V_optimal": 0.1407,
+  "V_chance": 0.0536,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0798,
+  "sd": 0.0536,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/NED_USA_GAME__009m31_Netherlands_Depay_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/NED_USA_GAME__009m31_Netherlands_Depay_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__009m31_Netherlands_Depay_anon_map.png"
+  },
+  "options": {
+    "A": 0.0155,
+    "B": 0.0358,
+    "C": 0.0149,
+    "D": 0.0609,
+    "SHOOT": 0.1407
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a promising position just inside the penalty area, slightly to the left of the central axis.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The player is approximately 15-18 meters from goal. While there are several red defenders (G, H, I, K, L) in the box, none are directly between the gold star and the goal at the precise moment of the decision. Player F is closing in from behind/to the side, but the shooting lane appears open. A well-placed shot from this distance and angle could be a direct attempt on goal. The goalkeeper is the primary obstacle. Given the proximity and the relatively clear path, this is a viable option to score immediately.\n\n2.  **PASS to A:** Teammate A is positioned deeper and slightly to the left, inside the box. However, A is closely marked by opponent J. A pass to A would likely be intercepted or put A under immediate pressure, making a subsequent shot difficult or a loss of possession highly probable. This does not create a better scoring chance.\n\n3.  **PASS to C:** Teammate C is very wide on the right flank and quite deep, almost on the edge of the attacking third. A pass to C would take the ball away from the central danger area and would require C to then dribble or cross, restarting the attacking sequence from a less threatening position. This does not offer an immediate scoring opportunity.\n\n**Conclusion:**\nConsidering the immediate goal of scoring soon without giving the ball away cheaply, the gold star's position is the most threatening. Neither A nor C are in better positions, and a pass to A is risky due to marking, while a pass to C takes the ball away from goal. Therefore, taking a shot is the most direct and potentially effective action.\n\nANSWER: SHOOT"
+}

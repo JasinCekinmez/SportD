@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_SWE_GAME__049m10_Sweden_Asllani",
+  "game": "ESP_SWE_GAME",
+  "stratum": "high_vaep",
+  "minute": "49:10",
+  "answer": "B",
+  "astar": "A",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0251,
+  "V_optimal": 0.0558,
+  "V_chance": 0.0284,
+  "pct_of_optimal": 0.45,
+  "skill": -0.119,
+  "regret": 0.0307,
+  "human_regret": 0.0315,
+  "beat_player": true,
+  "margin": 0.0243,
+  "sd": 0.0133,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__049m10_Sweden_Asllani/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__049m10_Sweden_Asllani/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__049m10_Sweden_Asllani/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__049m10_Sweden_Asllani/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__049m10_Sweden_Asllani/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__049m10_Sweden_Asllani/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__049m10_Sweden_Asllani/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__049m10_Sweden_Asllani_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__049m10_Sweden_Asllani_anon_map.png"
+  },
+  "options": {
+    "E": 0.013,
+    "D": 0.0138,
+    "C": 0.0315,
+    "B": 0.0251,
+    "A": 0.0558,
+    "SHOOT": 0.031
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**READING THE SITUATION:**\n\nFrom the player map, the on-ball player (gold star) is positioned around x=10m, y=57m - in the left side of the attacking third, quite advanced.\n\n**DEFENSIVE SHAPE:**\nThe red opponents are clustered around their defensive box on the left side:\n- F is at approximately (5, 35)\n- H at (10, 43)\n- I at (10, 38)\n- K at (15, 30)\n- N at (20, 42)\n\nThe defense is compressed and concentrated on the left flank where the ball is.\n\n**BLUE TEAM POSITIONING:**\n- A at approximately (10, 53)\n- B at (8, 63)\n- L at (12, 62)\n- M at (13, 60)\n- G at (12, 55)\n\nMost dangerous teammates are clustered nearby but the tightest defensive pressure is here on the left side.\n\n**ANALYSIS OF OPTIONS:**\n\n**SHOOT:** The player is at x=10, quite far from goal (x=0). While advanced, this is still 10+ meters from goal at an angle. The shot would likely be blocked by the congested defense (H and I are well-positioned to block).\n\n**PASSING OPTIONS:**\n- **B** (top left): Appears to be in space in the upper portion, but moving backwards/laterally doesn't create immediate danger\n- **A** (below, ~10, 53): Relatively close but not creating a clear attacking opportunity\n- **G** (around 12, 55): Similar positioning to A\n- **M & L** (upper right area, around 13, 60): These are the most advanced forward positions and appear to have space away from the congested left-side defense\n\nThe key insight: The defense is heavily concentrated on the left where the ball carrier is. **The right side of the field (from the attacking perspective) appears relatively open**, particularly toward teammates M and L who are in advanced positions.\n\n**BEST PLAY:**\nA pass to **B** or toward the right side opens up the play away from defensive congestion. **B** at the upper left has space and could create a crossing opportunity or better attacking position. However, looking more carefully at the run-up frames, the movement suggests switching play to create width.\n\nGiven the advanced positions and the opening on the right, **B** appears best positioned to receive and continue the attack with space to operate.\n\nANSWER: B"
+}

@@ -1,0 +1,43 @@
+{
+  "uid": "AUS_FRA_GAME__059m11_Australia_Fowler",
+  "game": "AUS_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "59:11",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.104,
+  "V_optimal": 0.1645,
+  "V_chance": 0.1127,
+  "pct_of_optimal": 0.632,
+  "skill": -0.167,
+  "regret": 0.0605,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0163,
+  "sd": 0.04,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_FRA_GAME__059m11_Australia_Fowler_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__059m11_Australia_Fowler_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__059m11_Australia_Fowler_anon_map.png"
+  },
+  "options": {
+    "A": 0.0623,
+    "B": 0.104,
+    "C": 0.0843,
+    "D": 0.1482,
+    "SHOOT": 0.1645
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a tight spot inside the penalty area on the right side.\n1.  **Shooting:** The angle to the goal is quite acute, and several red defenders (L, M, K, J) are converging or already positioned to block a shot. The goalkeeper also has a good line of sight. A shot from this position has a low probability of success and is likely to be blocked.\n2.  **Pass to A:** Player A is wide right and high up the pitch. A pass to A would take the ball away from the goal and reduce the immediate scoring threat.\n3.  **Pass to D:** Player D is deeper in the box, near the goal line, and somewhat marked by opponent I. A pass to D would be a difficult cutback and might not lead to a clear shooting opportunity.\n4.  **Pass to F:** Player F is very close to the gold star, but slightly behind her and obscured by defenders L and M. This pass is unlikely to open up a good chance.\n5.  **Pass to B:** Player B is centrally located, just inside the penalty spot area, and crucially, *unmarked*. A short, incisive pass from the gold star to B would put B in a prime shooting position directly in front of the goal, with a much better angle and clear sight of the goal. This creates a high-probability scoring opportunity.\n6.  **Pass to C:** Player C is also centrally located and unmarked, similar to B, slightly further to the left. A pass to C would also be a very good option, creating a similar high-probability chance.\n\nComparing B and C, both are excellent options. B appears to be slightly more directly in front of the goal relative to the pass path, giving her a fractionally better angle for an immediate shot, and appears to have a slightly less obstructed immediate path. Both would be excellent, but B is marginally superior in terms of creating the most direct and clear scoring chance.\n\nANSWER: B"
+}

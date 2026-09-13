@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_CAN_GAME__093m28_Belgium_Bruyne",
+  "game": "BEL_CAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "93:28",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0182,
+  "V_optimal": 0.068,
+  "V_chance": 0.0357,
+  "pct_of_optimal": 0.268,
+  "skill": -0.541,
+  "regret": 0.0498,
+  "human_regret": 0.0453,
+  "beat_player": false,
+  "margin": 0.028,
+  "sd": 0.0169,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__093m28_Belgium_Bruyne_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__093m28_Belgium_Bruyne_anon_map.png"
+  },
+  "options": {
+    "A": 0.0182,
+    "B": 0.0219,
+    "C": 0.0304,
+    "D": 0.0399,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Defensive Shape & Positioning\n\nLooking at the player map:\n- The on-ball player (gold star, labeled C) is at approximately x=90, y=40 - very close to the right sideline, near the opponent's goal\n- Opponent's goal line is at x=105\n- The defense is clustered around the ball carrier with defenders E, G, J very close by\n\n## Offensive Options\n\n**Teammate positions:**\n- **A** (x≈75, y≈47): Deeper, more central. Not in immediate scoring position\n- **B** (x≈85, y≈53): Higher up the pitch but wider/more isolated\n- **C** (x≈90, y≈40): The ball carrier himself\n- **D** (x≈92, y≈43): Extremely close, nearby teammate\n- **L** (x≈95, y≈36): Far right, very close to sideline\n\n## Defensive Pressure\n\nDefenders E, G, and J are tightly marking around the ball. The space is extremely congested in this zone near the goal. The player is very close to the goal line (only ~15m from x=105).\n\n## Shot Assessment\n\nFrom x=90, y=40, at this tight angle near the corner of the goal box:\n- A shot here would be from a very narrow angle\n- The goalkeeper is positioned and defended\n- The distance is still ~15m from goal\n- Extremely low conversion probability from this tight, congested angle\n\n## Pass Assessment\n\n**To D:** D is the closest teammate in a reasonable position to receive - he's immediately nearby at x≈92, y≈43. However, he appears to be in a similarly congested area with defenders around him.\n\n**To A:** A is in a more central, slightly deeper position where he might have a touch more space and a clearer shooting opportunity than the current player.\n\n**To B:** B is higher and wider, potentially offside or out of immediate play development.\n\n## Recommendation\n\nGiven the extreme congestion, tight angle, and proximity to goal line, **passing to A** provides the best path forward. A is in a more central position (x≈75) with slightly more space to receive and shoot, rather than attempting a shot from the corner with multiple defenders in close proximity.\n\nANSWER: A"
+}

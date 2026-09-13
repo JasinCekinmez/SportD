@@ -1,0 +1,43 @@
+{
+  "uid": "ENG_FRA_GAME__054m44_France_Rabiot",
+  "game": "ENG_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "54:44",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0533,
+  "V_optimal": 0.0533,
+  "V_chance": 0.0182,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0334,
+  "sd": 0.0214,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_FRA_GAME__054m44_France_Rabiot_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_FRA_GAME__054m44_France_Rabiot_masked.png",
+    "player_map": "eval/prepped/ENG_FRA_GAME__054m44_France_Rabiot_anon_map.png"
+  },
+  "options": {
+    "D": 0.0036,
+    "C": 0.0199,
+    "B": 0.0036,
+    "A": 0.0104,
+    "SHOOT": 0.0533
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a highly dangerous position, just inside the penalty area and relatively central. This is a prime shooting zone.\n\nLet's evaluate the passing options:\n*   **Pass to A or B:** Both players A and B are tightly marked by opponent G, who is positioned between them and the ball-carrier. A pass to either A or B carries a very high risk of interception or immediate loss of possession upon receiving the ball, making it unlikely to lead to a goal-scoring opportunity.\n*   **Pass to C:** Player C is very deep in midfield, far from the goal. A pass to C would relieve pressure but would completely reset the attack and remove the team from a dangerous scoring position. It would not help the team \"score soon.\"\n*   **Pass to D:** Player D is wide on the left wing, outside the box, and a significant distance from the ball-carrier. While D has some space, passing to D would require a long, cross-field pass, taking the ball away from the immediate goal threat and adding several steps before a shot could be attempted.\n\nNow, let's consider **SHOOTING**:\nThe player on the ball is well-positioned, inside the penalty area, with a decent angle to the goal. Opponent F is closing in from the player's immediate right, but a quick shot could be released before F can fully block it. The directness to goal from this position makes it the highest-value option for scoring soon. All passing options are either too risky due to tight marking or too far from the goal to be considered a strong immediate scoring threat.\n\nTherefore, given the excellent shooting position and the lack of viable passing options that would lead to a better scoring chance, the player should take a shot.\n\nANSWER: SHOOT"
+}

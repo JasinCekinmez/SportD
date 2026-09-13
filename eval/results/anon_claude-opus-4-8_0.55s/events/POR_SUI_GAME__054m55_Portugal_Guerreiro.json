@@ -1,0 +1,53 @@
+{
+  "uid": "POR_SUI_GAME__054m55_Portugal_Guerreiro",
+  "game": "POR_SUI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "54:55",
+  "answer": "C",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1719,
+  "V_optimal": 0.1719,
+  "V_chance": 0.134,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0167,
+  "beat_player": true,
+  "margin": 0.0167,
+  "sd": 0.0312,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__054m55_Portugal_Guerreiro_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__054m55_Portugal_Guerreiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.082,
+    "B": 0.1512,
+    "C": 0.1719,
+    "D": 0.1097,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation in the penalty box.\n\n**Reading the situation:**\n- The gold star player is on the ball at approximately x=98, y=39, near the top-right of the penalty area, at a tight angle to the goal.\n- The goalkeeper (visible in orange) has come off his line and is positioned to cover the near angle.\n- There are multiple red defenders (O) tightly packed around: F, A, J, I are all close to goal.\n\n**Evaluating the teammates:**\n- **A** (x=87, y=25): Deep and wide, trailing the play. Safe but not dangerous - passing backward loses the momentum of the attack.\n- **B** (x=93, y=37): Just behind the star, marked closely by defender F. Congested area.\n- **C** (x=94, y=32): Central, in the heart of the box around the penalty spot, but surrounded by defenders G, D area. Some traffic.\n- **D** (x=97, y=29): Very close to goal, central, but defender G is right on top of him and I is nearby. Tightly marked.\n\n**The shot assessment:**\nFrom the star's position, the angle is tight (near the byline/corner of the six-yard region), and the goalkeeper has narrowed the angle well by coming out. Shooting from here into a covered near post is low percentage.\n\n**Best choice:**\nLook at C - positioned centrally around the penalty spot. A cutback/square pass to C puts a teammate in a prime central shooting position facing goal, with the keeper already committed toward the near side. This is the classic high-value cutback. While there's some traffic, C is in the most dangerous central pocket where a clean strike would find a keeper out of position.\n\nC beats the shot (bad angle, keeper set) and beats A (backward, no threat) and D (too tightly marked and too close to keeper).\n\nANSWER: C"
+}

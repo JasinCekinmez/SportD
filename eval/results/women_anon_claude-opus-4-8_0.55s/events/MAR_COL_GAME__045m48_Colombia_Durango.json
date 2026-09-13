@@ -1,0 +1,52 @@
+{
+  "uid": "MAR_COL_GAME__045m48_Colombia_Durango",
+  "game": "MAR_COL_GAME",
+  "stratum": "high_vaep",
+  "minute": "45:48",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0343,
+  "V_optimal": 0.0811,
+  "V_chance": 0.0474,
+  "pct_of_optimal": 0.423,
+  "skill": -0.389,
+  "regret": 0.0468,
+  "human_regret": 0.0584,
+  "beat_player": true,
+  "margin": 0.031,
+  "sd": 0.0187,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/MAR_COL_GAME__045m48_Colombia_Durango/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__045m48_Colombia_Durango/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__045m48_Colombia_Durango/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__045m48_Colombia_Durango/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__045m48_Colombia_Durango/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__045m48_Colombia_Durango/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__045m48_Colombia_Durango/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__045m48_Colombia_Durango/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__045m48_Colombia_Durango_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__045m48_Colombia_Durango_anon_map.png"
+  },
+  "options": {
+    "D": 0.0348,
+    "C": 0.0343,
+    "B": 0.0366,
+    "A": 0.0502,
+    "SHOOT": 0.0811
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this crowded penalty box situation.\n\n**Reading the scene:**\n- This is a corner/set-piece situation with the ball played into a very congested box near the corner of the penalty area.\n- The gold star (on-ball player) is at roughly x=19, y=34, surrounded by red opponents (A is a teammate but B, I are red nearby, and F, H, J, G cluster around).\n- The attacking team goes RIGHT to LEFT toward x=0.\n\n**Teammate options:**\n- **A** (x=16, y=33): Extremely close to the star but surrounded by red defenders (G, I, B all adjacent). Passing here just gives it into a crowd - high turnover risk.\n- **B** (x=18, y=31): Immediately adjacent, also swarmed by reds. Very risky.\n- **C** (x=20, y=23): Sitting back, in space, no red defenders near him. He's a bit deeper but has a clear line and time on the ball.\n- **D** (x=24, y=35): Behind the star (further from goal), has red O nearby but reasonably open.\n\n**Assessment:**\nThe star is in a heavy traffic jam of red defenders. Shooting is not viable - too many bodies (I, B, A cluster) block any path, and the goalkeeper is at the far post.\n\nPasses to A or B just recycle into the crowd - immediate pressure and likely turnover. \n\nD is behind (away from goal) and covered somewhat by O.\n\n**C is the clear choice**: he's isolated in space at y=23, no red defenders within reach, giving him time to control and pick a cross or shot. It escapes the congestion and keeps possession safely while opening a new attacking angle.\n\nANSWER: C"
+}

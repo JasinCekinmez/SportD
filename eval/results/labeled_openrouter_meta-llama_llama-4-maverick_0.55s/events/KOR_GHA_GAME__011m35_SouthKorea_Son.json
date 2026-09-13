@@ -1,0 +1,53 @@
+{
+  "uid": "KOR_GHA_GAME__011m35_SouthKorea_Son",
+  "game": "KOR_GHA_GAME",
+  "stratum": "high_vaep",
+  "minute": "11:35",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0602,
+  "V_optimal": 0.0602,
+  "V_chance": 0.0294,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.033,
+  "beat_player": true,
+  "margin": 0.033,
+  "sd": 0.0151,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/KOR_GHA_GAME/high_vaep/labeled_image/011m35_SouthKorea_Son.png",
+    "player_map": "annotation_videos/KOR_GHA_GAME/high_vaep/labeled_image/011m35_SouthKorea_Son.png"
+  },
+  "options": {
+    "A": 0.0273,
+    "B": 0.0109,
+    "C": 0.0272,
+    "D": 0.0215,
+    "SHOOT": 0.0602
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player with the gold dot is in possession of the ball. The task is to decide whether this player should pass to one of his teammates (A, B, C, D) or shoot.\n\n2. **Analyzing the RUN-UP**: The sequence of 9 still frames provides a chronological view of the moments leading up to the decision point. Observing these frames:\n   - The player with the gold dot (C) receives the ball and is moving towards the goal.\n   - The defenders are trying to close in on him, but he has some space initially.\n   - As he approaches the penalty area, defenders start to converge.\n\n3. **Examining the LABELED FRAME**: At the exact moment of the decision, the player on the ball (C) is positioned relatively centrally, just outside the penalty area. The labeled frame shows:\n   - The positions of teammates (A, B, D) and opponents.\n   - Teammate A is quite far from the player on the ball and is not in a more advantageous position.\n   - Teammate B is closer but is being marked by an opponent.\n   - Teammate D is near the goal but appears to be in an offside position or at least not clearly ahead of the defenders.\n\n4. **Assessing Options**:\n   - **PASS to A**: A is quite far away and doesn't seem to be in a better position to create a scoring opportunity immediately.\n   - **PASS to B**: B is being closely marked, making this pass risky as it could be intercepted.\n   - **PASS to D**: D is near the goal but is likely offside or not significantly ahead of the defenders, which could result in an offside call or not provide a clear advantage.\n   - **SHOOT**: The player on the ball (C) has a relatively clear path to the goal, with some space to maneuver. Shooting could be a viable option if the angle and distance are favorable.\n\n5. **Decision Making**: Given the positions and the dynamics observed in the RUN-UP and the LABELED FRAME, the best option appears to be shooting. The player on the ball has a reasonable distance from the goal and some space, suggesting that a shot could be effective. Passing to the available teammates either risks interception or doesn't significantly improve the scoring chance due to their positions or being offside.\n\nThe reasoning concludes that shooting is the most promising action as it utilizes the current advantageous position of the player on the ball without immediately giving away the ball to the opponents or risking an offside call.\n\nANSWER: SHOOT"
+}

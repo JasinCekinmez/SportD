@@ -1,0 +1,49 @@
+{
+  "uid": "GER_JPN_GAME__048m35_Germany_Gnabry",
+  "game": "GER_JPN_GAME",
+  "stratum": "high_vaep",
+  "minute": "48:35",
+  "answer": "B",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.214,
+  "V_optimal": 0.214,
+  "V_chance": 0.1677,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.067,
+  "beat_player": true,
+  "margin": 0.033,
+  "sd": 0.0304,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/GER_JPN_GAME__048m35_Germany_Gnabry/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/GER_JPN_GAME__048m35_Germany_Gnabry/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/GER_JPN_GAME__048m35_Germany_Gnabry/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/GER_JPN_GAME__048m35_Germany_Gnabry/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/GER_JPN_GAME__048m35_Germany_Gnabry/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/GER_JPN_GAME__048m35_Germany_Gnabry/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped/GER_JPN_GAME__048m35_Germany_Gnabry_masked.png",
+    "player_map": "eval/prepped/GER_JPN_GAME__048m35_Germany_Gnabry_anon_map.png"
+  },
+  "options": {
+    "A": 0.1286,
+    "B": 0.214,
+    "C": 0.181,
+    "SHOOT": 0.147
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is at approximately x=102, y=43 — right on the goal line area, very close to the goal, but at an extremely tight angle from the right side of the goal. The player has just received/is near the ball in a chaotic scramble in front of goal.\n\nLooking at the shape: the keeper (visible in the frames) is scrambling/on the ground near the near post area. The scene is a goalmouth scramble after a saved shot.\n\nLet me assess the options:\n\n- **SHOOT**: From x=102, y=43, the angle is extremely tight. The keeper is down and there's a crowd of defenders (H, J, K clustered right around the ball). A shot from this angle with defenders packed in front is very likely to be blocked or has almost no goal to aim at.\n\n- **A**: at ~x=100, y=33, central in the six-yard box but completely surrounded by red defenders (D, F, G, I all clustered). Heavily marked.\n\n- **B**: at ~x=102, y=31, also in a dangerous central position, closer to the middle of the goal, with only red B nearby. B is more central and in front of goal with a better shooting angle.\n\n- **C**: at ~x=101, y=22, wider and further from goal, tighter angle on the other side, less immediately dangerous.\n\nThe best option is to pull the ball back to a central, better-angled teammate. B is positioned centrally in front of the goal (y=31, near the middle), which gives a far superior shooting angle than the star's tight position, and the keeper is displaced/down. A cutback to B in the central goalmouth is the highest-value action.\n\nANSWER: B"
+}

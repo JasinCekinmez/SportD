@@ -1,0 +1,51 @@
+{
+  "uid": "POR_USA_GAME__057m08_UnitedStates_Lavelle",
+  "game": "POR_USA_GAME",
+  "stratum": "low_vaep",
+  "minute": "57:08",
+  "answer": "E",
+  "astar": "A",
+  "human": "A",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0239,
+  "V_optimal": 0.0577,
+  "V_chance": 0.0384,
+  "pct_of_optimal": 0.414,
+  "skill": -0.749,
+  "regret": 0.0338,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0108,
+  "sd": 0.0151,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_USA_GAME__057m08_UnitedStates_Lavelle/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__057m08_UnitedStates_Lavelle/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__057m08_UnitedStates_Lavelle/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__057m08_UnitedStates_Lavelle/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__057m08_UnitedStates_Lavelle/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__057m08_UnitedStates_Lavelle/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__057m08_UnitedStates_Lavelle/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__057m08_UnitedStates_Lavelle/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__057m08_UnitedStates_Lavelle_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__057m08_UnitedStates_Lavelle_anon_map.png"
+  },
+  "options": {
+    "C": 0.0239,
+    "B": 0.025,
+    "A": 0.0577,
+    "SHOOT": 0.0469
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very tight, congested area near the penalty spot, surrounded by multiple opponents (red circles). The on-ball team is attacking from right to left, meaning the goal is to the left of the frame.\n\nLooking at the player map, the player on the ball is immediately surrounded. The closest teammates are A, B, and C, but they are all tightly packed and covered by defenders. Player A is directly behind the ball carrier and is being marked by a defender (G). Player B is to the left but is also under pressure from defenders (F and I). Player C is further back and is not in a position to receive a through ball or a simple pass.\n\nThe defenders are in a compact shape, with multiple players (G, F, I, and D) forming a wall around the ball carrier. There is no clear passing lane to any of the blue teammates. A pass to A, B, or C would likely be intercepted or result in a turnover, as the defenders are positioned to cut off all options.\n\nA shot from this position is not viable. The angle is blocked by defenders (F and I), and the shot would be a long-range attempt from a very tight space, with little chance of beating the goalkeeper. The goalkeeper is not visible, but the defensive shape suggests a high chance of a save or a block.\n\nThe best option is to pass to a teammate who is in space. Looking at the map, player E is the only teammate who is not immediately covered and is positioned to receive a pass. Player E is to the left of the ball carrier and is not under direct pressure from a defender. A pass to E would create space and allow the team to continue their attack.\n\nTherefore, the player on the ball should pass to E.\n\nANSWER: E"
+}

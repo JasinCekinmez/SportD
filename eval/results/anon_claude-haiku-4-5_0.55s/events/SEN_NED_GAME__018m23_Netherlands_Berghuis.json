@@ -1,0 +1,51 @@
+{
+  "uid": "SEN_NED_GAME__018m23_Netherlands_Berghuis",
+  "game": "SEN_NED_GAME",
+  "stratum": "medium_vaep",
+  "minute": "18:23",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 2,
+  "V_model": 0.0395,
+  "V_optimal": 0.0395,
+  "V_chance": 0.0206,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0059,
+  "beat_player": true,
+  "margin": 0.0377,
+  "sd": 0.0166,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SEN_NED_GAME__018m23_Netherlands_Berghuis/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__018m23_Netherlands_Berghuis/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__018m23_Netherlands_Berghuis/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__018m23_Netherlands_Berghuis/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__018m23_Netherlands_Berghuis/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__018m23_Netherlands_Berghuis/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__018m23_Netherlands_Berghuis/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__018m23_Netherlands_Berghuis/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__018m23_Netherlands_Berghuis/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__018m23_Netherlands_Berghuis/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/SEN_NED_GAME__018m23_Netherlands_Berghuis_masked.png",
+    "player_map": "eval/prepped/SEN_NED_GAME__018m23_Netherlands_Berghuis_anon_map.png"
+  },
+  "options": {
+    "A": 0.0017,
+    "SHOOT": 0.0395
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the Run-Up (Frames 1-10):**\nThe player on the ball (D) is moving left toward goal with the ball at his feet. He's carrying it forward dynamically, with defenders (E, G, A positioning themselves). The attacking team is building momentum in the final third.\n\n**Final Frame Analysis:**\n- Player D (gold star) is in the left side of the box, roughly 17-20m from goal\n- Teammate A is available on the left wing area\n- Multiple opponents (B, E, G, A marked in red) are positioned around the box\n- The goalkeeper is in position\n\n**Positional Map Analysis:**\nLooking at the top-down view:\n- D is at approximately (17, 47) - deep in the left side of the attacking third\n- Opponent A is at (32, 57) - high up and potentially blocking passing lanes\n- Opponent E is at (27, 52) - covering central areas\n- Opponent G is at (35, 57) - further back\n- Opponent B is on the far left flank at (5, 37)\n- Teammate A is marked, but based on the layout, appears to be off-camera or in a limited space\n\n**Decision Logic:**\n\nFrom this tight position with the ball at his feet, D has:\n1. **SHOOT**: D is approximately 17-20m from goal on the left side. This is within shooting range. The angle is acute but shootable. Given the congestion of defenders around him, a shot could beat the goalkeeper or find a deflection.\n\n2. **PASS to A**: Teammate A's position is unclear/limited based on the defensive setup. The pass would likely be backwards or lateral with multiple defenders in between.\n\n**Why SHOOT wins:**\n- D has space and momentum to get a shot off\n- He's in the critical attacking phase with the ball under control\n- The defensive line is concentrated but not perfectly organized to block a shot\n- A pass to A appears to lose attacking momentum and territory\n- From this distance and angle, even a deflected shot has decent chance of creating danger or scoring\n\nANSWER: SHOOT"
+}

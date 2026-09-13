@@ -1,0 +1,42 @@
+{
+  "uid": "ESP_SWE_GAME__060m24_Spain_Ferrer",
+  "game": "ESP_SWE_GAME",
+  "stratum": "low_vaep",
+  "minute": "60:24",
+  "answer": null,
+  "astar": "B",
+  "human": "B",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0099,
+  "V_optimal": 0.1098,
+  "V_chance": 0.022,
+  "pct_of_optimal": 0.09,
+  "skill": -0.138,
+  "regret": 0.0999,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0816,
+  "sd": 0.0357,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_SWE_GAME__060m24_Spain_Ferrer_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__060m24_Spain_Ferrer_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__060m24_Spain_Ferrer_anon_map.png"
+  },
+  "options": {
+    "A": 0.0099,
+    "B": 0.0248,
+    "C": 0.0252,
+    "SHOOT": 0.0282
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (I, gold star) is in a very wide and deep position, almost on the goal line. This makes a direct shot from their current position a very low-percentage attempt due to the extremely tight angle. It would likely hit the side netting, be blocked by the defender closing in (O, K), or saved by the goalkeeper. The primary objective is to create a good scoring opportunity without giving the ball away cheaply.\n\nLet's analyze the passing options:\n\n*   **PASS to C:** Teammate C is in a prime scoring position, very close to the goal. However, C is tightly marked by opponent J, and opponent K is also in the immediate vicinity, making a pass to C extremely risky and highly likely to be intercepted. The reward is high, but the risk of losing possession is too great.\n\n*   **PASS to A:** Teammate A is positioned further out, outside the penalty area, and is marked by opponent D. A pass to A would be a long diagonal ball across the congested penalty area. This pass carries a moderate risk of interception and takes the ball away from the immediate goal-scoring zone, potentially slowing down the attack.\n\n*   **PASS to B:** Teammate B is located inside the penalty area, slightly deeper and more central than player I. While there are opponents nearby (O, K, E), the direct passing lane from I to B appears to be the clearest among the three options. Opponent K is closing down on I but is not directly blocking the path to B. Opponent E is further back. A short, diagonal pass to B would put B in a better shooting position than I, with a more open angle to the goal. From there, B could take a shot, or look to cut back for another teammate (like F or G who are also inside the box) if a better opportunity arises. This option balances a reasonable chance of creating a scoring opportunity with a lower risk of losing possession compared to the other options.\n\nConsidering the tight angle for player I, the excellent marking on C, and the distance/risk of the pass to A, the most effective action to score soon without giving the ball away cheaply is to pass to B.\n\nThe final answer is $\\boxed{B}$"
+}

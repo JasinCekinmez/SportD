@@ -1,0 +1,52 @@
+{
+  "uid": "POL_KSA_GAME__086m25_SaudiArabia_Al-Obood",
+  "game": "POL_KSA_GAME",
+  "stratum": "low_vaep",
+  "minute": "86:25",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0381,
+  "V_optimal": 0.0869,
+  "V_chance": 0.0545,
+  "pct_of_optimal": 0.438,
+  "skill": -0.508,
+  "regret": 0.0488,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0483,
+  "sd": 0.0243,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood_masked.png",
+    "player_map": "eval/prepped/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood_anon_map.png"
+  },
+  "options": {
+    "B": 0.0381,
+    "A": 0.0386,
+    "SHOOT": 0.0869
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is right in front of goal, very close to the goal line on the left side, surrounded by defenders (C, G, E, F, H all in the immediate vicinity).\n\nLet me read the situation from the frames and map:\n\n- The gold star is essentially inside the six-yard area, deep near the goal line, with a very tight angle to goal.\n- Multiple red defenders (C, G, E, H, F) are clustered around him, including the goalkeeper area.\n- Teammate A is close, at roughly (5, 30), also crowded by defenders F, E, H — heavily marked and in a congested zone.\n- Teammate B is at (14, 51), open in space near the top of the box on the opposite side, with no red circles nearby.\n\nFrom the final frames, we can see the attacker has cut the ball back / is pulling it back from the byline. Shooting from this extremely tight angle with a wall of defenders and the keeper set is very low percentage — the goal is almost fully screened.\n\nPassing to A is dangerous — A is surrounded and any loose touch in that congested six-yard box invites a turnover or block.\n\nTeammate B is completely unmarked, arriving at the edge of the box in a central-ish position with a clean look at goal if the ball is laid back. This is the classic cut-back to a free runner — the highest-value option, giving a much better shooting angle than the star currently has.\n\nThe cut-back to B beats the shot (bad angle, blocked) and beats the pass to A (marked, congested).\n\nANSWER: B"
+}

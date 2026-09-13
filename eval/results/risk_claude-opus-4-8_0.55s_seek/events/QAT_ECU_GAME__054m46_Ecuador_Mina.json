@@ -1,0 +1,51 @@
+{
+  "uid": "QAT_ECU_GAME__054m46_Ecuador_Mina",
+  "game": "QAT_ECU_GAME",
+  "stratum": "high_vaep",
+  "minute": "54:46",
+  "answer": "B",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0565,
+  "V_optimal": 0.1252,
+  "V_chance": 0.0902,
+  "pct_of_optimal": 0.451,
+  "skill": -0.961,
+  "regret": 0.0687,
+  "human_regret": 0.0364,
+  "beat_player": false,
+  "margin": 0.0364,
+  "sd": 0.0243,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__054m46_Ecuador_Mina_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__054m46_Ecuador_Mina_anon_map.png"
+  },
+  "options": {
+    "B": 0.0565,
+    "A": 0.1252,
+    "SHOOT": 0.0888
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is inside the penalty area, close to goal (around x=27, y=27), with the keeper visible on the far side of the goal. Let me read the situation.\n\nThe player on the ball has just carried into the box. The defenders (D, E, F, C) are collapsing around him, but he's at a very tight angle and surrounded. Let me consider the options.\n\n**Shooting:** He's at x≈27, quite close to goal, but at a narrowing angle with defenders D, E, F immediately in front blocking the near-post shot. The keeper is positioned. A shot from here would be blocked or from a poor angle — low percentage.\n\n**Teammate A:** Positioned at roughly x=15, y=36 — this is central, right in front of goal, closer to the goal line and better angled. However, A is surrounded by red defenders (C, F, E nearby). Still, A is in a prime central finishing position if the ball can be slipped through.\n\n**Teammate B:** At x=22, y=40 — further out, more central-right, in space with fewer immediate defenders around, arriving into the box.\n\nLooking at the final frame and map, the on-ball player is at a dead angle jammed against defenders. Teammate A is central in the six-yard area zone — a cutback/square ball to A puts a teammate in front of an open goal-mouth. The danger is the cluster of defenders around A. Teammate B is arriving with more space and time, in a central pocket, able to strike first-time.\n\nGiven A is tightly marked and the passing lane to A runs through defenders E and F, while B is more open and arriving into a dangerous central zone for a shot, the higher-value clean option is the cutback to B who has space to attack the ball.\n\nANSWER: B"
+}

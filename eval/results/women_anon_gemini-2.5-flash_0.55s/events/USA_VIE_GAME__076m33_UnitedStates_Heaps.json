@@ -1,0 +1,43 @@
+{
+  "uid": "USA_VIE_GAME__076m33_UnitedStates_Heaps",
+  "game": "USA_VIE_GAME",
+  "stratum": "medium_vaep",
+  "minute": "76:33",
+  "answer": "SHOOT",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.1624,
+  "V_optimal": 0.1651,
+  "V_chance": 0.1276,
+  "pct_of_optimal": 0.984,
+  "skill": 0.928,
+  "regret": 0.0027,
+  "human_regret": 0.0027,
+  "beat_player": false,
+  "margin": 0.0027,
+  "sd": 0.0335,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/USA_VIE_GAME__076m33_UnitedStates_Heaps_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/USA_VIE_GAME__076m33_UnitedStates_Heaps_masked.png",
+    "player_map": "eval/prepped_women/USA_VIE_GAME__076m33_UnitedStates_Heaps_anon_map.png"
+  },
+  "options": {
+    "A": 0.086,
+    "B": 0.0907,
+    "C": 0.134,
+    "D": 0.1651,
+    "SHOOT": 0.1624
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a prime central position inside the penalty box, approximately at the penalty spot.\n\nLet's analyze the options:\n\n1.  **SHOOT:** The player is in an excellent scoring zone. The goalkeeper is slightly off their line, coming out to narrow the angle. While there are two red defenders (E and F) between the star and the goal, they are not directly in line to block a shot aimed at the corners. A quick, powerful, or well-placed shot could beat the converging defenders and the advancing goalkeeper. This is the most direct route to goal.\n\n2.  **PASS to A:** Teammate A is to the left and slightly behind the player on the ball, still within the box. However, red defender E is very close to A, making a pass to A risky and potentially blocked. Even if A receives the ball, E would be able to close down quickly, and A's angle to goal is not significantly better than the star's.\n\n3.  **PASS to B:** Teammate B is far to the right and outside the penalty area. Passing to B would move the ball away from the immediate danger zone and a scoring opportunity, reducing the chance of scoring quickly.\n\n4.  **PASS to C:** Teammate C is deep inside the box, almost on the goal line to the left of the goal. C is tightly marked by red defender H, and the angle to shoot is extremely tight, bordering on impossible. This pass would be very difficult to execute and unlikely to result in a goal.\n\n5.  **PASS to D:** Teammate D is also deep inside the box, near the goal line to the right. D is closely marked by red defender G, and similar to C, the angle is very tight. This pass is also high-risk and low-reward.\n\n**Conclusion:** The player on the ball is in the most advantageous position. While there are defenders, they are converging, and a quick shot could exploit the space available. The other teammates are either in worse positions (B), tightly marked in poor angles (C, D), or in a position that doesn't significantly improve the scoring chance compared to the star's own shot (A). Given the central location and proximity to goal, taking a shot is the best option to score soon without giving the ball away cheaply.\n\nANSWER: SHOOT"
+}

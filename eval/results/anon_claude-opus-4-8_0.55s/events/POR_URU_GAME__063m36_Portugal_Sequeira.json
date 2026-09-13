@@ -1,0 +1,52 @@
+{
+  "uid": "POR_URU_GAME__063m36_Portugal_Sequeira",
+  "game": "POR_URU_GAME",
+  "stratum": "high_vaep",
+  "minute": "63:36",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0426,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0567,
+  "pct_of_optimal": 0.274,
+  "skill": -0.143,
+  "regret": 0.1126,
+  "human_regret": 0.1436,
+  "beat_player": true,
+  "margin": 0.1126,
+  "sd": 0.055,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__063m36_Portugal_Sequeira_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__063m36_Portugal_Sequeira_anon_map.png"
+  },
+  "options": {
+    "A": 0.0116,
+    "B": 0.0175,
+    "C": 0.0426,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation in the penalty box.\n\n**Reading the situation:**\n- The gold star (ball carrier) is central, around x=93, y=32, right at the edge of the six-yard area area/inside the box\n- The star is surrounded by red defenders: H, I, J are packed tightly to the right (goal side), G is above, F is high\n- The final frames show a chaotic scramble in the box with the ball loose/bouncing near goal\n\n**Teammate options:**\n- **A** (x=88, y=27): behind and to the left of the star, trailing the play, surrounded by defender D. A backward pass loses the attacking momentum.\n- **B** (x=90, y=33): slightly behind and left, in space near the penalty spot. This is a supporting option but faces away from goal.\n- **C** (x=101, y=30): furthest forward, right in the goalmouth, closest to the goal line. C is very close to the net.\n\n**Analysis:**\nThe star is heavily surrounded by three defenders (H, I, J) blocking the direct route to goal and any clean shot. A shot from here would likely be blocked by the wall of red defenders immediately goal-side.\n\nTeammate **C** is positioned right in front of goal (x=101), in the most dangerous scoring position. The frames show the ball spilling into that six-yard chaos where a Portugal player is sliding in to finish. C is essentially at the far post/goalmouth — a pass or ball played into that zone gives the best chance of a tap-in.\n\nGiven the star is smothered and cannot shoot cleanly, and C is the player closest to goal in the prime scoring area, the ball should go to C.\n\nANSWER: C"
+}

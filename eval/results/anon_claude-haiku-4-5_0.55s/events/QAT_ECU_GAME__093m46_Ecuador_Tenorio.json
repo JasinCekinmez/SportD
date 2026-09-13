@@ -1,0 +1,52 @@
+{
+  "uid": "QAT_ECU_GAME__093m46_Ecuador_Tenorio",
+  "game": "QAT_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "93:46",
+  "answer": "D",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0105,
+  "V_optimal": 0.0913,
+  "V_chance": 0.0415,
+  "pct_of_optimal": 0.115,
+  "skill": -0.622,
+  "regret": 0.0808,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0047,
+  "sd": 0.0297,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__093m46_Ecuador_Tenorio/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m46_Ecuador_Tenorio/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m46_Ecuador_Tenorio/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m46_Ecuador_Tenorio/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m46_Ecuador_Tenorio/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m46_Ecuador_Tenorio/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m46_Ecuador_Tenorio/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m46_Ecuador_Tenorio/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__093m46_Ecuador_Tenorio_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__093m46_Ecuador_Tenorio_anon_map.png"
+  },
+  "options": {
+    "D": 0.0105,
+    "C": 0.0467,
+    "B": 0.0291,
+    "A": 0.0866,
+    "SHOOT": 0.0345
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Run-Up Sequence:**\nThe attacking team (yellow) is building possession from the left side, moving the ball toward the goal on the left (x=0). The on-ball player (marked with gold star) is in a congested area near the left touchline, roughly at x=15, y=16.\n\n**Analyzing the Final Frame & Map:**\n- **Ball position**: x≈15, y≈16 (left side of pitch)\n- **Defenders nearby**: Multiple red players (J, E, H, I, K) are tightly packed around the ball\n- **Available passing options**:\n  - **A**: x≈5, y≈24 - deeper/wider to the left, away from goal\n  - **B**: x≈20, y≈9 - slightly forward but at field edge\n  - **C**: x≈15, y≈9 - deeper position, not advanced\n  - **D**: x≈32, y≈34 - most advanced player, moving into midfield space\n\n**Assessing the Space:**\n1. The area around the ball is extremely congested with defenders\n2. A SHOT from x=15 with defenders E, H, I blocking - very low probability, difficult angle, likely blocked or poor quality\n3. **D is the only player in an advanced attacking position** (x=32), moving into space away from the congested left side\n4. D has created separation from defenders and is moving toward the center/middle of the pitch where penetrative passes can be made\n5. Passing backward to A or C just recycles possession into pressure\n6. B at x=20 is only marginally forward and still trapped on the narrow left side\n\n**The Decision:**\nThe player must break out of this congested area. D is the sole outlet moving into progressive space. A pass to D creates numerical superiority in the next phase, gives the attacking team momentum toward goal, and avoids the immediate defensive pressure. This is a far better foundation for creating a goal-scoring chance than a blocked shot or recycled possession.\n\nANSWER: D"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "POR_SUI_GAME__067m52_Switzerland_Xhaka",
+  "game": "POR_SUI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "67:52",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0242,
+  "V_optimal": 0.068,
+  "V_chance": 0.0325,
+  "pct_of_optimal": 0.356,
+  "skill": -0.233,
+  "regret": 0.0438,
+  "human_regret": 0.0304,
+  "beat_player": false,
+  "margin": 0.0304,
+  "sd": 0.0178,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__067m52_Switzerland_Xhaka_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__067m52_Switzerland_Xhaka_anon_map.png"
+  },
+  "options": {
+    "D": 0.0376,
+    "C": 0.0149,
+    "B": 0.0177,
+    "A": 0.0242,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Situation:**\n\nThe on-ball player (marked with gold star, appears to be player I) is in the left side of the opponent's penalty area, attacking left toward goal (x=0). Let me assess the defensive shape and available options.\n\n**Player Positions (from the map):**\n- **On ball (I):** Deep in the left side of the box, around (18, 25)\n- **A:** Very close to I, around (15, 20) - marked as teammate\n- **B:** Far back at (20, 10) - not useful for immediate attack\n- **C:** Far away at (20, 53) - out of play\n- **D:** Also far at (25, 37) - out of immediate danger/support\n- **Opponents:** E, G, H are all tightly clustered around the ball carrier. H is at (18, 40), G at (18, 31), creating a very congested area.\n\n**Defensive Analysis:**\nThe red defenders (E, G, H) have compressed tightly around the ball. This is a dangerous situation - the on-ball player is surrounded and boxed in. The ball is at close range (roughly 18m from goal), but there are multiple defenders between the ball and goal.\n\n**Shot Assessment:**\nFrom this angle and depth, with defenders tightly packed in front, a shot is extremely high-risk. The likelihood of it being blocked is very high, and even if it reaches the keeper, it's not from an ideal shooting position given the congestion.\n\n**Pass Options:**\n- **A:** Very close (2-3m away), in a similar congested area - not free\n- **B:** Far from the action, not positioned to receive effectively\n- **C:** Too far away, out of support\n- **D:** At (25, 37), roughly 15-18m from ball, but this pass would be backwards/sideways, away from goal\n\n**The Critical Issue:**\nThe on-ball player is trapped. All immediate passing options are either too congested or too far. However, looking at the sequence of frames, the most dangerous option is attempting a shot through traffic from this congested area.\n\n**Best Decision:**\nPass to **A** - the closest teammate. Though A is also in a tight space, a short pass can create a quick one-touch opportunity or reset the play to find better space. This maintains possession in a dangerous area rather than forcing a low-probability shot through packed defenders.\n\nActually, reconsidering: **B** is positioned deeper but available, creating space for a through ball or cutback option that avoids the immediate congestion.\n\nThe best play is the **short pass to A** to maintain momentum and create immediate danger, or **SHOOT** if the angle allows it despite congestion.\n\nGiven the extreme congestion and the lack of a clear shooting lane, the safest progression that keeps attacking momentum is:\n\n**ANSWER: A**"
+}

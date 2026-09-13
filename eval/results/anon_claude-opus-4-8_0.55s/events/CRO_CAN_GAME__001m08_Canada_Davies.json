@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_CAN_GAME__001m08_Canada_Davies",
+  "game": "CRO_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "1:08",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1139,
+  "V_optimal": 0.1139,
+  "V_chance": 0.0687,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0086,
+  "sd": 0.0424,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__001m08_Canada_Davies_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__001m08_Canada_Davies_anon_map.png"
+  },
+  "options": {
+    "C": 0.0105,
+    "B": 0.1053,
+    "A": 0.0449,
+    "SHOOT": 0.1139
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball is right in front of goal, inside the six-yard area area, having beaten the last line of defenders. Let me read the situation.\n\nFrom the final frame and the run-up: the attacker (star, #19) is level with the near defender, driving into the box with the goalkeeper coming off his line. The ball has just been played across / the attacker is bearing down on goal from a very close, central-left position.\n\nLooking at the map: the star is at roughly x=9, y=31 — that's essentially at the edge of the six-yard box, dead central to slightly toward the near side. The goalkeeper is out, and the only cover is defenders trailing behind (D is behind, near the goal-line; G, H, E are all recovering but level or behind the ball).\n\nTeammates:\n- A is at x~12, y~41 — behind/level, poorly placed and marked by G.\n- B is at x~12, y~33 — just behind the star, covered.\n- C is at x~26, y~32 — well behind play, out toward the arc, no advantage.\n\nNone of the passing options are ahead of the ball or in a better scoring position. Passing sideways or backwards here surrenders a golden one-on-one chance and lets defenders recover.\n\nThe star is inside the box with the keeper committed and defenders behind him. This is a clear shooting opportunity — the highest-value action by far.\n\nANSWER: SHOOT"
+}

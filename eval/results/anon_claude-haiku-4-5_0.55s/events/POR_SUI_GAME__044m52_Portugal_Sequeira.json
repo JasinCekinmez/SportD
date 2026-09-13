@@ -1,0 +1,49 @@
+{
+  "uid": "POR_SUI_GAME__044m52_Portugal_Sequeira",
+  "game": "POR_SUI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "44:52",
+  "answer": "B",
+  "astar": "C",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0094,
+  "V_optimal": 0.0427,
+  "V_chance": 0.0215,
+  "pct_of_optimal": 0.22,
+  "skill": -0.568,
+  "regret": 0.0333,
+  "human_regret": 0.0187,
+  "beat_player": false,
+  "margin": 0.0189,
+  "sd": 0.0108,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__044m52_Portugal_Sequeira/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__044m52_Portugal_Sequeira/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__044m52_Portugal_Sequeira/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__044m52_Portugal_Sequeira/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__044m52_Portugal_Sequeira/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__044m52_Portugal_Sequeira_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__044m52_Portugal_Sequeira_anon_map.png"
+  },
+  "options": {
+    "A": 0.0237,
+    "B": 0.0094,
+    "C": 0.0427,
+    "D": 0.0196,
+    "SHOOT": 0.0119
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation step by step.\n\n**Reading the situation:**\n\nFrom the player map, the on-ball player (gold star) is positioned around x=75, y=22, attacking left-to-right toward the opponent's goal at x=105.\n\n**Defensive shape:**\n- Red defenders (O) are scattered: H at the bottom (x=75, y=0), E slightly higher (x=60, y=15), I in the middle (x=85, y=20), J on the right flank (x=95, y=27), and H marking at the back.\n- The defense is somewhat disorganized with gaps between defenders.\n\n**Offensive shape and options:**\n- **A** (x=70, y=35): Too deep, well behind the ball and marked by pressure\n- **B** (x=75, y=0): Far forward on the right, isolated near the goal line with significant space ahead\n- **C** (x=85, y=20): Very close to the ball, likely in a tight marking situation with defender I\n- **D** (x=85, y=20): Similar position to C, also closely marked\n\n**The shot option:**\nFrom x=75, y=22, the player on the ball is roughly 30m from goal at a wide angle. This is a difficult shooting position with limited accuracy from a distance, especially from the flank.\n\n**The pass options:**\n- **Pass to B**: This is the standout option. B is making a forward run toward goal (x=75, y=0) and has clear space ahead. The pass would be lateral/slightly forward, and B would have a much clearer shooting opportunity in the box with defenders H and potentially others beaten.\n- **Pass to A, C, or D**: All are either too deep, too crowded with defenders, or not in advanced positions that create immediate goal-scoring opportunities.\n\n**Reasoning:**\nB's forward positioning near the goal line with space ahead offers a high-probability chance to advance the ball into a dangerous area. The current shooting position is too wide and distant to be the highest-expected-value choice.\n\nANSWER: B"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "POR_URU_GAME__015m28_Portugal_Silva",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "15:28",
+  "answer": "D",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0992,
+  "V_optimal": 0.0992,
+  "V_chance": 0.0314,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0345,
+  "sd": 0.0318,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__015m28_Portugal_Silva_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__015m28_Portugal_Silva_anon_map.png"
+  },
+  "options": {
+    "A": 0.0144,
+    "B": 0.0178,
+    "C": 0.0647,
+    "D": 0.0482,
+    "SHOOT": 0.0119
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Looking at this moment, I need to assess the immediate tactical situation.\n\n**Reading the Defence:**\n- The gold star (player with ball) is near the center circle, around x=75\n- The opposing goalkeeper and defensive line are set deep at their goal (x=105)\n- Red defenders are positioned across the penalty area: E, L, M, G, I, H\n\n**Analyzing Passing Options:**\n\n**A** - Central midfielder, positioned at approximately x=60, y=38. He's well behind the ball carrier and not in an advanced position. A pass to him would be sideways/backwards, losing attacking momentum.\n\n**B** - Not visible on the field map (off-camera or not in play). Pass not available.\n\n**C** - Right flank, x=85, y=25. In a deeper, more defensive position. Not ideally placed to create immediate danger.\n\n**D** - Right side, x=90, y=46. This is the most advanced blue player on the map, positioned higher up the pitch than the ball carrier. He's well-positioned to receive a forward pass and continue the attack toward goal.\n\n**Space Assessment:**\nThe right side (D's position) shows clearer attacking space with fewer defenders crowding that zone compared to the center where E, F, G, I, H form a compact block.\n\n**Why not shoot?**\nFrom x=75, approximately 30 meters from goal, with defenders between the ball carrier and the goal, a shot has low conversion probability. The goalkeeper has time to set his defense, and the chance is not clinical enough to ignore better options.\n\n**The Choice:**\nD is the sole advanced, well-positioned teammate with a clear line to receive the ball and advance the attack. A forward pass to D on the right side exploits available space, moves the ball closer to goal, and maintains attacking momentum without giving possession away.\n\nANSWER: D"
+}

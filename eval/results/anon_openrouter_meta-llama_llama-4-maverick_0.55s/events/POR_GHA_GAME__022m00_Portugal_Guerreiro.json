@@ -1,0 +1,53 @@
+{
+  "uid": "POR_GHA_GAME__022m00_Portugal_Guerreiro",
+  "game": "POR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "22:00",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 7,
+  "V_model": 0.0227,
+  "V_optimal": 0.0546,
+  "V_chance": 0.0305,
+  "pct_of_optimal": 0.416,
+  "skill": -0.325,
+  "regret": 0.0319,
+  "human_regret": 0.0292,
+  "beat_player": false,
+  "margin": 0.0139,
+  "sd": 0.0123,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__022m00_Portugal_Guerreiro_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__022m00_Portugal_Guerreiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.019,
+    "B": 0.0182,
+    "C": 0.0203,
+    "D": 0.0227,
+    "E": 0.0382,
+    "F": 0.0407,
+    "SHOOT": 0.0546
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the information provided by the still frames, the final frame, and the player map.\n\n1. **Analyzing the Still Frames (RUN-UP):** The sequence of images shows the player on the ball receiving the ball and then having a few options to pass or shoot. As the sequence progresses, we see the movement of both the teammates and the opponents. Notably, the player on the ball is moving towards the right side of the opponent's goal, and there is a significant amount of space there initially. However, as the sequence unfolds, we see that the opponents are closing in.\n\n2. **Examining the Final Frame and Player Map:** The final frame and the player map give us a snapshot of the situation at the decision point. The player map shows the positions of the players relative to each other and the field. The gold star (player on the ball) is positioned near the right edge of the penalty area, with several opponents (red circles) around them. The on-ball team is attacking from left to right.\n\n3. **Assessing the Options:**\n   - **Teammate Positions:** Looking at the player map, the teammates (blue circles) are labeled A, B, C, D, E, and F. We need to assess their positions relative to the player on the ball and the opponents.\n   - **Space and Opponent Positioning:** The player on the ball (gold star) is near the right penalty box edge, with several opponents nearby. The closest teammate is D, who is relatively close and appears to be in a better position to receive a pass without being immediately challenged by an opponent, as there is less defensive pressure directly on them compared to other teammates.\n\n4. **Decision Making:**\n   - The player on the ball has the option to pass to teammates A, B, C, D, E, or F, or to shoot.\n   - **Shooting:** The player is relatively close to the goal but is not in a clear shooting lane due to the presence of opponents.\n   - **Passing:** \n     - **A** is quite far back and not in a good position to receive a pass that would lead to a quick scoring opportunity.\n     - **B** and **C** are closer to the goal but are also closely marked by opponents.\n     - **D** is in a relatively good position, having received the ball or being near the ball in some frames, and is closer to the goal than A. They seem to have some space.\n     - **E** is near the edge of the penalty area and has some space but is being approached by an opponent.\n     - **F** is not visible on the player map.\n\n5. **Choosing the Best Action:** \n   - The best action should create a scoring opportunity without giving the ball away cheaply.\n   - Passing to **D** appears to be a viable option as they are in a relatively advantageous position and have some space.\n\n6. **Conclusion:** \n   - Given the positioning and the pressure from the opponents, passing to **D** seems like the most sensible decision as it maintains possession and potentially creates a scoring chance.\n\nANSWER: D"
+}

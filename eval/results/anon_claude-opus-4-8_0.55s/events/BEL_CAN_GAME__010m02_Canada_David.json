@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_CAN_GAME__010m02_Canada_David",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "10:02",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1773,
+  "V_optimal": 0.1773,
+  "V_chance": 0.0602,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1516,
+  "sd": 0.0766,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__010m02_Canada_David/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__010m02_Canada_David/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__010m02_Canada_David/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__010m02_Canada_David/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__010m02_Canada_David/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__010m02_Canada_David/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__010m02_Canada_David/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__010m02_Canada_David/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__010m02_Canada_David/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__010m02_Canada_David_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__010m02_Canada_David_anon_map.png"
+  },
+  "options": {
+    "D": 0.0146,
+    "C": 0.0231,
+    "B": 0.0256,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is inside the penalty area, very close to goal, attacking right to left.\n\nLet me read the situation:\n\n- The star is at roughly x=8, y=29 — right in front of goal, inside the six-yard/penalty area.\n- The goalkeeper has committed and is diving/off his line (visible in the final frames sprawling to his right).\n- Red defenders G, K, E, I, L are clustered tightly around the star, but the star already has the ball and a clear line to goal.\n- The final broadcast frames show the ball being struck toward goal with the keeper beaten/diving.\n\nEvaluating the passes:\n- **B** (blue, x=10, y=24) is behind/beside the star, deeper — passing here goes backward and surrenders the shooting position.\n- **C** (blue, x=13, y=44) is wide and further out, marked area, and passing there wastes the golden opportunity.\n- **D** (blue, x=16, y=32) is further from goal, ringed by defenders (L, I nearby) — a lateral/backward pass into congestion.\n\nNone of the passes improve on the position. The star is point-blank in front of goal with the keeper already committed and beaten. Any pass risks the ball being blocked by the cluster of red defenders and throws away a near-certain scoring chance. This is exactly the moment to strike.\n\nThe run-up frames confirm the attacker cutting into the box with the keeper coming off his line — this is a shooting opportunity, and indeed the final frame shows the shot being taken with the keeper stranded.\n\nShoot.\n\nANSWER: SHOOT"
+}

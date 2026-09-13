@@ -1,0 +1,52 @@
+{
+  "uid": "WAL_IRN_GAME__011m22_Wales_Moore",
+  "game": "WAL_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "11:22",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 6,
+  "V_model": 0.1773,
+  "V_optimal": 0.1773,
+  "V_chance": 0.0497,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1249,
+  "sd": 0.0703,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__011m22_Wales_Moore_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__011m22_Wales_Moore_anon_map.png"
+  },
+  "options": {
+    "A": 0.0106,
+    "B": 0.0159,
+    "C": 0.0146,
+    "D": 0.0272,
+    "E": 0.0524,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation carefully.\n\n**The situation:** The gold star (M) is in the box, roughly at x=98, y=31 — a very central, dangerous position just about 7 meters from goal. The player is surrounded by red defenders (L, I, N nearby), and the goalkeeper is out.\n\n**Reading the run-up:** The sequence shows a low ball driven across the box from the right side. In the final frames, the on-ball player has stretched/slid to reach it right in front of goal, with the keeper committed and beaten. This is a first-time finish situation from close range.\n\n**The defensive shape:** The ball has been played across the face of goal. The keeper (in the broadcast frames) has gone down/committed toward the near side, leaving the goal exposed. Red defenders L, I, and N are around but not directly blocking the immediate shooting lane to the far post.\n\n**Evaluating options:**\n- **PASS options (A, B, C, D, E):** These are all further from goal or in less dangerous positions. D is at the top of the box (x=91, y=38), E is near the star but marked. B, C, A are deeper/wider. Passing here wastes a golden chance and invites the defenders (I, K, L) to intercept in a crowded box.\n- **SHOOT:** The star is 7 meters from goal, central, with the keeper beaten/out of position from the cross. This is the textbook tap-in/first-time finish opportunity. The broadcast frame confirms a player sliding in at the back post with the goal gaping.\n\nThe greatest attacking upside — and the highest expected goals by far — is to shoot immediately before the covering defenders (L, N) can block the line. Any hesitation or pass throws away a near-certain scoring chance.\n\nANSWER: SHOOT"
+}

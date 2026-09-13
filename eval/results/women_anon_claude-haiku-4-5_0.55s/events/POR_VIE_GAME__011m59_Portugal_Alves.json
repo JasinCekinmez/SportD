@@ -1,0 +1,53 @@
+{
+  "uid": "POR_VIE_GAME__011m59_Portugal_Alves",
+  "game": "POR_VIE_GAME",
+  "stratum": "low_vaep",
+  "minute": "11:59",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1424,
+  "V_optimal": 0.1424,
+  "V_chance": 0.048,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1176,
+  "sd": 0.0619,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f09.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_VIE_GAME__011m59_Portugal_Alves_masked.png",
+    "player_map": "eval/prepped_women/POR_VIE_GAME__011m59_Portugal_Alves_anon_map.png"
+  },
+  "options": {
+    "A": 0.0164,
+    "B": 0.0248,
+    "C": 0.0084,
+    "SHOOT": 0.1424
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Current Position & Defensive Shape\nThe player on the ball (gold star) is positioned at approximately x=90, y=38, very close to the right side of the field and in the penalty area. The on-ball team is attacking left-to-right toward x=105 (the goal line).\n\n## Examining Available Teammates\n\n**Player A (x≈82, y≈35):** Positioned deep, slightly behind and to the left of the ball carrier. This is a backwards pass—not helpful for immediate attacking progression.\n\n**Player B (x≈87, y≈45):** Positioned higher up the field (towards the top of the screen). The pass would be lateral/slightly backwards.\n\n**Player C (x≈88, y≈54):** Far up the field, very distant from the goal. Not in a threatening position.\n\n## Defensive Context\nThe opponent defenders (red circles E, G, H, D) are clustered around the penalty area, but crucially:\n- The ball carrier is **extremely close to goal** (only ~15 meters from the goal line)\n- There is **space in front** toward the goal\n- The ball carrier has **a direct, unobstructed line to attempt a shot**\n\n## Shot Viability\nAt this distance and angle (right side of the box, ~15m from goal), a shot is high-probability. The goalkeeper (visible in yellow) is positioned but the shot would be coming from a dangerous proximity. The defenders are not immediately blocking the shooting lane.\n\n## Comparison\n- **Pass to A:** Backwards, loses attacking momentum\n- **Pass to B:** Lateral, still 20+ meters from goal, no clear advantage\n- **Pass to C:** Very deep, counterproductive\n- **SHOOT:** Direct threat, closest to goal, immediate scoring opportunity\n\nThe decision is clear: at this range and with space to shoot, attempting to score immediately is far superior to moving the ball sideways or backwards.\n\nANSWER: SHOOT"
+}

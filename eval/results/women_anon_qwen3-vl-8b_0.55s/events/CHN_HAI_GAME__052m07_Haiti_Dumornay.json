@@ -1,0 +1,53 @@
+{
+  "uid": "CHN_HAI_GAME__052m07_Haiti_Dumornay",
+  "game": "CHN_HAI_GAME",
+  "stratum": "high_vaep",
+  "minute": "52:07",
+  "answer": "A",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.2995,
+  "V_optimal": 0.2995,
+  "V_chance": 0.198,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0768,
+  "beat_player": true,
+  "margin": 0.0005,
+  "sd": 0.0911,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_HAI_GAME__052m07_Haiti_Dumornay_masked.png",
+    "player_map": "eval/prepped_women/CHN_HAI_GAME__052m07_Haiti_Dumornay_anon_map.png"
+  },
+  "options": {
+    "D": 0.0493,
+    "C": 0.299,
+    "B": 0.1198,
+    "A": 0.2995,
+    "SHOOT": 0.2226
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a crowded, high-pressure area just outside the penalty box. The defensive shape is tight, with multiple red circles (opponents) surrounding him and his immediate teammates. The most obvious passing options are A, B, C, and D, but all are either tightly marked or in positions that would require an immediate, difficult pass under pressure.\n\nLooking at the player map, teammate A is the most viable option. A is positioned slightly ahead and to the left of the gold star, in a relatively open channel between two defenders (E and F). A is not immediately covered by a defender and is moving into space. The other teammates (B, C, D) are either closer to the goal and more tightly marked or are not in a position to receive a pass that would create a clear scoring opportunity.\n\nA shot from this position is highly unlikely to succeed. The goalkeeper is in position, and the defensive wall is compact. The angle is tight, and the shot would be a speculative attempt with little chance of beating the keeper or finding a gap.\n\nPassing to A is the best option. A is the only teammate in a clear, developing channel. If A receives the ball, they can immediately take a shot or pass to a teammate in space. This is a high-percentage option compared to a shot or a pass to any other teammate, which would be blocked or intercepted.\n\nANSWER: A"
+}

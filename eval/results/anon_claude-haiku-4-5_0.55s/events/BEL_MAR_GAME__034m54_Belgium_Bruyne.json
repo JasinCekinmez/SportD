@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_MAR_GAME__034m54_Belgium_Bruyne",
+  "game": "BEL_MAR_GAME",
+  "stratum": "low_vaep",
+  "minute": "34:54",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0118,
+  "V_optimal": 0.0494,
+  "V_chance": 0.0172,
+  "pct_of_optimal": 0.239,
+  "skill": -0.168,
+  "regret": 0.0376,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0374,
+  "sd": 0.0192,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__034m54_Belgium_Bruyne/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__034m54_Belgium_Bruyne_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__034m54_Belgium_Bruyne_anon_map.png"
+  },
+  "options": {
+    "A": 0.0028,
+    "B": 0.0118,
+    "C": 0.01,
+    "D": 0.012,
+    "SHOOT": 0.0494
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Defense and Field Position:**\n\nFrom the player map, the on-ball player (J) is located at approximately x=85, y=33, in the right half of the field, moderately close to goal (goal line at x=105).\n\n**Analyzing Available Teammates:**\n- **A** (x≈60, y≈15): Deep in midfield, far from goal, not an attacking option\n- **B** (x≈75, y≈52): High and wide on the left flank, in advanced position but away from immediate danger\n- **C**: Not visible on map (off-screen or not in frame)\n- **D** (x≈90, y≈42): Right side of field, deeper than J\n\n**Analyzing the Defensive Shape:**\nThe opponents (red circles) are positioned:\n- **K, L, M** cluster around J's position (x=85-95, y=30-43) - immediate pressure\n- **E, F, G** are deeper in midfield/defense\n- **H** is central\n\n**Critical Assessment:**\n\nJ is under immediate pressure from multiple defenders (K, L, M) in very close proximity. The on-ball player is at approximately 20 meters from goal - a shootable distance but:\n\n1. **Shot quality**: Heavily marked, defenders closing in, limited space to shoot cleanly\n2. **Pass to B**: B is in advanced attacking space (x≈75, y≈52) on the left flank - relatively free, good angle to progress play toward goal\n3. **Pass to A or D**: Both are retreating/deeper options that don't advance the attack\n\n**The Decision:**\n\nWith immediate defensive pressure and multiple markers, attempting a low-percentage shot risks turnover in a dangerous area. **B** is the only teammate in genuinely advanced, relatively free space. A pass to B allows the team to:\n- Escape immediate pressure\n- Maintain possession\n- Reposition for a higher-quality attacking opportunity\n- Keep numerical advantage in a dangerous area\n\nB's position on the wing also stretches the defense horizontally, potentially creating better shooting opportunities for other teammates.\n\nANSWER: B"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "SUI_CMR_GAME__029m07_Cameroon_II",
+  "game": "SUI_CMR_GAME",
+  "stratum": "low_vaep",
+  "minute": "29:07",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0122,
+  "V_optimal": 0.0768,
+  "V_chance": 0.0313,
+  "pct_of_optimal": 0.159,
+  "skill": -0.419,
+  "regret": 0.0646,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0586,
+  "sd": 0.0298,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__029m07_Cameroon_II/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__029m07_Cameroon_II/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__029m07_Cameroon_II/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__029m07_Cameroon_II/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__029m07_Cameroon_II/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__029m07_Cameroon_II/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__029m07_Cameroon_II/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__029m07_Cameroon_II/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__029m07_Cameroon_II_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__029m07_Cameroon_II_anon_map.png"
+  },
+  "options": {
+    "C": 0.0178,
+    "B": 0.0183,
+    "A": 0.0122,
+    "SHOOT": 0.0768
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the information provided by the still frames, the final frame, and the player map.\n\n1. **Understanding the Situation**: The player on the ball is part of the team in green and yellow, attacking from right to left. The opponent team is in red.\n\n2. **Analyzing the Still Frames (Run-Up)**: The sequence shows the green/yellow team maintaining possession and moving towards the left. The player on the ball (gold star) is seen receiving the ball and having a few options around him.\n\n3. **Examining the Final Frame and Player Map**: At the decision point, the player map indicates the positions of all players relative to each other. The gold star (player on the ball) is closely marked by an opponent (H), with other opponents (D, F, G, I) nearby, suggesting a defensive setup.\n\n4. **Assessing Options**:\n   - **Teammate A**: Positioned closer to the goal than the player on the ball and relatively free from immediate pressure, though there is an opponent (F) nearby.\n   - **Teammate B**: Further up the field and potentially in a more advanced position, but also more closely marked by an opponent (G).\n   - **Teammate C**: Deeper and wider, potentially offering a safe passing option but not directly contributing to an immediate scoring opportunity.\n\n5. **Decision Making**:\n   - The player on the ball is under pressure from an opponent (H).\n   - **PASS to A**: A is in a relatively better position to receive a pass and potentially create a scoring opportunity. The pass to A seems like a viable option as it could bypass the immediate defender and get the ball to a teammate who is closer to the goal.\n   - **PASS to B**: B is further forward but is closely marked. This pass is riskier due to the defensive pressure.\n   - **PASS to C**: C is deeper and might offer a safer option for maintaining possession but doesn't directly lead to a scoring chance.\n   - **SHOOT**: The player on the ball is not in a clear shooting position due to the defensive pressure and the presence of the goalkeeper.\n\n6. **Choosing the Best Option**: Given the defensive pressure on the player on the ball and the positioning of teammates, passing to **A** appears to be the most viable option. It allows the team to maintain possession, move the ball forward, and potentially create a scoring opportunity. A is closer to the goal and has some space, making it a better choice than passing to C, who is deeper. Shooting is not the best option due to the defensive pressure and the angle.\n\nANSWER: A"
+}

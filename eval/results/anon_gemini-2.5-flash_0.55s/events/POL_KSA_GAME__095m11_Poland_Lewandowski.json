@@ -1,0 +1,42 @@
+{
+  "uid": "POL_KSA_GAME__095m11_Poland_Lewandowski",
+  "game": "POL_KSA_GAME",
+  "stratum": "high_vaep",
+  "minute": "95:11",
+  "answer": "C",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0912,
+  "V_optimal": 0.1538,
+  "V_chance": 0.0973,
+  "pct_of_optimal": 0.593,
+  "skill": -0.108,
+  "regret": 0.0626,
+  "human_regret": 0.0763,
+  "beat_player": true,
+  "margin": 0.0626,
+  "sd": 0.0311,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POL_KSA_GAME__095m11_Poland_Lewandowski_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POL_KSA_GAME__095m11_Poland_Lewandowski_masked.png",
+    "player_map": "eval/prepped/POL_KSA_GAME__095m11_Poland_Lewandowski_anon_map.png"
+  },
+  "options": {
+    "A": 0.0762,
+    "B": 0.1538,
+    "C": 0.0912,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a tight situation, just inside the penalty area, being closed down quickly by two red defenders (E and D).\n\nLet's analyze the options:\n\n1.  **SHOOT:** The gold star is facing significant immediate pressure from defenders E and D, who are directly in the shooting lane. The goalkeeper (H) is also well-positioned. A shot from this position would be low percentage, very likely to be blocked or saved.\n\n2.  **PASS to A:** Teammate A is very far out on the right wing and high up the pitch. A long, difficult diagonal pass would be required. This pass would take a lot of time, allowing the defense to regroup, and it carries a high risk of being intercepted. It would also move the ball away from a central attacking position.\n\n3.  **PASS to B:** Teammate B is also in the penalty area, but is tightly marked by defenders E and D, who are between the gold star and B. A pass to B would be very risky, likely intercepted, or B would immediately face the same defensive pressure without much space to act.\n\n4.  **PASS to C:** Teammate C is positioned outside the box, slightly behind and to the right of the gold star, in a central area. C has more space and time than the gold star or B, and is facing the goal. A short, backward pass to C would relieve the immediate pressure on the gold star, maintain possession, and allow C to take a shot from outside the box or distribute the ball to an unmarked player if space opens up. It's the safest option to retain possession and recycle the attack, potentially creating a better opportunity from a less congested area.\n\nGiven the immediate defensive pressure on the gold star and the lack of clear shooting or forward passing lanes, a layoff to C is the best decision to maintain possession and create a more favorable attacking position.\n\nANSWER: C"
+}

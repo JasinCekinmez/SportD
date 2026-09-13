@@ -1,0 +1,53 @@
+{
+  "uid": "ENG_FRA_GAME__076m23_France_Giroud",
+  "game": "ENG_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "76:23",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.1113,
+  "V_optimal": 0.2512,
+  "V_chance": 0.0968,
+  "pct_of_optimal": 0.443,
+  "skill": 0.094,
+  "regret": 0.1399,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1399,
+  "sd": 0.0951,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_FRA_GAME__076m23_France_Giroud_masked.png",
+    "player_map": "eval/prepped/ENG_FRA_GAME__076m23_France_Giroud_anon_map.png"
+  },
+  "options": {
+    "D": 0.019,
+    "C": 0.0582,
+    "B": 0.0441,
+    "A": 0.1113,
+    "SHOOT": 0.2512
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation step by step.\n\n**Reading the Defense and Field Position:**\n\nFrom the player map, the on-ball player (gold star) is in the left side of the attacking third, roughly 20-25m from goal. The team is attacking right to left.\n\n**Identifying Available Teammates:**\n- **A**: Positioned centrally, appears to be around the edge of the box\n- **B**: Left side, deeper/behind current position\n- **C**: Central, roughly level with the ball carrier\n- **D**: Central, significantly deeper in midfield (around 45-50m from goal)\n\n**Analyzing Opponent Shape:**\nThe red circles (opponents) are heavily clustered around the ball carrier and left side of their defense. There's a concentration of defenders in close proximity to the current position.\n\n**Key Observations from the Run-up Frames:**\nThe sequence shows the player receiving the ball on the left wing with limited space developing ahead. Defenders are tightening around this area.\n\n**Option Assessment:**\n\n1. **SHOOT**: The distance is approximately 20-25m from goal at a tight angle. This is not a high-percentage opportunity with defenders closing in.\n\n2. **PASS to A**: Positioned centrally in a more advanced position - this creates a central attacking opportunity closer to goal with better shooting angles.\n\n3. **PASS to B**: Moving backward into less dangerous territory - this is defensive.\n\n4. **PASS to C**: Also central but doesn't appear as well-positioned as A.\n\n5. **PASS to D**: Much deeper withdrawal - loses attacking momentum entirely.\n\n**Decision:**\n\nThe clearest path to a scoring opportunity is a pass to **A**, who is centrally positioned and more advanced toward goal. This penetrates the defensive line with a teammate in a better shooting position and angle than the current player. The congestion on the left wing makes a shot from the current position low-probability, and A offers the most direct route to a genuine goalscoring chance.\n\nANSWER: A"
+}

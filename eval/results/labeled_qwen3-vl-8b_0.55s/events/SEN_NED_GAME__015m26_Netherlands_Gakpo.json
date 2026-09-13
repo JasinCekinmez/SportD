@@ -1,0 +1,53 @@
+{
+  "uid": "SEN_NED_GAME__015m26_Netherlands_Gakpo",
+  "game": "SEN_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "15:26",
+  "answer": "C",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.019,
+  "V_optimal": 0.0612,
+  "V_chance": 0.0267,
+  "pct_of_optimal": 0.31,
+  "skill": -0.224,
+  "regret": 0.0422,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0269,
+  "sd": 0.0149,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "annotation_videos/SEN_NED_GAME/low_vaep/labeled_image/015m26_Netherlands_Gakpo.png",
+    "player_map": "annotation_videos/SEN_NED_GAME/low_vaep/labeled_image/015m26_Netherlands_Gakpo.png"
+  },
+  "options": {
+    "C": 0.019,
+    "B": 0.0222,
+    "A": 0.0314,
+    "SHOOT": 0.0343
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (G) is in a dangerous position, deep in the opponent’s half, with the ball at his feet. He is being closely marked by a defender (F) who is in a good position to intercept or tackle. The immediate options are to pass to a teammate or shoot.\n\nLet’s analyze the situation:\n\n1.  **Passing Options (A, B, C):**\n    *   **A:** Is positioned centrally but is not in a clear passing lane. He is being shadowed by a defender (E) and is not the best option for a quick, safe pass.\n    *   **B:** Is wide on the right flank, but is heavily marked by a defender (I) who is closing in. Passing to B would likely result in an immediate turnover or a blocked pass.\n    *   **C:** Is positioned slightly deeper and wider than G, but is not in an open position. He is not a clear target for a pass under pressure.\n\n2.  **The Shot:**\n    *   The player (G) is not in a position to shoot with any real chance of scoring. The goalkeeper (D) is positioned centrally and ready. The angle is poor, and the distance is too great. A shot now would be a weak, long-range attempt that the goalkeeper would easily save.\n\n3.  **The Defense:**\n    *   The defensive line is compact. The central defender (E) is marking the central midfielder (A), and the full-back (I) is closing down the winger (B). The goalkeeper (D) is in a good position to react to any shot or a long pass.\n\n4.  **The Best Option:**\n    *   The player (G) should look for a teammate who is in a better position to receive the ball and continue the attack. However, none of the teammates (A, B, C) are in a clear, open position. The best option is to pass to **C**, who is slightly deeper and has a bit more space to receive the ball. Although C is not perfectly open, he is the least marked of the three options and can potentially receive the ball and look for a better passing option.\n\nTherefore, the best decision is to pass to **C**.\n\nANSWER: C"
+}

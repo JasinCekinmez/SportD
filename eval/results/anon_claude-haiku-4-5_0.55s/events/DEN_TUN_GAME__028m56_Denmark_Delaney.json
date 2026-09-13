@@ -1,0 +1,51 @@
+{
+  "uid": "DEN_TUN_GAME__028m56_Denmark_Delaney",
+  "game": "DEN_TUN_GAME",
+  "stratum": "high_vaep",
+  "minute": "28:56",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0818,
+  "V_optimal": 0.0818,
+  "V_chance": 0.0406,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0533,
+  "beat_player": true,
+  "margin": 0.0501,
+  "sd": 0.0221,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/DEN_TUN_GAME__028m56_Denmark_Delaney/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__028m56_Denmark_Delaney/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__028m56_Denmark_Delaney/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__028m56_Denmark_Delaney/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__028m56_Denmark_Delaney/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__028m56_Denmark_Delaney/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__028m56_Denmark_Delaney/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__028m56_Denmark_Delaney/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/DEN_TUN_GAME__028m56_Denmark_Delaney_masked.png",
+    "player_map": "eval/prepped/DEN_TUN_GAME__028m56_Denmark_Delaney_anon_map.png"
+  },
+  "options": {
+    "A": 0.0205,
+    "B": 0.0285,
+    "C": 0.0318,
+    "SHOOT": 0.0818
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Situation Reading\n\n**On-ball player (G)**: Located at approximately x=85, y=25, near the right side of the opponent's penalty area. Attacking left-to-right means pushing toward x=105 (the goal line).\n\n**Defensive shape**: The opponent has compact coverage in and around the penalty box:\n- E (red) is very close to G, marking tightly\n- D, L, and other reds are clustered in the central/left penalty area\n- H and J are also in close defensive proximity\n\n**Teammate positions**:\n- **A** (x≈75, y≈35): In midfield, relatively free but deeper and away from goal. Not in an advanced position.\n- **B** (x≈80, y≈25): Nearby but appears to be in a similar or slightly deeper position relative to G\n- **C** (x≈90, y≈45): Advanced up the right flank, in space away from immediate defender coverage\n\n## Key Observations\n\n1. **G has a shooting opportunity**: At x=85, y=25, G is very close to goal (only ~20m away), in a dangerous attacking area. The ball is at his feet in the penalty area.\n\n2. **C is well-positioned**: C is higher and wider on the right (x≈90, y≈45), in space away from dense defender clustering. A pass to C would move the ball into space.\n\n3. **Tight marking**: E is extremely close to G, making a shot more difficult but immediate action is required before pressure increases.\n\n4. **Shot quality**: From G's position (x≈85, y≈25), a shot has a direct line to goal. The angle is not ideal but this is a legitimate chance inside the box.\n\n## Decision\n\nWhile C is in space and a cutback or pass right could work, G is already in the penalty area with the ball at his feet and limited time. The defenders are tightly packed, and further passes risk interception or loss of momentum. \n\n**A shot from this range, this close to goal, is the highest-percentage play to either score immediately or create a rebound in a crowded box.**\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_CAN_GAME__092m12_Canada_Millar",
+  "game": "BEL_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "92:12",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.02,
+  "V_optimal": 0.0478,
+  "V_chance": 0.0246,
+  "pct_of_optimal": 0.418,
+  "skill": -0.197,
+  "regret": 0.0278,
+  "human_regret": 0.0277,
+  "beat_player": false,
+  "margin": 0.0193,
+  "sd": 0.0119,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/BEL_CAN_GAME/medium_vaep/labeled_image/092m12_Canada_Millar.png",
+    "player_map": "annotation_videos/BEL_CAN_GAME/medium_vaep/labeled_image/092m12_Canada_Millar.png"
+  },
+  "options": {
+    "D": 0.0141,
+    "C": 0.0126,
+    "B": 0.02,
+    "A": 0.0284,
+    "SHOOT": 0.0478
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the player on the ball (gold dot) and assess his options.\n\n**Reading the situation:**\n\nThis is the 92nd minute, Belgium vs Canada. The gold-dotted player is in a wide-left attacking position near the top of the penalty area. He has just cut inside and has the ball in a promising area.\n\n**The defensive shape:**\n- There's heavy Belgian red-shirted cover around the box: F, K, I, and L are all Belgian defenders clustered around the ball carrier and central zone.\n- E is the goalkeeper (yellow).\n- The ball carrier is being pressed by L (to his left) and F/J is close.\n\n**My teammates (legal passes): A, B, C, D**\n- **B** is a white-shirted teammate positioned centrally, just inside the box between defenders K and I. He's in a dangerous central pocket but tightly surrounded by Belgian defenders (K right beside him, I in front).\n- **C** is far out wide to the left, well outside the box - a safe but non-threatening reset option.\n- **A** is deep on the right side near the byline, marked by H, in a crowded area.\n- **D** is not clearly visible/labeled in an advanced useful spot.\n\n**Assessment:**\nShooting from the gold-dot position isn't ideal - there are multiple bodies (F, K, I) blocking the lane to goal, and the angle is tight from the left. A shot would likely be blocked.\n\nPassing to B looks tempting because he's central, but he's crowded by K and I - a pass there risks being intercepted or he has no time to turn.\n\nC is safe but passes up the attacking momentum, recycling possession backward with time running out (92:10).\n\nGiven the congestion centrally and the need to keep the attack alive without a cheap giveaway, B offers the best chance to create a shooting opportunity in a central dangerous zone despite the tight marking - the ball carrier can slip it into the box where B can attack it. The reward of a central chance in stoppage time outweighs a lateral reset to C.\n\nANSWER: B"
+}

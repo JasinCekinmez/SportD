@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_ESP_GAME__029m10_Spain_Rodríguez",
+  "game": "SUI_ESP_GAME",
+  "stratum": "medium_vaep",
+  "minute": "29:10",
+  "answer": "A",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0445,
+  "V_optimal": 0.0445,
+  "V_chance": 0.0252,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0182,
+  "beat_player": true,
+  "margin": 0.0097,
+  "sd": 0.0122,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__029m10_Spain_Rodriguez_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__029m10_Spain_Rodríguez_anon_map.png"
+  },
+  "options": {
+    "D": 0.0257,
+    "C": 0.0348,
+    "B": 0.0102,
+    "A": 0.0445,
+    "SHOOT": 0.0109
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Setup:**\n- Blue team (on-ball team) is attacking LEFT (toward x=0)\n- Gold star player is in possession around x=17, y=62\n- Red defense is positioned across the left side of the pitch\n\n**Analyzing Defensive Shape:**\nLooking at the player map:\n- Red defenders E, F, G, H, I, J are clustered on the left flank and central areas\n- Red M is positioned higher/deeper\n- The defense is relatively compact around x=10-20, y=25-55\n\n**Analyzing Available Teammates:**\n- **A** (x≈12, y≈62): Extremely high and forward, near the goal line at top of pitch. Appears to be in an advanced position but may be offside or too narrow.\n- **D** (x≈22, y≈51): In the middle zone, marked by Red I who is very close\n- **C** (x≈20, y≈46): Central position, also appears marked by Red J/I\n- **B** (x≈18, y≈23): Deep/low position, appears to have space away from immediate red coverage\n\n**Key Observations from the Run-up:**\nThe sequence shows blue building play down the left side with good movement and positioning. The current ball carrier has time and space to make a decision.\n\n**Analysis of Options:**\n\n**Pass to A:** A is very high and forward, creating a dangerous attacking outlet. However, the positioning suggests A may be in a tight space or potentially offside given the defensive line. Risk of losing possession.\n\n**Pass to D:** D is marked closely by Red I. This would be a risky pass into congestion.\n\n**Pass to C:** C also appears under pressure from Red J/I. Limited space.\n\n**Pass to B:** B appears to have the most space, positioned lower/deeper away from the immediate defensive cluster. This maintains possession in a safer area and allows the attack to reset.\n\n**Shoot:** At x≈17, y≈62, this is far from goal (the goal is at x=0). A shot from here would be poor distance and angle, with defenders blocking lanes.\n\n**Decision:**\nThe most prudent play is to maintain possession safety while keeping attacking momentum. B has the clearest space and is relatively unmarked. A direct shot is far too ambitious from this distance with defenders in the way.\n\nHowever, if A is genuinely free (high forward position suggests an aggressive attacking outlet), that would be the pass to create immediate danger. But given the tight defensive cluster and A's high positioning, a pass to B to reset the play safely is the percentage play.\n\nGiven A's advanced, dangerous position despite the risk, and that the team appears to be building a coordinated attack, **A** represents the most dangerous passing option that justifies the risk.\n\nANSWER: A"
+}

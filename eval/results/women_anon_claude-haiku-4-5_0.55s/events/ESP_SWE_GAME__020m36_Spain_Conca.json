@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_SWE_GAME__020m36_Spain_Conca",
+  "game": "ESP_SWE_GAME",
+  "stratum": "high_vaep",
+  "minute": "20:36",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0285,
+  "V_optimal": 0.0494,
+  "V_chance": 0.0372,
+  "pct_of_optimal": 0.577,
+  "skill": -0.713,
+  "regret": 0.0209,
+  "human_regret": 0.0315,
+  "beat_player": true,
+  "margin": 0.0013,
+  "sd": 0.0134,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__020m36_Spain_Conca/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__020m36_Spain_Conca/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__020m36_Spain_Conca/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__020m36_Spain_Conca/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__020m36_Spain_Conca/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__020m36_Spain_Conca/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__020m36_Spain_Conca/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__020m36_Spain_Conca/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__020m36_Spain_Conca/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__020m36_Spain_Conca_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__020m36_Spain_Conca_anon_map.png"
+  },
+  "options": {
+    "A": 0.0173,
+    "B": 0.0494,
+    "C": 0.0427,
+    "D": 0.0481,
+    "SHOOT": 0.0285
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Moment\n\n**On-ball player (G):** Central area, approximately x=82, y=27, with the ball. The team is attacking LEFT to RIGHT toward x=105.\n\n**Defensive Shape:** \n- Red players (O) are densely packed in and around the penalty area\n- E, F, K are tight around G\n- H, I, J are positioned deeper\n- The defense is compact and well-organized\n\n**Available Teammates:**\n- **A** (x=75, y=19): Deep, withdrawn position on the left side - too far back and disconnected from the attacking phase\n- **B** (x=88, y=32): Positioned higher/deeper, appears to be in a more withdrawn role\n- **C** (x=92, y=27): Not clearly identifiable on the map or blocked from view\n- **D** (x=90, y=42): Upper/deeper position, away from immediate attacking play\n- **H, I, J** (off-map options): Teammates in the box area\n\n## The Situation\n\nG is in a central attacking position with the ball in transition. The opposing defense is tightly concentrated. Looking at the run-up sequence, the team has built momentum forward. G has the ball in space relative to immediate pressure.\n\n## Decision Framework\n\n**Passing lanes to A, B, D:** These players are either:\n1. Too withdrawn/deep to create an immediate scoring opportunity\n2. Not in advanced enough positions to threaten the goal\n3. Would require another touch/pass to create a real chance\n\n**Shooting:** From approximately x=82, y=27 (roughly 23 meters out, central-right area), this is within reasonable shooting range. The defense is organized but G has created some separation and a clear sight of goal.\n\n## Why SHOOT Wins\n\n- G is in an advanced attacking position with the ball\n- No teammate in the immediate picture (A, B, D) is in a significantly better position to score\n- The most direct path to goal is immediate action rather than a sideways/backward pass that gives defenders time to reset\n- A shot now maintains attacking momentum and can create chaos/rebounds in a crowded box\n- Any pass to the available options (A, B, D) requires them to advance further or receives the ball in less threatening positions\n\nANSWER: SHOOT"
+}

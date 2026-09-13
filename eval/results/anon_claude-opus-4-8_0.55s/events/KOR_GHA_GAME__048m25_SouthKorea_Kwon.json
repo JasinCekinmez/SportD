@@ -1,0 +1,53 @@
+{
+  "uid": "KOR_GHA_GAME__048m25_SouthKorea_Kwon",
+  "game": "KOR_GHA_GAME",
+  "stratum": "high_vaep",
+  "minute": "48:25",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0694,
+  "V_optimal": 0.0694,
+  "V_chance": 0.0361,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0547,
+  "beat_player": true,
+  "margin": 0.0299,
+  "sd": 0.0189,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__048m25_SouthKorea_Kwon/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__048m25_SouthKorea_Kwon/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__048m25_SouthKorea_Kwon/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__048m25_SouthKorea_Kwon/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__048m25_SouthKorea_Kwon/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__048m25_SouthKorea_Kwon/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__048m25_SouthKorea_Kwon/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__048m25_SouthKorea_Kwon/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__048m25_SouthKorea_Kwon/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__048m25_SouthKorea_Kwon_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__048m25_SouthKorea_Kwon_anon_map.png"
+  },
+  "options": {
+    "A": 0.0147,
+    "B": 0.0345,
+    "C": 0.0226,
+    "D": 0.0395,
+    "SHOOT": 0.0694
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=90, y=24, just inside the box on the right side. Let me read the situation.\n\n**Defensive shape:** This is a crowded penalty area. The star has defenders very close - I (right next to him), J and H just below/right, and G in front. There's a dense red cluster around the goal (K, L, M plus C-area).\n\n**Teammates available:**\n- **A** (x=85, y=16): behind the play, near the box edge, has red F right on him. Backward pass, not dangerous.\n- **B** (x=92, y=38): further up but surrounded by K (right on him) and C. Covered.\n- **C** (x=90, y=46): wide right, marked/near L. Tightly congested.\n- **D** (x=95, y=15): deep in the box near the byline, but red H and J are draped all over that area. Very tight.\n\n**Shot option:** The star is inside the box at ~x=90, but defender I is essentially on top of him and G is directly in the shooting lane toward goal (x=105). The angle is decent but the shot would be blocked immediately by the swarm of defenders between him and goal.\n\n**Reasoning:** Every forward pass runs into a marked man in a packed box. A shot from here is heavily contested with I closing and G blocking the lane. However, the run-up frames show the star driving powerfully past his marker into the box - he's beaten the initial defender and has separation from I in that instant. The passes to B, C, D all go into congestion where the receiver is tightly marked and likely to lose it. A is the only clean option but it's backward and kills the momentum of a promising penetration.\n\nGiven he's inside the box with forward momentum and the passing options are all covered, the pass that retains the ball safely without going backward isn't available cleanly - but D is deepest and could get a shot/cutback near the byline, though heavily marked. The lowest-risk productive choice given he's already inside the box and defenders are converging is to take the shot before the box fully collapses on him.\n\nANSWER: SHOOT"
+}

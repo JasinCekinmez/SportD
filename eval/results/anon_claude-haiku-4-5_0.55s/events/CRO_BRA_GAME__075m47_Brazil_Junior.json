@@ -1,0 +1,51 @@
+{
+  "uid": "CRO_BRA_GAME__075m47_Brazil_Junior",
+  "game": "CRO_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "75:47",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1068,
+  "V_optimal": 0.1068,
+  "V_chance": 0.063,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0486,
+  "sd": 0.035,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__075m47_Brazil_Junior_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__075m47_Brazil_Junior_anon_map.png"
+  },
+  "options": {
+    "B": 0.0241,
+    "A": 0.0582,
+    "SHOOT": 0.1068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the situation:**\n\nThe on-ball player (gold star, labeled G) is in the left side of the opponent's penalty area, roughly 20-25m from goal. He's attacking right-to-left (toward x=0).\n\n**Defensive shape:**\n- Multiple red opponents (O) are clustered around the ball carrier\n- Red defenders labeled E, B, D, I, and H are all tightly marked around the ball and immediate area\n- The goalkeeper appears to be in position\n\n**Available passing options:**\n- **Player A**: Positioned deeper (around x=15, y=30), slightly withdrawn. This is further from goal, moving backward.\n- **Player B**: Positioned even deeper (around x=12, y=32), also withdrawn from the action.\n\n**Space and shooting option:**\n- The ball carrier is in a congested area with multiple defenders in very close proximity\n- While he has some space to attempt a shot, he's at an awkward angle and distance from goal (roughly 22-25m out)\n- The shot would have to navigate through/around several defenders\n\n**Analysis:**\nLooking at the run-up frames, the on-ball player has been moving forward with momentum. However, both passing options (A and B) are positioned deeper and away from goal—this represents backward play that kills attacking momentum.\n\nThe space immediately around the ball carrier shows congestion, but at this range and angle, a shot is unlikely to find the target cleanly or with sufficient power/accuracy. The defenders are well-positioned to block.\n\nHowever, given that both available passes move the ball *backward and away from goal* (deeper into less dangerous territory), and the on-ball player still has space to attempt a shot from inside the penalty area, the shot attempt is the more aggressive and potentially dangerous option.\n\n**Conclusion:**\nNeither option is ideal, but attempting a shot here keeps the attacking momentum alive and forces the goalkeeper to respond, rather than retreating backward with passes to deeper, less threatening positions.\n\nANSWER: SHOOT"
+}

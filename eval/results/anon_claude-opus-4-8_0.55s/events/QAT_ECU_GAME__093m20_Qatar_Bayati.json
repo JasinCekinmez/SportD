@@ -1,0 +1,53 @@
+{
+  "uid": "QAT_ECU_GAME__093m20_Qatar_Bayati",
+  "game": "QAT_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "93:20",
+  "answer": "E",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0151,
+  "V_optimal": 0.0412,
+  "V_chance": 0.0242,
+  "pct_of_optimal": 0.367,
+  "skill": -0.531,
+  "regret": 0.0261,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0065,
+  "sd": 0.0124,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__093m20_Qatar_Bayati/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m20_Qatar_Bayati/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m20_Qatar_Bayati/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m20_Qatar_Bayati/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m20_Qatar_Bayati/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m20_Qatar_Bayati/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m20_Qatar_Bayati/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__093m20_Qatar_Bayati/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__093m20_Qatar_Bayati_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__093m20_Qatar_Bayati_anon_map.png"
+  },
+  "options": {
+    "A": 0.03,
+    "B": 0.0412,
+    "C": 0.0347,
+    "D": 0.0145,
+    "E": 0.0151,
+    "SHOOT": 0.0094
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at a counter-attacking situation. The gold star player (I) is at roughly x=72, y=39, carrying the ball into the opponent's half with attacking direction left to right toward x=105.\n\nLet me assess the surroundings:\n- Immediate pressure: opponents K (77,42), H (72,32), J (75,30) are close, and N (85,32), M (83,22), L (85,17) sit deeper protecting the goal.\n- Teammate options:\n  - **A** (75,23): fairly central, but opponent F (67,23) is nearby and it's a lateral/backward pass into congestion.\n  - **B** (75,49): wide, slightly ahead, relatively open on the right flank — but a long-ish diagonal.\n  - **C** (75,19): deeper and surrounded by M and L, tightly marked.\n  - **D** (85,1) / **E** (85,3): both hugging the far right touchline, advanced and running (the run-up frames show a red player overlapping/sprinting down that right channel). They are level/ahead of the ball, and the space out wide right looks open with lots of grass ahead.\n\nLooking at the run-up frames, there's clearly a teammate making a hard overlapping run down the right side (bottom of frame), and the defense is narrow and central. D and E are the runners breaking into that space.\n\nD and E are near x=85, y=1-3 — very wide. That's a lot of ground and a defender (M/L) could recover. However, the through ball into that channel exploits the biggest open space and puts the runner in behind. E is slightly higher (y=3) and looks like the active sprinter.\n\nA shot is not on — I'm still ~33m out with three defenders between me and goal.\n\nBetween B and E: B is open but wide-left and doesn't threaten in behind. E is the advancing runner in space on the right, the classic counter-attack release. The pass to E springs the numbers and gets us behind the defensive line before they set.\n\nANSWER: E"
+}

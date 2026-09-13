@@ -1,0 +1,43 @@
+{
+  "uid": "CRO_MAR_GAME_2__017m21_Croatia_Oršić",
+  "game": "CRO_MAR_GAME_2",
+  "stratum": "low_vaep",
+  "minute": "17:21",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0438,
+  "V_optimal": 0.1407,
+  "V_chance": 0.0743,
+  "pct_of_optimal": 0.311,
+  "skill": -0.458,
+  "regret": 0.0969,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0507,
+  "sd": 0.0434,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_MAR_GAME_2__017m21_Croatia_Orsic_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CRO_MAR_GAME_2__017m21_Croatia_Orsic_masked.png",
+    "player_map": "eval/prepped/CRO_MAR_GAME_2__017m21_Croatia_Oršić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0298,
+    "B": 0.0669,
+    "C": 0.0438,
+    "D": 0.0901,
+    "SHOOT": 0.1407
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Based on the layout of the defense and the positions of his teammates:\n\n1. **Analysis of the defense:** The opponents have heavily shifted to the ball side (the top-left of the penalty area). Defenders **F** and **H** are tightly blocking any direct shooting lane for the player on the ball, making a **SHOOT** option highly likely to be blocked.\n2. **Teammate options:** \n   * **D** is heavily marked by multiple defenders inside the box.\n   * **B** is too close and doesn't offer a better angle of attack.\n   * **A** is too far back to pose an immediate goal threat.\n   * **C** is completely unmarked on the far side of the penalty area (bottom of the map) with plenty of space to receive a low cross or pass and take a shot on goal.\n\nThus, passing to the open man on the weak side is the most dangerous and effective option.\n\nANSWER: C"
+}

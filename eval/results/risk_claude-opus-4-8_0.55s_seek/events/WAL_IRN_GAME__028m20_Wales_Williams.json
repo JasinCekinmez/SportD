@@ -1,0 +1,50 @@
+{
+  "uid": "WAL_IRN_GAME__028m20_Wales_Williams",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "28:20",
+  "answer": "F",
+  "astar": "B",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 7,
+  "V_model": 0.0254,
+  "V_optimal": 0.0302,
+  "V_chance": 0.0124,
+  "pct_of_optimal": 0.841,
+  "skill": 0.731,
+  "regret": 0.0048,
+  "human_regret": 0.0049,
+  "beat_player": true,
+  "margin": 0.0049,
+  "sd": 0.0112,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__028m20_Wales_Williams/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m20_Wales_Williams/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m20_Wales_Williams/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m20_Wales_Williams/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__028m20_Wales_Williams_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__028m20_Wales_Williams_anon_map.png"
+  },
+  "options": {
+    "A": 0.0158,
+    "B": 0.0302,
+    "C": -0.001,
+    "D": 0.0094,
+    "E": 0.005,
+    "F": 0.0254,
+    "SHOOT": 0.0019
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this decision carefully.\n\n**The situation:** The gold star player is at roughly x=57, near midfield, with the ball. His team attacks left to right. Red opponent L is right next to him applying immediate pressure.\n\n**Reading the defense and options:**\n\n- **A** (x=34, y=25) - behind the ball, safe backward pass, no attacking value. Rejected.\n- **B** (x=38, y=47) - also behind and to the left, sideways/backward. Low value.\n- **C, D** (x=41-48, y=20-21) - behind the ball, surrounded by red defenders G, H, K. Congested, risky and non-progressive.\n- **E** (x=64, y=24) - ahead of the ball, but tightly sandwiched between red M and red N. Very tight, likely to be intercepted.\n- **F** (x=62, y=35) - ahead of the ball, marked closely by red O right beside him. Also tight but slightly more central and progressive.\n\n**The key consideration:** The player is under immediate pressure from L, so he needs to move the ball forward before losing it. The most penetrating options are E and F, both ahead of the ball into the opponent's half.\n\nE is sandwiched between two red defenders (M and N) — that pass is very likely to be cut out. F is marked by only one defender (O), and F sits more centrally at y=35, which is a more dangerous, forward-progressing lane. A ball to F breaks the midfield line and gets the team advancing into the opposition half with numbers.\n\nWhile F is tight, the upside of progressing centrally past the halfway line outweighs the congested backward options. F can potentially lay it off or turn, and it maintains forward momentum against a defense that isn't fully set.\n\n**Decision:** F offers the best balance of penetration and feasibility — a line-breaking forward pass into the attacking half.\n\nANSWER: F"
+}

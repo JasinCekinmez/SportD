@@ -1,0 +1,53 @@
+{
+  "uid": "USA_WAL_GAME__013m41_Wales_Rodon",
+  "game": "USA_WAL_GAME",
+  "stratum": "high_vaep",
+  "minute": "13:41",
+  "answer": "G",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 7,
+  "n_options": 8,
+  "V_model": 0.0085,
+  "V_optimal": 0.0804,
+  "V_chance": 0.0211,
+  "pct_of_optimal": 0.106,
+  "skill": -0.212,
+  "regret": 0.0719,
+  "human_regret": 0.0632,
+  "beat_player": false,
+  "margin": 0.0601,
+  "sd": 0.0216,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/USA_WAL_GAME__013m41_Wales_Rodon/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__013m41_Wales_Rodon/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__013m41_Wales_Rodon/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__013m41_Wales_Rodon/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__013m41_Wales_Rodon/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__013m41_Wales_Rodon/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped/USA_WAL_GAME__013m41_Wales_Rodon_masked.png",
+    "player_map": "eval/prepped/USA_WAL_GAME__013m41_Wales_Rodon_anon_map.png"
+  },
+  "options": {
+    "G": 0.0085,
+    "F": 0.0064,
+    "E": 0.0091,
+    "D": 0.012,
+    "C": 0.0202,
+    "B": 0.0171,
+    "A": 0.0151,
+    "SHOOT": 0.0804
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at a corner/cross situation. The gold star player is at the byline area near the goal, with the ball just delivered into a crowded box.\n\nLet me read the scene. The on-ball player (star) is at roughly x=10, y=44, very close to the goal line on the left side. There's a mass of bodies clustered in the six-yard box area — teammates A, B, C, D and multiple defenders (H, I, J, K, M, N, P) all packed together in front of goal.\n\nThe goal is to my left (attacking right to left). I'm at a tight angle near the byline. Shooting from here is a poor angle with the keeper (H) covering the near post and a wall of defenders in the way.\n\nLooking at the free options:\n- Teammate G is at x=28, y=40 — free, arriving at the top of the box, with space around him. But that's a longer ball backward/across.\n- Teammate F is at x=26, y=24 — free on the far side, no defenders near him.\n- The cluster (A, B, C, D) is heavily contested with defenders all around.\n\nThe key insight: I'm at a very tight angle with defenders swarming. Cutting the ball back to a free runner arriving at the top of the box is the classic high-value play — it takes the ball away from the packed six-yard box and gives a teammate a clean shooting look at an unguarded area.\n\nG is the best option — arriving centrally at the edge of the box with time and space, facing goal, defenders' backs turned to him. A cutback to G creates a clean shot on a static defence.\n\nANSWER: G"
+}

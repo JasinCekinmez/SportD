@@ -1,0 +1,50 @@
+{
+  "uid": "WAL_IRN_GAME__028m20_Wales_Williams",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "28:20",
+  "answer": "F",
+  "astar": "B",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 7,
+  "V_model": 0.0254,
+  "V_optimal": 0.0302,
+  "V_chance": 0.0124,
+  "pct_of_optimal": 0.841,
+  "skill": 0.731,
+  "regret": 0.0048,
+  "human_regret": 0.0049,
+  "beat_player": true,
+  "margin": 0.0049,
+  "sd": 0.0112,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__028m20_Wales_Williams/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m20_Wales_Williams/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m20_Wales_Williams/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m20_Wales_Williams/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__028m20_Wales_Williams_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__028m20_Wales_Williams_anon_map.png"
+  },
+  "options": {
+    "A": 0.0158,
+    "B": 0.0302,
+    "C": -0.001,
+    "D": 0.0094,
+    "E": 0.005,
+    "F": 0.0254,
+    "SHOOT": 0.0019
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Looking at this moment:\n\n**Position of the ball:** The gold star is around x=57, y=53, near the halfway line on the right side. Player L (red) is closing in immediately.\n\n**Assessing options:**\n\n- **SHOOT:** Impossible — the ball is at the halfway line, ~48m from goal. Not a consideration.\n\n- **B (x=37, y=47):** A backward/sideways pass to a safe blue player, but it's a retreat and loses the forward momentum the team has built pushing right.\n\n- **F (x=63, y=35):** This is the most advanced teammate, ahead of the ball and central. However, O (red, x=66) is right next to him, tightly marking. A pass there could be contested immediately.\n\n- **E (x=63, y=24):** Advanced on the right but sandwiched between M and N (two reds). Heavily covered.\n\n- **A, C, D:** All deeper/behind, safe but non-progressive.\n\n**Reasoning:** The star is under pressure from L and must move the ball quickly. The team is attacking left-to-right and wants to progress. F is the furthest forward and best positioned to continue the attack, but he's marked by O. However, F is on the move (from the run-up frames the play is transitioning forward), and a quick pass into F lets him turn or lay it off, keeping the attack alive up the field. A back pass to B kills momentum.\n\nGiven the pressure and desire to progress without losing the ball cheaply, F offers the best forward continuation — he's ahead of the ball, and though O is close, the pass keeps the team pushing toward goal rather than retreating.\n\nANSWER: F"
+}

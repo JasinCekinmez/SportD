@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_BEL_GAME__057m02_Croatia_Kovačić",
+  "game": "CRO_BEL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "57:02",
+  "answer": "G",
+  "astar": "D",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 8,
+  "V_model": 0.019,
+  "V_optimal": 0.0518,
+  "V_chance": 0.022,
+  "pct_of_optimal": 0.367,
+  "skill": -0.1,
+  "regret": 0.0328,
+  "human_regret": 0.0282,
+  "beat_player": false,
+  "margin": 0.0213,
+  "sd": 0.0126,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__057m02_Croatia_Kovacic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__057m02_Croatia_Kovacic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__057m02_Croatia_Kovacic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__057m02_Croatia_Kovacic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__057m02_Croatia_Kovacic/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__057m02_Croatia_Kovacic_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__057m02_Croatia_Kovačić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0107,
+    "B": 0.0048,
+    "C": 0.0235,
+    "D": 0.0518,
+    "E": 0.0175,
+    "F": 0.018,
+    "G": 0.019,
+    "SHOOT": 0.0305
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, we need to analyze the given information from the three sources: the run-up frames, the final frame, and the player map.\n\n1. **Run-up Frames**: These frames show the movement leading up to the moment the decision is made. Observing the sequence:\n   - The player on the ball (gold star) is moving towards the right, indicating they are progressing with the ball.\n   - The opponents are generally positioned in front of them, with some attempting to close down the space.\n   - Teammates are making runs into various positions, some towards the goal, others providing width or depth.\n\n2. **Final Frame**: This is the exact moment the decision is made. It shows the player on the ball surrounded by opponents, with teammates in various positions around them.\n\n3. **Player Map**: This provides a clear, top-down view of the positions of all players at the decision point.\n   - The player on the ball (gold star) is at approximately (80, 30), with several opponents (red circles) nearby.\n   - Teammate A is positioned more centrally and slightly behind the player on the ball.\n   - Teammate B is further down the field and closer to the goal line than the player on the ball but is somewhat centrally positioned.\n   - Teammate D is closer to the player on the ball and is positioned towards the top of the frame, potentially offering a passing option.\n   - Teammate G is further forward and near the goal line, potentially in a good position to receive a pass.\n\n**Analysis**:\n- The player on the ball is in a relatively advanced position but is surrounded by opponents, making a pass a more viable initial option than a shot to avoid losing possession.\n- Teammate G is in a promising position near the goal line, suggesting a potential scoring opportunity if they can receive the ball.\n- The path to Teammate G is partially blocked by opponents, but they are making a run into a potentially dangerous area.\n\n**Decision**:\nGiven the positioning, passing to **G** appears to be the most promising option as they are making a run into a dangerous area near the goal line. This pass could potentially lead to a scoring opportunity. While there are opponents nearby, the run of Teammate G into a relatively open space makes this pass worthwhile.\n\n**Alternatives Considered**:\n- **SHOOT**: While the player on the ball is in an advanced position, they are not in a clear shooting lane, and there are several opponents between them and the goal, making a shot risky.\n- Other passes (e.g., to A, B, D) are less promising due to either being less advanced or not as directly in line with the goal.\n\n**Conclusion**:\nThe best action is to pass to **G**, as they are in a potentially dangerous position and could create a scoring opportunity.\n\nANSWER: G"
+}

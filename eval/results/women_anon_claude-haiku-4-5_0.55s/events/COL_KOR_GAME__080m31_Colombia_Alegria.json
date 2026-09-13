@@ -1,0 +1,52 @@
+{
+  "uid": "COL_KOR_GAME__080m31_Colombia_Alegría",
+  "game": "COL_KOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "80:31",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0166,
+  "V_optimal": 0.082,
+  "V_chance": 0.0381,
+  "pct_of_optimal": 0.202,
+  "skill": -0.488,
+  "regret": 0.0654,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0471,
+  "sd": 0.0294,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/COL_KOR_GAME__080m31_Colombia_Alegria_masked.png",
+    "player_map": "eval/prepped_women/COL_KOR_GAME__080m31_Colombia_Alegría_anon_map.png"
+  },
+  "options": {
+    "A": 0.0187,
+    "B": 0.0166,
+    "C": 0.0349,
+    "SHOOT": 0.082
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation systematically.\n\n**Reading the Defense and Space:**\n\nFrom the player map, the on-ball player (gold star) is positioned around x=90, y=36. The attacking team is moving left-to-right toward the goal at x=105.\n\n**Locating the teammates:**\n- **A** (x≈65, y≈24): Deep in midfield, roughly 25m from goal\n- **B** (x≈80, y≈20): Slightly deeper and left of the ball carrier\n- **C** (x≈95, y≈37): Not clearly visible on the map provided\n\n**Locating the opponents:**\n- **D** (x≈60, y≈20): Left-center\n- **G** (x≈90, y≈22): Right side, ahead but lower\n- **H, I, J** (x≈92-98, y≈32-37): Clustered near the goal line on the right\n\n**Spatial Analysis:**\n\nThe player on the ball is already in an advanced position on the right flank, very close to the goal (only ~10m away). The opponent defense is condensed around the penalty area with players H, I, J forming a tight defensive line.\n\nLooking at the run-up frames, the ball carrier has space to his right and has momentum toward goal. The key question is whether a direct shot is available or if a pass creates a better opportunity.\n\n**Shot Option:**\nFrom x=90, y=36, this is a wide angle (~15° from the goal line). Given defenders H, I, J are clustered on the goal line, a shot would likely be blocked or go wide.\n\n**Pass Options:**\n- **Pass to B**: B is at x≈80, y≈20 - that's a back/lateral pass away from goal. Poor choice.\n- **Pass to A**: A is even deeper at x≈65. Moves the ball away from the immediate danger zone.\n- **Neither A nor B** are positioned to receive and immediately threaten.\n\n**The Critical Issue:**\nLooking at the defensive positioning, opponents G and the cluster H-I-J are blocking direct paths to goal. However, the ball carrier still has forward momentum and space. The frames show no defender directly blocking the path in front.\n\nThis appears to be a situation where a **cutback pass** or finding space for a closer shot would be ideal, but given the available options and the tight defensive line, the best play is likely to **drive forward** if possible or make a cut-back pass.\n\nGiven the positioning and that B is the most active supporting option on the secondary wave of attack (even if not perfectly placed), **B** offers the best chance to continue the attack with a support player ready to receive.\n\nHowever, if the shot lane is even slightly open given the wide angle, and defenders are focused elsewhere, the direct attempt might work.\n\nRe-examining: The clustering of H, I, J suggests the space is tightly marked. **B at x=80, y=20** is in a more central, dangerous position than the wide angle available to the current ball carrier.\n\n**ANSWER: B**"
+}

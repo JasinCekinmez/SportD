@@ -1,0 +1,42 @@
+{
+  "uid": "POR_USA_GAME__095m08_UnitedStates_Rapinoe",
+  "game": "POR_USA_GAME",
+  "stratum": "low_vaep",
+  "minute": "95:08",
+  "answer": null,
+  "astar": "A",
+  "human": "A",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0052,
+  "V_optimal": 0.0308,
+  "V_chance": 0.0183,
+  "pct_of_optimal": 0.169,
+  "skill": -1.048,
+  "regret": 0.0256,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0046,
+  "sd": 0.0107,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/POR_USA_GAME__095m08_UnitedStates_Rapinoe_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__095m08_UnitedStates_Rapinoe_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__095m08_UnitedStates_Rapinoe_anon_map.png"
+  },
+  "options": {
+    "C": 0.0052,
+    "B": 0.0262,
+    "A": 0.0308,
+    "SHOOT": 0.011
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central attacking position, just outside the penalty box. However, they are under immediate and intense pressure from opponent G (red 15), who is very close and directly in the path of a shot.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** While the player is in a potential scoring zone, opponent G's proximity makes a clean shot very difficult. A shot from this position is highly likely to be blocked, potentially leading to a cheap turnover and a counter-attack for the opponents. This violates the \"without giving the ball away cheaply\" clause.\n\n2.  **PASS to A:** Teammate A is also in a good central position, but is tightly marked by opponent F and has opponent D nearby. Furthermore, opponent G is in the passing lane to A, making this pass very risky and likely to be intercepted or lead to A being dispossessed. This would also be a cheap turnover.\n\n3.  **PASS to C:** Teammate C is very wide and deep on the right flank. A pass to C would be a long, diagonal ball that takes the play away from the immediate scoring zone. The long pass increases the risk of interception, and even if successful, it would require multiple additional actions (dribble, cross, or further passes) before a shot could be taken, making it less likely to \"score soon.\"\n\n4.  **PASS to B:** Teammate B is positioned slightly deeper and to the left of the player on the ball. While opponent E is closing down, B has relatively more space than A, and the passing lane to B is clearer than to A or for a shot. A pass to B would allow the team to retain possession and recycle the attack. From this position, B could look to deliver a cross into the box or play a through ball to a teammate making a run. This option minimizes the risk of a cheap turnover, fulfilling that crucial part of the prompt, and creates a new avenue for a goal \"soon\" through the subsequent play, rather than relying on a low-percentage shot under immediate pressure. It's the best balance between retaining possession and creating a scoring opportunity.\n\nConsidering the immediate pressure and the high risk of a cheap turnover from a contested shot or a pass to the tightly marked A, passing to B is the most pragmatic and effective choice to keep the attack alive and create a good scoring chance without sacrificing possession cheaply.\n\nThe final answer is $\\boxed{B}$"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_CAN_GAME__053m44_Croatia_Kramarić",
+  "game": "CRO_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "53:44",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0545,
+  "V_optimal": 0.1699,
+  "V_chance": 0.1,
+  "pct_of_optimal": 0.321,
+  "skill": -0.651,
+  "regret": 0.1154,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0394,
+  "sd": 0.0525,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__053m44_Croatia_Kramaric_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__053m44_Croatia_Kramarić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0545,
+    "B": 0.1305,
+    "C": 0.1117,
+    "D": 0.0335,
+    "SHOOT": 0.1699
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (star) is in a central position just inside the box, roughly 12-13m from goal, but is heavily surrounded by red defenders (I, H, G, C all very close). A shot from here would likely be blocked by the wall of bodies immediately in front.\n\nLet me assess the passing options:\n\n- **A** is wide right at the top of the box, unmarked (blue, x~95, y~47). A pass there is safe and keeps possession but is away from goal and doesn't threaten immediately.\n- **B** is very close, right beside the star (x~93, y~35), but tightly surrounded by G and E — a pass there walks into congestion.\n- **C** is at the far post area (x~102, y~30), but ringed by defenders I, H, L — very risky, likely intercepted.\n- **D** is at the bottom of the box (x~104, y~18), beyond a cluster of reds (K nearby). Threading it there is dangerous.\n\nLooking at the run-up frames, the star has just received the ball driving into the box with defenders converging. The shooting lane is clogged. C at the far post is the highest-value target (tap-in position) but the passing lane is crowded and low-percentage.\n\nThe most secure option that retains possession and resets the attack is **A**, the free teammate at the top of the box, who can then swing a cross or find a better angle. However, given the star is already inside the box in a shooting position and defenders are collapsing, the immediate danger is being crowded out.\n\nWeighing it: a pass to C would be the killer ball but the lane runs through I/H — too risky. The reliable, possession-keeping choice that still keeps the attack alive is A, the free man.\n\nANSWER: A"
+}

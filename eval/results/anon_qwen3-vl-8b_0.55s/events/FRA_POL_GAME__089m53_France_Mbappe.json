@@ -1,0 +1,52 @@
+{
+  "uid": "FRA_POL_GAME__089m53_France_Mbappé",
+  "game": "FRA_POL_GAME",
+  "stratum": "low_vaep",
+  "minute": "89:53",
+  "answer": "C",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0185,
+  "V_optimal": 0.0406,
+  "V_chance": 0.0181,
+  "pct_of_optimal": 0.456,
+  "skill": 0.019,
+  "regret": 0.0221,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.01,
+  "sd": 0.0115,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/FRA_POL_GAME__089m53_France_Mbappe_masked.png",
+    "player_map": "eval/prepped/FRA_POL_GAME__089m53_France_Mbappé_anon_map.png"
+  },
+  "options": {
+    "A": 0.0306,
+    "B": 0.0142,
+    "C": 0.0185,
+    "SHOOT": 0.009
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a crowded midfield area, surrounded by multiple opponents (red circles). The key to this decision is not just who is nearby, but who is *free* and where the *space* is.\n\nLooking at the player map:\n- The player on the ball (gold star) is positioned around the 60m mark on the x-axis, near the center circle.\n- The closest teammates are A, B, and C. A is directly in front of the ball carrier, B is slightly to the right, and C is to the left.\n- The opponents are heavily concentrated in the central area, with several players (E, F, H, I, J) forming a tight defensive wall. The only real gaps are on the flanks and behind the defensive line.\n\nThe obvious alternatives are:\n1.  **SHOOT:** This is a high-risk, low-reward option. The goal is 105m away, and the player is not in a shooting position. The goalkeeper is not visible, but the defensive line is dense. A shot from here would be easily blocked or saved.\n2.  **PASS to A:** A is a direct option, but he is surrounded by opponents (E and F). Passing to A would likely be intercepted or result in a turnover. He is not in a position to exploit space.\n3.  **PASS to B:** B is slightly to the right. However, the space to the right is already occupied by the defensive line (H and I). This pass would not create a clear opportunity.\n4.  **PASS to C:** C is to the left. This is the most promising option. C is positioned slightly behind the defensive line and is the only teammate who appears to have a clear path to the space. The opponents are not directly marking C, and he is in a position to receive the ball and advance towards the goal.\n\nThe best decision is to **PASS to C**. This pass exploits the space on the left flank, where the defensive line is less compact. C can then take control of the ball and advance towards the goal, creating a better scoring opportunity than any other option.\n\nANSWER: C"
+}

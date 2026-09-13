@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_SWE_GAME__061m09_Sweden_Angeldal",
+  "game": "ESP_SWE_GAME",
+  "stratum": "low_vaep",
+  "minute": "61:09",
+  "answer": "D",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0851,
+  "V_optimal": 0.0851,
+  "V_chance": 0.0369,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0217,
+  "sd": 0.0237,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__061m09_Sweden_Angeldal_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__061m09_Sweden_Angeldal_anon_map.png"
+  },
+  "options": {
+    "D": 0.0633,
+    "C": 0.0187,
+    "B": 0.0255,
+    "A": 0.0271,
+    "SHOOT": 0.0497
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze the situation carefully.\n\n**Reading the scene:**\nThis is a corner/set-piece situation with a crowded penalty box. The attacking team (blue/gold) is attacking right to left toward the goal at x=0. The player on the ball (gold star) is at roughly x=20, y=41, near the top of the box.\n\n**The defensive shape:**\nThe box is extremely congested with red opponents (O). I count red defenders E, F, G, H, I, J, K, L, M, N clustered densely around the goal and the ball carrier. The goalkeeper is guarding the near post.\n\n**Teammate positions (blue):**\n- A: right next to the ball carrier at ~(16, 32), surrounded by defenders\n- B/C: at ~(17, 29), deep in traffic near the goal\n- D: at ~(18, 47), slightly free and higher up, near the top of the box on the wide side\n- The gold star itself is the ball carrier\n\n**Assessing options:**\n\n**SHOOT:** From x=20 with a mass of bodies (H, I directly in front, plus the keeper), the shot would almost certainly be blocked. Too crowded — low percentage.\n\n**PASS to A, B, or C:** All are buried in traffic surrounded by red defenders (F, G, J, K right on top of them). Passing into that congestion risks an immediate turnover.\n\n**PASS to D:** D at (18, 47) is the most open teammate, positioned at the top/side of the box with only N nearby (and N is a step off). D has a slightly better angle and more space to either take a touch or strike toward the far/open part of the goal. This keeps possession alive and creates a cleaner shooting or crossing angle away from the congestion.\n\n**Decision:**\nShooting through a wall of bodies is low value. The interior passes go straight into defenders. D is the cleanest outlet with space to work and a better line to goal, keeping the attack alive without a cheap giveaway.\n\nANSWER: D"
+}

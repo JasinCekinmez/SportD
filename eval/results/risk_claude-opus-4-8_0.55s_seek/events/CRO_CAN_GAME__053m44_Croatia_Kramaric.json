@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_CAN_GAME__053m44_Croatia_Kramarić",
+  "game": "CRO_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "53:44",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1699,
+  "V_optimal": 0.1699,
+  "V_chance": 0.1,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0394,
+  "sd": 0.0525,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__053m44_Croatia_Kramaric_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__053m44_Croatia_Kramarić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0545,
+    "B": 0.1305,
+    "C": 0.1117,
+    "D": 0.0335,
+    "SHOOT": 0.1699
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at the situation on the map and final frame.\n\nThe gold star is central, just inside the box around the penalty spot (x≈95, y≈32), surrounded by red defenders (B is actually blue teammate right beside him, then G, I, H, C-marking cluster around).\n\nKey reads:\n- **C (blue, x≈103, y≈30)** is deep near the goal line/six-yard area but is tightly surrounded by red defenders (J, L, I). Passing there is heavily congested.\n- **D (blue, x≈105, y≈18)** is wide right at the byline, near the corner of the six-yard box, but has K (red) close and is at a very tight angle.\n- **A (blue, x≈95, y≈47)** is trailing on the right/high side, fairly open with no red immediately on him.\n- **B (blue, x≈93, y≈33)** is right next to the ball carrier but also surrounded.\n\nThe star is at the penalty spot with a mass of defenders but also the keeper is committed. However, shooting from here with H, I, C, G all bodies in front of the ball and the keeper set — the lane is crowded.\n\nLooking at the final broadcast frame: the ball carrier (#9 white) is at the top of the box, and there's a teammate having made a run into the six-yard box near the far post area, but defenders are goal-side.\n\nThe most dangerous, cleaner option is **A**, who is arriving unmarked on the right edge with space and time to attack/cross or shoot, whereas C and D are smothered. But A is behind play and wide — lower immediate threat.\n\nGiven the star is right at the penalty spot with the keeper and a clogged box, a direct shot risks a block. The teammate near the far post (C) is the highest-value target but tightly covered.\n\nWeighing upside: threading it to **C** near the goal for a tap-in chance is the highest payoff if it slips through the cluster, but the defensive bodies make it too likely to be blocked. The cleaner penetrating option giving a genuine chance is the shot — the star is central at the spot with the keeper committed.\n\nI'll take the shot from the penalty spot.\n\nANSWER: SHOOT"
+}

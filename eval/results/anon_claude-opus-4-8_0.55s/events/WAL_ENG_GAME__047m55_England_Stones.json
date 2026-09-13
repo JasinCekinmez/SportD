@@ -1,0 +1,53 @@
+{
+  "uid": "WAL_ENG_GAME__047m55_England_Stones",
+  "game": "WAL_ENG_GAME",
+  "stratum": "high_vaep",
+  "minute": "47:55",
+  "answer": "B",
+  "astar": "E",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 7,
+  "V_model": 0.0396,
+  "V_optimal": 0.0994,
+  "V_chance": 0.0597,
+  "pct_of_optimal": 0.398,
+  "skill": -0.507,
+  "regret": 0.0598,
+  "human_regret": 0.0755,
+  "beat_player": true,
+  "margin": 0.0011,
+  "sd": 0.0298,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_ENG_GAME__047m55_England_Stones/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m55_England_Stones/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m55_England_Stones/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m55_England_Stones/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m55_England_Stones/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m55_England_Stones/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m55_England_Stones/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_ENG_GAME__047m55_England_Stones_masked.png",
+    "player_map": "eval/prepped/WAL_ENG_GAME__047m55_England_Stones_anon_map.png"
+  },
+  "options": {
+    "F": 0.0495,
+    "E": 0.0994,
+    "D": 0.0983,
+    "C": 0.0765,
+    "B": 0.0396,
+    "A": 0.0307,
+    "SHOOT": 0.024
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "This is a corner kick situation. The gold star (Foden, #20) is taking the corner from the left side, attacking right to left toward the goal at x=0.\n\nLet me read the box:\n\n- The star is at the corner (x≈6, y≈47).\n- The penalty area is crowded: reds (O) heavily populate the near post and center - G, H, K, N, L, M cluster around the 6-yard box.\n- Blue teammates in the box: B (near post area, x≈8, y≈29), D (edge of box, x≈13, y≈37).\n- E is at the edge of the box near the penalty spot area (x≈15, y≈15).\n- F is deep, out near x≈27, y≈19 - likely a safety outlet.\n- Q is a lone red just outside the box.\n\nFor a corner, the goal is to deliver a dangerous ball into the box where teammates can attack it. A short pass to F would waste the corner. E is positioned at the top of the box - a common short-corner or cutback option, but he's marked-adjacent and far from goal.\n\nThe standard and best attacking play here is to whip the corner into the danger zone. Among passable lettered teammates, D is at the edge of the box in a crossing/delivery position, but the real target for an in-swinging or driven corner would be into the six-yard congestion where B is positioned near the goal.\n\nB is the teammate closest to goal in a scoring position (near post/inside 6-yard box). Delivering to B gives the best chance of a header on goal. E is too far out for an immediate scoring threat, F is a wasted outlet, D is at the edge.\n\nThe corner should target the attacking runner nearest the goal - B.\n\nANSWER: B"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "NED_ARG_GAME__117m00_Netherlands_Lang",
+  "game": "NED_ARG_GAME",
+  "stratum": "medium_vaep",
+  "minute": "117:00",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0192,
+  "V_optimal": 0.0398,
+  "V_chance": 0.0158,
+  "pct_of_optimal": 0.482,
+  "skill": 0.142,
+  "regret": 0.0206,
+  "human_regret": 0.0206,
+  "beat_player": false,
+  "margin": 0.0206,
+  "sd": 0.0115,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ARG_GAME__117m00_Netherlands_Lang_masked.png",
+    "player_map": "eval/prepped/NED_ARG_GAME__117m00_Netherlands_Lang_anon_map.png"
+  },
+  "options": {
+    "A": 0.0014,
+    "B": 0.005,
+    "C": 0.0148,
+    "D": 0.0192,
+    "E": 0.0145,
+    "SHOOT": 0.0398
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the situation and find the best attacking option.\n\nThe gold star player is at roughly (88, 48), just outside the right edge of the penalty area, with the ball. He's attacking left to right toward the goal at x=105.\n\nLooking at the teammates:\n- **A** at (68, 48) - far back, safe backward option, low value\n- **B** at (72, 42) - also deep, safe backward option\n- **C** at (92, 50) - close by, ahead and to the right, but surrounded by defenders (J at 94,47 and I at 90,46)\n- **D** at (95, 32) - inside the penalty area, central, near goal but tightly marked by L, M\n- **E** at (98, 22) - in the box, right side, but marked by K at (96,24)\n\nThe defenders are packed heavily around the goal. The star is surrounded (H, I very close, J nearby). \n\nPlayer **D** is at (95, 32) - centrally located inside the penalty area, in a dangerous shooting position, roughly 12-13 meters from goal. Though marked by L and M, a pass into that central area creates a genuine goal threat. Player **E** is wider and more marked.\n\nPlayer C is right next to me but immediately surrounded and offers no forward progress.\n\nThe most valuable ball is threading it centrally to D in the box. D is in a prime central position near the penalty spot. Even under pressure, a first-time shot from there is high-value. The defenders around D (L, M) are goalside but a quick ball could set up a shot.\n\nGiven the congestion around the ball and the star being immediately pressured by H and I, a penetrating pass to D in the central danger zone offers the highest goal probability compared to the safe backward balls to A or B.\n\nANSWER: D"
+}

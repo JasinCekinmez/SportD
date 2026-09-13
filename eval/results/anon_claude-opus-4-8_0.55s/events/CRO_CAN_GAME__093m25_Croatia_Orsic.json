@@ -1,0 +1,49 @@
+{
+  "uid": "CRO_CAN_GAME__093m25_Croatia_Oršić",
+  "game": "CRO_CAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "93:25",
+  "answer": "SHOOT",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 2,
+  "V_model": 0.1392,
+  "V_optimal": 0.3749,
+  "V_chance": 0.1746,
+  "pct_of_optimal": 0.371,
+  "skill": -0.177,
+  "regret": 0.2357,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1648,
+  "sd": 0.0988,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__093m25_Croatia_Orsic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__093m25_Croatia_Orsic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__093m25_Croatia_Orsic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__093m25_Croatia_Orsic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__093m25_Croatia_Orsic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__093m25_Croatia_Orsic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__093m25_Croatia_Orsic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__093m25_Croatia_Orsic/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__093m25_Croatia_Orsic_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__093m25_Croatia_Oršić_anon_map.png"
+  },
+  "options": {
+    "A": 0.2101,
+    "SHOOT": 0.1392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) has broken through on a counter-attack and is in the box, roughly 15 meters from goal at a slight angle. The goalkeeper is off his line and coming out to close the angle. Defenders B and C are chasing back but are level/behind the ball carrier and not blocking the shot.\n\nTeammate A is a blue supporting runner slightly behind and inside, near the penalty spot area, but he is closely marked/tracked and passing sideways or back would slow the momentum and give the recovering defenders time to reset.\n\nThe keeper is advancing but has not yet fully committed or set. From this central-ish position inside the box with the goal open behind the onrushing keeper, the highest-value, lowest-risk action is to take the shot now — either sliding it past the keeper into the far corner or lifting it over him. Waiting risks the keeper narrowing the angle or the defenders (B/C) recovering to make a tackle.\n\nA pass to A adds a defender to beat and a marker to evade; the shot is the cleaner path to a goal before the defence recovers.\n\nANSWER: SHOOT"
+}

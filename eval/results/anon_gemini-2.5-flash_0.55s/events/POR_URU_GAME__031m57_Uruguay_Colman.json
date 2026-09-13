@@ -1,0 +1,43 @@
+{
+  "uid": "POR_URU_GAME__031m57_Uruguay_Colmán",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "31:57",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0387,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0661,
+  "pct_of_optimal": 0.249,
+  "skill": -0.308,
+  "regret": 0.1165,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0906,
+  "sd": 0.0544,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_URU_GAME__031m57_Uruguay_Colman_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_URU_GAME__031m57_Uruguay_Colman_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__031m57_Uruguay_Colmán_anon_map.png"
+  },
+  "options": {
+    "D": 0.0387,
+    "C": 0.0179,
+    "B": 0.0541,
+    "A": 0.0646,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very crowded area inside the box, surrounded by red defenders J, F, E, and I. While he is close to goal, the path to the net is heavily obstructed, making a shot a low-percentage option that is very likely to be blocked or saved.\n\nLet's evaluate the passing options:\n*   **PASS to A:** Teammate A is deep and wide on the left, making a backward pass that moves the ball away from the goal and would require significant additional play to create a scoring chance. Not an optimal choice for scoring *soon*.\n*   **PASS to B:** Teammate B is inside the box but is also quite marked, with red player F very close and red player J able to close down quickly. This pass does not relieve the pressure significantly and B would be in a similar congested situation.\n*   **PASS to C:** Teammate C is deeper, outside the box, and has red player I between him and the goal, as well as K nearby. While he has more space than B, it's not an immediate scoring position, and the pass is slightly backward.\n*   **PASS to D:** Teammate D is on the right wing, just outside the box, and is completely unmarked. The defense has compressed heavily towards the center of the box to deal with the immediate threat from the gold star and other attackers. A pass to D would exploit this defensive compression, move the ball to an open area, and allow D to receive the ball with time and space to drive into the box, deliver a cross, or look for a cut-back. This is the safest pass that creates the highest probability of a subsequent high-quality scoring chance, as it entirely bypasses the immediate defensive pressure and opens up the play from a wide position.\n\nGiven the congestion around the player on the ball, the best option is to release the ball to the completely free teammate D, who can then initiate a dangerous attack from the wide channel.\n\nANSWER: D"
+}

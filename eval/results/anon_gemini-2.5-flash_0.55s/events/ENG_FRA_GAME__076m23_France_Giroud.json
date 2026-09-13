@@ -1,0 +1,43 @@
+{
+  "uid": "ENG_FRA_GAME__076m23_France_Giroud",
+  "game": "ENG_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "76:23",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.2512,
+  "V_optimal": 0.2512,
+  "V_chance": 0.0968,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1399,
+  "sd": 0.0951,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_FRA_GAME__076m23_France_Giroud_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_FRA_GAME__076m23_France_Giroud_masked.png",
+    "player_map": "eval/prepped/ENG_FRA_GAME__076m23_France_Giroud_anon_map.png"
+  },
+  "options": {
+    "D": 0.019,
+    "C": 0.0582,
+    "B": 0.0441,
+    "A": 0.1113,
+    "SHOOT": 0.2512
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (J) is in a dangerous position just inside the penalty area, slightly to the left of the goal. He is facing the goal, but two red defenders (I and K) are closing him down rapidly, making a shot challenging.\n\nLet's analyze the options:\n\n*   **SHOOT:** J is in a central area of the box, roughly 10-12 meters from goal. While he is being pressed, a quick and powerful shot could still find the net or create a rebound in a very crowded penalty area. The tight marking increases the risk of a block, but the immediacy of the threat is high.\n*   **PASS to A:** Teammate A is positioned just outside the box, centrally, but is marked by red player E. The passing lane from J to A is also largely blocked by defenders I and K. This pass would be risky and unlikely to lead to a better chance.\n*   **PASS to B:** Teammate B is further right and deeper than A, marked by red player F. The passing lane is blocked by several red players (I, K, G). This is not a viable option.\n*   **PASS to C:** Teammate C is deep on the left flank, almost on the goal line, and is marked by red player G. This position is extremely tight for a shot or cross, and the passing lane is blocked. A pass here would likely result in lost possession or a very low-percentage play.\n*   **PASS to D:** Teammate D is wider on the left, near the edge of the box. D has a bit more space than A, B, or C, with red player H tracking him from a distance. However, this would be a backward pass, taking the ball away from the immediate goal threat and giving the defense more time to reorganize. While D could then cross, the current position is more direct.\n\n**Decision:**\nConsidering the options, the most impactful action is to **SHOOT**. Despite the close marking by I and K, J is in a prime scoring zone. All other immediate passing options to teammates A, B, and C are either blocked or put the receiving player in a worse, more marked position. A pass to D would relinquish the immediate threat by moving the ball backward and wider. A quick shot in this situation is the best way to leverage the advanced position and force a reaction from the goalkeeper and defense, potentially leading to a goal or a dangerous rebound.\n\nANSWER: SHOOT"
+}

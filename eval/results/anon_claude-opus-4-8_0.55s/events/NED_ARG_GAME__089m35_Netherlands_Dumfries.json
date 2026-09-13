@@ -1,0 +1,52 @@
+{
+  "uid": "NED_ARG_GAME__089m35_Netherlands_Dumfries",
+  "game": "NED_ARG_GAME",
+  "stratum": "low_vaep",
+  "minute": "89:35",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 6,
+  "V_model": 0.0249,
+  "V_optimal": 0.0973,
+  "V_chance": 0.0372,
+  "pct_of_optimal": 0.256,
+  "skill": -0.204,
+  "regret": 0.0724,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.064,
+  "sd": 0.0336,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ARG_GAME__089m35_Netherlands_Dumfries/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__089m35_Netherlands_Dumfries/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__089m35_Netherlands_Dumfries/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__089m35_Netherlands_Dumfries/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__089m35_Netherlands_Dumfries/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__089m35_Netherlands_Dumfries/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__089m35_Netherlands_Dumfries/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ARG_GAME__089m35_Netherlands_Dumfries_masked.png",
+    "player_map": "eval/prepped/NED_ARG_GAME__089m35_Netherlands_Dumfries_anon_map.png"
+  },
+  "options": {
+    "A": 0.0065,
+    "B": 0.0296,
+    "C": 0.0314,
+    "D": 0.0334,
+    "E": 0.0249,
+    "SHOOT": 0.0973
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "This is a corner/free-kick scramble situation deep in the box on the goal line area.\n\nLet me read the scene. The gold star is right on the goal line, very close to the end line at approximately x=102, y=22 — essentially at the byline near the near post. The ball has just been played into a crowded penalty area. The star player is surrounded by a mass of both red (opponents) and blue (teammates) players.\n\nLooking at the options:\n- **Teammate E** is right next to the star, just inside the six-yard area (x~104, y~26), in a central position in front of goal — a dangerous scoring position but heavily congested.\n- **Teammate D** is nearby at x~100, y~28, also in the thick of the crowd.\n- **Teammate C** is slightly deeper at x~93, y~35.\n- **Teammate B** is at x~85, y~34, outside the box arc — a recycle option.\n- **Teammate A** is wide/high at x~90, y~55, far out near the touchline.\n\nThe star is essentially on the byline with a very tight angle. Shooting from x=102, y=22 means an almost impossible angle — the near post is right there and the goalkeeper covers it. A shot from this position is very low percentage.\n\nThe best play is a cutback/lay-off to a teammate in a better central position. Teammate E is the closest and most central, right in front of goal, but is surrounded. However, this is exactly the classic scramble scenario where a small square ball across the face to a central teammate creates a tap-in chance. E is in the prime scoring zone.\n\nGiven the star is on the byline with no angle, and E is central in front of goal in the six-yard box, a cut-back to E offers the best chance to score.\n\nANSWER: E"
+}

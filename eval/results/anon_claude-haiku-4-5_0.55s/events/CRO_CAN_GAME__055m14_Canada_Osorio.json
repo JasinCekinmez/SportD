@@ -1,0 +1,51 @@
+{
+  "uid": "CRO_CAN_GAME__055m14_Canada_Osorio",
+  "game": "CRO_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "55:14",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0177,
+  "V_optimal": 0.0493,
+  "V_chance": 0.0362,
+  "pct_of_optimal": 0.359,
+  "skill": -1.418,
+  "regret": 0.0316,
+  "human_regret": 0.0014,
+  "beat_player": false,
+  "margin": 0.0076,
+  "sd": 0.0127,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__055m14_Canada_Osorio/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__055m14_Canada_Osorio/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__055m14_Canada_Osorio/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__055m14_Canada_Osorio/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__055m14_Canada_Osorio/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__055m14_Canada_Osorio/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__055m14_Canada_Osorio/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__055m14_Canada_Osorio/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__055m14_Canada_Osorio/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__055m14_Canada_Osorio_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__055m14_Canada_Osorio_anon_map.png"
+  },
+  "options": {
+    "B": 0.0177,
+    "A": 0.0417,
+    "SHOOT": 0.0493
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Positioning Assessment\n\n**On-ball player (F):** Located at approximately (15m, 52m) on the left wing, with possession.\n\n**Defensive shape:** The opponents (red circles) are:\n- C at (5m, 37m) - left side, deep\n- E at (13m, 37m) - central-left, covering\n- G at (15m, 27m) - left side, deep\n- H at (22m, 55m) - high and central\n\n**Attacking teammates:**\n- **A** at (17m, 37m) - positioned centrally at medium depth, *adjacent to opponent E*\n- **B** at (18m, 58m) - positioned high on the right side, relatively free from immediate pressure\n\n## Space & Passing Options\n\n**Pass to A:** A is tightly marked by E at almost identical positioning (13-17m, 37m range). This is a high-risk pass into a congested area with minimal separation. The opponent E can easily intercept or close down immediately. Poor option.\n\n**Pass to B:** B is positioned higher up the pitch (y=58m) and appears relatively free from immediate opponent pressure. While B is not in a dangerous shooting position yet, this pass moves the ball forward and away from the congested left-side area where the defense is compact.\n\n**Shoot:** From F's position on the left wing at (15m, 52m) with the goal 45m away, a shot would be:\n- Long range with poor angles\n- From the flank with limited direct threat\n- Easily saved or blocked with limited accuracy\n\n## Optimal Decision\n\nThe defense is well-organized on the left side (three opponents C, E, G form a compact wall). The pass to A is into a trap. However, **B is in a relatively advanced, unmarked position** that offers an attacking option to progress play into more dangerous territory. This maintains possession momentum without forcing a low-percentage pass or shot.\n\nANSWER: B"
+}

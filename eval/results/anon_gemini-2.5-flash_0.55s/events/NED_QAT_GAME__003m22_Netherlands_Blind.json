@@ -1,0 +1,43 @@
+{
+  "uid": "NED_QAT_GAME__003m22_Netherlands_Blind",
+  "game": "NED_QAT_GAME",
+  "stratum": "low_vaep",
+  "minute": "3:22",
+  "answer": null,
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0179,
+  "V_optimal": 0.0981,
+  "V_chance": 0.0404,
+  "pct_of_optimal": 0.182,
+  "skill": -0.389,
+  "regret": 0.0802,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0635,
+  "sd": 0.0345,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/NED_QAT_GAME__003m22_Netherlands_Blind_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/NED_QAT_GAME__003m22_Netherlands_Blind_masked.png",
+    "player_map": "eval/prepped/NED_QAT_GAME__003m22_Netherlands_Blind_anon_map.png"
+  },
+  "options": {
+    "A": 0.0179,
+    "B": 0.0202,
+    "C": 0.0346,
+    "D": 0.0311,
+    "SHOOT": 0.0981
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in an extremely dangerous position, almost on the 6-yard line, centrally in front of goal.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The player is very close to the goal, making it a high-percentage scoring opportunity. While there are a couple of defenders (F, G) directly in front, a quick, powerful, or well-placed shot could still find its way past them and the goalkeeper. The proximity to the goal means even a small gap is sufficient for a shot to be effective.\n\n2.  **PASS to A:** Player A is outside the penalty box and further from the goal. Passing to A would move the ball away from the immediate scoring threat and require a new attack to be built, reducing the direct goal-scoring probability.\n\n3.  **PASS to B:** Player B is inside the box but slightly behind and to the left of the player on the ball. He is also marked by opponents. A pass to B would take the ball further from the goal line, and B's shooting angle would be less direct.\n\n4.  **PASS to C:** Player C is very close to the goal line, seemingly in a tap-in position. However, looking at the positioning of the defenders (K, L) and the ball, Player C appears to be in an offside position. Additionally, even if not offside, he is heavily marked by K, and the passing lane to him is very tight and risky.\n\n5.  **PASS to D:** Player D is also extremely close to the goal line. Similar to C, D appears to be in an offside position, being significantly ahead of the last two defenders (J, L, M) and the ball. Furthermore, D is tightly marked by J and L, and the passing lane is completely blocked.\n\n**Conclusion:**\nConsidering the immediate proximity to the goal, the gold star is in the best position to score. Teammates C and D are likely offside, making passes to them null. Teammates A and B are in less threatening positions. Despite the immediate defenders, a shot from this range is the highest-percentage play. The player on the ball has a clear opportunity to take a shot and try to beat the defenders and the goalkeeper.\n\nThe final answer is $\\boxed{SHOOT}$"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "JPN_CRC_GAME__080m02_CostaRica_Vega",
+  "game": "JPN_CRC_GAME",
+  "stratum": "high_vaep",
+  "minute": "80:02",
+  "answer": "D",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0479,
+  "V_optimal": 0.1763,
+  "V_chance": 0.094,
+  "pct_of_optimal": 0.272,
+  "skill": -0.56,
+  "regret": 0.1284,
+  "human_regret": 0.0847,
+  "beat_player": false,
+  "margin": 0.0847,
+  "sd": 0.0399,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/JPN_CRC_GAME__080m02_CostaRica_Vega/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__080m02_CostaRica_Vega/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__080m02_CostaRica_Vega/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__080m02_CostaRica_Vega/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__080m02_CostaRica_Vega/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__080m02_CostaRica_Vega/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__080m02_CostaRica_Vega/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__080m02_CostaRica_Vega/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__080m02_CostaRica_Vega/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/JPN_CRC_GAME__080m02_CostaRica_Vega_masked.png",
+    "player_map": "eval/prepped_women/JPN_CRC_GAME__080m02_CostaRica_Vega_anon_map.png"
+  },
+  "options": {
+    "D": 0.0479,
+    "C": 0.0813,
+    "B": 0.1763,
+    "A": 0.0727,
+    "SHOOT": 0.0917
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**READING THE SITUATION:**\n\nFrom the player map, the on-ball player (gold star) is located around x=18, y=39 on the left side of the field, attacking toward x=0 (the opponent's goal on the left).\n\n**DEFENSIVE SHAPE:**\n- Red opponents are clustered around the ball and in the immediate area\n- E, F, G, H are all defenders positioned tightly around the on-ball player\n- L is a defender deeper, around x=36, y=36\n- M is a high defender around x=32, y=56\n\n**AVAILABLE TEAMMATES (Blue):**\n- **A** (gold star) - on the ball at ~x=18, y=39\n- **B** - positioned at ~x=17, y=31 (dropping deeper)\n- **C** - at ~x=16, y=51 (higher up the field)\n- **D** - at ~x=18, y=57 (highest/deepest position)\n\n**SPACE ANALYSIS:**\nLooking at the run-up frames, I can see:\n- The on-ball player has limited space immediately around him (defenders E, F, G, H are pressing)\n- **D** is in a very advanced position (y=57) with considerable space ahead, not tightly marked\n- **C** is also relatively free in the upper channel (y=51)\n- The passing lanes to D and C are open; neither appears offside\n\n**SHOT ASSESSMENT:**\nFrom x=18, y=39, this is too far from goal (approximately 40+ meters away) and with defenders crowding, a shot would likely be blocked or weak.\n\n**THE DECISION:**\nThe best option is **D** - the most advanced teammate with the most space. D is positioned higher up the field in an advanced attacking position with daylight around him. A pass to D would:\n1. Move the ball away from the congested area\n2. Put a teammate in a dangerous attacking position\n3. Maintain possession in a more dangerous area of the field\n\nC is also relatively free, but D's more advanced position (y=57 vs y=51) makes him the better target for a quick, dangerous attack.\n\nANSWER: D"
+}

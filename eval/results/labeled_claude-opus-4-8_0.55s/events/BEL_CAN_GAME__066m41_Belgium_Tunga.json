@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_CAN_GAME__066m41_Belgium_Tunga",
+  "game": "BEL_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "66:41",
+  "answer": "C",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.146,
+  "V_optimal": 0.146,
+  "V_chance": 0.1074,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0136,
+  "beat_player": true,
+  "margin": 0.0136,
+  "sd": 0.033,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/BEL_CAN_GAME/medium_vaep/labeled_image/066m41_Belgium_Tunga.png",
+    "player_map": "annotation_videos/BEL_CAN_GAME/medium_vaep/labeled_image/066m41_Belgium_Tunga.png"
+  },
+  "options": {
+    "A": 0.0958,
+    "B": 0.0556,
+    "C": 0.146,
+    "SHOOT": 0.1324
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking moment in the box.\n\n**Reading the situation:**\n\nThe gold-dot player (red/Belgium) is in the right side of the penalty area with the ball, having just carried it toward the byline. This is a counter-attack that has reached the danger zone.\n\n**The defensive shape:**\n- Player F (white) has slid/gone to ground trying to block, and is now on the floor - out of the play defensively.\n- H is the goalkeeper, positioned near his near post but has committed toward the ball carrier's side.\n- The near post area is congested.\n\n**My teammates:**\n- **B** - trailing runner on the right, far from goal, still out near the top right of the box. A pass back to him kills the momentum and is a safer but less dangerous option.\n- **C** - a red teammate positioned centrally in front of goal, in the six-yard area, well placed for a cutback/square ball.\n- **A** - not clearly visible as a good option in the frame.\n\n**The key read:**\nThe ball carrier is at a tight angle near the byline. The goalkeeper (H) has come across to cover the near post/shooting angle, and a defender (F) is down. Shooting from this tight angle with the keeper set is low percentage.\n\nTeammate **C** is arriving centrally in front of the open goal. With the keeper committed to the near side and the defender on the ground, a low cutback/square pass to C leaves him a tap-in into a largely unguarded net. This is the classic \"square it across the six-yard box\" scoring pattern.\n\nA pass to B retreats away from goal and wastes the overload. A shot from this angle is stopped by the keeper who has narrowed it.\n\nThe cutback to C is the highest-value play - it beats the goalkeeper who is out of position.\n\nANSWER: C"
+}

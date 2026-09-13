@@ -1,0 +1,51 @@
+{
+  "uid": "BEL_MAR_GAME__052m56_Belgium_Meunier",
+  "game": "BEL_MAR_GAME",
+  "stratum": "low_vaep",
+  "minute": "52:56",
+  "answer": "B",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.0783,
+  "V_optimal": 0.0783,
+  "V_chance": 0.0445,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0445,
+  "sd": 0.0257,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__052m56_Belgium_Meunier/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__052m56_Belgium_Meunier_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__052m56_Belgium_Meunier_anon_map.png"
+  },
+  "options": {
+    "A": 0.0214,
+    "B": 0.0783,
+    "SHOOT": 0.0338
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star player is in a very advanced position, roughly on the edge of the penalty area near the byline (x≈90, y≈15), attacking toward the goal at x=105.\n\nReading the situation:\n\n**The defence:** Red opponents are packed centrally. The goalkeeper (G) is at x≈103, y≈31, positioned to cover the near post and central area. Defenders D, E, F cluster centrally around x≈90-92. This is a numbers-heavy defensive block protecting the middle.\n\n**The ball carrier:** At x≈90, y≈15, he's wide of the goal with a tight angle. A shot from here at y≈15 means shooting across a well-positioned keeper (G at y≈31) through traffic (D is right beside him). The angle is poor and defenders are in the lane - a low-percentage effort that risks a block/counter.\n\n**Teammate A:** At x≈88, y≈36 - central but crowded, with red C behind and defenders E/F ahead. Marked and pointing back toward pressure.\n\n**Teammate B:** At x≈92, y≈33 - this is the key. B is central, closer to goal, and crucially positioned in the \"cut-back zone\" in front of the goal. The frames show the ball carrier has broken to the byline, which is the classic setup for a low cut-back pass to a teammate arriving centrally. B is in front of goal facing the keeper with a much better shooting angle than the star has.\n\n**Verdict:** The cut-back to B beats the shot decisively. The star's shooting angle is terrible and blocked, while B occupies prime central real estate where a first-time finish faces a stretched keeper who has committed to the near side. This is the textbook byline cut-back that highlight goals are made of. A is too congested and facing away from goal.\n\nANSWER: B"
+}

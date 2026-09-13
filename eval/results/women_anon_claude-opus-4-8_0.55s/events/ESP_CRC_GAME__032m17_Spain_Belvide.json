@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_CRC_GAME__032m17_Spain_Belvide",
+  "game": "ESP_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "32:17",
+  "answer": "E",
+  "astar": "E",
+  "human": "E",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 7,
+  "V_model": 0.1171,
+  "V_optimal": 0.1171,
+  "V_chance": 0.0243,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0363,
+  "sd": 0.0384,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_CRC_GAME__032m17_Spain_Belvide/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__032m17_Spain_Belvide/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__032m17_Spain_Belvide/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__032m17_Spain_Belvide/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__032m17_Spain_Belvide/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__032m17_Spain_Belvide/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_CRC_GAME__032m17_Spain_Belvide_masked.png",
+    "player_map": "eval/prepped_women/ESP_CRC_GAME__032m17_Spain_Belvide_anon_map.png"
+  },
+  "options": {
+    "A": 0.0092,
+    "B": 0.0058,
+    "C": 0.0072,
+    "D": 0.0272,
+    "E": 0.0296,
+    "F": 0.0807,
+    "SHOOT": 0.0104
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation carefully.\n\nThe gold star player is deep in the attacking third, near x=87, y=4 (close to the byline on the right side). They're attacking left to right toward the goal at x=105.\n\nLet me read the defensive shape and available options:\n\n**Defenders (Red):** J and K are right next to the ball carrier (x~88, y~8), tightly marking. H is at (78,41), G at (75,31), I at (84,29), L at (88,26), M at (91,24). The opponents are congested in the central/penalty area.\n\n**Teammates (Blue):**\n- A (72,48) - far back, wide left\n- B (72,41) - back\n- C (80,31) - central, but G is right next to him marking\n- D (88,0) - right beside the ball carrier on the byline, deeper\n- E (87,14) - just inside the penalty area edge, in space\n- F (91,35) - advanced, near penalty area, relatively open\n\nLooking at the final frame, the ball carrier (red #6 area... actually the gold star is the on-ball team) is near the byline with defenders J/K pressing. A shot from here at y=4 is a very tight, near-impossible angle to the goal - not viable.\n\n**Evaluating passes:**\n- F at (91,35) is well positioned near the penalty spot area, appears to have some separation. This is a dangerous central position.\n- E at (87,14) is inside the box, closer, and has space - a cutback option.\n\nE is the classic cutback target - inside the penalty area at the edge, in space, facing goal, with defenders (L, M, I) ball-watching and out of position. A cutback to E gives a clear shooting chance from a good central angle around the penalty spot.\n\nF is more advanced but has M, L nearby. E has more separation and a better shooting angle from ~y=14.\n\nThe cutback to E is the highest-value, low-risk option - it pulls the ball back into the danger zone where E can shoot from a much better angle than the ball carrier's tight position.\n\nANSWER: E"
+}

@@ -1,0 +1,43 @@
+{
+  "uid": "POR_USA_GAME__036m07_Portugal_Pinto",
+  "game": "POR_USA_GAME",
+  "stratum": "high_vaep",
+  "minute": "36:07",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0831,
+  "V_optimal": 0.0831,
+  "V_chance": 0.0294,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0694,
+  "beat_player": true,
+  "margin": 0.0625,
+  "sd": 0.0253,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/POR_USA_GAME__036m07_Portugal_Pinto_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__036m07_Portugal_Pinto_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__036m07_Portugal_Pinto_anon_map.png"
+  },
+  "options": {
+    "A": 0.0136,
+    "B": 0.0206,
+    "C": 0.0161,
+    "D": 0.0137,
+    "SHOOT": 0.0831
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is currently in a very advanced position, inside the penalty box, to the right of the goal and relatively close to it. They are under immediate and close pressure from opponent 'I', with opponent 'L' also nearby.\n\nLet's evaluate the options:\n\n1.  **PASS to A:** Teammate 'A' is outside the box, wide on the right flank, and further back from the goal. A pass to 'A' would take the ball away from the most dangerous area and require a subsequent cross or further build-up, thus delaying a scoring opportunity. While 'A' appears relatively free, this option does not create an immediate goal threat.\n\n2.  **PASS to B:** Teammate 'B' is deep, almost at the touchline, and well outside the penalty box. A pass to 'B' would be backwards and wide, moving the ball significantly away from the goal and offering no immediate scoring potential.\n\n3.  **PASS to C:** Teammate 'C' is inside the box, closer to the goal and in a more central position. However, 'C' is very tightly marked by opponent 'D'. The path from the gold star to 'C' is also obstructed by opponents 'I' and 'L', making a pass extremely risky and likely to be intercepted. Even if successful, 'C' would be under immediate pressure.\n\n4.  **PASS to D:** Teammate 'D' is also inside the box, slightly behind 'C' and still in a good central area. Similar to 'C', 'D' is tightly marked by opponent 'E'. The passing lane is congested with multiple red defenders ('I', 'L', 'E', 'D'), making a successful pass highly improbable and fraught with the risk of losing possession in a critical area.\n\n5.  **SHOOT:** The gold star is close to the goal, inside the penalty area. Although under immediate pressure from 'I' and 'L', and with the goalkeeper positioned, a quick shot offers the most direct and immediate route to goal. The player is already in a shooting position, and attempting a shot before the defenders can fully close down or block the angle would be a reasonable decision. Given the density of opponents around teammates 'C' and 'D', and the lack of immediate threat from 'A' and 'B', a shot is the best option to try and score without giving the ball away cheaply through a risky pass.\n\nConsidering the tight marking on central teammates and the immediate defensive pressure, a quick, direct attempt on goal is the optimal choice.\n\nANSWER: SHOOT"
+}

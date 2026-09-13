@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_NOR_GAME__090m11_Switzerland_Riesen",
+  "game": "SUI_NOR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "90:11",
+  "answer": "B",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0698,
+  "V_optimal": 0.0698,
+  "V_chance": 0.0354,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.005,
+  "beat_player": true,
+  "margin": 0.0373,
+  "sd": 0.0198,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__090m11_Switzerland_Riesen/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_NOR_GAME__090m11_Switzerland_Riesen_masked.png",
+    "player_map": "eval/prepped_women/SUI_NOR_GAME__090m11_Switzerland_Riesen_anon_map.png"
+  },
+  "options": {
+    "A": 0.0171,
+    "B": 0.0698,
+    "C": 0.0301,
+    "D": 0.0326,
+    "SHOOT": 0.0272
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation carefully.\n\n**Position of the ball:** The gold star is at roughly x=83, y=52, just outside the box on the left-center, well surrounded by red defenders (G, H, I immediately adjacent). This is a congested area near the top of the box.\n\n**Reading the defence:**\n- The star is heavily pressured with three defenders (G, H, I) all within a few meters. Holding onto the ball or trying to shoot from here is very difficult - there's no clear lane to goal, and defenders are between the ball and the net.\n- A shot from x=83 (about 22m out) with multiple bodies in front, off-angle to the left, is a low-percentage option.\n\n**Evaluating the passing options:**\n- **A** (x=73, y=40): This is a backward/lateral pass to a teammate in space in midfield. Safe but doesn't progress toward goal - it's a recycle option, not a scoring chance.\n- **B** (x=88, y=43): Just ahead and to the right of the ball, this teammate is inside the box edge but is surrounded by K, J, and has defenders nearby. Tight but a progressive option deeper into the danger zone.\n- **C** (x=90, y=24): Deep and wide right, near the byline area, but L is close and it's a difficult angled ball across traffic.\n- **D** (x=85, y=61): Wide and slightly behind, out on the flank with M marking closely. Not threatening.\n\n**The decision:**\nThe star is under heavy pressure with three defenders on him. B is the most advanced and central teammate, positioned inside the box edge, offering a genuine chance to attack the goal. However, B is tightly marked. \n\nGiven the congestion around the star, a quick pass to B slips the ball into a dangerous central area behind the first line of pressure. B is closer to goal and, if he can turn, threatens directly. The pass to A is the safe recycle but abandons the attacking momentum.\n\nSince B breaks the pressure line and advances toward goal in the most dangerous zone, that's the best balance of progression and safety.\n\nANSWER: B"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "ENG_SEN_GAME__038m00_England_Henderson",
+  "game": "ENG_SEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "38:00",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.021,
+  "V_optimal": 0.1671,
+  "V_chance": 0.0771,
+  "pct_of_optimal": 0.126,
+  "skill": -0.624,
+  "regret": 0.1461,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0656,
+  "sd": 0.0659,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_SEN_GAME__038m00_England_Henderson/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__038m00_England_Henderson/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__038m00_England_Henderson/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__038m00_England_Henderson/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__038m00_England_Henderson/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__038m00_England_Henderson/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__038m00_England_Henderson/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__038m00_England_Henderson/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__038m00_England_Henderson/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_SEN_GAME__038m00_England_Henderson_masked.png",
+    "player_map": "eval/prepped/ENG_SEN_GAME__038m00_England_Henderson_anon_map.png"
+  },
+  "options": {
+    "A": 0.0189,
+    "B": 0.1016,
+    "C": 0.021,
+    "SHOOT": 0.1671
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Sequence\nFrom the run-up frames, I can see:\n- The ball carrier (gold star) is moving right toward goal with the ball\n- Opponents are converging from multiple angles, particularly defenders E, G, and H closing down\n- Teammate B is positioned deeper in a supporting role\n- Teammates A and C are in advance positions, but their depth and positioning need careful assessment\n\n## Shape of the Defence\nAt the decision point:\n- **Defender E** is very close to the ball carrier, actively pressing\n- **Defenders G, H, and others** form a compact line near the penalty area\n- The defence is **compressed and organized** in front of goal\n- There is **no clear shooting lane** through the congestion\n\n## Player Positioning Analysis\n\n**SHOOT:** From this tight angle with defenders E, G, and H densely packed between the ball and goal, a shot would likely be blocked or go wide. The shooting position is too congested and narrow.\n\n**PASS to A:** A is positioned high and wide on the right flank, but appears to be at a similar depth or even slightly ahead. The pass would need to be precise and carries risk of going out of play or being cut out.\n\n**PASS to B:** B is positioned deeper and withdrawn from the immediate action, in a supporting role behind the play. This is a backward/lateral pass that doesn't advance the attack toward goal immediately.\n\n**PASS to C:** C appears to be in an advanced position, closer to the goal line than the current ball carrier, and positioned where they could receive the ball in a more dangerous area with better shooting or crossing opportunities.\n\n## Key Consideration\nThe ball carrier is under immediate pressure from E. Quick, accurate distribution to an advancing teammate is safer than attempting to force a shot through a packed defence. **C** is positioned most dangerously—closest to the goal and in a position to create an immediate scoring opportunity upon receipt.\n\nANSWER: C"
+}

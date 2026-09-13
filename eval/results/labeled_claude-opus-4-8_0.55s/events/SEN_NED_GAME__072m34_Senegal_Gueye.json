@@ -1,0 +1,53 @@
+{
+  "uid": "SEN_NED_GAME__072m34_Senegal_Gueye",
+  "game": "SEN_NED_GAME",
+  "stratum": "medium_vaep",
+  "minute": "72:34",
+  "answer": "D",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0609,
+  "V_optimal": 0.1421,
+  "V_chance": 0.0737,
+  "pct_of_optimal": 0.429,
+  "skill": -0.186,
+  "regret": 0.0812,
+  "human_regret": 0.0158,
+  "beat_player": false,
+  "margin": 0.0158,
+  "sd": 0.0513,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/SEN_NED_GAME/medium_vaep/labeled_image/072m34_Senegal_Gueye.png",
+    "player_map": "annotation_videos/SEN_NED_GAME/medium_vaep/labeled_image/072m34_Senegal_Gueye.png"
+  },
+  "options": {
+    "A": 0.0179,
+    "B": 0.0211,
+    "C": 0.1421,
+    "D": 0.0609,
+    "SHOOT": 0.1263
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the situation for the player on the ball (gold dot) in the labeled frame.\n\nLooking at the frame, the gold dot is on a Senegal player (white kit) inside the penalty box area, around the top of the box, center-left position. The attack is developing toward the goal on the right side of the frame.\n\nLet me assess the teammates:\n- **A**: A white-kitted player near the top left of the box, but appears marked by an orange defender (E-orange nearby)\n- **B**: A white player higher up, near an orange defender\n- **C**: A white player far right, near the goal line/back post, somewhat isolated with defenders around\n- **D**: A white player central in the box, near defenders but in a dangerous scoring position\n\nReading the run-up frames: this is a Senegal attack building down the left and into the box against a packed Dutch defense. The ball carrier has support arriving, and the box is crowded with orange (Netherlands) defenders.\n\nAssessing a shot: The ball carrier is at the edge/top of the box but there are multiple defenders (orange) directly between him and goal, plus the keeper (L) is set. A shot would likely be blocked by the wall of orange defenders in front (H, and others). Not the best option.\n\nAssessing the passes:\n- **A** is marked and higher up, going backward doesn't help.\n- **B** is also covered.\n- **C** is at the far post but surrounded and the angle is tight; a cross-field pass risks interception.\n- **D** is central, in the heart of the box in a prime scoring zone. Though defenders are near, D is closest to goal in a dangerous central position and a threaded pass could set up a shot.\n\nD offers the most direct goal threat, positioned centrally in the danger zone. A quick pass to D beats forcing a blocked shot from a crowded angle and beats the safer/covered options A and B.\n\nANSWER: D"
+}

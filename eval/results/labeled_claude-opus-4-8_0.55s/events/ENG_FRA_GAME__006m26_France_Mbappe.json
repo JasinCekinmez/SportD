@@ -1,0 +1,52 @@
+{
+  "uid": "ENG_FRA_GAME__006m26_France_Mbappé",
+  "game": "ENG_FRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "6:26",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0172,
+  "V_optimal": 0.0358,
+  "V_chance": 0.0197,
+  "pct_of_optimal": 0.48,
+  "skill": -0.158,
+  "regret": 0.0186,
+  "human_regret": 0.0185,
+  "beat_player": false,
+  "margin": 0.0185,
+  "sd": 0.0106,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "annotation_videos/ENG_FRA_GAME/medium_vaep/labeled_image/006m26_France_Mbappé.png",
+    "player_map": "annotation_videos/ENG_FRA_GAME/medium_vaep/labeled_image/006m26_France_Mbappé.png"
+  },
+  "options": {
+    "B": 0.0062,
+    "A": 0.0172,
+    "SHOOT": 0.0358
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (E) is on the left side of the box, near the byline area with the goalkeeper (C) positioned but slightly off his line. Let me read the situation.\n\nPlayer E has the ball in a dangerous position just outside the six-yard box on the left. The goalkeeper C is near his near post. Looking at the angle, E is at a tight angle from the goal - a shot from here would be against the goalkeeper who has covered the near post well.\n\nTeammate A is central, arriving at the top of the six-yard box in a prime scoring position, but is surrounded by French defenders (D, G, H nearby). Teammate B is out wider to the right, further from goal and less threatening.\n\nThe key question: from E's tight angle with the keeper covering the near post, a shot is low-percentage. A is centrally located in front of goal - the ideal cutback recipient. Although defenders are close to A, a low cutback pass into that central zone is the classic high-value play, pulling the ball back across the face of goal where A (and others arriving) can finish into a largely open net, since the keeper is committed to the near post.\n\nA cutback to A beats the shot because the angle for E is poor and the keeper is set. It beats a pass to B because B is wider and further out with less immediate goal threat.\n\nANSWER: A"
+}

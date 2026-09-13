@@ -1,0 +1,52 @@
+{
+  "uid": "HAI_DEN_GAME__024m40_Denmark_Vangsgaard",
+  "game": "HAI_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "24:40",
+  "answer": "C",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0085,
+  "V_optimal": 0.0425,
+  "V_chance": 0.0189,
+  "pct_of_optimal": 0.2,
+  "skill": -0.438,
+  "regret": 0.034,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.01,
+  "sd": 0.013,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__024m40_Denmark_Vangsgaard_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__024m40_Denmark_Vangsgaard_anon_map.png"
+  },
+  "options": {
+    "D": 0.0099,
+    "C": 0.0085,
+    "B": 0.0305,
+    "A": 0.0325,
+    "SHOOT": 0.0129
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the Defense & Space:**\n\nThe on-ball player (H) is in the left half-space, roughly 25-30m from goal, with the ball at their feet. Let me map out the defensive shape:\n\n- **Opponent L** is high and central\n- **Opponent F** is nearby to H, relatively close\n- **Opponent M** is deeper, central\n- **Opponent E** is wide left\n- **Opponent J** is central-right\n\n**Available Teammates:**\n- **A** - Left side, deeper, at approximately (18, 34)\n- **B** - Very deep, almost at halfway line around (25, 68)\n- **C** - Central, at roughly (35, 42) - appears relatively free\n- **D** - Right side, at roughly (40, 50) - appears marked by opponent K\n\n**Shot Analysis:**\nFrom H's position (~28, 52), a shot is ~25-27m out. The angle is reasonable but not ideal - the goalkeeper would be positioned to handle this. It's a difficult, low-probability shot from range with defenders nearby.\n\n**Pass Options:**\n\n- **Pass to A**: Lateral/backward pass to the flank. This moves away from goal and doesn't create immediate danger.\n\n- **Pass to B**: Deep backward pass, not progressive.\n\n- **Pass to C**: This is the key option. C is in a central position at roughly (35, 42), between H and the goal. C appears to have space and is free of immediate pressure. A pass to C moves the ball forward and creates a more advanced attacking position from which to either shoot or pass into the box.\n\n- **Pass to D**: D appears to be marked by opponent K. This is a higher-risk pass with less separation.\n\n**The Choice:**\n\n**C** is clearly the best option. H can play a forward, penetrating pass to C in the central corridor. C receives it in a more advanced attacking position with space to operate—either to shoot, to create further, or to draw defenders and open passing lanes. This is progressive, moves toward goal, maintains possession, and creates a better attacking opportunity than a speculative long-range shot or backward passes.\n\nANSWER: C"
+}

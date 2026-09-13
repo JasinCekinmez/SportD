@@ -1,0 +1,52 @@
+{
+  "uid": "MAR_COL_GAME__010m18_Colombia_Ramírez",
+  "game": "MAR_COL_GAME",
+  "stratum": "low_vaep",
+  "minute": "10:18",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0094,
+  "V_optimal": 0.0965,
+  "V_chance": 0.0317,
+  "pct_of_optimal": 0.097,
+  "skill": -0.343,
+  "regret": 0.0871,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0823,
+  "sd": 0.0424,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__010m18_Colombia_Ramirez_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__010m18_Colombia_Ramírez_anon_map.png"
+  },
+  "options": {
+    "C": 0.0064,
+    "B": 0.0094,
+    "A": 0.0143,
+    "SHOOT": 0.0965
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the situation:**\n\nFrom the player map, the on-ball team (Blue) is attacking left (toward x=0). The gold star player with the ball is at approximately (20, 48).\n\n**Opponent positioning:**\n- Defender I is high up at (20, 52) - very close to the ball carrier\n- Defender H is at (18, 48) - directly marking/pressing\n- Defender J is at (22, 45)\n- Other opponents (D, F) are deeper/wider\n\n**Teammate positioning:**\n- Player B is at (15, 53) - high, in advanced position\n- Player C is at (24, 47) - relatively close, slightly deeper\n- Player G is at (20, 29) - much deeper, wide left\n\n**Key observations:**\n\n1. **Immediate pressure**: The ball carrier is tightly marked by defenders H and I. There's no time for a shot - the defenders are already on top of him.\n\n2. **Pass options analysis**:\n   - **B**: Located at (15, 53), in an advanced position ahead of the ball carrier. With defenders I and H tight on the ball, a quick pass to B could catch the defense off-guard. B appears to have space to receive and could create a dangerous chance near the goal.\n   - **C**: At (24, 47), very close to the ball carrier but closely positioned to defender J. Not a promising option as C appears tightly marked.\n   - **A**: Not clearly in a threatening position based on the map.\n\n3. **Shooting**: The player is under immediate pressure from two defenders (H and I) at close range. There's no clear shooting lane, and the defenders' proximity makes a shot difficult and likely to be blocked.\n\n**Decision:**\n\nWith tight marking from H and I, the ball carrier must move the ball quickly. **B is in an advanced, relatively unmarked position** ahead of the defense. A quick pass to B could exploit the space before the defensive shape compresses further. This is a classic \"one-touch\" pass to a free attacker in a threatening area.\n\nANSWER: B"
+}

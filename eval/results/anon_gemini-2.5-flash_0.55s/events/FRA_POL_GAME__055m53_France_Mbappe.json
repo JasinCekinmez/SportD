@@ -1,0 +1,43 @@
+{
+  "uid": "FRA_POL_GAME__055m53_France_Mbappé",
+  "game": "FRA_POL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "55:53",
+  "answer": "A",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0105,
+  "V_optimal": 0.0696,
+  "V_chance": 0.0533,
+  "pct_of_optimal": 0.151,
+  "skill": -2.626,
+  "regret": 0.0591,
+  "human_regret": 0.0103,
+  "beat_player": false,
+  "margin": 0.0044,
+  "sd": 0.0199,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/FRA_POL_GAME__055m53_France_Mbappe_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/FRA_POL_GAME__055m53_France_Mbappe_masked.png",
+    "player_map": "eval/prepped/FRA_POL_GAME__055m53_France_Mbappé_anon_map.png"
+  },
+  "options": {
+    "A": 0.0105,
+    "B": 0.0621,
+    "C": 0.0696,
+    "D": 0.0651,
+    "SHOOT": 0.0592
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold Star) is under immediate pressure from two opposing players (F and G) who are closing down his space inside the box. A shot from this position is likely to be blocked, as his angle is somewhat tight and defenders are right in front of him. Dribbling further would be very difficult due to the converging defenders.\n\nLet's evaluate the passing options:\n*   **Pass to B:** Teammate B is outside the box and fairly well-marked by red player D. This pass doesn't seem to create a significant advantage.\n*   **Pass to C:** Teammate C is deep and wide on the left, far from the goal. This would be a safe, backward pass that moves the ball away from the immediate threat area, not helping to score soon.\n*   **Pass to D:** Teammate D is in a central position inside the box but is also closely marked by red player H. A pass to D would be risky, requiring threading the ball through a tight space, and D would be under immediate pressure upon receiving.\n\n*   **Pass to A:** Teammate A is positioned wider on the right, slightly ahead of the gold star. While red player E is nearby, A appears to have some space to receive the ball and operate. A pass to A would shift the point of attack, pulling defenders wider and potentially opening up space for a cross into the box or a cut-back pass. This option gets the ball out of the immediate congestion around the gold star, maintains possession, and creates a new, less predictable attacking angle. It's the most promising pass for creating a scoring opportunity without giving the ball away cheaply.\n\nConsidering the immediate pressure on the player on the ball and the defensive setup, a shot is low probability. The pass to A offers the best balance of safety and attacking potential.\n\nANSWER: A"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_CRC_GAME__032m17_Spain_Belvide",
+  "game": "ESP_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "32:17",
+  "answer": "E",
+  "astar": "E",
+  "human": "E",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 7,
+  "V_model": 0.1171,
+  "V_optimal": 0.1171,
+  "V_chance": 0.0243,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0363,
+  "sd": 0.0384,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_CRC_GAME__032m17_Spain_Belvide/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__032m17_Spain_Belvide/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__032m17_Spain_Belvide/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__032m17_Spain_Belvide/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__032m17_Spain_Belvide/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__032m17_Spain_Belvide/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_CRC_GAME__032m17_Spain_Belvide_masked.png",
+    "player_map": "eval/prepped_women/ESP_CRC_GAME__032m17_Spain_Belvide_anon_map.png"
+  },
+  "options": {
+    "A": 0.0092,
+    "B": 0.0058,
+    "C": 0.0072,
+    "D": 0.0272,
+    "E": 0.0296,
+    "F": 0.0807,
+    "SHOOT": 0.0104
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Run-Up:**\nThe frames show blue (team attacking left to right) building possession in the attacking third. The ball carrier (D) has advanced down the right flank with support. The defense (red) is scattered across the box and right side.\n\n**Analyzing the Final Frame & Map:**\n\n**Defensive Shape:**\n- Red defenders are spread: H (deep right), G and C (central-right), I and L (central), M (right of center), JK (very deep/keeper area)\n- The defense is somewhat disorganized with gaps, but compact around the box\n\n**Blue Team Positioning:**\n- D (ball carrier): Right side, approximately x=88, y=3 - very advanced, near the goal line\n- E: Central-right, x=90, y=15 - making a late run into the box\n- F: Right flank, x=90, y=35 - higher up the flank\n- C: Central, x=75, y=30 - between D and the goal\n- B: Left-central, x=65, y=40 - deeper, less involved\n- A: Far left, x=65, y=48 - wide and deep\n\n**Key Analysis:**\n\nFrom D's position (near the goal line on the right, x=88, y=3):\n- **SHOOT**: The angle is extremely tight. D is almost behind the goal line. A shot from here would be nearly parallel to the byline - very difficult to angle into the far post, high risk of going wide or out for a goal kick.\n\n- **PASS to E**: E (x=90, y=15) is making a run into the box just above D. E is unmarked - no red defender is directly on him. This is a simple, low-risk tap-in opportunity if the pass is accurate.\n\n- **PASS to F**: F (x=90, y=35) is further out and not in an immediate scoring position.\n\n- **Other passes**: C, B, A are all too far away or less optimally positioned.\n\n**Decision:**\nFrom D's extremely advanced but tight-angled position near the goal line, a **pass to E** is far superior. E is:\n1. Unmarked and free in the box\n2. Only 12 meters away vertically\n3. In prime position for a near-post finish\n4. The simplest way to convert this advanced position into a high-probability chance\n\nA shot from D's position would have minimal target area and high risk of missing entirely.\n\nANSWER: E"
+}

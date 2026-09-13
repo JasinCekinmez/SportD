@@ -1,0 +1,42 @@
+{
+  "uid": "BRA_SRB_GAME__066m46_Brazil_Júnior",
+  "game": "BRA_SRB_GAME",
+  "stratum": "low_vaep",
+  "minute": "66:46",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1064,
+  "V_optimal": 0.1064,
+  "V_chance": 0.0504,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0533,
+  "sd": 0.0384,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BRA_SRB_GAME__066m46_Brazil_Junior_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BRA_SRB_GAME__066m46_Brazil_Junior_masked.png",
+    "player_map": "eval/prepped/BRA_SRB_GAME__066m46_Brazil_Júnior_anon_map.png"
+  },
+  "options": {
+    "A": 0.0203,
+    "B": 0.0217,
+    "C": 0.0531,
+    "SHOOT": 0.1064
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "At the moment the decision needs to be made, the player on the ball (gold star, Neymar) is in a highly advantageous position, very close to the goal line, just inside the six-yard box.\n\nLet's analyze the options:\n\n1.  **Pass to A:** Teammate A is positioned slightly behind and to the left of the gold star. However, A is closely marked by opponent E, and also opponent G is in very close proximity to both A and the gold star. A pass to A would be into a very congested area, making it difficult for A to control the ball and get a shot off without being immediately dispossessed or blocked. This pass carries a high risk of being intercepted or blocked.\n\n2.  **Pass to B:** Teammate B is further out from goal, to the left of the penalty spot. A pass to B would involve cutting the ball back across the penalty area. This moves the ball away from the immediate goal threat and allows the defenders, who are currently focused on the gold star, to potentially regroup and close down B. It would also require threading the pass through a cluster of defenders.\n\n3.  **Pass to C:** Teammate C is in a relatively central position, but also further from goal than the gold star player. Similar to a pass to B, this would involve a cut-back pass through traffic, giving the defense time to react and potentially block the shot from C. C's angle to goal is also not demonstrably better than the gold star's current position.\n\n4.  **SHOOT:** The player on the ball is extremely close to the goal. The goalkeeper has committed and is already on the ground, having dived to cover a potential shot or cross, leaving parts of the goal exposed. While defenders F and G are sliding in to block, at the exact moment of the final frame, the player still has possession and a window to shoot. Given the proximity to goal, the committed goalkeeper, and the player's skill (Neymar), a quick, decisive shot (e.g., a chip over the prone keeper, or a shot into the exposed part of the net) represents the highest probability of scoring. Any delay for a pass risks the sliding defenders fully committing and blocking the shot, or the goalkeeper recovering.\n\nConsidering the immediate goal threat, the committed goalkeeper, and the player's advantageous position, a shot is the most direct and effective action to score without giving the ball away cheaply.\n\nANSWER: SHOOT"
+}

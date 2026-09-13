@@ -1,0 +1,53 @@
+{
+  "uid": "ZAM_JPN_GAME__065m56_Japan_Ishikawa",
+  "game": "ZAM_JPN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "65:56",
+  "answer": "C",
+  "astar": "B",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0636,
+  "V_optimal": 0.0653,
+  "V_chance": 0.0442,
+  "pct_of_optimal": 0.974,
+  "skill": 0.92,
+  "regret": 0.0017,
+  "human_regret": 0.0172,
+  "beat_player": true,
+  "margin": 0.0017,
+  "sd": 0.0209,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ZAM_JPN_GAME__065m56_Japan_Ishikawa/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__065m56_Japan_Ishikawa/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__065m56_Japan_Ishikawa/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__065m56_Japan_Ishikawa/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__065m56_Japan_Ishikawa/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__065m56_Japan_Ishikawa/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__065m56_Japan_Ishikawa/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__065m56_Japan_Ishikawa/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__065m56_Japan_Ishikawa/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ZAM_JPN_GAME__065m56_Japan_Ishikawa_masked.png",
+    "player_map": "eval/prepped_women/ZAM_JPN_GAME__065m56_Japan_Ishikawa_anon_map.png"
+  },
+  "options": {
+    "D": 0.0482,
+    "C": 0.0636,
+    "B": 0.0653,
+    "A": 0.0414,
+    "SHOOT": 0.0023
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment carefully.\n\n**Situation:** The gold star (on-ball player) is just inside the attacking half, near the halfway line, attacking right to left. This is a build-up phase in the opponent's half, not a shooting position (still ~50m from goal), so SHOOT is out.\n\n**Reading the defence and teammates:**\n\n- **A** (top, x≈32, y≈68): Advanced up the left wing but marked tightly by red F right next to him. A pass there is contested immediately and near the touchline — risky.\n- **B** (x≈32, y≈57): Surrounded by reds E and G, with I nearby. Very congested central area. Passing into that cluster is a turnover risk.\n- **C** (x≈45, y≈36): Deeper, in the center circle, fairly open with the nearest red H a few meters away. This is a safe retention option but backward/sideways and doesn't progress.\n- **D** (x≈47, y≈53): Just behind the star, closest teammate, but red I is right beside him. Slightly covered.\n\n**Key consideration:** The star is being pressed lightly. The left side (A) is the attacking direction but tightly marked. B is buried in traffic.\n\nC is the cleanest, lowest-risk option — open in the center with space to turn and redistribute, keeping possession and allowing the team to reset and switch play. However, it's backward.\n\nD is closer and keeps play progressing on the left flank, but I is tight on him.\n\nGiven the instruction to help score soon **without giving the ball away cheaply**, and the heavy congestion around A and B, the safest progressive-retention choice is C — he has the most time and space to receive, turn, and pick a better forward option, avoiding the pressed cluster.\n\nANSWER: C"
+}

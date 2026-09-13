@@ -1,0 +1,53 @@
+{
+  "uid": "NOR_PHI_GAME__011m08_Norway_Haug",
+  "game": "NOR_PHI_GAME",
+  "stratum": "low_vaep",
+  "minute": "11:08",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0521,
+  "V_optimal": 0.1658,
+  "V_chance": 0.0586,
+  "pct_of_optimal": 0.314,
+  "skill": -0.06,
+  "regret": 0.1137,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1137,
+  "sd": 0.0644,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/NOR_PHI_GAME__011m08_Norway_Haug/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__011m08_Norway_Haug/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__011m08_Norway_Haug/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__011m08_Norway_Haug/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__011m08_Norway_Haug/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__011m08_Norway_Haug/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__011m08_Norway_Haug/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__011m08_Norway_Haug/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__011m08_Norway_Haug/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/NOR_PHI_GAME__011m08_Norway_Haug_masked.png",
+    "player_map": "eval/prepped_women/NOR_PHI_GAME__011m08_Norway_Haug_anon_map.png"
+  },
+  "options": {
+    "A": 0.0298,
+    "C": 0.0361,
+    "D": 0.0521,
+    "E": 0.0091,
+    "SHOOT": 0.1658
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a crowded penalty area, surrounded by multiple defenders (red circles) and teammates (blue circles). The immediate defensive pressure is high, with at least three red circles tightly marking the space around the goalmouth. The teammate closest to the goal, D, is positioned centrally but is also under immediate pressure from two red defenders (L and N). The teammate to the left, C, is further back and not in a direct attacking position. The teammate E is on the far right, but the attacking direction is left-to-right, and E is not in a position to receive a pass and immediately threaten the goal.\n\nA shot from this position is highly unlikely to succeed. The goalkeeper is positioned centrally, and the defensive wall is compact. The angle is narrow, and the pressure from the defenders makes it extremely difficult to get a clean shot on goal. A shot would likely be blocked or saved, and it would give the opposition a chance to counter-attack.\n\nThe best option is to pass to a teammate who can create a better scoring opportunity. The most viable option is to pass to D. D is the closest teammate to the goal and is in a position to receive the ball and potentially take a shot or make a run into space. While D is under pressure, the pass to D is the most direct way to get the ball into a position where a goal can be scored. Passing to C or E would be less effective, as C is too far back and E is not in a position to create a scoring chance.\n\nTherefore, the player on the ball should pass to D.\n\nANSWER: D"
+}

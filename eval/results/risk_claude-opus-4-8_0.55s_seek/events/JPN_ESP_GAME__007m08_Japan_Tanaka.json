@@ -1,0 +1,53 @@
+{
+  "uid": "JPN_ESP_GAME__007m08_Japan_Tanaka",
+  "game": "JPN_ESP_GAME",
+  "stratum": "high_vaep",
+  "minute": "7:08",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 6,
+  "V_model": 0.0326,
+  "V_optimal": 0.1253,
+  "V_chance": 0.039,
+  "pct_of_optimal": 0.26,
+  "skill": -0.074,
+  "regret": 0.0927,
+  "human_regret": 0.0893,
+  "beat_player": false,
+  "margin": 0.0893,
+  "sd": 0.0368,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/JPN_ESP_GAME__007m08_Japan_Tanaka/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/JPN_ESP_GAME__007m08_Japan_Tanaka/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/JPN_ESP_GAME__007m08_Japan_Tanaka/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/JPN_ESP_GAME__007m08_Japan_Tanaka/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/JPN_ESP_GAME__007m08_Japan_Tanaka/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/JPN_ESP_GAME__007m08_Japan_Tanaka/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/JPN_ESP_GAME__007m08_Japan_Tanaka/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/JPN_ESP_GAME__007m08_Japan_Tanaka/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/JPN_ESP_GAME__007m08_Japan_Tanaka_masked.png",
+    "player_map": "eval/prepped/JPN_ESP_GAME__007m08_Japan_Tanaka_anon_map.png"
+  },
+  "options": {
+    "A": 0.0167,
+    "B": 0.0118,
+    "C": 0.0115,
+    "D": 0.036,
+    "E": 0.0326,
+    "SHOOT": 0.1253
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at the final frame and the map. The gold star (L) is right on the edge/inside the penalty area, around x=90, y=40, with the ball. There's heavy traffic - red defenders G, F, I, J, K clustered nearby, with the goalkeeper M positioned at x=103.\n\nLet me assess the options:\n\n- **Shooting**: L is at a tight angle with defenders K, I, J directly between him and goal, plus the keeper. Low-percentage, likely blocked.\n- **Teammate E**: Blue circle at roughly x=91, y=45, slightly ahead and to the far post side. E appears relatively free of a tight marker and is in a dangerous central position near the penalty spot area, arriving late.\n- **Teammate A**: Deep and wide at x=82, y=19 - safe recycle, low value.\n- Others (B, C, D) not clearly better positioned.\n\nLooking at the run-up frames, the ball has been worked into the box with a runner arriving. In the final broadcast frame there's a header/challenge happening near the six-yard box, and a Japanese player (blue) is unmarked at the far post area.\n\nThe most ambitious high-value ball here is to slip it to E, who is in a central pocket near the penalty spot with space, giving a shooting chance on a cleaner angle than L currently has. E is free enough to receive and strike, and this breaks the defensive line open toward goal rather than recycling backward to A.\n\nCutting it back / laying it to E maximizes the goal threat.\n\nANSWER: E"
+}

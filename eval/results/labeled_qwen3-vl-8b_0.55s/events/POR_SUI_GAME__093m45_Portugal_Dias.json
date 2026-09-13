@@ -1,0 +1,53 @@
+{
+  "uid": "POR_SUI_GAME__093m45_Portugal_Dias",
+  "game": "POR_SUI_GAME",
+  "stratum": "high_vaep",
+  "minute": "93:45",
+  "answer": "SHOOT",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.1059,
+  "V_optimal": 0.3472,
+  "V_chance": 0.2256,
+  "pct_of_optimal": 0.305,
+  "skill": -0.984,
+  "regret": 0.2413,
+  "human_regret": 0.2412,
+  "beat_player": false,
+  "margin": 0.0621,
+  "sd": 0.0979,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "annotation_videos/POR_SUI_GAME/high_vaep/labeled_image/093m45_Portugal_Dias.png",
+    "player_map": "annotation_videos/POR_SUI_GAME/high_vaep/labeled_image/093m45_Portugal_Dias.png"
+  },
+  "options": {
+    "B": 0.164,
+    "C": 0.2851,
+    "D": 0.3472,
+    "SHOOT": 0.1059
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (marked with the gold dot, player G) is positioned just outside the penalty area, with the goal and the Swiss goalkeeper (O) clearly visible. The key to this decision is assessing the immediate defensive shape and the available passing lanes.\n\nLooking at the labeled frame, the Swiss defense is compact and well-organized. Players J, I, and L are clustered tightly in front of the goal, forming a wall. The only viable passing options are to the left (C) or to the right (D), but both are heavily marked and under pressure. Player C is being shadowed by player I, and player D is being covered by player J. This makes a simple pass to either C or D a high-risk option, as the Swiss defenders are likely to intercept or immediately close down the play.\n\nPlayer B is positioned further back and is not directly involved in the immediate defensive pressure on the goal. However, a pass to B would likely be intercepted or result in a turnover, as B is not in a position to receive the ball under pressure and then immediately create a scoring opportunity.\n\nThe best option is to SHOOT. The player is in a good position to take a shot, and the goalkeeper (O) is positioned centrally. While the shot may not be a guaranteed goal, it is the most direct way to score. A shot from this position has a higher chance of beating the goalkeeper than a risky pass to a heavily marked teammate. The shot is also less likely to be intercepted than a pass to a teammate who is already under pressure.\n\nANSWER: SHOOT"
+}

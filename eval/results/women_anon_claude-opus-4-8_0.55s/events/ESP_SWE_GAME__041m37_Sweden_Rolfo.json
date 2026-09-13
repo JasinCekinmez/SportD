@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_SWE_GAME__041m37_Sweden_Rolfö",
+  "game": "ESP_SWE_GAME",
+  "stratum": "low_vaep",
+  "minute": "41:37",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1718,
+  "V_optimal": 0.1718,
+  "V_chance": 0.0553,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1159,
+  "sd": 0.0701,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__041m37_Sweden_Rolfo_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__041m37_Sweden_Rolfö_anon_map.png"
+  },
+  "options": {
+    "D": 0.0559,
+    "C": 0.0173,
+    "B": 0.0145,
+    "A": 0.0171,
+    "SHOOT": 0.1718
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, #18 in yellow) is in a fantastic position - right in front of goal at roughly x=8, y=27, having cut back inside from the byline with the keeper beaten and out of position.\n\nLooking at the situation:\n\n**Position of the ball carrier:** She is very close to goal, inside the six-yard box area, with the goalkeeper (visible in the broadcast frame) diving/scrambling and out of the near post area. This is a prime shooting position.\n\n**The passing options:**\n- **A, B, C** are all clustered high and wide near the top-left corner of the box (x~7-9, y~50-55) - these are tightly marked by red defenders (I is right on top of them, J nearby). Passing back there gives up the golden position and invites turnovers in a crowded area.\n- **D** is central (x~9, y~35) but immediately surrounded by red defenders G, K - a pass there is contested and cluttered.\n\n**The shot:** From the final frame and player map, the keeper has committed and is beaten to the near side, and the goal is largely exposed. The ball carrier has an open angle. Any delay or pass allows red defenders (E is at the far post, others recovering) to reorganize and block the goal.\n\nThe obvious alternative would be squaring it, but all teammates are marked or in worse positions, and the shooter herself has the clearest look with the keeper scrambling. Holding for a pass wastes a near-certain scoring chance.\n\nThis is a shoot-first moment - open goal angle, keeper beaten, no cleaner option than finishing it herself.\n\nANSWER: SHOOT"
+}

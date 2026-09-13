@@ -1,0 +1,52 @@
+{
+  "uid": "ENG_SEN_GAME__042m27_England_Shaw",
+  "game": "ENG_SEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "42:27",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0313,
+  "V_optimal": 0.0737,
+  "V_chance": 0.055,
+  "pct_of_optimal": 0.425,
+  "skill": -1.267,
+  "regret": 0.0424,
+  "human_regret": 0.0424,
+  "beat_player": false,
+  "margin": 0.0136,
+  "sd": 0.0167,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_SEN_GAME__042m27_England_Shaw/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__042m27_England_Shaw/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__042m27_England_Shaw/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__042m27_England_Shaw/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__042m27_England_Shaw/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__042m27_England_Shaw/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__042m27_England_Shaw/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__042m27_England_Shaw/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__042m27_England_Shaw/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_SEN_GAME__042m27_England_Shaw_masked.png",
+    "player_map": "eval/prepped/ENG_SEN_GAME__042m27_England_Shaw_anon_map.png"
+  },
+  "options": {
+    "A": 0.0601,
+    "B": 0.0313,
+    "C": 0.0549,
+    "SHOOT": 0.0737
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is right at the byline, very close to the goal line at around x=104, y=46. The goalkeeper (H) and defenders (K) are collapsing on him. Shooting from this tight angle at the byline is nearly impossible - there's essentially no shooting angle left.\n\nLooking at the map and final frame: the on-ball player has come in from the right wing to the byline. Teammate B/C are clustered just in front of goal (around x=100, y=39-40), in prime shooting positions in the six-yard area. Teammate A is further back at the penalty spot (x=96, y=38).\n\nThe defenders (H, K, I, G, J) are packed goal-side but the ball carrier is behind them at the byline. A cutback/pull-back pass to the players arriving centrally (B or C) is the classic and highest-value play here - it pulls the ball back across the face of goal to a teammate facing an open net area while defenders are still turning.\n\nB is positioned centrally right in front of goal (around x=100, y=39), closest to the ball carrier and best placed to finish first-time from a cutback into that dangerous central zone. This beats a shot (no angle) and beats a pass to A (too deep, more defenders to beat).\n\nANSWER: B"
+}

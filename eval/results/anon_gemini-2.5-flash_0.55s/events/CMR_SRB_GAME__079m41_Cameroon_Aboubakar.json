@@ -1,0 +1,43 @@
+{
+  "uid": "CMR_SRB_GAME__079m41_Cameroon_Aboubakar",
+  "game": "CMR_SRB_GAME",
+  "stratum": "medium_vaep",
+  "minute": "79:41",
+  "answer": "A",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0126,
+  "V_optimal": 0.0142,
+  "V_chance": 0.0111,
+  "pct_of_optimal": 0.887,
+  "skill": 0.481,
+  "regret": 0.0016,
+  "human_regret": 0.0007,
+  "beat_player": false,
+  "margin": 0.0016,
+  "sd": 0.0023,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CMR_SRB_GAME__079m41_Cameroon_Aboubakar_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CMR_SRB_GAME__079m41_Cameroon_Aboubakar_masked.png",
+    "player_map": "eval/prepped/CMR_SRB_GAME__079m41_Cameroon_Aboubakar_anon_map.png"
+  },
+  "options": {
+    "A": 0.0126,
+    "B": 0.0142,
+    "C": 0.0095,
+    "D": 0.0077,
+    "SHOOT": 0.0116
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very wide position on the right flank, deep in the attacking half but with an extremely acute angle to the goal. A direct shot from this position would be a very low-percentage attempt, highly likely to be blocked, go wide, or be easily saved by the goalkeeper. This would result in giving the ball away cheaply.\n\nLet's evaluate the passing options provided:\n\n*   **PASS to A:** Teammate A is positioned deeper and more centrally, around the top of the D. A pass to A would be a backward pass, resetting the immediate attacking momentum. However, A is relatively free, and passing to him would ensure possession retention without giving the ball away cheaply. From this position, the team could recycle possession and build a new attack, keeping the pressure on the opponent.\n*   **PASS to B:** Teammate B is slightly behind and inside the ball carrier, but he is marked by opponent G. The pass lane is tight, and B would receive the ball with his back to goal and a defender on him, making it difficult to create a scoring opportunity or even retain possession effectively.\n*   **PASS to D:** Teammate D is very deep on the opposite flank. A pass to D would involve crossing the ball horizontally and backward across a large portion of the field, effectively ending the current attacking phase and making it very unlikely to \"score soon.\" While it would retain possession, it sacrifices all attacking impetus.\n\nConsidering the goal to \"score soon without giving the ball away cheaply\":\n*   A **SHOOT** from this angle is highly likely to be a cheap giveaway and almost certainly will not result in \"scoring soon.\"\n*   Passing to **B** is risky due to the marking and doesn't offer a clear path to \"scoring soon.\"\n*   Passing to **D**, while safe for possession, moves the ball too far from the goal to \"score soon.\"\n*   Passing to **A** involves a safe backward pass, but it allows the team to retain possession in the attacking half, regroup, and build a new attack. This option prioritizes not giving the ball away cheaply, which is a crucial aspect of the instruction. By maintaining possession and allowing for a controlled reset, the team keeps alive the potential to \"score soon\" in a subsequent phase of play, rather than wasting the opportunity on a low-percentage shot or a risky pass. It's the most responsible tactical choice among the given options to avoid a cheap turnover while keeping the general attacking pressure alive.\n\nANSWER: A"
+}

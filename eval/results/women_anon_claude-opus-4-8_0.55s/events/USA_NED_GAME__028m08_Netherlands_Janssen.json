@@ -1,0 +1,53 @@
+{
+  "uid": "USA_NED_GAME__028m08_Netherlands_Janssen",
+  "game": "USA_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "28:08",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0213,
+  "V_optimal": 0.0416,
+  "V_chance": 0.0248,
+  "pct_of_optimal": 0.512,
+  "skill": -0.208,
+  "regret": 0.0203,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.014,
+  "sd": 0.0113,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__028m08_Netherlands_Janssen_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__028m08_Netherlands_Janssen_anon_map.png"
+  },
+  "options": {
+    "D": 0.0213,
+    "C": 0.0097,
+    "B": 0.0238,
+    "A": 0.0276,
+    "SHOOT": 0.0416
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Looking at this scene, the attacker (gold star, orange team) is at roughly x=24, y=28, having driven into the box area right-to-left toward the goal (x=0).\n\nThe player map is confusing on team colors, but based on the frames: the orange attacker in possession has broken toward goal down the left channel. The defenders (white shirts) are clustered near the goal.\n\nLet me reconstruct from the frames. The orange player is driving into the box. Ahead of her near the goal there are teammates and defenders. The keeper is at the near post. In the final frames, an orange teammate is bursting into the box on the near side, and there's space for a cut-back or a pass across the six-yard area.\n\nFrom the map, my available teammates are A, B, C, D — but the map only shows lettered circles E through M as red (opponents) and a few blue-tinted ones. The blue (teammate) circles appear to be under K, H, E, L positions. The teammate options given are A, B, C, D, which correspond to the blue circles near goal.\n\nGiven the attacker is inside the box with defenders converging and the keeper committed, and teammates are crowded in front of goal with defenders tight, a shot from x=24 is too far with bodies in the way. The best value is to slide a pass to the teammate nearest goal who has separation — the one making the near-post run into the space at the left (the blue circle deepest toward goal).\n\nThe deepest-positioned teammate toward goal with the clearest look is best. That corresponds to the blue player near the H/E cluster driving goalward.\n\nANSWER: D"
+}

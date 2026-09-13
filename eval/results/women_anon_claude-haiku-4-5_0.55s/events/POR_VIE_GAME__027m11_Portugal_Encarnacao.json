@@ -1,0 +1,52 @@
+{
+  "uid": "POR_VIE_GAME__027m11_Portugal_Encarnação",
+  "game": "POR_VIE_GAME",
+  "stratum": "high_vaep",
+  "minute": "27:11",
+  "answer": "C",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.1187,
+  "V_optimal": 0.3114,
+  "V_chance": 0.151,
+  "pct_of_optimal": 0.381,
+  "skill": -0.201,
+  "regret": 0.1927,
+  "human_regret": 0.1751,
+  "beat_player": false,
+  "margin": 0.1751,
+  "sd": 0.0895,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_VIE_GAME__027m11_Portugal_Encarnacao/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__027m11_Portugal_Encarnacao/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__027m11_Portugal_Encarnacao/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__027m11_Portugal_Encarnacao/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__027m11_Portugal_Encarnacao/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__027m11_Portugal_Encarnacao/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__027m11_Portugal_Encarnacao/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__027m11_Portugal_Encarnacao/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__027m11_Portugal_Encarnacao/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_VIE_GAME__027m11_Portugal_Encarnacao_masked.png",
+    "player_map": "eval/prepped_women/POR_VIE_GAME__027m11_Portugal_Encarnação_anon_map.png"
+  },
+  "options": {
+    "A": 0.0376,
+    "B": 0.3114,
+    "C": 0.1187,
+    "SHOOT": 0.1363
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the Defense and Space:**\n\nFrom the player map, the on-ball player (gold star) is at approximately x=100, y=45 - very close to the opponent's goal line on the right wing, in a dangerous attacking position.\n\n**Analyzing the Available Options:**\n\n**Option A (far left, x≈5, y≈35):** Completely out of the play, deep in midfield. Far too far away and not viable.\n\n**Option B (center-left, x≈90, y≈30):** This player is deeper and to the left. Not in an immediate scoring position.\n\n**Option C (upper right, x≈95, y≈50):** This is the most advanced blue player, positioned high and near the goal. C is almost level with the ball carrier but slightly higher up the pitch.\n\n**Option D & others:** Also blue teammates but in deeper, less advanced positions.\n\n**Defensive Shape:**\n\nThe red defenders (E, D, F, G, K, I) are clustered around the box, but they are somewhat disorganized and spread out. The goalkeeper is positioned in the goal.\n\n**Shot Assessment:**\n\nFrom x=100, y=45, the ball carrier is at an extreme angle on the right touchline, very close to the goal line. A direct shot from this position would be at an extremely tight angle - almost parallel to the goal line. This is extremely difficult to convert and likely to go wide or be easily saved.\n\n**Pass Assessment:**\n\n**C** is the highest, most advanced player in dangerous space near the penalty area (x≈95, y≈50). A pass to C would put a teammate in a far better shooting position than the current player has. C appears to have space and would be receiving the ball in a more central, higher-percentage scoring area.\n\n**Conclusion:**\n\nWhile the ball carrier is close to goal, the extreme touchline position makes a shot very low-probability. C is in a much better position to score - closer to goal centrally with better angles available. A pass to the most advanced, unmarked teammate creates a higher-quality chance.\n\nANSWER: C"
+}

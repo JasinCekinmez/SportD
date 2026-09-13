@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_SWE_GAME__060m24_Spain_Ferrer",
+  "game": "ESP_SWE_GAME",
+  "stratum": "low_vaep",
+  "minute": "60:24",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0282,
+  "V_optimal": 0.1098,
+  "V_chance": 0.022,
+  "pct_of_optimal": 0.257,
+  "skill": 0.07,
+  "regret": 0.0816,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0816,
+  "sd": 0.0357,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__060m24_Spain_Ferrer_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__060m24_Spain_Ferrer_anon_map.png"
+  },
+  "options": {
+    "A": 0.0099,
+    "B": 0.0248,
+    "C": 0.0252,
+    "SHOOT": 0.0282
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous, high-pressing situation. The opposition is compact and well-positioned, with multiple defenders (red circles) closing in from multiple angles. The key is to find the most immediate, high-percentage option that creates a scoring chance without losing possession.\n\nLet's analyze the options:\n\n1.  **SHOOT:** This is the most direct option, but it's also the riskiest. The player is deep in the opponent's half, and the goalkeeper is likely positioned to react. The angle and distance suggest a difficult shot, and the defenders are closing in, making it a high chance of a save or a block.\n\n2.  **PASS to A, B, or C:**\n    *   **Pass to A:** A is a central midfielder, relatively far from the goal. While he is a teammate, he is not in a position to immediately threaten the goal. The space around him is heavily contested by defenders. Passing to him would likely lead to a turnover or a long, risky ball.\n    *   **Pass to B:** B is a wide player, but he is positioned very far from the goal and is being marked tightly by a defender (red circle). He is not a viable target for an immediate shot.\n    *   **Pass to C:** C is a central midfielder, positioned slightly deeper than the player on the ball. He is surrounded by defenders (red circles D, E, F, G) and is not in a position to create a clear scoring opportunity. This pass would likely be intercepted.\n\n**The Best Choice: SHOOT**\n\nThe player on the ball is in a position where a direct shot is the most efficient option. The defenders are closing in, and the space for a safe pass is limited. A shot, while risky, has a higher chance of scoring than any of the available passes, which are all to players who are either too far from the goal or are being tightly marked.\n\n**Why SHOOT beats the alternatives:**\n*   **Against the Passes:** All three passing options (A, B, C) are to players who are either too far from the goal or are being tightly marked. Any pass would likely be intercepted or lead to a turnover.\n*   **Against the Shot:** While a shot is risky, the player is in a position where a shot is the most direct way to score. The defenders are closing in, and the space for a safe pass is limited. A shot has a higher chance of scoring than any of the available passes.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "IRL_NGA_GAME__040m37_RepublicofIreland_Fahey",
+  "game": "IRL_NGA_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:37",
+  "answer": "B",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.032,
+  "V_optimal": 0.0763,
+  "V_chance": 0.0243,
+  "pct_of_optimal": 0.419,
+  "skill": 0.148,
+  "regret": 0.0443,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0443,
+  "sd": 0.022,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey_masked.png",
+    "player_map": "eval/prepped_women/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey_anon_map.png"
+  },
+  "options": {
+    "A": 0.0301,
+    "B": 0.032,
+    "C": 0.0234,
+    "SHOOT": 0.0117
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this systematically.\n\n**Reading the Situation:**\n\nFrom the player map and final frame, I can see:\n- Player A (on the ball) is at approximately x=90, y=5 - deep in the attacking third, right side\n- The goal line is at x=105\n- Defending opponents are clustered around the box: E, G, I, K form a compact defensive shape in the 6-yard area\n- Player B is at approximately x=88, y=40 - wide left, relatively open\n- Player C is at approximately x=95, y=30 - central, but appears to be in congested space near defenders H, I, C\n\n**Assessing Each Option:**\n\n**SHOOT:** \n- A is at x=90, y=5 - essentially on the right touchline, 15m from goal at a very tight angle\n- The goalkeeper is visible in frame and would have an easy save from this wide position\n- This is a low-probability shot; the angle is far too acute\n\n**PASS to A:**\n- A is the player on the ball, so this is not an option\n\n**PASS to B:**\n- B is at x=88, y=40 - significantly unmarked in the left-central area\n- This is a backwards pass, but B would have space and time to receive\n- However, this moves the ball away from goal and deeper territory\n\n**PASS to C:**\n- C is at x=95, y=30 - much closer to goal than B\n- However, C appears tightly marked by defenders H, I in the immediate vicinity\n- The defenders are compactly organized around C's position\n\n**The Critical Issue:**\nFrom the run-up frames, defenders are rushing toward the ball. A is in an extremely tight, wide position with minimal shooting angle. The defense is organized but has a slight gap on the left side where B operates.\n\nHowever, looking more carefully at the positioning: **C at x=95, y=30 is actually in a dangerous area closer to goal** despite being marked. But the pass would need to be precise into congested space.\n\n**Best Option:**\nThe most dangerous and immediate threat comes from passing to **B**, who has space on the left side and can receive in a position to create a shot or cutback. While it's a lateral pass, B's openness and proximity to the goal-scoring area makes this the highest-probability progression.\n\nAlternatively, if C can receive in that congested space, it's very dangerous - but B is clearly the free man.\n\nANSWER: B"
+}

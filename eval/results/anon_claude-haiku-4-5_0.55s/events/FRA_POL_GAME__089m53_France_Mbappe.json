@@ -1,0 +1,52 @@
+{
+  "uid": "FRA_POL_GAME__089m53_France_Mbappé",
+  "game": "FRA_POL_GAME",
+  "stratum": "low_vaep",
+  "minute": "89:53",
+  "answer": "A",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0306,
+  "V_optimal": 0.0406,
+  "V_chance": 0.0181,
+  "pct_of_optimal": 0.754,
+  "skill": 0.556,
+  "regret": 0.01,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.01,
+  "sd": 0.0115,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__089m53_France_Mbappe/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/FRA_POL_GAME__089m53_France_Mbappe_masked.png",
+    "player_map": "eval/prepped/FRA_POL_GAME__089m53_France_Mbappé_anon_map.png"
+  },
+  "options": {
+    "A": 0.0306,
+    "B": 0.0142,
+    "C": 0.0185,
+    "SHOOT": 0.009
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation systematically.\n\n**Reading the Defense & Space:**\n\nLooking at the player map:\n- The on-ball player (gold star) is in the right half of the field, roughly at x=75, y=47\n- The attacking direction is left-to-right (toward x=105)\n- Opponent defenders are scattered: E, F, H in the upper-middle area; D slightly deeper; G lower-middle; I on the right; J far right\n- Blue teammates available: A (x≈72, y≈42), B (x≈62, y≈61), C (x≈52, y≈16)\n\n**Assessing Each Option:**\n\n**SHOOT:**\n- The player is at roughly x=75, about 30 meters from goal (x=105)\n- There are defenders (particularly H, F, and E) in relatively close proximity in the central/upper zones\n- From this angle and distance with defenders nearby, the shot quality is moderate at best\n- Not an immediate high-percentage opportunity\n\n**PASS to A:**\n- A is very close (nearby teammate at x≈72, y≈42)\n- A is well-positioned and appears to have some space\n- However, A is not significantly closer to goal or in a better shooting position\n- This is a sideways/backward pass that doesn't advance the attack decisively\n\n**PASS to B:**\n- B is at x≈62, y≈61 - positioned high and deep\n- B is moving away from goal (backward pass)\n- This loses territorial advantage already gained\n- Not progression-oriented\n\n**PASS to C:**\n- C is at x≈52, y≈16 - far from goal, deep in own half\n- Complete regression; loses all attacking momentum\n- Clearly not a forward option\n\n**Reading the Run-Up Frames:**\nThe frames show the ball-carrier moving with purpose toward the right (toward goal). There's clear space developing on the right side of the field, and the player has penetrated into the attacking third. Defenders are not tightly packed around the immediate area.\n\n**The Decision:**\nWhile no option is perfect, **A** is the most logical. A is positioned to receive the ball immediately and is in a better forward position than alternatives B and C. The pass to A keeps possession in an advanced area and allows A to assess whether to shoot, dribble further, or pass. It maintains attacking pressure without the moderate-risk nature of a shot from 30 meters with defenders nearby.\n\nHowever, if the sight lines permit (which is hard to judge fully from this angle), keeping the ball and advancing 1-2 meters while drawing another defender could create a clearer shooting opportunity. But between the three passing options and shooting, **A** represents the best risk-reward progression.\n\nANSWER: A"
+}

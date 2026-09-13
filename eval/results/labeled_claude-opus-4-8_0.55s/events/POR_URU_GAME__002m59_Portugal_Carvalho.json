@@ -1,0 +1,53 @@
+{
+  "uid": "POR_URU_GAME__002m59_Portugal_Carvalho",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:59",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1058,
+  "V_optimal": 0.1058,
+  "V_chance": 0.0307,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0828,
+  "sd": 0.0447,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/POR_URU_GAME/low_vaep/labeled_image/002m59_Portugal_Carvalho.png",
+    "player_map": "annotation_videos/POR_URU_GAME/low_vaep/labeled_image/002m59_Portugal_Carvalho.png"
+  },
+  "options": {
+    "A": 0.0051,
+    "B": 0.0037,
+    "C": 0.016,
+    "E": 0.023,
+    "SHOOT": 0.1058
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, E. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the player on the ball (gold dot, labeled D) and assess his options.\n\n**Reading the situation:**\n- Player D (gold dot) is a Portuguese attacker who has just received the ball in the box, near the top of the six-yard area / penalty spot region.\n- From the run-up frames, D has broken through the Uruguay defensive line and is receiving the ball while a defender (K) tries to close from behind, and the goalkeeper (N) is positioned near his line, slightly off-center.\n\n**Assessing the defence:**\n- The goalkeeper (N) is off his line but positioned toward the near/center. There's a visible gap.\n- D is roughly central, about 10-12 yards out, with the goal open ahead.\n- Defenders H, J, K, L, M are clustered but mostly goal-side or level, scrambling. D has beaten the line and has a clear sight of goal.\n\n**Evaluating pass options:**\n- **A** is far right, deep near the touchline — too far, poor angle, and passing there wastes the attacking momentum.\n- **B** is behind D, at the bottom edge — a backward pass, killing the chance.\n- **C** is a Portuguese teammate below/behind D, near the penalty spot but closer to the edge — a lateral/backward option, defenders are between.\n- **E** is not clearly a strong forward option in a better position than D.\n\n**The shot:**\nD is central, roughly 10-12 yards out, with the ball at his feet having beaten the defensive line. The goalkeeper is not set squarely and there's space. Any pass here allows the defenders (K, J, H) to recover and collapse. The best chance to score \"soon\" is to take the shot immediately before the covering defender or keeper closes the angle.\n\nA shot from this central, close position beats all pass alternatives because the teammates are either behind, wide, or covered — passing would surrender the advantage of having already broken through.\n\nANSWER: SHOOT"
+}

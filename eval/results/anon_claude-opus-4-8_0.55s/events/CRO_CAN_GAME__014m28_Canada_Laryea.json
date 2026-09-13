@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_CAN_GAME__014m28_Canada_Laryea",
+  "game": "CRO_CAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "14:28",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.005,
+  "V_optimal": 0.036,
+  "V_chance": 0.019,
+  "pct_of_optimal": 0.139,
+  "skill": -0.828,
+  "regret": 0.031,
+  "human_regret": 0.0235,
+  "beat_player": false,
+  "margin": 0.0081,
+  "sd": 0.0106,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__014m28_Canada_Laryea_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__014m28_Canada_Laryea_anon_map.png"
+  },
+  "options": {
+    "D": 0.005,
+    "C": 0.0122,
+    "B": 0.0279,
+    "A": 0.0141,
+    "SHOOT": 0.036
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (star) is in a very dangerous position - just inside the box, roughly 15m from goal, but under heavy pressure. Let me read the defensive shape.\n\n**The situation:**\n- The star has multiple red defenders very close: F and K are practically on top of him, with I, G, M nearby. This is a crowded, congested area near the top of the box.\n- A shot from here is almost impossible - defenders F and K are directly in the line, and the angle is tight with bodies blocking. It would likely be charged down cheaply.\n\n**The passing options:**\n- **A** (blue, ~x6, y13) - to the byline/left side, deeper. He's near the corner of the box but has E (red) close by, and it's a lateral/backward pass away from goal.\n- **B** (blue, x15, y33) - central, near the penalty spot area but heavily marked by G, I, M around him. Congested.\n- **C** (blue, x17, y21) - just behind/beside the star, an easy lay-off but faces the same defensive wall.\n- **D** (blue, x29, y17) - the trailing runner, arriving into space on the right/top of the box with clear separation from defenders. He has time and space to shoot or drive at goal.\n\n**Decision:**\nThe star is boxed in by F, K, and others. A shot is blocked. Passes to B and C run straight into the red congestion. Player **D** is arriving with real space behind the play, unmarked, in a shooting position at the top of the box - a classic cutback to the trailing runner. This preserves possession and creates a clean chance.\n\nANSWER: D"
+}

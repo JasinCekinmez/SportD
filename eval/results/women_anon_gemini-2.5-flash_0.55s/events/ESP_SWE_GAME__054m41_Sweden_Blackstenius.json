@@ -1,0 +1,41 @@
+{
+  "uid": "ESP_SWE_GAME__054m41_Sweden_Blackstenius",
+  "game": "ESP_SWE_GAME",
+  "stratum": "low_vaep",
+  "minute": "54:41",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1019,
+  "V_optimal": 0.1019,
+  "V_chance": 0.0427,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0823,
+  "sd": 0.0447,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_SWE_GAME__054m41_Sweden_Blackstenius_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__054m41_Sweden_Blackstenius_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__054m41_Sweden_Blackstenius_anon_map.png"
+  },
+  "options": {
+    "B": 0.0197,
+    "A": 0.0065,
+    "SHOOT": 0.1019
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in an excellent position to score. She is very close to the goal, inside the penalty area, and has a direct angle. Crucially, the opposing goalkeeper is on the ground near the near post, clearly out of position and unable to cover the entire goal. This leaves a significant portion of the goal, especially towards the far post, wide open.\n\n*   **SHOOT:** This is the best option. The player has a clear sight of the goal, and with the goalkeeper out of position, a well-placed shot towards the open far side of the net has a very high probability of scoring. While there are defenders nearby (E attempting to block), the proximity to goal and the goalkeeper's state make this a prime scoring opportunity.\n\n*   **PASS to A:** Teammate A is heavily marked by two red defenders (G and H) and is slightly behind the gold star. A pass here would be into a congested area, requiring A to turn and shoot under pressure, or risk losing possession. This is a low-percentage play.\n\n*   **PASS to B:** Teammate B is further from the goal, towards the right side of the penalty area. While B might be relatively free, a pass to her would move the ball away from the immediate goal threat and give the defense valuable time to reorganize and the goalkeeper to recover. The scoring chance from B's position would be less immediate and less direct.\n\nConsidering the goalkeeper's compromised position and the gold star's close proximity to goal, a direct shot is by far the most advantageous decision.\n\nANSWER: SHOOT"
+}

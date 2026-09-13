@@ -1,0 +1,42 @@
+{
+  "uid": "ESP_CRC_GAME__060m52_Spain_Conca",
+  "game": "ESP_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "60:52",
+  "answer": "C",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0599,
+  "V_optimal": 0.0599,
+  "V_chance": 0.032,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0306,
+  "sd": 0.0192,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_CRC_GAME__060m52_Spain_Conca_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_CRC_GAME__060m52_Spain_Conca_masked.png",
+    "player_map": "eval/prepped_women/ESP_CRC_GAME__060m52_Spain_Conca_anon_map.png"
+  },
+  "options": {
+    "A": 0.0119,
+    "B": 0.0269,
+    "C": 0.0599,
+    "SHOOT": 0.0294
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is under immediate pressure from two red defenders (G and H). This means a quick decision and execution are crucial.\n\nLet's evaluate the options:\n\n*   **SHOOT:** The player is just outside the box, but directly in front of him are several red defenders (G, H, I, D) who can block a shot. Given the immediate pressure, it would be difficult to get a clean shot away, making this a low-percentage option.\n\n*   **PASS to B:** Teammate B is centrally located inside the box but is very tightly marked by two red defenders (H and I). Passing to B would likely result in an immediate loss of possession or a poor shot under extreme pressure. This is a very risky pass with little chance of success.\n\n*   **PASS to A:** Teammate A is on the far left side, inside the penalty box. While A is not directly marked by a defender, red player F is in the vicinity and could close down quickly. The pass would be a long, diagonal one, and if A receives it, they would be at a relatively tight angle to goal. This is a plausible option but not ideal given the distance and angle.\n\n*   **PASS to C:** Teammate C is positioned on the right side, just outside the penalty box. Critically, C appears to be completely unmarked by any red defenders. A pass to C would relieve the immediate pressure on the player on the ball and open up the play on the right wing. C would have space to control the ball, drive towards the goal, or deliver a cross into the box, potentially catching the defense off guard. This pass offers the best opportunity to maintain possession in a dangerous area and create a future scoring chance without giving the ball away cheaply.\n\nConsidering the immediate pressure and the availability of teammates, a quick pass to the unmarked teammate C is the optimal decision.\n\nANSWER: C"
+}

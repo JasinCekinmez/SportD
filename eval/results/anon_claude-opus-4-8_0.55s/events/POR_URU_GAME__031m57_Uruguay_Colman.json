@@ -1,0 +1,53 @@
+{
+  "uid": "POR_URU_GAME__031m57_Uruguay_Colmán",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "31:57",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0646,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0661,
+  "pct_of_optimal": 0.416,
+  "skill": -0.017,
+  "regret": 0.0906,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0906,
+  "sd": 0.0544,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__031m57_Uruguay_Colman_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__031m57_Uruguay_Colmán_anon_map.png"
+  },
+  "options": {
+    "D": 0.0387,
+    "C": 0.0179,
+    "B": 0.0541,
+    "A": 0.0646,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment carefully.\n\n**Reading the situation:**\nThe gold star player is in a very congested area right at the edge/inside the box, attacking right to left toward the goal (x=0). Looking at the map, he's surrounded by red defenders (E, F, G, I all immediately adjacent), which is a heavy cluster of opponents.\n\n**The final frame** confirms this: the ball carrier is in a crowded penalty box scene with multiple Portuguese (red) defenders converging, and the goalkeeper is out. This looks like the buildup to the Uruguay goal.\n\n**Evaluating the options:**\n\n- **SHOOT:** The player is heavily surrounded by 4+ defenders (E, F, G, I). A shot would almost certainly be blocked by the wall of red bodies right in front. Poor angle and no clear sight of goal.\n\n- **A:** Blue teammate at (~18, 19), positioned deeper and wide. He's fairly open — no red defender tightly marking him. He's in a good pocket of space to the left/below, and importantly he has a cleaner path.\n\n- **B:** At (~18, 37), but surrounded by the red cluster too — heavily covered.\n\n- **C:** At (~20, 28), close to red J — somewhat covered.\n\n- **D:** At (~26, 47), far and wide up the pitch, away from goal — not a scoring threat.\n\n**Decision:**\nPlayer A is the most free option, sitting in space with the goal at a good angle. Passing to A gets the ball out of the congested cluster to a teammate who can attack the box with a clearer sight of goal, whereas B and C are marked and D is too far from danger. Shooting from within the crowd would be blocked.\n\nThe pass to A releases the ball to open space where a teammate can drive at goal or deliver a dangerous ball into the box.\n\nANSWER: A"
+}

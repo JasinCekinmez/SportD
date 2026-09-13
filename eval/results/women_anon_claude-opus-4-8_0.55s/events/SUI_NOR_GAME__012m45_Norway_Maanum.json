@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_NOR_GAME__012m45_Norway_Maanum",
+  "game": "SUI_NOR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "12:45",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0203,
+  "V_optimal": 0.0552,
+  "V_chance": 0.0311,
+  "pct_of_optimal": 0.368,
+  "skill": -0.449,
+  "regret": 0.0349,
+  "human_regret": 0.0262,
+  "beat_player": false,
+  "margin": 0.0262,
+  "sd": 0.0115,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_NOR_GAME__012m45_Norway_Maanum_masked.png",
+    "player_map": "eval/prepped_women/SUI_NOR_GAME__012m45_Norway_Maanum_anon_map.png"
+  },
+  "options": {
+    "D": 0.0203,
+    "C": 0.0287,
+    "B": 0.029,
+    "A": 0.0224,
+    "SHOOT": 0.0552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at the situation carefully.\n\nThe gold star (G) is on the ball at roughly x=5, y=51 — very close to the goal line and near the left side of the goal (attacking right-to-left, so their goal is at x=0). This is deep inside the penalty area, essentially at the byline/near post area.\n\nLet me assess:\n\n- G is right on top of a defender (E is at x=4, y=40; H at x=6, y=38; T teammate at x=6, y=34). It's very congested.\n- The goalkeeper isn't shown clearly on the map, but the final frame shows the keeper is near the far post/central goal.\n- Shooting from this extreme angle (nearly on the byline, x=5, y=51 with the goal centered around y=34) is a very tight angle. The near post is essentially closed and the keeper is set. A shot from here is low-percentage.\n\nNow the passing options:\n- **B** (x=10, y=42) — central, just outside the six-yard area, but surrounded by red defenders (J, K, H nearby). Tightly marked.\n- **C** (x=11, y=56) — behind/wide, further from goal.\n- **D** (x=19, y=32) — at the top of the box, central, in a great shooting position. Looking at the final frames, there's a teammate arriving centrally with space in front of goal.\n\nD is the key one. Looking at the run-up frames, a white-shirted player is arriving centrally into the penalty area with the defenders' backs turned toward the ball carrier on the byline. A cutback/pull-back to D at the top of the box (a \"cutback\" to the penalty spot area) is the classic high-value play here. D is positioned centrally around the penalty spot with a clear look at goal, and defenders are all pulled toward the near-post/byline action.\n\nA pass to B is too crowded. A shot from the byline is a bad angle with the keeper set. The cutback to D gives a teammate a clean central shooting chance — the highest expected-goal option.\n\nANSWER: D"
+}

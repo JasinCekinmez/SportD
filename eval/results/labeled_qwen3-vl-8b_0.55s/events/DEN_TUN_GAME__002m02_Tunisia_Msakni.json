@@ -1,0 +1,52 @@
+{
+  "uid": "DEN_TUN_GAME__002m02_Tunisia_Msakni",
+  "game": "DEN_TUN_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:02",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0101,
+  "V_optimal": 0.0329,
+  "V_chance": 0.0167,
+  "pct_of_optimal": 0.307,
+  "skill": -0.405,
+  "regret": 0.0228,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0197,
+  "sd": 0.0106,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__002m02_Tunisia_Msakni/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/DEN_TUN_GAME/low_vaep/labeled_image/002m02_Tunisia_Msakni (1).png",
+    "player_map": "annotation_videos/DEN_TUN_GAME/low_vaep/labeled_image/002m02_Tunisia_Msakni (1).png"
+  },
+  "options": {
+    "C": 0.0105,
+    "B": 0.0101,
+    "A": 0.0132,
+    "SHOOT": 0.0329
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (marked with the gold dot) is in a high-pressure, crowded area near the opponent's penalty area. The immediate defensive shape is tight: multiple defenders are in close proximity, and the space is minimal. The best option is to pass to a teammate who is in a better position to exploit the space or create a clear chance.\n\nLooking at the labeled frame, the player on the ball has three legal passing options: A, B, and C.\n\n- **Option A**: This player is positioned centrally but is not in a clear channel. He is surrounded by defenders and is not the most direct route to goal. He is also not moving into space.\n- **Option B**: This player is positioned slightly wider and appears to be moving towards the center. He is the most advanced teammate in a potentially open area, creating a clear passing lane to the goal. He is not immediately marked by a defender in a way that would make the pass easy for the opponent to intercept.\n- **Option C**: This player is positioned deeper and is not as advanced as B. He is also more likely to be covered by defenders, making him a less effective option for creating a scoring opportunity.\n\nA shot from this position is highly unlikely to beat the goalkeeper, given the tight defensive shape and the lack of space. The best option is to pass to B, who is the most advanced and in the best position to receive the ball and create a clear chance.\n\nANSWER: B"
+}

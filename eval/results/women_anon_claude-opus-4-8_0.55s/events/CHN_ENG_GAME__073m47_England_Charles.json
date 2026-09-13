@@ -1,0 +1,53 @@
+{
+  "uid": "CHN_ENG_GAME__073m47_England_Charles",
+  "game": "CHN_ENG_GAME",
+  "stratum": "low_vaep",
+  "minute": "73:47",
+  "answer": "A",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0339,
+  "V_optimal": 0.0339,
+  "V_chance": 0.0161,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0045,
+  "sd": 0.0111,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_ENG_GAME__073m47_England_Charles/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__073m47_England_Charles/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__073m47_England_Charles/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__073m47_England_Charles/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__073m47_England_Charles/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__073m47_England_Charles/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__073m47_England_Charles/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__073m47_England_Charles/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__073m47_England_Charles/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_ENG_GAME__073m47_England_Charles_masked.png",
+    "player_map": "eval/prepped_women/CHN_ENG_GAME__073m47_England_Charles_anon_map.png"
+  },
+  "options": {
+    "D": 0.0064,
+    "C": 0.0061,
+    "B": 0.0126,
+    "A": 0.0293,
+    "SHOOT": 0.0259
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation carefully.\n\n**Reading the situation:**\nThe gold star player is in a very advanced position, high and wide on the left flank (near x=5, y=62), close to the goal line. The attacking team is moving right to left toward the goal at x=0.\n\n**Positions of teammates:**\n- **A** (x=11, y=51): Central, in the penalty area, marked closely by G above and F below - fairly congested but in a dangerous central position.\n- **B** (x=13, y=35): Deeper, near the edge of the box on the left, surrounded by red defenders (H right next to him).\n- **C** (x=17, y=26): Deeper still, lower, with I marking closely.\n- **D** (x=27, y=47): Furthest from goal, near K, at the edge of the area.\n\n**Reading the defence:**\nThe defenders are clustered tightly in the box. G is right in front of the star. A is the most advanced teammate in a central goal-scoring zone, but has defenders F and G nearby.\n\n**Can the star shoot?**\nThe star is essentially on the byline/goal-line area, very wide with an extremely tight angle. G (a defender) is directly blocking the path. A shot from this position with virtually no angle and a defender in the way is a poor choice.\n\n**Best pass:**\nThe star is in a classic cut-back/cross position from near the byline. A is central in the penalty area - the prime scoring zone. Although marked, a low cut-back to A creates a shooting chance from the most dangerous position on the pitch. The defenders G and F are goal-side/oriented toward the ball, and a cut-back to the penalty spot area is the textbook high-value delivery.\n\nB and C are too deep and heavily marked; D is too far out.\n\nThe cut-back to A gives the best chance to score soon from central, close range.\n\nANSWER: A"
+}

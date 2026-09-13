@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_SWE_GAME__041m37_Sweden_Rolfö",
+  "game": "ESP_SWE_GAME",
+  "stratum": "low_vaep",
+  "minute": "41:37",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1718,
+  "V_optimal": 0.1718,
+  "V_chance": 0.0553,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1159,
+  "sd": 0.0701,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__041m37_Sweden_Rolfo/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__041m37_Sweden_Rolfo_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__041m37_Sweden_Rolfö_anon_map.png"
+  },
+  "options": {
+    "D": 0.0559,
+    "C": 0.0173,
+    "B": 0.0145,
+    "A": 0.0171,
+    "SHOOT": 0.1718
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very tight, congested area just outside the penalty box. The immediate defensive pressure is immense, with multiple red circles (opponents) surrounding him and the goal area. The space is minimal, and the only viable options are to pass or shoot.\n\nLet’s analyze the situation using the player map:\n\n1.  **The Goalkeeper (G):** Is positioned centrally, but is not in a position to immediately challenge a shot from this angle. However, the area around the goal is heavily contested.\n2.  **The Defenders (Red Circles):** Players K, L, and J are in the immediate vicinity, forming a wall. Player F is slightly further back but is moving to close down the passing lanes. The entire defensive line is compact and well-positioned to intercept any pass.\n3.  **The Teammates (Blue Circles):** \n    *   **A, B, C, D:** These players are all clustered very tightly together, within 3-5 meters of each other. They are all in the defensive half of the penalty area, but none of them are in a clear, open space. They are all under pressure from the red defenders. For example, player A is being closely marked by player J, and player D is surrounded by players K and L. There is no clear passing lane to any of these teammates that would allow them to get into space without being immediately tackled or intercepted.\n4.  **The Space:** The only available space is directly in front of the goal, which is the only viable option for a shot.\n\n**Why SHOOT is the best choice:**\n\n*   **The Passes are All Dead Ends:** Any pass to A, B, C, or D is immediately cut off. The defenders are in perfect position to intercept. There is no room for a through ball or a cross to the near post. The pass would be played to a player who is already surrounded and would be tackled before they can get a shot off.\n*   **The Shot is the Only Option:** The player on the ball is in a position where he can take a shot on goal. The goalkeeper is not in a position to easily block a shot from this angle. The shot is the only way to create a scoring opportunity in this moment.\n*   **The Shot is More Likely to Score Than a Pass:** The pass is a guaranteed turnover. The shot, while risky, is the only option that has a chance to score. The player on the ball is in a position where he can take a shot on goal, and the goalkeeper is not in a position to easily block it.\n\n**Conclusion:**\n\nThe player on the ball should shoot. The pass is a guaranteed turnover, and the shot is the only option that has a chance to score. The shot is the best option for the team to score soon without giving the ball away cheaply.\n\nANSWER: SHOOT"
+}

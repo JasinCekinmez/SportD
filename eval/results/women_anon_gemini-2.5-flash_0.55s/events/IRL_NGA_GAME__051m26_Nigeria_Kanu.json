@@ -1,0 +1,42 @@
+{
+  "uid": "IRL_NGA_GAME__051m26_Nigeria_Kanu",
+  "game": "IRL_NGA_GAME",
+  "stratum": "low_vaep",
+  "minute": "51:26",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.2366,
+  "V_optimal": 0.2366,
+  "V_chance": 0.1467,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0872,
+  "sd": 0.063,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/IRL_NGA_GAME__051m26_Nigeria_Kanu_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/IRL_NGA_GAME__051m26_Nigeria_Kanu_masked.png",
+    "player_map": "eval/prepped_women/IRL_NGA_GAME__051m26_Nigeria_Kanu_anon_map.png"
+  },
+  "options": {
+    "C": 0.1221,
+    "B": 0.0785,
+    "A": 0.1494,
+    "SHOOT": 0.2366
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in an extremely advanced and central position, practically on the goal line, just inside the six-yard box. This is a prime goal-scoring opportunity.\n\nLet's analyze the options:\n\n1.  **Pass to A:** Teammate A is deeper than the player on the ball and very close to the goal line on the left side, making the angle for a shot even tighter than for the player on the ball. Furthermore, opponent D is positioned directly between the ball-carrier and A, making a pass difficult and likely to be intercepted or blocked. A is also marked by D. This is not a viable option.\n\n2.  **Pass to C:** Teammate C is far wide on the left wing, outside the penalty box and closer to the halfway line than to the goal. A pass to C would take the ball away from a highly dangerous area directly in front of the goal. C would then need to cross or dribble, which would significantly delay or lose the immediate scoring opportunity. This is not a viable option for scoring soon.\n\n3.  **SHOOT:** The player on the ball is positioned directly in front of the goal, only a few yards from the goal line. While there are several opponents (G, H, I, J) in the general vicinity, none are directly blocking a clean shot path from this close range. Opponent G is slightly behind and to the side, and opponents H, I, J are also not directly in the shooting line. The goalkeeper (K) is present, but at this distance, a quick, powerful shot aimed accurately (e.g., high or to either side of the keeper) leaves very little time for reaction. This is the most direct and highest-probability action to score immediately. Delaying or passing would allow the defense to reorganize and potentially block the shot or clear the ball.\n\nGiven the incredibly close proximity to the goal and the relatively central position, a shot is by far the best option to score soon without giving the ball away cheaply.\n\nANSWER: SHOOT"
+}

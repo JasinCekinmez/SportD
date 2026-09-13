@@ -1,0 +1,53 @@
+{
+  "uid": "NED_ARG_GAME__117m00_Netherlands_Lang",
+  "game": "NED_ARG_GAME",
+  "stratum": "medium_vaep",
+  "minute": "117:00",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 6,
+  "V_model": 0.0398,
+  "V_optimal": 0.0398,
+  "V_chance": 0.0158,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0206,
+  "beat_player": true,
+  "margin": 0.0206,
+  "sd": 0.0115,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__117m00_Netherlands_Lang/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ARG_GAME__117m00_Netherlands_Lang_masked.png",
+    "player_map": "eval/prepped/NED_ARG_GAME__117m00_Netherlands_Lang_anon_map.png"
+  },
+  "options": {
+    "A": 0.0014,
+    "B": 0.005,
+    "C": 0.0148,
+    "D": 0.0192,
+    "E": 0.0145,
+    "SHOOT": 0.0398
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the situation:**\n\nFrom the player map, the on-ball player (gold star, marked as J) is positioned at approximately x=95, y=48 in the attacking right side of the field. The team is attacking left-to-right toward x=105 (the opponent's goal).\n\n**Defensive shape:**\n- Red defenders are scattered across the right side\n- Key defensive positions: G and L are central/deep, M is central, N is on the right flank, K is near the goal line\n- The goalkeeper is in position\n\n**Teammates' positions:**\n- **A** (x≈68, y≈48): Deep, central, not in immediate attacking position\n- **B** (x≈73, y≈42): Withdrawn, not dangerous\n- **C**: Not visible on the map - likely offside or out of play\n- **D**: Not visible on the map\n- **E** (x≈97, y≈22): Far back near the goal line, poor attacking option\n\n**The critical analysis:**\n\nJ is in a highly advanced position on the right side of the box, very close to goal (x=95 means roughly 10 meters from goal line). Looking at the run-up frames, J has space on the right flank and appears to have gotten beyond the last defender.\n\n**Shot vs. Pass consideration:**\n- J is in excellent shooting range from a narrow angle on the right\n- The goalkeeper appears to be positioned centrally\n- No teammate is in a better position to finish than J himself\n- A and B are too deep/withdrawn to receive and finish effectively\n- E is completely out of position\n\n**The decision:**\n\nGiven J's advanced position, the proximity to goal, the lack of superior passing options, and the fact that J appears to have a clearer shooting angle than any available pass, the best option is to shoot. This capitalizes on J's dangerous positioning and creates an immediate threat rather than playing a low-probability pass to withdrawn teammates.\n\nANSWER: SHOOT"
+}

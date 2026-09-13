@@ -1,0 +1,53 @@
+{
+  "uid": "JPN_CRC_GAME__045m28_Japan_Asano",
+  "game": "JPN_CRC_GAME",
+  "stratum": "medium_vaep",
+  "minute": "45:28",
+  "answer": "SHOOT",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0895,
+  "V_optimal": 0.1092,
+  "V_chance": 0.0629,
+  "pct_of_optimal": 0.82,
+  "skill": 0.575,
+  "regret": 0.0197,
+  "human_regret": 0.0197,
+  "beat_player": false,
+  "margin": 0.0197,
+  "sd": 0.0297,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/JPN_CRC_GAME__045m28_Japan_Asano_masked.png",
+    "player_map": "eval/prepped/JPN_CRC_GAME__045m28_Japan_Asano_anon_map.png"
+  },
+  "options": {
+    "A": 0.0225,
+    "B": 0.0675,
+    "C": 0.0577,
+    "D": 0.1092,
+    "E": 0.0307,
+    "SHOOT": 0.0895
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is inside the box, very close to goal, near the goal line at a tight angle. Looking at the frames, this is the moment right in front of the goal with the keeper displaced.\n\nLet me read the situation. The player on the ball (star at ~x90, y25) is inside the six-yard/penalty area, surrounded by red defenders (J right next to him, plus a cluster). Teammate D is just behind at x90, y28. Teammate C is out wide at x90, y50 (far from goal). B is right behind the star at x89, y23.\n\nThe goal is at x=105. The star is only about 15m from goal but at a very tight angle with defenders and keeper around. However, from the broadcast frames, this appears to be a chaotic goalmouth scramble where the ball is right in the danger zone.\n\nGiven the star is inside the box, close to goal, with a cluster of defenders — a shot from this congested position risks being blocked. But the alternative passes: C is far and wide, D is marked in traffic, B is behind him deeper.\n\nLooking at the final frame, the ball is essentially at the edge of the six-yard box with a shooting opportunity. In a scramble this close to goal, the highest value action that keeps pressure and can score is to shoot/hit it toward goal rather than risk a pass in a crowded box where interception is likely.\n\nGiven the extreme proximity to goal and defenders swarming any pass lane, shooting is the highest-percentage way to threaten a goal.\n\nANSWER: SHOOT"
+}

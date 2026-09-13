@@ -1,0 +1,53 @@
+{
+  "uid": "ENG_IRN_GAME__020m12_Iran_Taremi",
+  "game": "ENG_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "20:12",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0259,
+  "V_optimal": 0.0445,
+  "V_chance": 0.021,
+  "pct_of_optimal": 0.582,
+  "skill": 0.207,
+  "regret": 0.0186,
+  "human_regret": 0.027,
+  "beat_player": true,
+  "margin": 0.0185,
+  "sd": 0.0128,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/ENG_IRN_GAME/medium_vaep/labeled_image/020m12_Iran_Taremi.jpeg",
+    "player_map": "annotation_videos/ENG_IRN_GAME/medium_vaep/labeled_image/020m12_Iran_Taremi.jpeg"
+  },
+  "options": {
+    "D": 0.0024,
+    "C": 0.018,
+    "B": 0.0259,
+    "A": 0.0144,
+    "SHOOT": 0.0445
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, we need to analyze the given information from both the run-up frames and the labeled frame.\n\n1. **Run-up Frames Analysis**: The sequence of images shows the development of the play. Initially, the player with the ball (gold dot) is seen near the opponent's goal, indicating a potential scoring opportunity. As the sequence progresses, we observe the movement of both teammates and opponents. The images suggest that the player on the ball is being closely followed by an opponent but still has control over the ball.\n\n2. **Labeled Frame Analysis**: In the labeled frame, the player on the ball (marked with a gold dot) is identified as \"F\". The frame shows the positions of all players at the exact moment the decision is made. We see that \"F\" is positioned near the edge of the penalty area, facing towards the goal. The nearest opponent is close, but there are teammates in various positions around the field.\n\n3. **Assessing Options**:\n   - **PASS**: The available teammates to pass to are A, B, C, and D. \n     - \"A\" is relatively far from \"F\" and appears to be in a less advantageous position due to being closer to the sideline and not directly towards the goal.\n     - \"B\" is moving towards the center and could potentially receive a pass, but the angle and distance need to be considered.\n     - \"C\" is positioned deeper in the opponent's half but is not directly in a scoring position.\n     - \"D\" is relatively far from \"F\" and seems to be in a less advantageous position.\n   - **SHOOT**: The player \"F\" has the option to shoot. The distance to the goal and the position of the goalkeeper are crucial. The goalkeeper is slightly off their line, which could indicate an opportunity for a shot.\n\n4. **Decision Making**: Given the proximity of \"F\" to the goal and the positioning of the goalkeeper, shooting appears to be a viable option. However, the presence of defenders and the exact position of \"F\" relative to the goal need careful consideration. \"B\" is making a run into a more central position, potentially creating a scoring opportunity if passed to.\n\n5. **Choosing the Best Option**: Considering the available information, passing to \"B\" seems like the most promising action. \"B\" is making a run towards the center, potentially creating space or drawing defenders, which could open up a scoring chance either directly or through a subsequent action.\n\nANSWER: B"
+}

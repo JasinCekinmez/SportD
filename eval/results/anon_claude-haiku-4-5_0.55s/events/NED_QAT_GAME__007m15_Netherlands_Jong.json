@@ -1,0 +1,53 @@
+{
+  "uid": "NED_QAT_GAME__007m15_Netherlands_Jong",
+  "game": "NED_QAT_GAME",
+  "stratum": "high_vaep",
+  "minute": "7:15",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0234,
+  "V_optimal": 0.0449,
+  "V_chance": 0.022,
+  "pct_of_optimal": 0.521,
+  "skill": 0.06,
+  "regret": 0.0215,
+  "human_regret": 0.0348,
+  "beat_player": true,
+  "margin": 0.0214,
+  "sd": 0.0137,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__007m15_Netherlands_Jong/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_QAT_GAME__007m15_Netherlands_Jong_masked.png",
+    "player_map": "eval/prepped/NED_QAT_GAME__007m15_Netherlands_Jong_anon_map.png"
+  },
+  "options": {
+    "A": 0.0097,
+    "B": 0.0101,
+    "C": 0.0234,
+    "SHOOT": 0.0449
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Current Situation\n- Ball carrier (gold star, appears to be player K) is positioned around x=90, y=45 (right side of the pitch, slightly advanced)\n- Team is attacking left-to-right toward x=105 (opponent's goal on the right)\n- This is a promising attacking position in the final third\n\n## Defensive Shape\nLooking at the opponent's (red) positioning:\n- **H** is high and wide right, near the goal line\n- **E** is deep and central, covering the goal area\n- **L** is on the far right flank\n- Other defenders (F, G) are positioned but not immediately blocking\n\n## Available Passing Options\n\n**Player A (blue)**: Far left side, ~x=50 - too far back, would require a long pass that loses attacking momentum\n\n**Player B (blue)**: Positioned left-center, ~x=75, y=45 - moving into space but not in an immediately dangerous position\n\n**Player C (blue)**: Central, ~x=85, y=35 - relatively close, in midfield area, appears open but not in a shooting position\n\n**Player D (blue)**: Left-center area - not clearly in an immediate threat position\n\n**Player J (blue)**: Central, ~x=85, y=35 area - appears to be nearby\n\n## Shooting Assessment\nThe ball carrier K is at approximately x=90, y=45 - this is a wide position on the right flank, roughly 15 meters from goal. The angle is very tight (shooting from near the sideline). While there may be a goalkeeper visible in the far right, a shot from this wide angle has low conversion probability and is difficult to execute cleanly.\n\n## Best Option\n**Player C** is the closest teammate in a useful position - central, at approximately x=85, y=35. A pass to C moves the ball into the penalty area with better shooting geometry and gives the team a better chance to score than attempting a difficult wide-angle shot.\n\nThe tight angle and wide position make shooting here inefficient compared to finding the more centrally-positioned C for a higher-probability attempt.\n\nANSWER: C"
+}

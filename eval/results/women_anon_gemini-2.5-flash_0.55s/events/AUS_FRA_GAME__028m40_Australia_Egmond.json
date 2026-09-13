@@ -1,0 +1,43 @@
+{
+  "uid": "AUS_FRA_GAME__028m40_Australia_Egmond",
+  "game": "AUS_FRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "28:40",
+  "answer": "C",
+  "astar": "D",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0065,
+  "V_optimal": 0.0726,
+  "V_chance": 0.0192,
+  "pct_of_optimal": 0.09,
+  "skill": -0.237,
+  "regret": 0.0661,
+  "human_regret": 0.0661,
+  "beat_player": false,
+  "margin": 0.0628,
+  "sd": 0.0249,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_FRA_GAME__028m40_Australia_Egmond_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__028m40_Australia_Egmond_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__028m40_Australia_Egmond_anon_map.png"
+  },
+  "options": {
+    "A": 0.004,
+    "B": 0.003,
+    "C": 0.0065,
+    "D": 0.0726,
+    "SHOOT": 0.0098
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central area just outside the penalty box, under immediate pressure from two opponents (F and G). A direct shot from this position carries a high risk of being blocked by opponent G, who is directly in the shooting lane.\n\nLet's evaluate the passing options:\n*   **Player A:** Positioned wide and slightly behind. A pass to A would move the ball away from the goal and backward, not advancing the attack effectively.\n*   **Player B:** Deep and behind the ball carrier. Passing to B would negate any attacking momentum.\n*   **Player D:** Positioned wide on the right inside the penalty box. While close to goal, the angle for a direct shot for D would be very tight, and D is being marked by opponent K. A pass to D would likely lead to a difficult shot or a need for a cut-back, delaying a shot.\n*   **Player C:** This is the most promising option. Player C is inside the penalty box, slightly to the right of the center, and approximately 10-12 meters from the goal. C is in an onside position and has a relatively good angle to shoot if they receive the ball cleanly. Although there are opponents (G and J) near the passing lane, there appears to be a narrow window for a precise pass to reach C. If successful, C would be in a significantly better scoring position than the player on the ball, with a higher probability of scoring.\n\nConsidering the immediate pressure on the ball carrier and the high likelihood of a shot being blocked, a precise pass to teammate C, who is in a prime scoring position, represents the best opportunity to score without giving the ball away cheaply. The potential reward of getting the ball to C outweighs the risk of the pass being intercepted, especially when compared to a low-percentage shot through traffic.\n\nANSWER: C"
+}

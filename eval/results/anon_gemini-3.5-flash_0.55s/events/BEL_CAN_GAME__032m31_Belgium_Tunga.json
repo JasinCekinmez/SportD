@@ -1,0 +1,40 @@
+{
+  "uid": "BEL_CAN_GAME__032m31_Belgium_Tunga",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "32:31",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 2,
+  "V_model": 0.0509,
+  "V_optimal": 0.1278,
+  "V_chance": 0.0893,
+  "pct_of_optimal": 0.398,
+  "skill": -1.0,
+  "regret": 0.0769,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0769,
+  "sd": 0.0363,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_CAN_GAME__032m31_Belgium_Tunga_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__032m31_Belgium_Tunga_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__032m31_Belgium_Tunga_anon_map.png"
+  },
+  "options": {
+    "A": 0.0509,
+    "SHOOT": 0.1278
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball is in a very tight angle on the right side of the penalty area, with a defender directly in front of him blocking the near post and the goalkeeper well-positioned. A direct shot from this position is highly unlikely to beat both the defender and the keeper. \n\nTeammate **A** is positioned more centrally in the box, presenting a much better scoring opportunity if the ball can be delivered to him. Therefore, a pass to **A** is the best option to create a high-quality scoring chance.\n\nANSWER: A"
+}

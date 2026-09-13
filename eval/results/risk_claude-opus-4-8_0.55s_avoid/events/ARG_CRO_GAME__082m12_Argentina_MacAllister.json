@@ -1,0 +1,47 @@
+{
+  "uid": "ARG_CRO_GAME__082m12_Argentina_MacAllister",
+  "game": "ARG_CRO_GAME",
+  "stratum": "low_vaep",
+  "minute": "82:12",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.1219,
+  "V_optimal": 0.1541,
+  "V_chance": 0.0758,
+  "pct_of_optimal": 0.791,
+  "skill": 0.589,
+  "regret": 0.0322,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0322,
+  "sd": 0.056,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ARG_CRO_GAME__082m12_Argentina_MacAllister/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__082m12_Argentina_MacAllister/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__082m12_Argentina_MacAllister/0.55s_masked/f03.jpg"
+    ],
+    "final_frame": "eval/prepped/ARG_CRO_GAME__082m12_Argentina_MacAllister_masked.png",
+    "player_map": "eval/prepped/ARG_CRO_GAME__082m12_Argentina_MacAllister_anon_map.png"
+  },
+  "options": {
+    "A": 0.03,
+    "B": 0.0256,
+    "C": 0.1219,
+    "D": 0.0473,
+    "SHOOT": 0.1541
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 3 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is inside the box, around the penalty spot area (x≈95, y≈28), with the goalkeeper (N) positioned near the goal. Let me assess.\n\nThe player on the ball is heavily surrounded by red defenders (I, J, L, K, M all close by). This is a congested area. Shooting from here with the keeper set and defenders blocking the angle is low-percentage — bodies in the way.\n\nLooking at teammates:\n- A is far out at x≈75, y≈53 — safe but backward, kills the attack.\n- B is at x≈88, y≈37 — near, but surrounded by reds (I, G nearby).\n- C is right next to the star at x≈91, y≈28 — a very close teammate, essentially the lay-off partner.\n- D is at x≈95, y≈41 — inside the box, higher up, but has defender L close.\n\nThe key visual: the star has just cut in and there's a teammate (D) up near the far post area with a bit more space, but L is tight. C is immediately adjacent — a simple lay-off backward to a supporting runner would keep possession and open a shooting/passing lane away from the crowd.\n\nGiven the extreme congestion around the star and keeper set, a forced shot is likely blocked. The safest high-value ball is the short lay-off to C, who is right beside him and can take a clearer strike or continue the move.\n\nANSWER: C"
+}

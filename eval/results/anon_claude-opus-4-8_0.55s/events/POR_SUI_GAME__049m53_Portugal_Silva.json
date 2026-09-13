@@ -1,0 +1,53 @@
+{
+  "uid": "POR_SUI_GAME__049m53_Portugal_Silva",
+  "game": "POR_SUI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "49:53",
+  "answer": "B",
+  "astar": "C",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 6,
+  "V_model": 0.0345,
+  "V_optimal": 0.0561,
+  "V_chance": 0.034,
+  "pct_of_optimal": 0.615,
+  "skill": 0.023,
+  "regret": 0.0216,
+  "human_regret": 0.0065,
+  "beat_player": false,
+  "margin": 0.0018,
+  "sd": 0.016,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__049m53_Portugal_Silva/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__049m53_Portugal_Silva/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__049m53_Portugal_Silva/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__049m53_Portugal_Silva/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__049m53_Portugal_Silva/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__049m53_Portugal_Silva/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__049m53_Portugal_Silva/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__049m53_Portugal_Silva/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__049m53_Portugal_Silva_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__049m53_Portugal_Silva_anon_map.png"
+  },
+  "options": {
+    "A": 0.0153,
+    "B": 0.0345,
+    "C": 0.0561,
+    "D": 0.0543,
+    "E": 0.0173,
+    "SHOOT": 0.0265
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation carefully.\n\n**The situation:** The gold star player is high up near the byline (x≈85, y≈53), just outside the top of the penalty area on the right flank. He's advanced into a dangerous crossing/cutback position.\n\n**Reading the defence:**\n- The star is surrounded by red defenders (I, F, K, D nearby). He's near the byline with defenders collapsing on him.\n- The goalkeeper (M) is positioned near his line at x≈103, y≈30.\n- There's a cluster of players in the box (H, J, L reds; C blue).\n\n**Evaluating my teammates:**\n- **A** (x≈65, y≈18): Deep and wide, safe but a backward/square pass that kills the attack.\n- **B** (x≈75, y≈36): Central, in space in front of the arc. He's relatively free — no red immediately tight on him. This is a strong cutback option.\n- **C** (x≈82, y≈42): In the box but closely surrounded by reds (H, K nearby). Risky.\n- **D** (x≈89, y≈48): Very close to the star but tightly marked by K and I — congested.\n\n**Can the star shoot?** From x≈85, y≈53, he's at a very tight angle near the byline with multiple defenders between him and goal. A shot here is low-percentage.\n\n**The best choice:** The classic high-value play from this byline position is a **cutback** to the arriving central runner. Player **B** is arriving centrally at the top of the box in open space, facing goal, with defenders' backs turned and the keeper committed to the near post. This creates a clean shooting chance from a central area — far better than a tight-angle shot or forcing it into the congested D.\n\nB is free, central, and arriving with momentum. That beats the covered options and the poor-angle shot.\n\nANSWER: B"
+}

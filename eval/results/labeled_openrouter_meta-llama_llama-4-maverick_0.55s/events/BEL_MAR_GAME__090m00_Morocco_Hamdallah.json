@@ -1,0 +1,51 @@
+{
+  "uid": "BEL_MAR_GAME__090m00_Morocco_Hamdallah",
+  "game": "BEL_MAR_GAME",
+  "stratum": "low_vaep",
+  "minute": "90:00",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1024,
+  "V_optimal": 0.1024,
+  "V_chance": 0.0709,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0309,
+  "sd": 0.0263,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_MAR_GAME__090m00_Morocco_Hamdallah/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__090m00_Morocco_Hamdallah/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__090m00_Morocco_Hamdallah/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__090m00_Morocco_Hamdallah/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__090m00_Morocco_Hamdallah/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__090m00_Morocco_Hamdallah/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__090m00_Morocco_Hamdallah/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__090m00_Morocco_Hamdallah/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__090m00_Morocco_Hamdallah/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/BEL_MAR_GAME/low_vaep/labeled_image/090m00_Morocco_Hamdallah.png",
+    "player_map": "annotation_videos/BEL_MAR_GAME/low_vaep/labeled_image/090m00_Morocco_Hamdallah.png"
+  },
+  "options": {
+    "B": 0.0389,
+    "A": 0.0715,
+    "SHOOT": 0.1024
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, we need to analyze the given images and the positions of the players.\n\nThe run-up images show a sequence of events leading up to the moment when the player with the gold dot has possession of the ball. The images indicate that the player is moving towards the goal, with several defenders and the goalkeeper in between.\n\nIn the labeled frame, we see that the player with the gold dot (E) is positioned near the edge of the penalty area, slightly to the right of center. The goalkeeper (C) is standing near the center of the goal, while the defenders are scattered around the penalty area.\n\nThe two teammates available for a pass are A and B. Player A is closer to the goal than player B but is also more tightly marked by a defender. Player B is further away from the goal but appears to have more space around him.\n\nUpon examining the positions and movements of the players, it becomes clear that the player with the gold dot has a good opportunity to shoot at the goal. The goalkeeper is not positioned directly in front of them, and there is a gap between the goalkeeper and the near post.\n\nConsidering the available options, shooting at the goal appears to be the most promising choice. The player with the gold dot is in a relatively good position to score, and a well-placed shot could beat the goalkeeper.\n\nComparing this to passing to either teammate A or B, we can see that while both are potential options, they may not offer the same level of scoring opportunity as a shot. Player A is closely marked, which increases the risk of the pass being intercepted. Player B is further away and would require a longer pass, which also carries risk.\n\nTherefore, given the current situation and the positions of the players, the best decision for the player on the ball is to shoot at the goal.\n\nANSWER: SHOOT"
+}

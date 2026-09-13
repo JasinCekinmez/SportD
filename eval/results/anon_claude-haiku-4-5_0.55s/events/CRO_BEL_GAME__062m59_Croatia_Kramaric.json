@@ -1,0 +1,49 @@
+{
+  "uid": "CRO_BEL_GAME__062m59_Croatia_Kramarić",
+  "game": "CRO_BEL_GAME",
+  "stratum": "high_vaep",
+  "minute": "62:59",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0296,
+  "V_optimal": 0.0811,
+  "V_chance": 0.0224,
+  "pct_of_optimal": 0.365,
+  "skill": 0.123,
+  "regret": 0.0515,
+  "human_regret": 0.074,
+  "beat_player": true,
+  "margin": 0.0515,
+  "sd": 0.0261,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__062m59_Croatia_Kramaric/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__062m59_Croatia_Kramaric/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__062m59_Croatia_Kramaric/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__062m59_Croatia_Kramaric/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__062m59_Croatia_Kramaric_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__062m59_Croatia_Kramarić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0051,
+    "B": 0.0055,
+    "C": 0.0063,
+    "D": 0.0068,
+    "E": 0.0296,
+    "SHOOT": 0.0811
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Defensive Shape & Positioning\n\nLooking at the player map:\n- The on-ball player (gold star) is at approximately x=90, y=34\n- This is in the right half of the field, still roughly 15m from goal\n- The defense is relatively compact around the ball, with defenders K, L, M, G clustered nearby\n\n## Teammate Positioning & Quality of Pass Options\n\n**Option A (x≈75, y≈35):** Positioned to the left/behind the ball. Would require a backward pass into traffic - not constructive.\n\n**Option B (x≈90, y≈20):** Deep, well behind the ball. Not in an advanced attacking position.\n\n**Option C (x≈90, y≈47):** On the flank, relatively high up the field. Somewhat marked but could receive.\n\n**Option D (x≈95, y≈55):** Deep on the flank, far from goal. Not immediately threatening.\n\n**Option E (x≈95, y≈34):** Wide to the right, roughly level with the ball but pushing forward into space on the flank.\n\n## Space & Shooting Analysis\n\nThe current position (x≈90, y≈34) is:\n- Still 15m from goal (x=105)\n- Central-right area with defenders K, L, M, G nearby\n- A shot from here would face a crowded lane with multiple defenders in the line\n\n## The Best Option\n\n**Option E** stands out: \n- It's the only teammate in genuinely *open space* on the attacking flank\n- The pass to E would be short, simple and low-risk\n- Once E receives it out wide with space ahead, the team gains a clearer attacking situation\n- E can either cut back across goal or deliver a dangerous cross from the byline\n- This maintains possession while shifting to a more dangerous attacking geometry\n\nA shot now would be:\n- From an awkward central angle\n- With multiple defenders blocking the path\n- Low probability of beating the goalkeeper\n\nANSWER: E"
+}

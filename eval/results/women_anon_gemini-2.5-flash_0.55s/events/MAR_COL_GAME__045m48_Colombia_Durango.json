@@ -1,0 +1,43 @@
+{
+  "uid": "MAR_COL_GAME__045m48_Colombia_Durango",
+  "game": "MAR_COL_GAME",
+  "stratum": "high_vaep",
+  "minute": "45:48",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0348,
+  "V_optimal": 0.0811,
+  "V_chance": 0.0474,
+  "pct_of_optimal": 0.429,
+  "skill": -0.374,
+  "regret": 0.0463,
+  "human_regret": 0.0584,
+  "beat_player": true,
+  "margin": 0.031,
+  "sd": 0.0187,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/MAR_COL_GAME__045m48_Colombia_Durango_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__045m48_Colombia_Durango_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__045m48_Colombia_Durango_anon_map.png"
+  },
+  "options": {
+    "D": 0.0348,
+    "C": 0.0343,
+    "B": 0.0366,
+    "A": 0.0502,
+    "SHOOT": 0.0811
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is currently in a congested area just inside the penalty box, surrounded by several opponents (F, G, I, J). A direct shot from this position would have a high probability of being blocked by the defenders.\n\nLet's evaluate the passing options:\n\n*   **Pass to A:** Teammate A is very close to the player on the ball and is also tightly marked by opponents I and J. A pass to A would be risky and likely put A under immediate pressure or result in a turnover. It doesn't significantly improve the attacking position.\n*   **Pass to B:** Teammate B is behind the player on the ball and very closely marked by opponent I. This is a backward pass under pressure and would not advance the attack towards the goal.\n*   **Pass to C:** Teammate C is much deeper, outside the box, and further to the left. While C has some space, a pass here would require the team to restart their attack from a less threatening position, which goes against the objective of \"scoring soon.\"\n*   **Pass to D:** Teammate D is positioned to the left and slightly forward of the player on the ball, at the edge of the penalty area, moving into a good space. Opponent O is tracking D but is not in a position to easily intercept a well-weighted pass. A pass to D would get the ball out of the immediate congestion, allowing D to receive it in a dangerous area with potential space to turn, shoot, or make a further incisive pass. This option creates a new, potentially clearer scoring opportunity and maintains offensive momentum.\n\nConsidering the high congestion around the player on the ball and the positions of the teammates, a pass to D offers the best chance to advance the attack into a more threatening position and create a scoring opportunity soon, without risking a cheap turnover.\n\nANSWER: D"
+}

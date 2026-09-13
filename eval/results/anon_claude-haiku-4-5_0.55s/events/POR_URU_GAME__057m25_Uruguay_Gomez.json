@@ -1,0 +1,51 @@
+{
+  "uid": "POR_URU_GAME__057m25_Uruguay_Gómez",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "57:25",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0131,
+  "V_optimal": 0.1263,
+  "V_chance": 0.0532,
+  "pct_of_optimal": 0.104,
+  "skill": -0.548,
+  "regret": 0.1132,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1061,
+  "sd": 0.0549,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__057m25_Uruguay_Gomez_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__057m25_Uruguay_Gómez_anon_map.png"
+  },
+  "options": {
+    "B": 0.0201,
+    "A": 0.0131,
+    "SHOOT": 0.1263
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation systematically.\n\n**Reading the Run-Up:**\nThe sequence shows the blue team building an attack down the left flank. The ball carrier (gold star, player D) is progressing forward with the ball, moving into a deeper attacking position. The opposing defense (red players C, G, H, E) is positioned to defend.\n\n**Current Shape of Play (Final Frame & Map):**\n- Ball carrier (D) is at approximately x=17, y=31 on the left side of the pitch\n- Opponent defenders are clustered around the ball and left flank area\n- Player **A** (blue) is positioned high and deep, around x=15, y=57 - he's well up the pitch in an advanced position\n- Player **B** (blue) is centrally positioned around x=32, y=31 - more withdrawn, offering a passing option but deeper\n- Red defenders C, G, H, E are tightly marking the ball and nearby spaces\n- The opposing goalkeeper's area (x=0) is the target\n\n**Defensive Shape Analysis:**\nThe red defense is compact and oriented toward marking the immediate ball carrier. Multiple red players (C, G, H, E) are in close proximity, creating a crowded left-side defense.\n\n**Evaluating Options:**\n\n1. **PASS to A**: Player A is in an excellent advanced position, high up the pitch (y=57) on the left flank. He appears to have significant space ahead of him relative to the defensive line. This is a penetrative pass into dangerous territory with a player who is well-positioned to attack the goal.\n\n2. **PASS to B**: Player B is deeper and more central. This would be a lateral/backwards pass that doesn't create immediate danger, and B appears to be marked or at least less favorably positioned than A.\n\n3. **SHOOT**: From this deep position (x=17) on the left side of the pitch, a shot would be low-probability. The ball carrier is too far from goal and from a wide angle - this would be a poor decision given the passing options available.\n\n**Conclusion:**\nPlayer A is clearly the best option - he's in an advanced, attacking position with apparent space to operate. A pass to A creates an immediate threat on goal from a much better position than where the ball currently sits. This is far superior to shooting from distance or passing backwards/sideways.\n\nANSWER: A"
+}

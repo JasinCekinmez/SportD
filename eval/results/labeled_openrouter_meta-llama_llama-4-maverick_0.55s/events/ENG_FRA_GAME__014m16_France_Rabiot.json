@@ -1,0 +1,52 @@
+{
+  "uid": "ENG_FRA_GAME__014m16_France_Rabiot",
+  "game": "ENG_FRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "14:16",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.013,
+  "V_optimal": 0.0694,
+  "V_chance": 0.0361,
+  "pct_of_optimal": 0.187,
+  "skill": -0.694,
+  "regret": 0.0564,
+  "human_regret": 0.0424,
+  "beat_player": false,
+  "margin": 0.0435,
+  "sd": 0.0213,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_FRA_GAME__014m16_France_Rabiot/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__014m16_France_Rabiot/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__014m16_France_Rabiot/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__014m16_France_Rabiot/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__014m16_France_Rabiot/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__014m16_France_Rabiot/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__014m16_France_Rabiot/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__014m16_France_Rabiot/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__014m16_France_Rabiot/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__014m16_France_Rabiot/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "annotation_videos/ENG_FRA_GAME/high_vaep/labeled_image/014m16_France_Rabiot.png",
+    "player_map": "annotation_videos/ENG_FRA_GAME/high_vaep/labeled_image/014m16_France_Rabiot.png"
+  },
+  "options": {
+    "B": 0.013,
+    "A": 0.0259,
+    "SHOOT": 0.0694
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information.\n\nThe RUN-UP sequence provides a chronological view of the game's progression leading up to the decision point. By examining these frames, we can understand the movement and positioning of the players.\n\n1. Initially, the player with the gold dot (F) is seen receiving the ball in a relatively open area.\n2. As the sequence progresses, F is observed moving towards the opponent's goal while being closely followed by several French players.\n3. The English team's players are seen making runs into the box, creating potential scoring opportunities.\n\nThe LABELED FRAME gives us a snapshot of the exact moment when the decision needs to be made. Here, we see:\n\n- The player on the ball, F, is positioned near the edge of the penalty area.\n- F has two primary passing options: A and B.\n- A is positioned near the goal, potentially in a good position to score if they receive the ball.\n- B is closer to F and appears to be in a relatively safer position to receive a pass.\n\nAnalyzing the defense's shape and the players' positions:\n- The French defense is somewhat disorganized, with players spread out across the penalty area.\n- A is closer to the goal but is also more tightly marked by a French defender.\n- B is less tightly marked and has more space to maneuver after receiving the pass.\n\nConsidering the options:\n- **PASS to A**: A is near the goal and could potentially score. However, they are closely marked, which increases the risk of the pass being intercepted or A being unable to control the ball effectively.\n- **PASS to B**: B is in a relatively better position to receive the pass without being immediately pressured. They have space to control the ball and potentially create a scoring opportunity or draw a defender, creating space for others.\n- **SHOOT**: F is near the edge of the penalty area. Shooting from this distance can be risky, especially if the goalkeeper is alert and positioned well.\n\nGiven these considerations, the best option for F is to pass to B. This choice is based on B being in a relatively safer position to receive the pass and having more space to create a subsequent scoring opportunity. While A is closer to the goal, the risk associated with the tight marking makes passing to B a more prudent decision at this moment.\n\nANSWER: B"
+}

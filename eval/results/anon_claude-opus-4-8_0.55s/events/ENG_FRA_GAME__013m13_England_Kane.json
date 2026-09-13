@@ -1,0 +1,52 @@
+{
+  "uid": "ENG_FRA_GAME__013m13_England_Kane",
+  "game": "ENG_FRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "13:13",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0237,
+  "V_optimal": 0.0578,
+  "V_chance": 0.0328,
+  "pct_of_optimal": 0.41,
+  "skill": -0.364,
+  "regret": 0.0341,
+  "human_regret": 0.0277,
+  "beat_player": false,
+  "margin": 0.0341,
+  "sd": 0.0156,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_FRA_GAME__013m13_England_Kane_masked.png",
+    "player_map": "eval/prepped/ENG_FRA_GAME__013m13_England_Kane_anon_map.png"
+  },
+  "options": {
+    "A": 0.0237,
+    "B": 0.0169,
+    "SHOOT": 0.0578
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The star player is at roughly (90, 22), inside the box on the right side, with a defender (H) right on top of him and defender I positioned near the goal line. The goalkeeper is at the far post.\n\nLet me assess the options:\n\n**SHOOT:** The star is at a tight angle near the byline (x=90, close to the goal line at 105, but wide at y=22). The keeper is set at the near post area, and defender H is tight. A shot from this angle is low-percentage and defender H can block it.\n\n**PASS to A:** Teammate A is at (80, 20), trailing behind and central-ish, but he's marked-ish and behind the play. A square/cutback to A would be to a supporting runner arriving at the top of the box — a classic cutback position. A is in space with defenders D and C behind him, giving him time to shoot at a better central angle.\n\n**PASS to B:** Teammate B is at (82, 42), on the far side but marked tightly by defender F right beside him. That pass would have to travel across the face through traffic (E is nearby too). Risky and B is covered.\n\nThe cutback to A is the strongest option: the star has beaten his man to the byline, and A is arriving centrally in the \"pocket\" at the penalty spot area where cutbacks are most dangerous. A shot from A's central position beats a tight-angle shot from the star, and it beats the covered pass to B.\n\nThe cutback to A is the highest-value, lowest-risk choice.\n\nANSWER: A"
+}

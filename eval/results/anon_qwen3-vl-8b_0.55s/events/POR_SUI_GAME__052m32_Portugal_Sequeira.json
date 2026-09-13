@@ -1,0 +1,52 @@
+{
+  "uid": "POR_SUI_GAME__052m32_Portugal_Sequeira",
+  "game": "POR_SUI_GAME",
+  "stratum": "low_vaep",
+  "minute": "52:32",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0373,
+  "V_optimal": 0.0597,
+  "V_chance": 0.0386,
+  "pct_of_optimal": 0.625,
+  "skill": -0.06,
+  "regret": 0.0224,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0165,
+  "sd": 0.0151,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__052m32_Portugal_Sequeira/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__052m32_Portugal_Sequeira/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__052m32_Portugal_Sequeira/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__052m32_Portugal_Sequeira/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__052m32_Portugal_Sequeira/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__052m32_Portugal_Sequeira/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__052m32_Portugal_Sequeira/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__052m32_Portugal_Sequeira/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__052m32_Portugal_Sequeira_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__052m32_Portugal_Sequeira_anon_map.png"
+  },
+  "options": {
+    "A": 0.0154,
+    "B": 0.0431,
+    "C": 0.0373,
+    "D": 0.0373,
+    "SHOOT": 0.0597
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous position, deep in the opponent's half, with the ball near the edge of the penalty area. The immediate tactical reality is that a direct shot on goal is highly unlikely to succeed. The goalkeeper is positioned centrally, and the defensive line is compact and well-organized, with multiple players (E, F, J, K) forming a wall in front of the goal. The space is tightly packed, and any attempt to shoot would be met with a high chance of being blocked or saved.\n\nThe best option is to pass to a teammate who can exploit the space created by the defensive shape. Looking at the player map, the most viable options are:\n\n- **A, B, C**: These players are clustered near the penalty arc, close to the defensive line. They are not in a position to create immediate scoring chances.\n- **D**: This player is positioned wide on the right side of the penalty area, near the byline. This is a crucial area. The defender (K) is marking the goal area, but D is in a wide position that is not directly covered. A pass to D would allow him to cut inside, create space, or deliver a cross into the box. This is the most promising option because it uses the width of the field to bypass the compact central defense and creates a high-percentage chance for a goal-scoring opportunity.\n\nThe other options are less effective:\n- **Passing to A, B, or C** would likely result in a pass that is intercepted or cleared, as they are not in a position to break the line.\n- **Shooting** is a high-risk, low-reward option given the defensive shape and the goalkeeper's positioning.\n\nTherefore, the player on the ball should pass to D to create a scoring opportunity.\n\nANSWER: D"
+}

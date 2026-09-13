@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_ESP_GAME__013m45_Spain_Pascual",
+  "game": "SUI_ESP_GAME",
+  "stratum": "medium_vaep",
+  "minute": "13:45",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0186,
+  "V_optimal": 0.0552,
+  "V_chance": 0.0273,
+  "pct_of_optimal": 0.337,
+  "skill": -0.311,
+  "regret": 0.0366,
+  "human_regret": 0.0294,
+  "beat_player": false,
+  "margin": 0.0294,
+  "sd": 0.0132,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_ESP_GAME__013m45_Spain_Pascual/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__013m45_Spain_Pascual/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__013m45_Spain_Pascual/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__013m45_Spain_Pascual/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__013m45_Spain_Pascual/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__013m45_Spain_Pascual/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__013m45_Spain_Pascual/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__013m45_Spain_Pascual/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__013m45_Spain_Pascual/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__013m45_Spain_Pascual_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__013m45_Spain_Pascual_anon_map.png"
+  },
+  "options": {
+    "D": 0.0186,
+    "C": 0.0144,
+    "B": 0.0224,
+    "A": 0.0258,
+    "SHOOT": 0.0552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very tight, dangerous position just inside the box on the left side, roughly 5m from goal but at a very tight angle to the near post. Looking at the map:\n\n- The star is at about x=5, y=18 — extremely close to goal but on a poor angle, with defenders E, G, H clustered right in front.\n- Multiple red defenders (E, G, H, I) are packed between the ball and goal.\n- A shot from this tight angle with bodies in the way is very low percentage — likely blocked.\n\nNow the passing options:\n- **A** (x~7, y~25) is very close, right next to defenders G and H — heavily marked, no space.\n- **B** (x~13, y~26) is also congested near J and the cluster.\n- **C** (x~10, y~40) is up near the far/top of the box, marked by I, and further from immediate danger.\n- **D** (x~20, y~40) is the most open — sitting near the edge of the box (top), completely free with no red defender nearby. From that position (D) would have a cleaner look across goal and time to strike into the open far side, with the keeper committed to the near post.\n\nGiven the star is jammed against the byline with defenders blocking the near angle, cutting the ball back / laying it to the free man arriving at the top of the box is the classic high-value play. D is clearly the most unmarked teammate with space and a shooting lane, whereas a shot is smothered and A/B/C are all covered.\n\nD is the free player with the best angle and time.\n\nANSWER: D"
+}

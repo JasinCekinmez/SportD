@@ -1,0 +1,51 @@
+{
+  "uid": "NOR_PHI_GAME__076m53_Philippines_Guillou",
+  "game": "NOR_PHI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "76:53",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0019,
+  "V_optimal": 0.0308,
+  "V_chance": 0.0112,
+  "pct_of_optimal": 0.062,
+  "skill": -0.474,
+  "regret": 0.0289,
+  "human_regret": 0.0289,
+  "beat_player": false,
+  "margin": 0.0289,
+  "sd": 0.0127,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/NOR_PHI_GAME__076m53_Philippines_Guillou_masked.png",
+    "player_map": "eval/prepped_women/NOR_PHI_GAME__076m53_Philippines_Guillou_anon_map.png"
+  },
+  "options": {
+    "B": 0.0009,
+    "A": 0.0019,
+    "SHOOT": 0.0308
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a crowded central area, surrounded by multiple red opponents (O) who are tightly marking and closing down space. The key is to identify the most dangerous, unmarked passing lane that creates a clear scoring opportunity.\n\nLooking at the player map, the immediate options are to pass to A or B. Both are blue teammates, indicating they are on the attacking team (T). However, their positions are critical:\n\n- Player A is positioned slightly behind and to the left of the gold star, near the center circle. While he is a teammate, he is not in a position to immediately threaten the goal. He is surrounded by opponents (E, F, G) and is not the most advanced option.\n- Player B is positioned slightly ahead and to the right of the gold star, near the center circle. He is also surrounded by opponents (E, F, G) and is not in a clear scoring position.\n\nThe most dangerous option is to pass to A, because A is positioned to receive the ball and immediately turn and drive towards the goal. A is not marked by an opponent in a way that would immediately close him down. He is positioned to receive the ball and immediately turn and drive towards the goal.\n\nA shot from this position is not advisable because the goalkeeper is not in a position to be beaten, and the defenders are in a position to block the shot.\n\nTherefore, the best option is to pass to A.\n\nANSWER: A"
+}

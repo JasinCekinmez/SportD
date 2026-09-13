@@ -1,0 +1,43 @@
+{
+  "uid": "ENG_FRA_GAME__016m14_France_Mbappé",
+  "game": "ENG_FRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "16:14",
+  "answer": "SHOOT",
+  "astar": "A",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.037,
+  "V_optimal": 0.0888,
+  "V_chance": 0.044,
+  "pct_of_optimal": 0.417,
+  "skill": -0.157,
+  "regret": 0.0518,
+  "human_regret": 0.0429,
+  "beat_player": false,
+  "margin": 0.043,
+  "sd": 0.0222,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_FRA_GAME__016m14_France_Mbappe_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/ENG_FRA_GAME/high_vaep/labeled_image/016m14_France_Mbappé.png",
+    "player_map": "annotation_videos/ENG_FRA_GAME/high_vaep/labeled_image/016m14_France_Mbappé.png"
+  },
+  "options": {
+    "D": 0.0165,
+    "C": 0.0321,
+    "B": 0.0458,
+    "A": 0.0888,
+    "SHOOT": 0.037
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best decision for the player on the ball (Aurélien Tchouaméni), we analyze the tactical setup of both teams:\n\n1. **Defensive Shape:** England's defensive line has dropped very deep into their own penalty area to mark the run of teammate **A** (Giroud) and guard against the threat of Mbappé. This deep retreat has created a massive pocket of space in \"Zone 14\" (the central area just outside the penalty box). \n2. **Pressure on the Ball:** The nearest English midfielders, **K** (Declan Rice) and **L** (Jude Bellingham), are too far away and moving too slowly to block a shot or put immediate pressure on the ball carrier.\n3. **Evaluating Pass Options:**\n   - Passing to **A** is extremely risky as he is tightly surrounded by two center-backs (**F** and **H**).\n   - Passing to **B** on the right wing is a safe possession option, but it allows England's defensive block time to shift across and cover, reducing the immediate goal threat.\n   - Passing backward to **C** or wide to **D** is unnecessary recycling given the attacking opening.\n\nWith a clear sight of goal and ample time and space to set himself, taking a direct shot is the most high-value action to exploit the opposition's deep block.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_BRA_GAME__091m02_Brazil_Militão",
+  "game": "CRO_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "91:02",
+  "answer": "D",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0104,
+  "V_optimal": 0.0668,
+  "V_chance": 0.0198,
+  "pct_of_optimal": 0.156,
+  "skill": -0.201,
+  "regret": 0.0564,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0319,
+  "sd": 0.0196,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__091m02_Brazil_Militao/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__091m02_Brazil_Militao/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__091m02_Brazil_Militao/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__091m02_Brazil_Militao/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__091m02_Brazil_Militao/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__091m02_Brazil_Militao/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__091m02_Brazil_Militao/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__091m02_Brazil_Militao/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__091m02_Brazil_Militao_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__091m02_Brazil_Militão_anon_map.png"
+  },
+  "options": {
+    "D": 0.0104,
+    "C": 0.0137,
+    "B": 0.0349,
+    "A": 0.0272,
+    "SHOOT": 0.013
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The star player (Rodrygo, based on the run) is carrying the ball into space on the left flank, attacking right to left toward goal. Let me read the defensive shape.\n\nLooking at the map, the star is at roughly x=27, y=48, driving forward with a single Croatian defender (L) tracking back near him. The bulk of both teams are clustered in the penalty area zone (x=15-25), meaning there's a lot of congestion in front of goal.\n\nTeammates available:\n- A (~x=16, y=25) — deep in a crowd, surrounded by red defenders E, H, I. Heavily marked.\n- D (~x=22, y=17) — near the edge of the box, but tightly bracketed by red K and near J. Also congested.\n- B and C are not clearly on the map / not viable near options.\n\nThe star has open space ahead — he's driving at goal with only defender L to beat, and the situation is a counter-attack breaking forward. The FINAL FRAME shows him running into acres of grass with a single defender alongside, not yet in a shooting position (still around 27m out and wide).\n\nA shot from here is too far and at a poor angle — not warranted. Passing into the packed penalty area (A or D) risks giving the ball away cheaply since both are surrounded by red shirts.\n\nThe best action isn't listed as \"dribble,\" so among the passes, D is the more advanced option near the box edge, but he's marked. A is even more crowded. Given the congestion, the least risky productive pass is to D who is closest to a goal-scoring position on the near side, drawing defenders and keeping the attack alive on the overload side.\n\nHowever, both passes are contested. D is the more forward, penetrating option toward goal despite pressure — it keeps momentum on the counter.\n\nANSWER: D"
+}

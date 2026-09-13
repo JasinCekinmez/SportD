@@ -1,0 +1,52 @@
+{
+  "uid": "URU_KOR_GAME__012m38_Uruguay_Falero",
+  "game": "URU_KOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "12:38",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0091,
+  "V_optimal": 0.0739,
+  "V_chance": 0.0295,
+  "pct_of_optimal": 0.123,
+  "skill": -0.459,
+  "regret": 0.0648,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0476,
+  "sd": 0.0297,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__012m38_Uruguay_Falero/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/URU_KOR_GAME__012m38_Uruguay_Falero_masked.png",
+    "player_map": "eval/prepped/URU_KOR_GAME__012m38_Uruguay_Falero_anon_map.png"
+  },
+  "options": {
+    "A": 0.0086,
+    "B": 0.0091,
+    "C": 0.0263,
+    "SHOOT": 0.0739
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball, marked by a gold star, is part of the team in blue (T) and is attacking from left to right. The opponent team is in red (O).\n\n2. **Analyzing the Player Map**: The map shows the positions of the players at the moment the decision is made. The blue circles represent the teammates (T), and the red circles represent the opponents (O). The gold star indicates the player on the ball.\n\n3. **Identifying Teammates and Opponents**: The teammates available for a pass are labeled A, B, and C. We need to assess their positions relative to the player on the ball and the opponents.\n\n4. **Assessing the Positions**:\n   - The player on the ball (gold star) is labeled 'I'.\n   - Teammate A is positioned more towards the center and slightly behind the player on the ball.\n   - Teammate B is closer to the player on the ball and appears to be making a run towards the goal, positioned near the edge of the penalty area.\n   - Teammate C is not visible on the map, suggesting they might be off-camera or not relevant to the immediate decision.\n\n5. **Evaluating the Defence**: The opponents are clustered around the player on the ball and the area in front of the goal. The defensive shape suggests they are trying to protect the goal and not leave open spaces easily.\n\n6. **Considering the Options**:\n   - **PASS to A**: A is somewhat behind and not directly in a more advantageous position than the player on the ball. Passing to A might not significantly advance the team's position or create a clear scoring opportunity.\n   - **PASS to B**: B is making a run towards the goal and is relatively close to the player on the ball. This pass could potentially create a scoring opportunity if B can receive the ball in a favorable position.\n   - **SHOOT**: The player on the ball is relatively close to the goal, and shooting could be a viable option if there's a clear path to the goal or if the shot can beat the goalkeeper.\n\n7. **Making Decision**: Based on the information available:\n   - The run-up frames show the dynamics of the players' movements, indicating that B is making a significant run towards the goal.\n   - The final frame and the player map confirm B's position and the potential for a scoring opportunity.\n\nGiven these observations, the best action for the player on the ball is to pass to B, as B is in a more advanced position and making a run that could potentially lead to a scoring chance.\n\nANSWER: B"
+}

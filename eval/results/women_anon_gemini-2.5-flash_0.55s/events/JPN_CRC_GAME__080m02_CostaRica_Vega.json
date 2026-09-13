@@ -1,0 +1,43 @@
+{
+  "uid": "JPN_CRC_GAME__080m02_CostaRica_Vega",
+  "game": "JPN_CRC_GAME",
+  "stratum": "high_vaep",
+  "minute": "80:02",
+  "answer": null,
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0479,
+  "V_optimal": 0.1763,
+  "V_chance": 0.094,
+  "pct_of_optimal": 0.272,
+  "skill": -0.56,
+  "regret": 0.1284,
+  "human_regret": 0.0847,
+  "beat_player": false,
+  "margin": 0.0847,
+  "sd": 0.0399,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/JPN_CRC_GAME__080m02_CostaRica_Vega_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/JPN_CRC_GAME__080m02_CostaRica_Vega_masked.png",
+    "player_map": "eval/prepped_women/JPN_CRC_GAME__080m02_CostaRica_Vega_anon_map.png"
+  },
+  "options": {
+    "D": 0.0479,
+    "C": 0.0813,
+    "B": 0.1763,
+    "A": 0.0727,
+    "SHOOT": 0.0917
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous position, just inside the penalty area, slightly to the left of the central axis. The distance to goal is approximately 12-15 yards, offering a good opportunity for a shot.\n\nLet's analyze the immediate context:\n*   **Pressure on the ball:** Opponents 'E' and 'F' are closing in from the player's left and behind, while 'G' is positioned slightly to the player's right, potentially blocking a direct path but not perfectly in front. The player has limited time.\n*   **Goalkeeper:** The goalkeeper is in a central position, covering the goal.\n*   **Defensive shape:** There's a cluster of red shirts around the ball, indicating congestion in the immediate vicinity.\n\nNow, let's evaluate the options:\n\n1.  **SHOOT:** The player is in a prime scoring zone. While there are defenders nearby, none are directly in the path of a quick shot towards the far post or across the goalkeeper. Opponent 'G' is to the right, opening a potential lane to the left side of the goal. The angle and distance are favorable for a powerful and accurate shot. Given the immediate pressure, taking a quick shot is often the best decision to capitalize on the proximity to goal before the defense fully organizes.\n\n2.  **PASS to A:** Teammate 'A' is behind and to the right of the player on the ball, also under pressure from 'G' and 'I'. A pass to 'A' would take the ball further away from the goal and require 'A' to turn or find another pass, reducing the immediate scoring threat.\n\n3.  **PASS to B:** Teammate 'B' is wide left, near the byline. While B has some space, the angle to goal is extremely tight. A pass to 'B' would likely lead to a cross, which might be a good option in general, but doesn't offer the direct and immediate scoring threat that a shot from the gold star's position does.\n\n4.  **PASS to C:** Teammate 'C' is in a very congested area, directly marked by opponent 'E' and close to 'D'. A pass to 'C' is high risk and likely to be intercepted. Even if it gets through, 'C' would be under immense pressure with little space to act.\n\n5.  **PASS to D:** Teammate 'D' is far out on the left wing, near the edge of the box. A pass to 'D' would be a long pass, moving the ball away from the central scoring zone. 'D' would then have to dribble or cross, which again, is not an immediate scoring opportunity.\n\n**Conclusion:**\nThe player on the ball is in the most advantageous position to score. Despite the presence of defenders, a quick and decisive shot has the highest probability of resulting in a goal or a dangerous rebound compared to passing options which either lead to less threatening positions, are high risk, or move the ball away from the goal. The player has a small window to shoot before the closing defenders fully commit.\n\nThe final answer is $\\boxed{SHOOT}$"
+}

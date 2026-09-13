@@ -1,0 +1,42 @@
+{
+  "uid": "BRA_SRB_GAME__036m12_Serbia_Mladenović",
+  "game": "BRA_SRB_GAME",
+  "stratum": "low_vaep",
+  "minute": "36:12",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.061,
+  "V_optimal": 0.0735,
+  "V_chance": 0.0473,
+  "pct_of_optimal": 0.83,
+  "skill": 0.523,
+  "regret": 0.0125,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0125,
+  "sd": 0.0219,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BRA_SRB_GAME__036m12_Serbia_Mladenovic_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/BRA_SRB_GAME/low_vaep/labeled_image/036m12_Serbia_Mladenović.jpeg",
+    "player_map": "annotation_videos/BRA_SRB_GAME/low_vaep/labeled_image/036m12_Serbia_Mladenović.jpeg"
+  },
+  "options": {
+    "C": 0.061,
+    "B": 0.0369,
+    "A": 0.0178,
+    "SHOOT": 0.0735
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best decision for the player on the ball (the Serbian defender in red, #25, marked with the gold dot):\n\n1. **Analyze the pressure:** The player is under immediate pressure from the yellow attacker (J) inside/near his own penalty area. He needs to find a safe outlet to clear the ball or initiate a buildup.\n2. **Evaluate the options:**\n   - **B** is centrally located inside the box and heavily marked by yellow player I. Passing to him is extremely risky and highly likely to result in a dangerous turnover close to goal.\n   - **A** is on the far flank. Attempting a long diagonal pass across the penalty area under pressure is highly susceptible to interception by defenders D or F.\n   - **C** is completely unmarked, positioned in space on the near side. Furthermore, the player on the ball is already oriented towards this side, making a short, crisp pass to **C** the safest and most reliable way to escape the press and secure possession.\n   - **SHOOT** is not a viable option as he is a defender in his own defensive third.\n\nThus, passing to C is the optimal choice.\n\nANSWER: C"
+}

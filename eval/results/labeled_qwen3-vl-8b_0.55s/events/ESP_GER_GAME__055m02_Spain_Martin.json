@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_GER_GAME__055m02_Spain_Martín",
+  "game": "ESP_GER_GAME",
+  "stratum": "high_vaep",
+  "minute": "55:02",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0065,
+  "V_optimal": 0.0482,
+  "V_chance": 0.0162,
+  "pct_of_optimal": 0.135,
+  "skill": -0.304,
+  "regret": 0.0417,
+  "human_regret": 0.0417,
+  "beat_player": false,
+  "margin": 0.0417,
+  "sd": 0.017,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__055m02_Spain_Martin/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/ESP_GER_GAME/high_vaep/labeled_image/055m02_Spain_Martín.jpeg",
+    "player_map": "annotation_videos/ESP_GER_GAME/high_vaep/labeled_image/055m02_Spain_Martín.jpeg"
+  },
+  "options": {
+    "A": 0.0065,
+    "B": 0.0041,
+    "C": 0.0061,
+    "SHOOT": 0.0482
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (marked with the gold dot) is Jordi Alba, Spain’s left-back, positioned near the sideline in a wide area. He is preparing to deliver a cross into the penalty area. The key is to assess the defensive shape and identify the most dangerous, open target.\n\nLooking at the labeled frame, the Spanish defenders (C, D, E) are positioned deep, but the most critical factor is the positioning of the German defenders. The German center-backs are tightly marking the central Spanish forwards (C and D), and the German full-backs are tracking the Spanish wingers. The space is not in the middle of the box; it is on the far side, where the German center-backs are not covering.\n\nThe most dangerous option is to pass to teammate A, who is sprinting towards the far post, leaving the German center-backs behind him. This creates a clear, open channel for a cross into the far post. A shot from this position would be blocked by the German center-backs and would not create a clear scoring opportunity. Passing to B or C would be less effective, as they are either too deep or are being tightly marked by the German defenders.\n\nTherefore, the best decision is to pass to A, who is the most dangerous and open target.\n\nANSWER: A"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "POR_GHA_GAME__005m47_Portugal_Neves",
+  "game": "POR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "5:47",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0155,
+  "V_optimal": 0.0811,
+  "V_chance": 0.0286,
+  "pct_of_optimal": 0.191,
+  "skill": -0.25,
+  "regret": 0.0656,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0515,
+  "sd": 0.0292,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__005m47_Portugal_Neves_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__005m47_Portugal_Neves_anon_map.png"
+  },
+  "options": {
+    "A": 0.0113,
+    "B": 0.0093,
+    "C": 0.0249,
+    "D": 0.0155,
+    "F": 0.0296,
+    "SHOOT": 0.0811
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense & Space:**\n\nFrom the player map, the on-ball player (L, marked with gold star) is positioned near the right edge of the penalty box around x=90, y=37. He's attacking left-to-right, so he's actually in a very advanced position near the opponent's goal.\n\n**Opponent Shape:**\n- M is deep and high (x=95, y=62) - likely a defender\n- G is central-right (x=87, y=50) - defender\n- N is right-side (x=95, y=47) - defender  \n- H is near L (x=88, y=37) - tight marking\n- I is deeper (x=82, y=25) - defender\n- O is far right (x=100, y=37) - likely a full-back\n\n**Available Teammates:**\n- A (x=82, y=40) - central, appears to have some space\n- B (x=88, y=57) - high and wide, likely offside or too deep\n- C (x=88, y=42) - central, near L but not in a shooting position\n- D (x=85, y=43) - central, receiving position\n- F (x=92, y=50) - right-side, appears marked\n\n**Shot Assessment:**\nL is at approximately x=90, y=37 - roughly 15 meters from goal at a narrow angle. The goalkeeper is visible on the far right. This is a very tight angle with limited space to place a shot effectively. Multiple defenders (H, G, N) are close and could block.\n\n**Pass Assessment:**\n- **D (x=85, y=43)**: Central position with reasonable space. Close enough to potentially finish or create immediately. This is the most promising passing option - D appears to have a better central position than L's wide location.\n- **A (x=82, y=40)**: Similar central positioning to D, but slightly deeper\n- **C (x=88, y=42)**: Too close to L, marked by defenders\n- **B**: Too high/offside trajectory\n- **F**: Marked by defenders\n\n**The Decision:**\nFrom this tight wide angle with defenders nearby (H is directly marking L, G and N are close), shooting has a low success rate. However, **D** is in a superior central position (x=85, y=43) - more central and just as advanced, with clearer shooting sight lines. A quick pass to D allows the team to maintain attacking momentum with a player in a better shooting position.\n\nANSWER: D"
+}

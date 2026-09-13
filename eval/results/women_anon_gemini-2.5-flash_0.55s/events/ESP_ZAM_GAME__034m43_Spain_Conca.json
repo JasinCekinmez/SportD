@@ -1,0 +1,43 @@
+{
+  "uid": "ESP_ZAM_GAME__034m43_Spain_Conca",
+  "game": "ESP_ZAM_GAME",
+  "stratum": "medium_vaep",
+  "minute": "34:43",
+  "answer": "D",
+  "astar": "D",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0807,
+  "V_optimal": 0.0807,
+  "V_chance": 0.0378,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0151,
+  "beat_player": true,
+  "margin": 0.0286,
+  "sd": 0.0256,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_ZAM_GAME__034m43_Spain_Conca_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_ZAM_GAME__034m43_Spain_Conca_masked.png",
+    "player_map": "eval/prepped_women/ESP_ZAM_GAME__034m43_Spain_Conca_anon_map.png"
+  },
+  "options": {
+    "A": 0.0132,
+    "B": 0.028,
+    "C": 0.0522,
+    "D": 0.0807,
+    "SHOOT": 0.0147
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central position just outside the penalty area, but is heavily marked by several red opponents (E, F, I, J). A shot from this position would likely be blocked.\n\nLet's evaluate the passing options:\n*   **A and B:** These teammates are very wide and deep. A pass to either of them would reset the attack rather than creating an immediate scoring opportunity. While they are in space, the objective is to score *soon* without giving the ball away cheaply.\n*   **C:** C is inside the box but appears to be marked by a red player (potentially H or J has C covered if they step back). The space around C is also tighter.\n*   **D:** D is inside the penalty box, wide on the right flank, and appears to be **unmarked** with significant space ahead. A through pass to D would bypass the cluster of defenders in front of the gold star and put D in a dangerous position near the goal line, from where they could shoot from a tighter angle, cut the ball back, or deliver a cross. This pass offers the best chance to quickly generate a high-percentage scoring opportunity by exploiting space and an unmarked teammate in a dangerous area.\n\nTherefore, passing to D is the best option.\n\nANSWER: D"
+}

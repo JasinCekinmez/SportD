@@ -1,0 +1,43 @@
+{
+  "uid": "POR_SUI_GAME__044m52_Portugal_Sequeira",
+  "game": "POR_SUI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "44:52",
+  "answer": "SHOOT",
+  "astar": "C",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0119,
+  "V_optimal": 0.0427,
+  "V_chance": 0.0215,
+  "pct_of_optimal": 0.279,
+  "skill": -0.45,
+  "regret": 0.0308,
+  "human_regret": 0.0187,
+  "beat_player": false,
+  "margin": 0.0189,
+  "sd": 0.0108,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_SUI_GAME__044m52_Portugal_Sequeira_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_SUI_GAME__044m52_Portugal_Sequeira_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__044m52_Portugal_Sequeira_anon_map.png"
+  },
+  "options": {
+    "A": 0.0237,
+    "B": 0.0094,
+    "C": 0.0427,
+    "D": 0.0196,
+    "SHOOT": 0.0119
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central position just outside the penalty area, around x=77, y=22. This is a prime zone for shooting, and the player appears to have a moment of space before being fully closed down.\n\nLet's evaluate the options:\n\n1.  **Pass to A:** Teammate A (x=79, y=35) is positioned higher up, but is tightly marked by opponent H (red). A pass to A would be difficult to execute and likely result in an immediate challenge, possibly leading to a turnover or a poor shot under pressure. This does not \"help his team score soon without giving the ball away cheaply.\"\n\n2.  **Pass to B:** Teammate B (x=75, y=0) is very deep and wide on the right flank, almost on the touchline and behind the ball-carrier's current attacking line. While a pass to B would be safe from immediate pressure, it would move the ball away from the goal, sacrificing the current attacking momentum and making it much harder to \"score soon.\" This is a reset pass, not an attacking one.\n\n3.  **Shoot:** The player on the ball is in a decent shooting position. Although there are opponents (F and G) in the vicinity, there isn't a direct blocking defender immediately in the shooting lane *at the instant of the decision*. The player has received the ball with an open body, facing the goal. While a shot from this distance might be saved or blocked, it is a direct attempt to score and maintains the attacking threat. Given the lack of a clearly advantageous passing option to a free teammate in a dangerous position, taking a shot is the most direct way to try and score. It capitalizes on the field position and the momentary space available.\n\n**Conclusion:** The best option is to shoot. Passes to A are high-risk due to tight marking, while a pass to B would negate the attacking threat. A shot, despite the defenders in the area, offers the most direct and immediate path to scoring from the current advantageous position.\n\nANSWER: SHOOT"
+}

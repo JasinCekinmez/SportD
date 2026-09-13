@@ -1,0 +1,51 @@
+{
+  "uid": "SUI_ESP_GAME__004m21_Spain_Ferrer",
+  "game": "SUI_ESP_GAME",
+  "stratum": "low_vaep",
+  "minute": "4:21",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0151,
+  "V_optimal": 0.4666,
+  "V_chance": 0.1683,
+  "pct_of_optimal": 0.032,
+  "skill": -0.513,
+  "regret": 0.4515,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.4435,
+  "sd": 0.2237,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__004m21_Spain_Ferrer_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__004m21_Spain_Ferrer_anon_map.png"
+  },
+  "options": {
+    "B": 0.0151,
+    "A": 0.0231,
+    "SHOOT": 0.4666
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense and Space:**\n\nFrom the player map, the on-ball player (gold star, marked as #18 in the blue team) is positioned in the left side of the attacking third, roughly at x=10, y=35.\n\n**Available teammates:**\n- **A** (blue circle): Located deeper, around x=5, y=33 - roughly level with or slightly behind the ball carrier\n- **B** (blue circle): Located around x=10, y=30 - below and slightly withdrawn from the ball carrier\n\n**Opponent positioning:**\nThe red defenders are clustered around the left side near where the ball carrier is:\n- **C**: Very close, x≈3, y≈37\n- **E**: Close, x≈8, y≈32\n- **H**: Further right, x≈18, y≈36\n- **F**: Deep, x≈12, y≈21\n- **G**: Deep left, x≈8, y≈13\n\n**Assessment:**\n\n1. **Shot feasibility**: From x=10, y=35, the player is too far from goal (roughly 40m away with defenders between him and the goal). The angle is wide and defenders are blocking direct lanes. A shot from here is unlikely to trouble the goalkeeper and represents a low-probability option.\n\n2. **Pass to A**: A is deep and withdrawn. This would be a backwards pass that loses attacking momentum and doesn't advance the team toward the goal.\n\n3. **Pass to B**: B is in a more advanced position below the ball carrier. Looking at the run-up frames, there appears to be space developing in the central areas of the field as the team has progressed. B appears to be in a better position to receive and continue the attack with more forward momentum than A.\n\n**Conclusion:**\n\nThe player should pass to **B**. This option maintains attacking intent by moving the ball to a teammate in a slightly more advanced position with better angles toward goal, avoiding the congested left flank where defenders C and E are concentrated. This creates a better platform for the next phase of play than a speculative shot or backwards pass.\n\nANSWER: B"
+}

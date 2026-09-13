@@ -1,0 +1,42 @@
+{
+  "uid": "JPN_CRC_GAME__022m31_CostaRica_Enríquez",
+  "game": "JPN_CRC_GAME",
+  "stratum": "high_vaep",
+  "minute": "22:31",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0067,
+  "V_optimal": 0.0482,
+  "V_chance": 0.0191,
+  "pct_of_optimal": 0.139,
+  "skill": -0.429,
+  "regret": 0.0415,
+  "human_regret": 0.0412,
+  "beat_player": false,
+  "margin": 0.0336,
+  "sd": 0.016,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/JPN_CRC_GAME__022m31_CostaRica_Enriquez_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/JPN_CRC_GAME__022m31_CostaRica_Enriquez_masked.png",
+    "player_map": "eval/prepped/JPN_CRC_GAME__022m31_CostaRica_Enríquez_anon_map.png"
+  },
+  "options": {
+    "C": 0.0067,
+    "B": 0.0071,
+    "A": 0.0146,
+    "SHOOT": 0.0482
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (E) is in a very tight position on the left wing, deep in the attacking third, close to the byline. The angle to the goal is extremely acute, making a shot a very low-percentage attempt, likely to result in a goal kick or an easy save for the goalkeeper (D), thus giving the ball away cheaply.\n\nLooking at the passing options:\n*   **Player A** and **Player B** are both inside the penalty box but are heavily marked by multiple opponents (H and G for A; I and J for B). The path for a pass to either A or B would need to cut through a congested area with several opposing defenders (F, G, H, I, J) in the way. Attempting to force a pass into such a crowded space carries a very high risk of interception, leading to a cheap turnover and potentially a counter-attack. While a successful pass could lead to a scoring opportunity, the probability of success is low.\n*   **Player C** is positioned deeper and slightly more centrally than E. C is marked by opponent K. A pass to C would be a diagonal backward pass. While C is marked, the path for the pass to C is less obstructed by the immediate defensive wall inside the box compared to passes to A or B. Passing to C might move the ball further away from the immediate goal threat, thus not directly contributing to scoring \"soon\" from that exact moment. However, it is the safest option to retain possession of the ball. By retaining possession, the team prevents a cheap turnover and maintains the ability to build another attack, potentially from a different angle or with a different set of passing options, thereby keeping the chances of scoring alive in the same possession.\n\nGiven the criteria of \"best helps his team score soon without giving the ball away cheaply\":\n*   A shot is a high-risk, low-reward option that almost certainly gives the ball away cheaply.\n*   Passes to A or B are high-risk, as they attempt to penetrate a compact and numerically superior defense, making a cheap turnover very likely.\n*   A pass to C, while not immediately creating a clear scoring chance, is the option with the lowest risk of a cheap turnover. It allows the team to retain possession and regroup, which is a prerequisite for any future scoring opportunity within that possession. In this constrained situation, the best way to help the team \"score soon\" is by not losing the ball, allowing for a continuation of the attack.\n\nTherefore, passing to C is the most judicious choice, prioritizing possession retention over a highly speculative and risky attempt.\n\nANSWER: C"
+}

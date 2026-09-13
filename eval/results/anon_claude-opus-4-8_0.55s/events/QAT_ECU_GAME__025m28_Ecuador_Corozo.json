@@ -1,0 +1,53 @@
+{
+  "uid": "QAT_ECU_GAME__025m28_Ecuador_Corozo",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "25:28",
+  "answer": "B",
+  "astar": "C",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0236,
+  "V_optimal": 0.0419,
+  "V_chance": 0.018,
+  "pct_of_optimal": 0.563,
+  "skill": 0.234,
+  "regret": 0.0183,
+  "human_regret": 0.0294,
+  "beat_player": true,
+  "margin": 0.0183,
+  "sd": 0.0115,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__025m28_Ecuador_Corozo/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__025m28_Ecuador_Corozo_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__025m28_Ecuador_Corozo_anon_map.png"
+  },
+  "options": {
+    "E": 0.0037,
+    "D": 0.01,
+    "C": 0.0419,
+    "B": 0.0236,
+    "A": 0.0166,
+    "SHOOT": 0.0123
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation for the on-ball player (gold star, L position).\n\n**Reading the situation:**\n- The gold star is at roughly x=30, y=21, attacking right to left toward the goal at x=0.\n- This is a Jamaica (yellow) counter-attack/attack against Qatar (maroon) in their box.\n\n**Defensive shape:**\n- The opponents (red) are heavily concentrated in front of goal: F is the keeper, G, H, I are clustered near the near post area, K, N, M are covering the middle.\n- The defence is compact and numerous between the ball and goal.\n\n**Teammate options:**\n- **A** (x=15, y=25): Deep in the box but surrounded by G, I - heavily marked and congested.\n- **B** (x=18, y=19): Near the goal line/box edge, has C nearby but is close to goal with an angle - crowded by defenders.\n- **C** (x=17, y=34): Wider, marked by H nearby.\n- **D** (x=23, y=43): Wide and higher, fairly isolated from immediate defenders - has space.\n- **E** (x=33, y=15): Trailing behind the play, safe outlet but pointing backward/sideways, doesn't advance the attack.\n\n**Shooting?** From x=30 (about 30m out) with a packed defence (M, N, and the cluster) directly between me and goal, a shot is low-percentage and likely blocked. Not the best option.\n\n**Best choice:** Looking at who can actually receive and progress: B is closest to goal but very crowded. A is smothered. The pass to **B** puts a teammate near the goal line in a dangerous shooting/cutback position, but the congestion is severe.\n\nPlayer E is the safest to retain possession but goes backward. Given the goal is close and B is in the box in a genuine goal-threat position with a chance to shoot or cut back, that's the higher-value forward option that keeps the attack alive near goal rather than recycling.\n\nANSWER: B"
+}

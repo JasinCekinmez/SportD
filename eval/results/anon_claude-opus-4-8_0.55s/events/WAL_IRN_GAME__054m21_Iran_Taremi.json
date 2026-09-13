@@ -1,0 +1,52 @@
+{
+  "uid": "WAL_IRN_GAME__054m21_Iran_Taremi",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "54:21",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 6,
+  "V_model": 0.0083,
+  "V_optimal": 0.0401,
+  "V_chance": 0.0264,
+  "pct_of_optimal": 0.207,
+  "skill": -1.327,
+  "regret": 0.0318,
+  "human_regret": 0.0014,
+  "beat_player": false,
+  "margin": 0.0014,
+  "sd": 0.0128,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__054m21_Iran_Taremi/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__054m21_Iran_Taremi/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__054m21_Iran_Taremi/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__054m21_Iran_Taremi/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__054m21_Iran_Taremi/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__054m21_Iran_Taremi/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__054m21_Iran_Taremi/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__054m21_Iran_Taremi_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__054m21_Iran_Taremi_anon_map.png"
+  },
+  "options": {
+    "E": 0.0083,
+    "D": 0.0156,
+    "C": 0.0387,
+    "B": 0.0386,
+    "A": 0.0173,
+    "SHOOT": 0.0401
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation carefully.\n\n**Reading the defensive shape:**\nThe player on the ball (gold star, ~x=24, y=40) is just inside/around the penalty area edge, surrounded by multiple red defenders. Reds M, J, H, K, I form a tight cluster right around and in front of the ball carrier - this is a congested central zone. The goalkeeper (F) is at x≈2, near his line.\n\n**Evaluating teammates:**\n- **A** (x≈17, y=57): Wide near the edge of the box but tightly marked by red L right next to him. Risky pass.\n- **B** (x≈17, y=22): Deeper and wider on the opposite flank, fairly isolated but far from goal and would need a threaded ball through traffic.\n- **C** (x≈26, y=33): Very close behind/beside the ball carrier but sandwiched between reds K and H - passing there invites immediate pressure and turnover.\n- **D** (x≈27, y=56): Wide and appears fairly free, but marked loosely by L/N area; it's a lateral/backward option, not penetrating.\n- **E** (x≈39, y=45): Free in space, no red defender nearby, but this is a pass BACKWARD (away from goal, toward midfield). Safe retention but not incisive.\n\n**Shooting consideration:**\nFrom the final frame, the ball carrier is around the top of the box with defenders bearing down (M, J, H immediately). The angle is decent but there are 2-3 bodies to block the shot. A shot here is likely blocked given the wall of red directly between ball and goal.\n\n**Decision:**\nThe central area is jammed. C is too pressured. A and D are marked or lateral. A shot risks being blocked by the cluster. The cleanest option to keep possession, relieve the pressure of the collapsing defenders, and reset for a better angle is **E** - completely free in space and can immediately switch or feed a runner. However, that's backward.\n\nGiven the goal is the objective and the defenders are all committed inward, **D** on the far side is a penetrating wide option with space to attack. But D is fairly deep. The safest value-creating ball that doesn't give it away cheaply, keeping the attack alive with a free man, is E.\n\nANSWER: E"
+}

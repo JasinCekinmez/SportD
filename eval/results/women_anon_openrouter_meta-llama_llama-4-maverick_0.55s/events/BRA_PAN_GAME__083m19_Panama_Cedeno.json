@@ -1,0 +1,49 @@
+{
+  "uid": "BRA_PAN_GAME__083m19_Panama_Cedeno",
+  "game": "BRA_PAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "83:19",
+  "answer": "C",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0505,
+  "V_optimal": 0.0603,
+  "V_chance": 0.0326,
+  "pct_of_optimal": 0.837,
+  "skill": 0.647,
+  "regret": 0.0098,
+  "human_regret": 0.0331,
+  "beat_player": true,
+  "margin": 0.0098,
+  "sd": 0.0158,
+  "coinflip": true,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/BRA_PAN_GAME__083m19_Panama_Cedeno/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__083m19_Panama_Cedeno/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__083m19_Panama_Cedeno/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__083m19_Panama_Cedeno/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "eval/prepped_women/BRA_PAN_GAME__083m19_Panama_Cedeno_masked.png",
+    "player_map": "eval/prepped_women/BRA_PAN_GAME__083m19_Panama_Cedeno_anon_map.png"
+  },
+  "options": {
+    "E": 0.0234,
+    "D": 0.0139,
+    "C": 0.0505,
+    "B": 0.02,
+    "A": 0.0603,
+    "SHOOT": 0.0272
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the information provided by the images.\n\n1. **RUN-UP**: The sequence of four still frames (Images 1-4) shows the build-up to the moment the decision is made. We see the player on the ball receiving the ball and then having a few options to pass or shoot. The opponents are trying to close down the space.\n\n2. **FINAL FRAME**: Image 5 gives us a closer look at the final moment. The player on the ball is in a relatively open area, with some opponents nearby but not immediately pressuring.\n\n3. **PLAYER MAP**: Image 6 provides a clear top-down view of the players' positions at the decision point. The gold star represents the player on the ball (K), and the blue circles are their teammates, while the red circles are the opponents.\n\nFrom the map, we can see that:\n- The player on the ball (K) is positioned near the edge of the penalty area.\n- There are several opponents (red circles) around them, but none are directly on top of them.\n- Teammate C is relatively close and appears to be in a better position to receive a pass, being more central and potentially having a clearer shooting lane if they receive the ball.\n\nAnalyzing the positions:\n- **PASS to A**: Not visible on the map, so not an option.\n- **PASS to B**: B is quite high up and might be offside or in a difficult position to receive a pass effectively.\n- **PASS to C**: C is a viable option as they are in a central position and could potentially create a scoring opportunity either by shooting or passing to another teammate.\n- **PASS to D**: D is further away and might be too far for a simple pass, considering the pressure from the opponents.\n- **PASS to E**: E is another potential recipient but is positioned similarly to C in terms of being a central target.\n\nGiven these observations, the best option seems to be passing to **C**. C is in a more advantageous position to create a scoring opportunity, either by shooting or by being in a better position to distribute the ball to other teammates who might be in scoring positions.\n\nThe player on the ball is not in an ideal shooting position due to the presence of opponents and the goalkeeper's potential positioning. While they could shoot, the risk of missing or being blocked is higher compared to passing to a teammate who is in a better position.\n\nTherefore, the most appropriate action is to pass to **C**, as it presents a more controlled and potentially effective way to progress the attack.\n\nANSWER: C"
+}

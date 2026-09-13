@@ -1,0 +1,51 @@
+{
+  "uid": "ESP_GER_GAME__071m08_Spain_Merodio",
+  "game": "ESP_GER_GAME",
+  "stratum": "medium_vaep",
+  "minute": "71:08",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.0736,
+  "V_optimal": 0.0736,
+  "V_chance": 0.0438,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0248,
+  "beat_player": true,
+  "margin": 0.0248,
+  "sd": 0.0231,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ESP_GER_GAME__071m08_Spain_Merodio_masked.png",
+    "player_map": "eval/prepped/ESP_GER_GAME__071m08_Spain_Merodio_anon_map.png"
+  },
+  "options": {
+    "A": 0.009,
+    "B": 0.0488,
+    "SHOOT": 0.0736
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Setup:**\n- Blue team (T) attacking left to right, goal at x=105\n- Gold star player is in the right half of the field, approximately at x=90, y=25\n- This is a dangerous attacking area, deep in the opponent's territory\n\n**Defensive Shape:**\nLooking at the red opponents (O):\n- Multiple defenders (C, D, E, F) are clustered around the ball carrier and the immediate goal area\n- The defense is compact and organized around the ball\n- Several defenders are positioned between the ball and goal\n\n**Available Teammates:**\n- **A**: Located far back on the left side (around x=5-15), deep in defensive territory - too far away, passing backwards loses attacking momentum\n- **B**: Located in midfield area (around x=35, y=33) - also deep, not in an advanced position to receive in danger\n\n**Attacking Opportunity:**\n- The ball carrier is already in a very advanced position (x≈90), deep in the opponent's box\n- This is a prime shooting opportunity - the player is already where attackers dream to be\n- The defenders are tightly packed around goal but the shot could be attempted\n\n**Key Analysis:**\n- Passing to A requires the ball to travel 75+ meters backward against the attacking flow\n- Passing to B requires 55+ meters to a player in midfield, not advancing the attack\n- Both passes lose the immediate attacking advantage and risk losing possession in a dangerous transition\n- The ball carrier is positioned close enough to goal for a shot attempt\n- From this range in the penalty area, a shot poses a direct threat\n\n**Conclusion:**\nWith the ball already in an extremely advanced position near goal and both passing options requiring long, backward passes that dissipate the attack, the immediate shot is the highest-percentage play to create scoring danger.\n\nANSWER: SHOOT"
+}

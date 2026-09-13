@@ -1,0 +1,43 @@
+{
+  "uid": "ENG_IRN_GAME__058m58_England_Saka",
+  "game": "ENG_IRN_GAME",
+  "stratum": "high_vaep",
+  "minute": "58:58",
+  "answer": null,
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0357,
+  "V_optimal": 0.1133,
+  "V_chance": 0.0706,
+  "pct_of_optimal": 0.315,
+  "skill": -0.819,
+  "regret": 0.0776,
+  "human_regret": 0.0612,
+  "beat_player": false,
+  "margin": 0.0328,
+  "sd": 0.0251,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_IRN_GAME__058m58_England_Saka_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_IRN_GAME__058m58_England_Saka_masked.png",
+    "player_map": "eval/prepped/ENG_IRN_GAME__058m58_England_Saka_anon_map.png"
+  },
+  "options": {
+    "A": 0.0357,
+    "B": 0.0715,
+    "C": 0.0522,
+    "D": 0.0805,
+    "SHOOT": 0.1133
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central attacking position, just inside the penalty box. He has a direct, but somewhat congested, path to goal. Opponent E is closing in from his right, and several other red defenders (H, I) are also in the box.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The shot is possible, but it would be through traffic. The angle isn't perfectly clear, and the goalkeeper is well-positioned. It's a low-percentage shot given the immediate pressure and defensive setup.\n\n2.  **PASS to A:** Player A is far wide on the right wing, deep in the attacking half. A pass to A would take the ball away from the goal and would require A to cross, which isn't the most immediate scoring opportunity. This is not the best option for scoring *soon*.\n\n3.  **PASS to B:** Player B is on the edge of the box, on the right side. Opponent H is relatively close to B. While B might be able to receive and shoot, or try to beat H, it's not a clear-cut opportunity, and the ball would be moved away from the more central area.\n\n4.  **PASS to C:** Player C is inside the box on the left, but is very tightly marked by opponent J. A pass to C is high risk, likely to be intercepted or lead to C being dispossessed. This is a poor option.\n\n5.  **PASS to D:** The letter 'D' is not explicitly labelled on the map for a blue player other than the gold star. However, looking at the other blue players in scoring positions, player G is inside the box, slightly to the left and behind the gold star, and appears relatively open. He is more central than B and not as tightly marked as C. Player G (if D refers to him) would receive the ball with more time and space to either take a shot, or make a further pass, potentially creating a clearer chance than the gold star's current shooting lane. This pass would bypass the immediate pressure on the gold star and present a better angle for a shot or a subsequent play. Assuming 'D' refers to the most advantageous unmarked player not specified by A, B, or C, player G is the strongest candidate. This pass would open up the defense more effectively.\n\nConsidering the immediate pressure on the gold star and the congestion for a direct shot, a pass to a more open teammate in a dangerous area is preferable. Player G (assuming this is who 'D' represents among the viable unlettered options) is in a strong position to receive the ball with more space, offering a higher probability of creating a good scoring chance.\n\nThe final answer is $\\boxed{D}$"
+}

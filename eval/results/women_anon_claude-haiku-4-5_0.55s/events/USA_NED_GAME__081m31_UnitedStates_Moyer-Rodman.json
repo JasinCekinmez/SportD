@@ -1,0 +1,49 @@
+{
+  "uid": "USA_NED_GAME__081m31_UnitedStates_Moyer-Rodman",
+  "game": "USA_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "81:31",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 2,
+  "V_model": 0.0876,
+  "V_optimal": 0.0876,
+  "V_chance": 0.0528,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0696,
+  "sd": 0.0328,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__081m31_UnitedStates_Moyer-Rodman/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__081m31_UnitedStates_Moyer-Rodman/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__081m31_UnitedStates_Moyer-Rodman/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__081m31_UnitedStates_Moyer-Rodman/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__081m31_UnitedStates_Moyer-Rodman/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__081m31_UnitedStates_Moyer-Rodman/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__081m31_UnitedStates_Moyer-Rodman/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__081m31_UnitedStates_Moyer-Rodman/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__081m31_UnitedStates_Moyer-Rodman_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__081m31_UnitedStates_Moyer-Rodman_anon_map.png"
+  },
+  "options": {
+    "A": 0.018,
+    "SHOOT": 0.0876
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense and Space:**\n\nFrom the player map, I can see:\n- The on-ball player (gold star, marked as E) is positioned at approximately x=90, y=45 — very close to the opponent's goal (at x=105)\n- Opponent defenders are marked as B, D, G, and C is nearby\n- Teammate A is at approximately x=88, y=38 — slightly deeper and to the left of E\n- The goalkeeper is visible in the final frame on the left side of the goal\n\n**Analyzing the Shot Option:**\n\nE is in an extremely advanced position, very close to goal (only ~15m away). From the run-up frames, I can see the attack has progressed forward quickly. E appears to have:\n- A clear sight line to goal\n- Minimal immediate pressure (D is nearby but not directly blocking the shot)\n- The ball at their feet in a position to shoot\n\n**Analyzing the Pass to A:**\n\n- A is positioned slightly deeper and to the left\n- A pass would move backward/sideways relative to the goal\n- This loses the immediate attacking momentum\n- Passing here would delay the shot and allow defenders to reorganize\n\n**The Decision:**\n\nAt this distance from goal (approximately 15m) with the ball at their feet and time/space to shoot, a direct attempt on goal is far more threatening than retreating with a pass. E is in the penalty area with a reasonable shooting opportunity. The angle appears viable, and the goalkeeper is positioned. \n\nPassing back to A would squander this advanced position and allow the defense to set. The immediate shot is the higher-percentage play to create a scoring chance.\n\nANSWER: SHOOT"
+}

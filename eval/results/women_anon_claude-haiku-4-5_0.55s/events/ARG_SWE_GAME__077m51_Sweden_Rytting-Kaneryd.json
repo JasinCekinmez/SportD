@@ -1,0 +1,51 @@
+{
+  "uid": "ARG_SWE_GAME__077m51_Sweden_Rytting-Kaneryd",
+  "game": "ARG_SWE_GAME",
+  "stratum": "medium_vaep",
+  "minute": "77:51",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0299,
+  "V_optimal": 0.0505,
+  "V_chance": 0.0391,
+  "pct_of_optimal": 0.592,
+  "skill": -0.807,
+  "regret": 0.0206,
+  "human_regret": 0.0206,
+  "beat_player": false,
+  "margin": 0.0002,
+  "sd": 0.0108,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ARG_SWE_GAME__077m51_Sweden_Rytting-Kaneryd/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ARG_SWE_GAME__077m51_Sweden_Rytting-Kaneryd/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ARG_SWE_GAME__077m51_Sweden_Rytting-Kaneryd/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ARG_SWE_GAME__077m51_Sweden_Rytting-Kaneryd/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ARG_SWE_GAME__077m51_Sweden_Rytting-Kaneryd/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ARG_SWE_GAME__077m51_Sweden_Rytting-Kaneryd/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ARG_SWE_GAME__077m51_Sweden_Rytting-Kaneryd/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ARG_SWE_GAME__077m51_Sweden_Rytting-Kaneryd/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ARG_SWE_GAME__077m51_Sweden_Rytting-Kaneryd_masked.png",
+    "player_map": "eval/prepped_women/ARG_SWE_GAME__077m51_Sweden_Rytting-Kaneryd_anon_map.png"
+  },
+  "options": {
+    "C": 0.0258,
+    "B": 0.0502,
+    "A": 0.0299,
+    "SHOOT": 0.0505
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Run-Up:**\nThe frames show the ball carrier (gold star) moving left with the ball, with teammates positioned around him. The movement suggests a fairly organized attacking shape with support players nearby.\n\n**Analyzing the Final Frame and Map:**\n\n**Ball Carrier Position:** The gold star player is at approximately (20, 41) on the map - on the left flank/wing area, relatively advanced up the field.\n\n**Opponent Positioning:** Red defenders (D, E, G, H, J, C) are clustered around the ball carrier and in the central areas. Most critically:\n- E is very close to the ball carrier\n- G is nearby\n- H and C are in central positions\n- J is in an advanced position\n- D is deeper/wider\n\n**Teammate Positioning:**\n- **A** at approximately (23, 26) - deeper, in a central supporting role\n- **B** at approximately (17, 51) - further back, on a more backward/vertical line\n- **C** at approximately (27, 27) - but C is marked RED on the map, so C is an opponent, not available\n\nWait, let me recheck the map. The legend states Blue = on-ball team (T), Red = opponents (O). Looking more carefully:\n- B appears to be Blue (upper left area)\n- A appears to be Blue (central lower)\n- H and C are Red (opponents)\n\n**Assessment:**\n\nThe ball carrier is heavily pressed (E very close). The options are:\n- **Pass to A:** A is roughly 15m deeper and slightly right, in a somewhat open central position. This would be a backward pass to a supporting player.\n- **Pass to B:** B is significantly higher and further back (about 10m up the field), offering a deeper withdrawal option but moving away from goal.\n- **SHOOT:** From the left flank at approximately 20m out, with multiple defenders nearby and not in an ideal shooting position. Low percentage.\n\nThe immediate pressure from E makes a quick pass necessary. **A** is the most intelligent option—he's in a deeper central area where he could receive the ball in a more open space, has better angles to progress play, and could potentially link up for a clearer chance. B is too far back and doesn't advance the attack effectively.\n\nShooting from here with this many defenders around is low-probability and risky.\n\nANSWER: A"
+}

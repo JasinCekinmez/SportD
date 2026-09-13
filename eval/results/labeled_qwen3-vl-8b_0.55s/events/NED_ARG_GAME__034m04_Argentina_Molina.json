@@ -1,0 +1,53 @@
+{
+  "uid": "NED_ARG_GAME__034m04_Argentina_Molina",
+  "game": "NED_ARG_GAME",
+  "stratum": "low_vaep",
+  "minute": "34:04",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0961,
+  "V_optimal": 0.1773,
+  "V_chance": 0.0702,
+  "pct_of_optimal": 0.542,
+  "skill": 0.242,
+  "regret": 0.0812,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0812,
+  "sd": 0.0686,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/NED_ARG_GAME/low_vaep/labeled_image/034m04_Argentina_Molina.png",
+    "player_map": "annotation_videos/NED_ARG_GAME/low_vaep/labeled_image/034m04_Argentina_Molina.png"
+  },
+  "options": {
+    "D": 0.0467,
+    "C": 0.0186,
+    "B": 0.0125,
+    "A": 0.0961,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (marked with the gold dot) is in a crowded, high-pressure area near the penalty area. The immediate defensive threat is the goalkeeper (E) and the central defender (H), who are positioned to intercept or block a shot. The space is tight, and the defenders are compact, leaving little room for a simple pass to a teammate.\n\nLet’s evaluate the options:\n\n- **SHOOT**: A shot from this position is highly unlikely to succeed. The goalkeeper is in a good position, the angle is narrow, and the defender (H) is directly in front of the goal, likely closing down the shot. A shot would be easily saved or blocked.\n\n- **PASS to A**: Player A is positioned centrally, but is immediately marked by defender H. A pass to A would likely be intercepted or blocked, as H is closing in and A has no clear space to receive or turn.\n\n- **PASS to B**: Player B is positioned far from the goal, in the midfield. A pass to B would be too long and risky, giving the defense time to recover and counterattack. It doesn't create a scoring opportunity.\n\n- **PASS to C**: Player C is positioned near the penalty area, but is also under pressure from the central defender (H). The pass to C would be difficult to execute cleanly and would likely be intercepted.\n\n- **PASS to D**: Player D is positioned wide on the right side, outside the penalty area. While not immediately under pressure, D is too far from the goal to create a direct scoring threat. A pass to D would be a long ball that the defense can easily intercept.\n\nNone of the options present a clear, immediate scoring opportunity. However, the best option is to **PASS to A**. While A is under pressure, the pass to A is the most direct and immediate option available. A is positioned to receive the ball and turn, creating a potential scoring opportunity. The pass to A is the best option because it creates a potential scoring opportunity, even if it’s not guaranteed. The other options are either too risky or too far away.\n\nANSWER: A"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "USA_NED_GAME__016m09_Netherlands_Roord",
+  "game": "USA_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "16:09",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 6,
+  "V_model": 0.0706,
+  "V_optimal": 0.1207,
+  "V_chance": 0.0654,
+  "pct_of_optimal": 0.585,
+  "skill": 0.093,
+  "regret": 0.0501,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0425,
+  "sd": 0.0348,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__016m09_Netherlands_Roord/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__016m09_Netherlands_Roord/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__016m09_Netherlands_Roord/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__016m09_Netherlands_Roord/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__016m09_Netherlands_Roord/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__016m09_Netherlands_Roord/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__016m09_Netherlands_Roord/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__016m09_Netherlands_Roord/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__016m09_Netherlands_Roord_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__016m09_Netherlands_Roord_anon_map.png"
+  },
+  "options": {
+    "E": 0.0291,
+    "D": 0.0646,
+    "C": 0.0706,
+    "B": 0.0294,
+    "A": 0.0782,
+    "SHOOT": 0.1207
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation for the orange team (Netherlands) attacking right to left toward the goal.\n\n**Reading the situation:**\n\nThe gold star player has the ball just inside the box on the right side, with defender O (opponent) approaching from the right. This is a chaotic penalty-box scramble with many bodies packed in.\n\n**Available teammates:**\n- **A** - blue, positioned deep near the six-yard box area (~x=6, y=32), surrounded by red defenders\n- **B** - blue, near x=8, y=39, tightly marked in a cluster\n- **C** - blue, at x=12, y=22, in space but on the far side, low position\n- **D** - blue, at x=13, y=31, in the middle of the cluster\n- **E** - blue, high at x=13, y=52, near the top corner but crowded\n\n**Defensive shape:**\nThe defense is heavily packed centrally. Reds M, K, L, G, J, H, F all clog the central and near-goal zones. Most blue teammates are tightly marked in traffic.\n\n**Shot assessment:**\nThe star is around x=17, y=41, at the edge of the box with defender O closing in and a wall of bodies (M, K, L, B, D) between the ball and goal. A shot would almost certainly be blocked by the crowd of defenders directly in the shooting lane. Poor option.\n\n**Best pass:**\nLooking for a free teammate: A is deepest and closest to goal but surrounded. However, C sits in relatively open space at x=12, y=22, on the near side with no immediate red marker directly on him. A pass to C or D could open a cleaner angle. D is central in traffic. \n\nC appears to have the most space and time, positioned to receive and either shoot or cut back into the congested box from a better angle without the immediate pressure the star faces.\n\nGiven the crowded shooting lane and marked central players, playing to **C** in space offers the best chance to keep possession and create a cleaner shooting opportunity.\n\nANSWER: C"
+}

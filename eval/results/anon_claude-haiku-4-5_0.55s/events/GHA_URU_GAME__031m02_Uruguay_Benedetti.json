@@ -1,0 +1,52 @@
+{
+  "uid": "GHA_URU_GAME__031m02_Uruguay_Benedetti",
+  "game": "GHA_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "31:02",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0396,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0863,
+  "pct_of_optimal": 0.255,
+  "skill": -0.677,
+  "regret": 0.1156,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0706,
+  "sd": 0.0472,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/GHA_URU_GAME__031m02_Uruguay_Benedetti/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__031m02_Uruguay_Benedetti/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__031m02_Uruguay_Benedetti/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__031m02_Uruguay_Benedetti/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__031m02_Uruguay_Benedetti/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__031m02_Uruguay_Benedetti/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__031m02_Uruguay_Benedetti/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__031m02_Uruguay_Benedetti/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__031m02_Uruguay_Benedetti/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/GHA_URU_GAME__031m02_Uruguay_Benedetti_masked.png",
+    "player_map": "eval/prepped/GHA_URU_GAME__031m02_Uruguay_Benedetti_anon_map.png"
+  },
+  "options": {
+    "C": 0.0846,
+    "B": 0.0396,
+    "A": 0.0657,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Situation\n\n**The On-Ball Player (Gold Star):**\nLocated at approximately (10m, 25m) - left side of the pitch, deep in the opponent's half but still in the build-up zone.\n\n**Defensive Shape:**\nThe opponents have concentrated their defense on the left flank where the ball is. I can see red defenders (G, J, I) clustered around the ball carrier, creating an immediate pressing trap.\n\n**Available Passing Options:**\n\n- **Player A** (approximately 15m, 40m): Positioned higher up the left flank but appears to be level with or slightly ahead of the ball carrier. Risk of offside; limited space to work with if he receives it.\n\n- **Player B** (approximately 12m, 32m): Central/slightly right of center, approximately 7m away. This is the outlet pass - relatively close, moving toward goal, with space ahead.\n\n- **Player C** (approximately 8m, 28m): Extremely close to the ball, likely already marked or about to be marked by defenders. High-risk recipient.\n\n**Field Assessment:**\nThe defense is compressed on the left side where possession currently is. However, looking at the deeper field beyond the immediate pressing, there appears to be space centrally and toward the right. The concentration of red players on this flank suggests other areas are underdefended.\n\n**Shot Option:**\nFrom 10m out on the left wing, shooting is not a viable option. The angle is too acute, and the ball carrier is not in a shooting position. This would be a low-percentage attempt.\n\n## Decision\n\n**Player B** is the optimal choice. While not in a \"free\" position, he offers:\n1. **Immediately available outlet** - closest safe pass to escape the press\n2. **Forward momentum** - receiving in a more central area creates progress toward goal\n3. **Playmaking potential** - B can then distribute to create clearer attacking chances\n4. **Lowest turnover risk** - avoids the trapped left flank while maintaining possession\n\nA to B would risk offside and gives away lateral possession. C is too tightly marked. Shooting is suicidal from this position.\n\nANSWER: B"
+}

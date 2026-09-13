@@ -1,0 +1,52 @@
+{
+  "uid": "HAI_DEN_GAME__017m19_Denmark_Holmgaard",
+  "game": "HAI_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "17:19",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0298,
+  "V_optimal": 0.0429,
+  "V_chance": 0.0237,
+  "pct_of_optimal": 0.695,
+  "skill": 0.317,
+  "regret": 0.0131,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0131,
+  "sd": 0.0131,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__017m19_Denmark_Holmgaard/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__017m19_Denmark_Holmgaard/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__017m19_Denmark_Holmgaard/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__017m19_Denmark_Holmgaard/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__017m19_Denmark_Holmgaard/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__017m19_Denmark_Holmgaard/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__017m19_Denmark_Holmgaard/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__017m19_Denmark_Holmgaard/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__017m19_Denmark_Holmgaard_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__017m19_Denmark_Holmgaard_anon_map.png"
+  },
+  "options": {
+    "D": 0.009,
+    "C": 0.0298,
+    "B": 0.023,
+    "A": 0.0139,
+    "SHOOT": 0.0429
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, D) is in a very tight, congested area near the penalty area, surrounded by multiple opponents (red circles: F, H, I, L, K, M). The defensive shape is compact and well-organized, with players positioned to cut off passing lanes and close down the attacker.\n\nLooking at the available teammates:\n- A, B, C, and D are all in the immediate vicinity, but they are either covered by defenders or in positions that would require a very difficult, risky pass.\n- The space to shoot is minimal; the goalkeeper is not visible in the frame, but the defensive line is solid. A shot from this position would likely be blocked or saved, and the player is surrounded.\n- The best option is to pass to a teammate who has space and can create a better scoring opportunity. The most viable option is to pass to C. C is positioned slightly further out from the immediate defensive pressure, and there is a clear lane to the left of the defenders (relative to the direction of attack) that C can exploit. C is not covered by a defender in the immediate frame and is in a position to receive the ball and potentially take a shot or make a run into space.\n\nPassing to C is the best option because it creates a better chance to score than shooting, which would be blocked or saved. It also avoids giving the ball away cheaply by passing to a teammate who is in a better position to continue the attack.\n\nANSWER: C"
+}

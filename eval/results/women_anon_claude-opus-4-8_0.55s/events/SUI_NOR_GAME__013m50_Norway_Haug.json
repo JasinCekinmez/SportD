@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_NOR_GAME__013m50_Norway_Haug",
+  "game": "SUI_NOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "13:50",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0083,
+  "V_optimal": 0.0764,
+  "V_chance": 0.0283,
+  "pct_of_optimal": 0.109,
+  "skill": -0.415,
+  "regret": 0.0681,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0461,
+  "sd": 0.0294,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_NOR_GAME__013m50_Norway_Haug/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__013m50_Norway_Haug/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__013m50_Norway_Haug/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__013m50_Norway_Haug/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__013m50_Norway_Haug/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__013m50_Norway_Haug/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__013m50_Norway_Haug/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__013m50_Norway_Haug/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__013m50_Norway_Haug/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_NOR_GAME__013m50_Norway_Haug_masked.png",
+    "player_map": "eval/prepped_women/SUI_NOR_GAME__013m50_Norway_Haug_anon_map.png"
+  },
+  "options": {
+    "D": 0.0083,
+    "C": 0.0303,
+    "B": 0.0203,
+    "A": 0.0061,
+    "SHOOT": 0.0764
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is right on the edge of the penalty area, roughly 15m from goal, but is surrounded by red defenders. Let me read the situation.\n\n**Shooting:** The star is at a tight angle near the top of the box with defenders E, K, and J immediately around/in front. A shot would likely be blocked, and the angle isn't clean. Not the best option.\n\n**Teammate options:**\n- **A** — at x≈16, y≈13, deep and wide near the byline, tightly marked by defender I. Behind the play and covered.\n- **B** — at x≈19, y≈36, very close to the ball but has defender K right on top and just behind. Marked.\n- **C** — at x≈22, y≈43, in space, but slightly behind/level and wider, less dangerous.\n- **D** — at x≈27, y≈30, in open space with no red defender immediately adjacent. This is a clean lane and D is central, in a good position to attack the goal from a better angle.\n\nThe defenders are all clustered goal-side and tight to the star, B, and A. D is the free man sitting in the pocket at the top of the box with room to receive and either shoot or drive at the retreating defense. A pass to D beats the crowded shot and the marked B/A options, and keeps possession while advancing the attack into a dangerous central zone.\n\nANSWER: D"
+}

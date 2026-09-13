@@ -1,0 +1,43 @@
+{
+  "uid": "NED_ARG_GAME__084m32_Netherlands_Jong",
+  "game": "NED_ARG_GAME",
+  "stratum": "high_vaep",
+  "minute": "84:32",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0072,
+  "V_optimal": 0.1209,
+  "V_chance": 0.0375,
+  "pct_of_optimal": 0.06,
+  "skill": -0.364,
+  "regret": 0.1137,
+  "human_regret": 0.0967,
+  "beat_player": false,
+  "margin": 0.0895,
+  "sd": 0.0392,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/NED_ARG_GAME__084m32_Netherlands_Jong_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/NED_ARG_GAME__084m32_Netherlands_Jong_masked.png",
+    "player_map": "eval/prepped/NED_ARG_GAME__084m32_Netherlands_Jong_anon_map.png"
+  },
+  "options": {
+    "A": 0.0072,
+    "B": 0.0072,
+    "C": 0.021,
+    "D": 0.0314,
+    "SHOOT": 0.1209
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in the penalty area on the right side, under immediate pressure from opponent K. A direct shot from this position would be from a slightly acute angle and very likely blocked by K, who is closing down rapidly.\n\nLet's analyze the passing options:\n*   **PASS to B:** B is very wide and far from the goal. This pass would reset the attack and not lead to a goal *soon*.\n*   **PASS to C:** C is also in a crowded area, slightly behind the ball carrier, and being watched by opponent L. This pass would likely not improve the scoring chance significantly.\n*   **PASS to D:** D is tightly marked by opponent M directly in front of goal. A pass here is highly likely to be intercepted or result in D having no space to act.\n\n*   **PASS to A:** Teammate A is positioned more centrally, at the edge of the crowded area, and has more space around him compared to D and C. A pass to A would require the gold star to lay the ball off past opponent K. If successful, A would be in a good, central position for a first-time shot or to control and then shoot, offering a better angle and potentially less immediate pressure than the current ball carrier. This option presents the best chance to create a higher quality scoring opportunity.\n\nConsidering the immediate pressure and the congested area around the ball carrier, attempting a shot is risky due to the high chance of being blocked. A well-placed layoff pass to A, who is in a more advantageous central position, offers a clearer path to goal and a higher probability of creating a scoring chance without giving the ball away cheaply.\n\nANSWER: A"
+}

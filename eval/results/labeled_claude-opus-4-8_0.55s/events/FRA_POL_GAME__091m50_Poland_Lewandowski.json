@@ -1,0 +1,52 @@
+{
+  "uid": "FRA_POL_GAME__091m50_Poland_Lewandowski",
+  "game": "FRA_POL_GAME",
+  "stratum": "low_vaep",
+  "minute": "91:50",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.112,
+  "V_optimal": 0.112,
+  "V_chance": 0.0578,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0679,
+  "sd": 0.0417,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/FRA_POL_GAME__091m50_Poland_Lewandowski/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__091m50_Poland_Lewandowski/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__091m50_Poland_Lewandowski/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__091m50_Poland_Lewandowski/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__091m50_Poland_Lewandowski/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__091m50_Poland_Lewandowski/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__091m50_Poland_Lewandowski/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__091m50_Poland_Lewandowski/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__091m50_Poland_Lewandowski/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__091m50_Poland_Lewandowski/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "annotation_videos/FRA_POL_GAME/low_vaep/labeled_image/091m50_Poland_Lewandowski.png",
+    "player_map": "annotation_videos/FRA_POL_GAME/low_vaep/labeled_image/091m50_Poland_Lewandowski.png"
+  },
+  "options": {
+    "C": 0.0174,
+    "B": 0.0441,
+    "SHOOT": 0.112
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold dot) is just outside the six-yard box area, slightly right of center, with the goalkeeper (D) positioned near the far post.\n\nLet me read the scene:\n\n- The ball carrier is in a very dangerous central position, roughly at the penalty spot area.\n- The goalkeeper (D) has come off his line toward the near post/far post, leaving a significant portion of the goal exposed.\n- Multiple defenders (E, A, F, H) are clustered around, but the ball carrier appears to have a slight window.\n- Teammate B is out wide left, well-covered and at a poor angle.\n- Teammate C is deep and central, behind play near the penalty spot edge - passing back kills the momentum and there are defenders (H, A) between the ball and C.\n\nAssessing the shot: The player is in a prime central location, very close to goal. The keeper is scrambling and off his line. Even with bodies around, the angle to goal is open and the distance is minimal. A quick shot toward the open portion of the net is high-percentage from here.\n\nPassing to B would be sideways/backward to a covered wide man. Passing to C is backward and cluttered with defenders, wasting a golden central chance.\n\nGiven the proximity to goal, the exposed net, and a keeper out of ideal position, shooting immediately is clearly the best option - it beats both passes which would surrender a rare close-range central opportunity.\n\nANSWER: SHOOT"
+}

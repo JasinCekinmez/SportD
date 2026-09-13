@@ -1,0 +1,52 @@
+{
+  "uid": "WAL_ENG_GAME__083m39_Wales_Wilson",
+  "game": "WAL_ENG_GAME",
+  "stratum": "high_vaep",
+  "minute": "83:39",
+  "answer": "F",
+  "astar": "SHOOT",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 7,
+  "V_model": 0.0116,
+  "V_optimal": 0.068,
+  "V_chance": 0.016,
+  "pct_of_optimal": 0.171,
+  "skill": -0.085,
+  "regret": 0.0564,
+  "human_regret": 0.0564,
+  "beat_player": false,
+  "margin": 0.0549,
+  "sd": 0.0202,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_ENG_GAME__083m39_Wales_Wilson_masked.png",
+    "player_map": "eval/prepped/WAL_ENG_GAME__083m39_Wales_Wilson_anon_map.png"
+  },
+  "options": {
+    "A": 0.0026,
+    "B": 0.0035,
+    "C": 0.008,
+    "D": 0.0054,
+    "E": 0.013,
+    "F": 0.0116,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the information provided by the images.\n\n1. **RUN-UP**: The sequence of still frames shows the build-up to the moment when the decision is made. It indicates that the player on the ball is receiving the ball in a relatively open area on the right side of the pitch. The opponents are trying to press, but there is some space available.\n\n2. **FINAL FRAME**: The broadcast frame at the exact instant the decision is made shows the player on the ball (gold star, labeled \"L\") in possession. The frame indicates the positions of all players relative to each other and the ball.\n\n3. **PLAYER MAP**: This top-down view provides a clear representation of the players' positions. The on-ball team is in blue, and the opponents are in red. The gold star represents the player on the ball (\"L\"). The map shows that \"L\" is positioned near the edge of the penalty area, with several opponents around them.\n\nAnalyzing the **PLAYER MAP**:\n- The player on the ball (\"L\") is being closely marked by an opponent (\"N\" and \"P\" are nearby).\n- Teammate \"F\" is relatively close and appears to be in a better position to receive a pass, as they are closer to the goal and have some space.\n- Other teammates (\"A\", \"B\", \"C\", \"E\") are either too far away or not in significantly better positions to receive a pass that would lead to a scoring opportunity.\n\nConsidering the options:\n- **PASS**: The most viable passing option appears to be \"F\", as they are in a relatively advantageous position closer to the goal and have some space. Passing to \"F\" could potentially create a scoring opportunity.\n- **SHOOT**: The player on the ball is at an angle and not directly in front of the goal. While shooting is an option, the presence of the goalkeeper and the angle of the shot make it less likely to be successful compared to a well-placed pass.\n\nGiven the analysis, the best action for the player on the ball is to pass to \"F\". This decision is based on \"F\" being in a relatively better position to create a scoring opportunity. The pass to \"F\" is more likely to result in a goal than shooting from the current position or passing to other teammates who are either too far or not in better positions.\n\nANSWER: F"
+}

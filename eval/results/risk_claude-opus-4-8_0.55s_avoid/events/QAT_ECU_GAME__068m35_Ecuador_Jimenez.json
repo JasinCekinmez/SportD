@@ -1,0 +1,51 @@
+{
+  "uid": "QAT_ECU_GAME__068m35_Ecuador_Jiménez",
+  "game": "QAT_ECU_GAME",
+  "stratum": "high_vaep",
+  "minute": "68:35",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0159,
+  "V_optimal": 0.054,
+  "V_chance": 0.028,
+  "pct_of_optimal": 0.294,
+  "skill": -0.467,
+  "regret": 0.0381,
+  "human_regret": 0.0376,
+  "beat_player": false,
+  "margin": 0.0381,
+  "sd": 0.0167,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__068m35_Ecuador_Jimenez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__068m35_Ecuador_Jimenez_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__068m35_Ecuador_Jiménez_anon_map.png"
+  },
+  "options": {
+    "B": 0.0159,
+    "A": 0.0142,
+    "SHOOT": 0.054
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is deep in the box, very close to the byline on the left side, with the goal to his left. Looking at the map, he's at roughly x=3, y=50 — extremely tight to the goal line and wide.\n\nDefenders C, D, E are packed around him, and the goalkeeper is covering the near post. A shot from this tight angle with defenders in the way is a very low-percentage option.\n\nTeammate A is just behind/beside him at x=7, y=55, but is closely marked by G and H nearby — a lateral pass there could be intercepted and is going away from goal into congestion.\n\nTeammate B is central, at x=8, y=32, in a much better position in front of goal, arriving into the middle of the box. However, defenders E, F are right next to B. Still, B is the runner arriving centrally where a cutback naturally goes.\n\nThe classic high-value play from this byline position is the cutback to the central arriving teammate. B is the man in the middle of the box — a pulled-back pass to B gives a shooting chance from a far better angle than the star's own tight angle. While F/E are near, the cutback into that central zone is the textbook, high-reward option, and it beats forcing a shot from nearly zero angle or a sideways ball to a marked A.\n\nANSWER: B"
+}

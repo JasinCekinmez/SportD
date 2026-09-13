@@ -1,0 +1,42 @@
+{
+  "uid": "COL_KOR_GAME__038m17_Colombia_Alegría",
+  "game": "COL_KOR_GAME",
+  "stratum": "high_vaep",
+  "minute": "38:17",
+  "answer": "SHOOT",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.038,
+  "V_optimal": 0.0736,
+  "V_chance": 0.0494,
+  "pct_of_optimal": 0.516,
+  "skill": -0.473,
+  "regret": 0.0356,
+  "human_regret": 0.0356,
+  "beat_player": false,
+  "margin": 0.0124,
+  "sd": 0.0177,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/COL_KOR_GAME__038m17_Colombia_Alegria_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/COL_KOR_GAME__038m17_Colombia_Alegria_masked.png",
+    "player_map": "eval/prepped_women/COL_KOR_GAME__038m17_Colombia_Alegría_anon_map.png"
+  },
+  "options": {
+    "A": 0.0736,
+    "B": 0.0249,
+    "C": 0.0612,
+    "SHOOT": 0.038
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a prime central position, just inside the penalty box, roughly 15-20 yards from goal. This is an excellent shooting opportunity.\n\nLet's evaluate the passing options:\n*   **PASS to A:** Player A is further back and to the left, outside the penalty box. A pass here would take the ball away from goal, allowing the defense to regroup, and reduce the immediate threat.\n*   **PASS to B:** Player B is even further back and wider than A, also outside the box. This option is even less likely to lead to a goal.\n*   **PASS to C:** Player C is very close to the goal, but he is heavily marked by two red defenders (J and K). A pass to C would be very difficult to complete, likely intercepted, and C would have little space to shoot even if he received the ball. Furthermore, his position suggests he might be in an offside position, although it's hard to confirm definitively from the map.\n\nConsidering the gold star's current position – central, close to goal, and with a clear line of sight – a shot is the most direct and threatening option. While there are red defenders nearby (E and F), the player on the ball has possession and the opportunity for a quick strike before they can fully close him down or block the shot effectively. Given the lack of a clearly superior passing option, taking a shot from this dangerous position is the best choice to score.\n\nANSWER: SHOOT"
+}

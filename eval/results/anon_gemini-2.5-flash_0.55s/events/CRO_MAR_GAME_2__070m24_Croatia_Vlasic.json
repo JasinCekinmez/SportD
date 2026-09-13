@@ -1,0 +1,43 @@
+{
+  "uid": "CRO_MAR_GAME_2__070m24_Croatia_Vlašić",
+  "game": "CRO_MAR_GAME_2",
+  "stratum": "low_vaep",
+  "minute": "70:24",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0352,
+  "V_optimal": 0.0352,
+  "V_chance": 0.0117,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0258,
+  "sd": 0.014,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_MAR_GAME_2__070m24_Croatia_Vlasic_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CRO_MAR_GAME_2__070m24_Croatia_Vlasic_masked.png",
+    "player_map": "eval/prepped/CRO_MAR_GAME_2__070m24_Croatia_Vlašić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0016,
+    "B": 0.0056,
+    "C": 0.0065,
+    "D": 0.0094,
+    "SHOOT": 0.0352
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central position, just outside the penalty area, facing the goal. However, an opponent (G) is closing down rapidly, exerting immediate pressure, and another opponent (H) is positioned deeper, ready to block. This limits the time and space available for the player to make a decision.\n\nLet's evaluate the passing options:\n*   **Teammate A:** Is far to the left and deep. A pass to A would be safe but would move the ball away from the goal and slow down the attack, which is not ideal for \"scoring soon.\"\n*   **Teammate B:** Is marked closely by opponent E, making a pass to B unlikely to lead to a dangerous situation.\n*   **Teammate C:** Is very wide on the right, almost on the byline inside the box. A pass to C would be a long diagonal, high-risk pass, and if successful, C would be at a very tight angle to shoot or would need to cross. Not a direct goal-scoring opportunity.\n*   **Teammate D:** Is in a more advanced position inside the penalty box on the right. However, D is closely marked by opponent J, and opponent K is also nearby, covering the space. The passing lane to D is cluttered with several defenders (G, H, J, K), making a precise through ball very difficult and highly susceptible to interception. Even if D receives the ball, they would be under immediate pressure with limited space to shoot.\n\nNow, consider the **SHOOT** option:\nThe player on the ball is in a central shooting zone, just outside the box. While opponent G is pressing hard, and H is in a blocking position, the player has taken a touch that seems to set up for a shot. In such a high-pressure situation, with no clear and safe passing lanes to teammates in dangerous, open positions, a quick shot can be the best option. It forces the defense and goalkeeper to react immediately, potentially leading to a goal, a deflection, or a rebound that could create a secondary scoring opportunity. The shot is direct and bypasses the risk of an intercepted pass in a crowded area. Given the lack of a superior passing option that promises a higher chance of scoring soon, a shot is the most decisive action available.\n\nANSWER: SHOOT"
+}

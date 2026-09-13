@@ -1,0 +1,43 @@
+{
+  "uid": "AUS_DEN_GAME__053m28_Denmark_Kühl",
+  "game": "AUS_DEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "53:28",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.035,
+  "V_optimal": 0.0867,
+  "V_chance": 0.0582,
+  "pct_of_optimal": 0.404,
+  "skill": -0.815,
+  "regret": 0.0517,
+  "human_regret": 0.0325,
+  "beat_player": false,
+  "margin": 0.0061,
+  "sd": 0.0202,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_DEN_GAME__053m28_Denmark_Kuhl_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__053m28_Denmark_Kuhl_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__053m28_Denmark_Kühl_anon_map.png"
+  },
+  "options": {
+    "D": 0.0806,
+    "C": 0.0346,
+    "B": 0.0867,
+    "A": 0.0542,
+    "SHOOT": 0.035
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (J) is in a central attacking position, just inside the penalty area. The immediate goal is to score soon without giving the ball away cheaply.\n\nLet's analyze the options:\n\n1.  **Pass to A:** Teammate A is deep in the box but is heavily marked by opponent G, who is directly in the passing lane, and opponent I is also close. A pass here is high risk and likely to be intercepted.\n2.  **Pass to B:** Teammate B is wide on the left wing, well outside the penalty area. While B has some space, a pass to B would take the ball away from the immediate scoring zone, requiring further plays to create a shot. This option does not align with \"score soon.\"\n3.  **Pass to C:** Teammate C is even wider and deeper on the right wing, even further from goal than B. This pass would take the ball completely out of a dangerous area.\n4.  **Pass to D:** Teammate D is in a good central position in front of goal but is tightly marked by opponent F, who is directly between J and D, and opponent E is also very close. A pass to D is very risky and likely to be intercepted. Even if it reaches D, he would be under immediate pressure and unlikely to get a clean shot.\n5.  **Shoot:** The player on the ball (J) is just inside the penalty area, slightly left of the center. While there are several defenders (E, F, G, H, I) clustered around, they are mostly positioned to block passes to teammates rather than forming an impenetrable wall directly in front of J's shooting lane. There appears to be a narrow window for a shot, particularly if aimed low or to the far post. Given that all direct passing options to central teammates (A, D) are highly risky due to tight marking and blocked lanes, and the wider options (B, C) move the ball away from the goal, a shot is the most direct way to threaten the goal \"soon.\" A shot, even if blocked, could lead to a rebound or a corner, keeping the attack alive. Attempting a shot from this position is a reasonable decision given the lack of clear passing alternatives that provide an immediate, high-percentage scoring opportunity.\n\nConsidering the immediate threat to goal and the lack of a clear, safer passing option that would lead to a quicker scoring chance, shooting is the most appropriate action.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,43 @@
+{
+  "uid": "ESP_SWE_GAME__041m37_Sweden_Rolfö",
+  "game": "ESP_SWE_GAME",
+  "stratum": "low_vaep",
+  "minute": "41:37",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1718,
+  "V_optimal": 0.1718,
+  "V_chance": 0.0553,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1159,
+  "sd": 0.0701,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_SWE_GAME__041m37_Sweden_Rolfo_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__041m37_Sweden_Rolfo_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__041m37_Sweden_Rolfö_anon_map.png"
+  },
+  "options": {
+    "D": 0.0559,
+    "C": 0.0173,
+    "B": 0.0145,
+    "A": 0.0171,
+    "SHOOT": 0.1718
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, labeled A on the map, wearing #18 yellow) is in a very advanced position, deep inside the penalty area, close to the goal line on the left side.\n\nLet's analyze the options:\n\n1.  **SHOOT:**\n    *   **Pros:** The player is very close to the goal, approximately 8-10 meters out. The goalkeeper (O) has already committed to diving towards the near post, creating space on the far side of the goal. A quick, powerful, and accurate shot can beat the diving keeper. The directness of a shot also avoids the risk of an intercepted pass. The player is already in the act of shooting.\n    *   **Cons:** The angle to the goal is tight. Opponent E (#2 red) is lunging to block the shot, and there is immediate pressure.\n\n2.  **PASS to A, B, C (blue circles):**\n    *   **Pros:** None for scoring. Teammates A (#13), B (#9), and C (#23) are all very far from the ball, outside the penalty box, near the touchline. A pass to any of them would lose the immediate attacking momentum and likely lead to a wasted opportunity.\n    *   **Cons:** These passes are not viable for creating a scoring chance in this moment.\n\n3.  **PASS to D (blue circle #6):**\n    *   **Pros:** Teammate D is in a slightly more central position inside the box, which could offer a better angle for a shot.\n    *   **Cons:** Teammate D is well-marked by red players K (#19) and G (#11), who are positioned to intercept a pass across the face of goal. Even if the pass reaches D, she would immediately be under pressure and might not have a clear shooting lane or time to control the ball. This pass is risky and would require excellent precision to bypass the defenders.\n\n**Conclusion:**\nConsidering the immediate situation, a shot is the best option. The player is very close to the goal, and while the angle is tight, the goalkeeper's early dive opens up the far post. The immediate pressure from opponent E makes a quick decision necessary. A pass to D is too risky due to the heavy marking and potential for interception. Passes to A, B, or C are out of the question as they are too far away. The player is already in a shooting motion, and a well-struck shot has a high probability of scoring or creating a rebound opportunity, as demonstrated by the ball hitting the post in the subsequent frames.\n\nANSWER: SHOOT"
+}

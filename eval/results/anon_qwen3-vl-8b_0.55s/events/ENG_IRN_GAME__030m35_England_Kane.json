@@ -1,0 +1,51 @@
+{
+  "uid": "ENG_IRN_GAME__030m35_England_Kane",
+  "game": "ENG_IRN_GAME",
+  "stratum": "high_vaep",
+  "minute": "30:35",
+  "answer": "G",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0423,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0978,
+  "pct_of_optimal": 0.273,
+  "skill": -0.966,
+  "regret": 0.1129,
+  "human_regret": 0.1128,
+  "beat_player": false,
+  "margin": 0.0594,
+  "sd": 0.0466,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_IRN_GAME__030m35_England_Kane/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__030m35_England_Kane/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__030m35_England_Kane/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__030m35_England_Kane/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__030m35_England_Kane/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__030m35_England_Kane/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__030m35_England_Kane/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__030m35_England_Kane/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__030m35_England_Kane/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_IRN_GAME__030m35_England_Kane_masked.png",
+    "player_map": "eval/prepped/ENG_IRN_GAME__030m35_England_Kane_anon_map.png"
+  },
+  "options": {
+    "A": 0.0958,
+    "B": 0.0423,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very tight, crowded area just outside the penalty box, surrounded by multiple red opponents. The defensive shape is compact and well-organized, with players positioned to cut off passing lanes and cover potential shooting angles. The two available teammates, A and B, are both in very poor positions: A is deep and far from the goal, while B is directly in front of the goal, but is being tightly marked by a red player (H) who is positioned to intercept any pass. There is no clear, open passing lane to either of them.\n\nA shot from this position is highly unlikely to succeed. The goalkeeper is positioned centrally, and the defensive line is compact. The shot would be a long-range attempt with little chance of finding the net, and it would likely be blocked or saved. The obvious alternatives – passing to A or B – are both blocked or extremely risky.\n\nThe best option is to pass to a teammate who is in a better position to create a scoring opportunity. Looking at the player map, the player marked 'G' is positioned just outside the penalty box, to the left of the goal, and is not immediately covered by defenders. He is the only teammate who is in a relatively open position and can receive the ball to either shoot or create a better chance for a teammate. Passing to G would allow the team to maintain possession and move the ball into a more dangerous area.\n\nANSWER: G"
+}

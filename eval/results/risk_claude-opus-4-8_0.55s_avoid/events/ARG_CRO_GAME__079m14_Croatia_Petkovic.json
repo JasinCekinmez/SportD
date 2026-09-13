@@ -1,0 +1,50 @@
+{
+  "uid": "ARG_CRO_GAME__079m14_Croatia_Petković",
+  "game": "ARG_CRO_GAME",
+  "stratum": "medium_vaep",
+  "minute": "79:14",
+  "answer": "F",
+  "astar": "SHOOT",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 7,
+  "n_options": 7,
+  "V_model": 0.0005,
+  "V_optimal": 0.0347,
+  "V_chance": 0.0091,
+  "pct_of_optimal": 0.014,
+  "skill": -0.337,
+  "regret": 0.0342,
+  "human_regret": 0.0313,
+  "beat_player": false,
+  "margin": 0.0254,
+  "sd": 0.0104,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ARG_CRO_GAME__079m14_Croatia_Petkovic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__079m14_Croatia_Petkovic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__079m14_Croatia_Petkovic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__079m14_Croatia_Petkovic/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "eval/prepped/ARG_CRO_GAME__079m14_Croatia_Petkovic_masked.png",
+    "player_map": "eval/prepped/ARG_CRO_GAME__079m14_Croatia_Petković_anon_map.png"
+  },
+  "options": {
+    "F": 0.0005,
+    "E": 0.0014,
+    "D": 0.0093,
+    "C": 0.0082,
+    "B": 0.0027,
+    "A": 0.0071,
+    "SHOOT": 0.0347
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player is in a very congested area near the edge of the box, surrounded by defenders (N, I, J, M, K, H, G all nearby). Let me assess the options.\n\nThe star player is at roughly x=24, y=25, deep in traffic with multiple red defenders around him. Shooting is not viable — he's not clearly facing goal, the goal is behind the crowd, and defenders are between him and it (goal is at x=0, but many bodies in the way).\n\nPassing options:\n- **A** (x=15, y=16): teammate near the box but tightly marked by H and L, very congested.\n- **B** (x=17, y=2): deep, wide, and safe but goes backward/sideways away from danger — secure but low value.\n- **C** (x=18, y=18): close but surrounded by defenders H, J, M — risky.\n- **D** (x=21, y=36): teammate up near the top, but marked closely by K — contested.\n- **E** (x=34, y=48): open on the far side, no red defenders near him, in space.\n- **F** (x=38, y=30): open in central space, no immediate marker, provides a safe reset with forward passing options afterward.\n\nGiven the heavy congestion around the ball, the priority is keeping possession while relieving pressure. F is centrally free with room to turn and pick out the next pass, and is a clean, high-percentage ball out of the crowded pocket. E is also open but a longer, more diagonal ball. F is the more reliable retention option that keeps the attack alive.\n\nANSWER: F"
+}

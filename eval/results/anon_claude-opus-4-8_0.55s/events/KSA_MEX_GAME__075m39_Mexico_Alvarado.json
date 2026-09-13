@@ -1,0 +1,52 @@
+{
+  "uid": "KSA_MEX_GAME__075m39_Mexico_Alvarado",
+  "game": "KSA_MEX_GAME",
+  "stratum": "low_vaep",
+  "minute": "75:39",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0591,
+  "V_optimal": 0.0885,
+  "V_chance": 0.0622,
+  "pct_of_optimal": 0.668,
+  "skill": -0.12,
+  "regret": 0.0294,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0294,
+  "sd": 0.0181,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KSA_MEX_GAME__075m39_Mexico_Alvarado_masked.png",
+    "player_map": "eval/prepped/KSA_MEX_GAME__075m39_Mexico_Alvarado_anon_map.png"
+  },
+  "options": {
+    "C": 0.0591,
+    "B": 0.0429,
+    "A": 0.0585,
+    "SHOOT": 0.0885
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this decision carefully.\n\n**Reading the situation:**\nThe gold star player has just won/received the ball in a dangerous area, deep in the attacking third (near x=17, close to the opponent's goal at x=0). Looking at the run-up frames, this is a breakaway/counter developing with the ball carrier surrounded by red defenders.\n\n**The defensive shape:**\n- The star is heavily crowded by red opponents: E, H, G are immediately around/behind him, F and B are just ahead, D is deep near goal.\n- This is a congested area with 6+ red shirts nearby.\n\n**Available teammates:**\n- **A and C** are together at the bottom (x≈16-19, y≈15-17), overlapping on the left flank. They're lower and slightly behind but in space away from the cluster of defenders.\n- **B** is right next to red defender F/B cluster (x≈16, y≈38) — heavily marked, surrounded by reds. A pass there is contested immediately.\n\n**Shooting?**\nThe star is at x≈17, roughly 17m from goal but at a tight angle on the wing side, with defenders D and others between him and the keeper. Not a clean look — bodies in the way.\n\n**Reasoning:**\n- Passing to B is dangerous — B is swarmed by red defenders (F right on top). High turnover risk.\n- Shooting is blocked/poor angle with traffic.\n- A and C are the free men — they're in the clearer channel toward the byline/goal, away from the pack. The final frames show the play breaking toward the near post area with a teammate arriving. C is the nearest clean option in space to continue the attack toward goal.\n\nPassing to **C** (the more advanced/open of the pair, wide and free) keeps possession, escapes the crowd of defenders, and feeds a runner into a shooting position near the box.\n\nANSWER: C"
+}

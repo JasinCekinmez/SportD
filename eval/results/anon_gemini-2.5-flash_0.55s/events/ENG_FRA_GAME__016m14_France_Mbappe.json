@@ -1,0 +1,43 @@
+{
+  "uid": "ENG_FRA_GAME__016m14_France_Mbappé",
+  "game": "ENG_FRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "16:14",
+  "answer": "A",
+  "astar": "A",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0888,
+  "V_optimal": 0.0888,
+  "V_chance": 0.044,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0429,
+  "beat_player": true,
+  "margin": 0.043,
+  "sd": 0.0222,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_FRA_GAME__016m14_France_Mbappe_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_FRA_GAME__016m14_France_Mbappe_masked.png",
+    "player_map": "eval/prepped/ENG_FRA_GAME__016m14_France_Mbappé_anon_map.png"
+  },
+  "options": {
+    "D": 0.0165,
+    "C": 0.0321,
+    "B": 0.0458,
+    "A": 0.0888,
+    "SHOOT": 0.037
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is just outside the penalty box, facing the goal. He is immediately surrounded by four red defenders (H, I, K, L) who are closing down his space, making a direct shot extremely difficult and likely to be blocked.\n\nLet's evaluate the options:\n\n*   **SHOOT:** The gold star is centrally located, but the path to goal is obstructed by a wall of red defenders. A shot from this position has a very low probability of reaching the goal, let alone scoring, without being blocked or easily saved. This would likely give the ball away cheaply.\n*   **PASS to A:** Teammate A is inside the box, closer to the goal. While A is tightly marked by red player G and has H nearby, a quick, precise pass from the gold star could potentially put A in a position for an immediate first-time shot or a quick turn. This pass is risky due to the tight marking, but if successful, it moves the ball into a much more dangerous area, potentially creating a higher quality scoring opportunity than the gold star's shot.\n*   **PASS to B:** Teammate B is wide on the left wing. A pass to B would relieve immediate pressure but would take the ball away from the central scoring zone. It would require further action (dribbling, crossing, or another pass) to create a scoring chance, so it's not the best option for scoring \"soon.\"\n*   **PASS to C or D:** Teammates C and D are both deep and wide. A pass to either of them would reset the attack and move the ball too far away from the goal, effectively giving up the current attacking momentum for an immediate scoring chance.\n\nConsidering the immediate pressure on the player on the ball and the dense defensive block in front of the goal, a direct shot is a low-percentage option. While a pass to A is risky due to the tight marking, it represents the best available option to get the ball into a high-value area inside the box and create a more immediate and dangerous scoring opportunity compared to a shot through a crowd of defenders or a pass that moves the ball away from the goal. The goal is to maximize the chance of scoring *soon*, and getting the ball into A's feet in that central position, even with tight marking, offers a better probability than a speculative shot.\n\nANSWER: A"
+}

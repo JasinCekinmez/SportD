@@ -1,0 +1,42 @@
+{
+  "uid": "NED_POR_GAME__006m19_Netherlands_Pelova",
+  "game": "NED_POR_GAME",
+  "stratum": "high_vaep",
+  "minute": "6:19",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0472,
+  "V_optimal": 0.082,
+  "V_chance": 0.0435,
+  "pct_of_optimal": 0.576,
+  "skill": 0.097,
+  "regret": 0.0348,
+  "human_regret": 0.0434,
+  "beat_player": true,
+  "margin": 0.0348,
+  "sd": 0.0236,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/NED_POR_GAME__006m19_Netherlands_Pelova_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/NED_POR_GAME__006m19_Netherlands_Pelova_masked.png",
+    "player_map": "eval/prepped_women/NED_POR_GAME__006m19_Netherlands_Pelova_anon_map.png"
+  },
+  "options": {
+    "A": 0.0086,
+    "B": 0.0472,
+    "C": 0.036,
+    "SHOOT": 0.082
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very tight spot, almost on the byline inside the penalty area.\n\nHere's an analysis of the options:\n\n1.  **SHOOT:** The angle to the goal is extremely acute, making it very difficult to score. Defender J (red E on map) is directly in front, poised to block any immediate shot. The goalkeeper (red K) would likely have the near post covered. This is a very low-percentage shot and highly likely to be blocked or go wide, resulting in cheap loss of possession.\n\n2.  **PASS to A:** Teammate A (blue A on map) is in a more central position within the box, which is good. However, the direct passing lane to A is heavily congested with at least two defenders, I (red H) and H (red I), making a clean pass very risky and likely to be intercepted. A is also quite tightly marked.\n\n3.  **PASS to C:** Teammate C (blue C on map) is also in a central, dangerous area, but is extremely tightly marked by defenders D (red D) and F (red J). A pass to C would almost certainly be intercepted.\n\n4.  **PASS to B:** Teammate B (blue B on map) is positioned wider and deeper, outside the immediate penalty area congestion. This is a cut-back or square pass. B is relatively unmarked and has space. While this pass takes the ball further from the goal temporarily, it's the safest option to retain possession in the attacking third. From this position, B can assess options, potentially cross the ball, or find a different attacking angle. This choice prioritizes retaining possession and recycling the attack in a less chaotic area, which is superior to forcing a low-percentage shot or a high-risk pass into a crowded zone. It allows the team to build another promising attack without giving the ball away cheaply.\n\nGiven the tight angle for a shot and the heavy marking on A and C, the most sensible option to maintain possession and create a future scoring opportunity is to pass back to B.\n\nANSWER: B"
+}

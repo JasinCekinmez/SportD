@@ -1,0 +1,51 @@
+{
+  "uid": "ENG_SEN_GAME__022m00_Senegal_Sarr",
+  "game": "ENG_SEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "22:00",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0166,
+  "V_optimal": 0.5208,
+  "V_chance": 0.1997,
+  "pct_of_optimal": 0.032,
+  "skill": -0.57,
+  "regret": 0.5042,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.4591,
+  "sd": 0.2413,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_SEN_GAME__022m00_Senegal_Sarr/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__022m00_Senegal_Sarr/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__022m00_Senegal_Sarr/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__022m00_Senegal_Sarr/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__022m00_Senegal_Sarr/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__022m00_Senegal_Sarr/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__022m00_Senegal_Sarr/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__022m00_Senegal_Sarr/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__022m00_Senegal_Sarr/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_SEN_GAME__022m00_Senegal_Sarr_masked.png",
+    "player_map": "eval/prepped/ENG_SEN_GAME__022m00_Senegal_Sarr_anon_map.png"
+  },
+  "options": {
+    "B": 0.0166,
+    "A": 0.0617,
+    "SHOOT": 0.5208
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation step by step.\n\n**Reading the Defense and Space:**\n\nFrom the player map, I can see:\n- The on-ball player (gold star) is in the left side of the attacking third, roughly at x=10, y=35\n- Blue team is attacking LEFT (toward x=0)\n- The opponent's goal is on the LEFT side of the map\n\n**Evaluating the Passing Options:**\n\n**Option A:** Located at approximately x=5, y=40 - this player is deeper and to the left, slightly behind the ball carrier. Given the attacking direction, A appears to be in a withdrawn position, not making a forward run into dangerous space.\n\n**Option B:** Located at approximately x=18, y=40 - this player is ahead and to the right of the ball carrier. However, looking at the red defensive shape, there are multiple red defenders (D, E, R) clustered tightly around x=5-15, y=30-40. B appears to be marked or in congested space.\n\n**Opponent Shape:** \n- Multiple red defenders (D, E, R, O) are tightly packed in the left side of the field\n- The defending team has compressed the space where the attacking team is currently operating\n- There's a goalkeeper (G) positioned high up the field at approximately x=10, y=50\n\n**Shot Assessment:**\nFrom this position (x=10, y=35), this is roughly 25-30m from goal at an awkward angle. The space is congested with defenders. A shot here would be low-probability and likely blocked or easily saved.\n\n**The Key Issue:**\nBoth passing lanes (A and B) appear either poorly positioned or marked. However, looking more carefully at the run-up frames, the attacking team appears to be in a transition moment with the defense still organizing. The congestion on the left suggests the team needs to either:\n1. Move the ball wide to create space, or\n2. Play a more direct pass into a gap\n\n**Best Decision:**\nGiven the tight defensive shape and the lack of a clear, high-percentage shot opportunity, neither pass seems ideal. However, **B** is the more advanced option and represents the best chance to maintain attacking momentum into space beyond the immediate congestion, even though B isn't perfectly free.\n\nBetween a low-probability shot from 25m in a congested area versus advancing play to B:\n\n**ANSWER: B**"
+}

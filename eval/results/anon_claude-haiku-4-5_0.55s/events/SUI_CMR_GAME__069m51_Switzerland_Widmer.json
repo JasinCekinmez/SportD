@@ -1,0 +1,52 @@
+{
+  "uid": "SUI_CMR_GAME__069m51_Switzerland_Widmer",
+  "game": "SUI_CMR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "69:51",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0482,
+  "V_optimal": 0.0482,
+  "V_chance": 0.028,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0075,
+  "beat_player": true,
+  "margin": 0.0075,
+  "sd": 0.0133,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__069m51_Switzerland_Widmer_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__069m51_Switzerland_Widmer_anon_map.png"
+  },
+  "options": {
+    "A": 0.0181,
+    "B": 0.0156,
+    "C": 0.0176,
+    "D": 0.0407,
+    "SHOOT": 0.0482
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Defense\n\nLooking at the player map, the on-ball team (Blue, attacking left-to-right) has just advanced into the opponent's penalty area. The opponent (Red) has deployed defenders around the ball carrier:\n\n- **K** and **H** are tightly packed near the ball\n- **B** and **G** are low/deep, near the goal line\n- **J** and **M** appear to be central defenders\n- **F** is isolated wide/high up the field\n\n## Space & Passing Options\n\n**Pass to A**: A is relatively free in the middle-right area, but appears to be at a slight depth disadvantage. Not optimal.\n\n**Pass to B**: B is very deep, near the goal line on the left side of the box. This is a dangerous position—too deep and too far from goal to create an immediate scoring chance. High risk of losing possession.\n\n**Pass to C**: C appears blocked or covered, not a viable option.\n\n**Pass to D**: D is positioned centrally in a good area, but the sightline and receiving angle appear constrained given the central cluster of defenders.\n\n## The Shot\n\nThe ball carrier is **inside the penalty area** with a relatively clear sight line toward goal. While not in the absolute prime shooting zone, a shot here is:\n- Direct and immediate\n- Avoids the congestion of tight defenders around the ball\n- Creates an instant threat on goal\n- Cannot be intercepted or turned over mid-field\n\n## Decision\n\nGiven the congested passing lanes, the advanced position in the box, and the lack of a clearly free, dangerous receiving teammate, **shooting** is the highest-percentage play. It forces the goalkeeper to react immediately and creates the quickest path to goal.\n\nANSWER: SHOOT"
+}

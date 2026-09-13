@@ -1,0 +1,53 @@
+{
+  "uid": "NOR_PHI_GAME__096m24_Norway_Risa",
+  "game": "NOR_PHI_GAME",
+  "stratum": "high_vaep",
+  "minute": "96:24",
+  "answer": "A",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.033,
+  "V_optimal": 0.0882,
+  "V_chance": 0.0386,
+  "pct_of_optimal": 0.374,
+  "skill": -0.113,
+  "regret": 0.0552,
+  "human_regret": 0.0605,
+  "beat_player": true,
+  "margin": 0.0552,
+  "sd": 0.0233,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__096m24_Norway_Risa/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/NOR_PHI_GAME__096m24_Norway_Risa_masked.png",
+    "player_map": "eval/prepped_women/NOR_PHI_GAME__096m24_Norway_Risa_anon_map.png"
+  },
+  "options": {
+    "A": 0.033,
+    "B": 0.0196,
+    "C": 0.0245,
+    "D": 0.0882,
+    "SHOOT": 0.0277
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is at roughly (83, 16), attacking right toward goal at x=105. Let me read the situation.\n\nThe player is under heavy pressure: opponents F (78,15), G (82,22), I (89,17), and J (89,31), K (89,22) all clustered around and ahead. This is a crowded penalty area situation with defenders swarming.\n\nTeammates:\n- A (75, 31) — behind and to the left, well-marked area but open\n- B (82, 8) — down the flank, near opponents E (74,8) and H (84,10)\n- C (84, 21) — very close, but immediately surrounded by G, K, I — heavily covered\n- D (85, 43) — wide right, higher up, but with defenders J/K nearby\n\nLet me assess. A shot from (83,16) is possible but the angle is tight (off to the side of goal) and there's a wall of defenders (I, K, J) between the ball and the goal. Low percentage — likely blocked.\n\nC is closest but is completely boxed in by three red defenders; a pass there gives it away.\n\nB (82,8) is toward the byline area but has two opponents (E, H) right next to him — risky and doesn't advance the attack cleanly.\n\nD is the interesting option. D sits at (85,43) — a wider, higher position on the right. A pass out to D shifts the ball away from the congested central cluster into space. However D also has red J and K in the vicinity.\n\nA is safe and open — a clear passing lane back to (75,31), retaining possession to reset and switch the attack, avoiding the giveaway in the crowded box.\n\nGiven the instruction to not give the ball away cheaply while still helping score, forcing it into the C/shot congestion is low value. A is genuinely free and keeps possession alive to work a better angle.\n\nANSWER: A"
+}

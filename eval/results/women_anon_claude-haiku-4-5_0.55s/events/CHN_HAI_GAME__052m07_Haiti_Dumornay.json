@@ -1,0 +1,53 @@
+{
+  "uid": "CHN_HAI_GAME__052m07_Haiti_Dumornay",
+  "game": "CHN_HAI_GAME",
+  "stratum": "high_vaep",
+  "minute": "52:07",
+  "answer": "C",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.299,
+  "V_optimal": 0.2995,
+  "V_chance": 0.198,
+  "pct_of_optimal": 0.998,
+  "skill": 0.995,
+  "regret": 0.0005,
+  "human_regret": 0.0768,
+  "beat_player": true,
+  "margin": 0.0005,
+  "sd": 0.0911,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__052m07_Haiti_Dumornay/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_HAI_GAME__052m07_Haiti_Dumornay_masked.png",
+    "player_map": "eval/prepped_women/CHN_HAI_GAME__052m07_Haiti_Dumornay_anon_map.png"
+  },
+  "options": {
+    "D": 0.0493,
+    "C": 0.299,
+    "B": 0.1198,
+    "A": 0.2995,
+    "SHOOT": 0.2226
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation step by step.\n\n**Reading the Defense and Space:**\n\nFrom the player map, the on-ball player (gold star) is positioned around x=10, y=35 on the left wing, with the ball. The team is attacking right to left toward the goal at x=0.\n\n**Opponent Shape:**\nThe red opponents are clustered in a compact defensive block around the box, with defenders (E, F, H, I, J, K, L, M, D, C) forming a wall-like structure. They're positioned relatively deep and narrow.\n\n**Available Passing Options:**\n- **A** (blue, ~x=10, y=38): Very close to the ball carrier, slightly forward. Tightly marked by opponents.\n- **B** (blue, ~x=12, y=40): Also on the left side, in a similar congested area with opponents nearby.\n- **C** (blue, ~x=18, y=32): Moving into a more advanced position, but still in a crowded area with multiple red defenders nearby.\n- **D** (blue, ~x=20, y=34): Further up the pitch, also surrounded by defensive pressure.\n\n**Key Observations from the run-up frames:**\nThe sequence shows the team has possession on the left flank, but the opponents have organized a compact defensive shape. There's significant congestion on the left side where the ball currently is. However, looking at the field positioning, there appears to be developing space centrally and slightly more to the right as the attack progresses.\n\n**Analysis:**\n- A direct shot from this position (x~10, y~35) is too far from goal and well-blocked by the defensive structure.\n- A and B are too heavily pressed with limited space.\n- **C and D** are in more advanced positions. C appears to have more space to receive and operate, positioned to potentially cut inside or play a forward pass. D is even deeper into the danger zone.\n\nThe best option is **C** - he's advancing into a more dangerous area with slightly better separation from immediate defensive pressure, allowing him to receive and potentially create a shooting opportunity or dangerous cutback.\n\nANSWER: C"
+}

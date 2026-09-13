@@ -1,0 +1,52 @@
+{
+  "uid": "NED_ARG_GAME__118m36_Argentina_Lautaro",
+  "game": "NED_ARG_GAME",
+  "stratum": "low_vaep",
+  "minute": "118:36",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0082,
+  "V_optimal": 0.0811,
+  "V_chance": 0.0238,
+  "pct_of_optimal": 0.101,
+  "skill": -0.271,
+  "regret": 0.0729,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0724,
+  "sd": 0.0377,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ARG_GAME__118m36_Argentina_Lautaro_masked.png",
+    "player_map": "eval/prepped/NED_ARG_GAME__118m36_Argentina_Lautaro_anon_map.png"
+  },
+  "options": {
+    "C": -0.003,
+    "B": 0.0082,
+    "A": 0.0087,
+    "SHOOT": 0.0811
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball, marked by a gold star, is part of the team attacking from right to left. The team is denoted by blue circles (T), and their opponents are represented by red circles (O).\n\n2. **Analyzing the Player Map**: The map shows the positions of the players at the moment the decision is made. The gold star (player on the ball) is near the left edge of the frame, with several red circles (opponents) around them. The blue circles (teammates) are positioned more towards the center and slightly ahead.\n\n3. **Identifying Teammates and Opponents**: The teammates available for a pass are labeled A, B, and C. We need to assess their positions relative to the player on the ball and the opponents.\n\n4. **Assessing the Positions**:\n   - The player on the ball (gold star) is closely surrounded by opponents (red circles D, E, F, G, I, J).\n   - Teammate A is not visible on the map, suggesting they might be off-camera or not in a relevant position for a pass at this instant.\n   - Teammate B is positioned further up the field and appears to be relatively free, not directly marked by an opponent.\n   - Teammate C is also ahead but is being closely marked by an opponent (J).\n\n5. **Decision Making**:\n   - **PASS to A**: Not feasible as A is not visible or not in a relevant position.\n   - **PASS to B**: B is in a relatively free position and further up the field, making them a viable option for a pass. They are not directly marked, which could provide an opportunity for a significant advancement down the field.\n   - **PASS to C**: C is being closely marked by J, making this pass risky as it could be intercepted.\n   - **SHOOT**: The player on the ball is relatively close to the goal, but there are several opponents between them and the goal, including the goalkeeper. The angle and distance suggest a challenging shot.\n\n6. **Choosing the Best Option**: Given the positions and the context, passing to B appears to be the most sensible option. B is in a better position to advance the ball further or potentially create a scoring opportunity without being directly challenged by an opponent.\n\n7. **Conclusion**: The best action for the player on the ball is to pass to teammate B, as they are in a relatively free position and further up the field, offering a potential advantage.\n\nANSWER: B"
+}

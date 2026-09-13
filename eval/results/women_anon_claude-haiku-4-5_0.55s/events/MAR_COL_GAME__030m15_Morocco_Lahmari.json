@@ -1,0 +1,51 @@
+{
+  "uid": "MAR_COL_GAME__030m15_Morocco_Lahmari",
+  "game": "MAR_COL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "30:15",
+  "answer": "C",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0249,
+  "V_optimal": 0.0654,
+  "V_chance": 0.0411,
+  "pct_of_optimal": 0.381,
+  "skill": -0.668,
+  "regret": 0.0405,
+  "human_regret": 0.0061,
+  "beat_player": false,
+  "margin": 0.0061,
+  "sd": 0.0207,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/MAR_COL_GAME__030m15_Morocco_Lahmari/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__030m15_Morocco_Lahmari/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__030m15_Morocco_Lahmari/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__030m15_Morocco_Lahmari/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__030m15_Morocco_Lahmari/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__030m15_Morocco_Lahmari/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__030m15_Morocco_Lahmari/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__030m15_Morocco_Lahmari/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__030m15_Morocco_Lahmari_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__030m15_Morocco_Lahmari_anon_map.png"
+  },
+  "options": {
+    "A": 0.0149,
+    "B": 0.0654,
+    "C": 0.0249,
+    "SHOOT": 0.0593
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**READING THE DEFENSE AND POSITIONING:**\n\nFrom the player map, the on-ball player (gold star, marked as H) is at approximately x=52, y=31 - just outside the penalty area on the left side. He's facing a congested central defensive area with multiple red opponents (D, E, F, K, I, J, L) clustered around and in front of him.\n\n**AVAILABLE PASSING OPTIONS:**\n\n- **Player A** (top left, x≈5, y≈43): Far up the left wing, deep in their own half. This is a backwards or sideways pass - not a progression option.\n- **Player B** (bottom right, x≈90, y≈15): Far to the right, but appears to be in space on the opposite flank. Very far from goal.\n- **Player C** (top right, x≈90, y≈50): Also on the right, in an advanced position, roughly level with the goal line defensively but well-positioned.\n\n**ANALYZING THE SHOT:**\n\nThe player on the ball is roughly 15-17 yards from goal at a tight angle on the left side. The goalkeeper (visible in the goal) would likely have a clear line of sight. The approach angle is not ideal - this would be a low-percentage shot.\n\n**THE CRITICAL OBSERVATION:**\n\nLooking at the run-up frames and final position: Player C (blue circle, top right) has advanced into an attacking position on the right flank. The red defenders are all compressed in the central and left-central areas where the ball currently is. \n\nA pass to **Player C** moves the ball to an area with significantly less defensive pressure, in a more advanced position closer to goal, and with better shooting angles. This maintains possession in an attacking posture while transferring play to a less congested, more dangerous area.\n\n**Why not the alternatives:**\n- **Pass to A**: Backward progression, kills momentum\n- **Pass to B**: Flank position but deeper\n- **SHOOT**: Poor angle, tight space, well-defended, low conversion probability\n\nANSWER: C"
+}

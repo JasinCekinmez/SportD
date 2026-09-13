@@ -1,0 +1,43 @@
+{
+  "uid": "IRL_NGA_GAME__056m34_RepublicofIreland_Quinn",
+  "game": "IRL_NGA_GAME",
+  "stratum": "low_vaep",
+  "minute": "56:34",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0352,
+  "V_optimal": 0.1643,
+  "V_chance": 0.0751,
+  "pct_of_optimal": 0.214,
+  "skill": -0.447,
+  "regret": 0.1291,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0687,
+  "sd": 0.0565,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/IRL_NGA_GAME__056m34_RepublicofIreland_Quinn_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/IRL_NGA_GAME__056m34_RepublicofIreland_Quinn_masked.png",
+    "player_map": "eval/prepped_women/IRL_NGA_GAME__056m34_RepublicofIreland_Quinn_anon_map.png"
+  },
+  "options": {
+    "A": 0.0956,
+    "B": 0.0352,
+    "C": 0.0332,
+    "D": 0.0471,
+    "SHOOT": 0.1643
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very crowded penalty area. There are at least three red defenders (J, L, M) directly in the shooting lane towards the goal, and several others (K, G, H, I) close by. A shot from this position is highly likely to be blocked, leading to a cheap loss of possession.\n\nLet's evaluate the passing options:\n*   **PASS to A:** Player A is tightly marked by red defender K and L is also very close. A pass to A would be risky and likely intercepted.\n*   **PASS to B:** Player B is wide open on the right flank, outside the penalty area. A pass to B would move the ball out of the immediate congestion. While B is not in a direct scoring position, receiving the ball safely would allow them to look for a cross, drive towards the box, or recycle possession, maintaining the attack. This is the safest option to retain possession.\n*   **PASS to C:** Player C is in a very tight spot near the byline, with red defender F close by. An accurate pass would be difficult, and C's angle for a shot or effective cross is extremely acute.\n*   **PASS to D:** Player D is positioned well near the far post, but the passing lane is completely blocked by multiple red defenders (L, J, K, M). This would be a very high-risk pass through a wall of players, almost certainly intercepted.\n\nConsidering the objective to score soon without giving the ball away cheaply:\nA shot is unlikely to succeed due to the number of blocking defenders. Passes to A, C, and D are all high-risk, low-percentage plays that are likely to result in a cheap turnover. The only truly open teammate is B. While a pass to B moves the ball wider and potentially away from immediate goal threat, it guarantees possession retention in an attacking phase. From B's position, a cross could be delivered, or the ball could be worked back into a more central area. This option sets up a new, safer phase of attack, which ultimately has a higher probability of leading to a goal *soon* compared to a blocked shot or an intercepted pass in the current congested situation.\n\nANSWER: B"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "SEN_NED_GAME__064m40_Senegal_Dia",
+  "game": "SEN_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "64:40",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0165,
+  "V_optimal": 0.0546,
+  "V_chance": 0.0293,
+  "pct_of_optimal": 0.302,
+  "skill": -0.507,
+  "regret": 0.0381,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0242,
+  "sd": 0.0173,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "annotation_videos/SEN_NED_GAME/low_vaep/labeled_image/064m40_Senegal_Dia.png",
+    "player_map": "annotation_videos/SEN_NED_GAME/low_vaep/labeled_image/064m40_Senegal_Dia.png"
+  },
+  "options": {
+    "A": 0.0158,
+    "B": 0.0165,
+    "C": 0.0304,
+    "SHOOT": 0.0546
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (H, in orange) is on the right side of the penalty box, near the byline, with the goalkeeper (I) advanced and covering the near post.\n\nLet me read the situation:\n\n- The gold-dot player (H) has just driven into the box near the endline on the right.\n- The goalkeeper (I) has come off his line toward the near post, cutting off the shooting angle from a tight position.\n- Shooting from this angle, with the keeper set at the near post and a tight angle to the far post, is low-percentage and likely to be saved or blocked.\n- Teammate B is arriving centrally, just outside/inside the box, unmarked in a dangerous position at the top of the six-yard/penalty area — a perfect target for a cutback.\n- Teammates A and C are far out and less threatening; A is deep on the left edge, C is at the top of the box wide left.\n\nThe classic and highest-value play here is the cutback pull-back to the arriving runner. B is centrally positioned, facing goal, with space and defenders turned toward their own goal. A cutback to B gives a near-open shot from a central position, which is far more dangerous than H forcing a shot from the tight near-post angle where the keeper is already covering.\n\nShooting is low-percentage due to the angle and keeper positioning. Passing to A or C is backward and defensive. The cutback to B is the goal-scoring option.\n\nANSWER: B"
+}

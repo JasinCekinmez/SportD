@@ -1,0 +1,53 @@
+{
+  "uid": "CHN_ENG_GAME__085m15_England_Daly",
+  "game": "CHN_ENG_GAME",
+  "stratum": "medium_vaep",
+  "minute": "85:15",
+  "answer": "E",
+  "astar": "B",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 10,
+  "V_model": 0.0229,
+  "V_optimal": 0.0329,
+  "V_chance": 0.0127,
+  "pct_of_optimal": 0.696,
+  "skill": 0.505,
+  "regret": 0.01,
+  "human_regret": 0.0168,
+  "beat_player": true,
+  "margin": 0.0078,
+  "sd": 0.0101,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_ENG_GAME__085m15_England_Daly/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__085m15_England_Daly/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__085m15_England_Daly/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__085m15_England_Daly/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_ENG_GAME__085m15_England_Daly_masked.png",
+    "player_map": "eval/prepped_women/CHN_ENG_GAME__085m15_England_Daly_anon_map.png"
+  },
+  "options": {
+    "I": 0.0069,
+    "H": -0.0003,
+    "G": 0.0053,
+    "F": 0.0041,
+    "E": 0.0229,
+    "D": 0.025,
+    "C": 0.0094,
+    "B": 0.0329,
+    "A": 0.0178,
+    "SHOOT": 0.0031
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G, H, I.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Moment\n\nFrom the run-up frames, I can see:\n- The blue team (attacking left) has possession with player P on the ball\n- The defense is relatively compact in the central area\n- Red defenders (L, M, I, K) are positioned across the pitch\n- Blue attackers are making runs into deeper positions\n\n## Current Situation (Final Frame & Map)\n\n**Player P on the ball** is positioned just outside the box at approximately (50m, 15m), having drifted slightly right of center.\n\n**Defensive shape:**\n- Red has defenders L, M, I deep and relatively spread\n- The central area is congested with R and O positioned to block direct runs\n- K is advanced but on the left side\n\n**Blue attacking options:**\n\n1. **H** (60m, 42m) - positioned on the right wing in space. Not immediately threatening, further from goal.\n\n2. **I** (65m, 30m) - central, deeper, but in a withdrawn position. Limited immediate threat.\n\n3. **C** (45m, 45m) - left side, advanced, in a reasonable attacking position.\n\n4. **E** (48m, 33m) - central-left, in dangerous territory between the lines.\n\n5. **B** (33m, 34m) - left side, deeper, not as dangerous as E.\n\n6. **A** (30m, 26m) - left side, deepest, not threatening.\n\n7. **D** (44m, 24m) - central but deep.\n\n8. **G** (56m, 15m) - right flank, similar horizontal positioning to P, not helpful.\n\n9. **F** - off camera/not visible as viable option\n\n**SHOOT consideration:** P is approximately 50m from goal at a wide angle. This is not a high-quality shooting opportunity.\n\n## Decision\n\n**E** is the key pass. He's positioned between the lines in a dangerous central area at (48m, 33m), only 2-3 meters away horizontally and slightly above P. A quick pass to E puts the ball in a threatening position where he can either:\n- Strike immediately\n- Thread through to runners beyond\n- Create from an advanced midfield position\n\nThis is better than:\n- Shooting from distance (low xG from P's position)\n- Passing to peripheral players like A, B, or H\n- Playing backward to D or deeper options\n\nE receives the ball in a dynamic attacking position without defensive pressure directly on him in that instant.\n\nANSWER: E"
+}

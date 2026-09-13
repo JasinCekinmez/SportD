@@ -1,0 +1,43 @@
+{
+  "uid": "KOR_GHA_GAME__027m24_Ghana_Salisu",
+  "game": "KOR_GHA_GAME",
+  "stratum": "high_vaep",
+  "minute": "27:24",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0721,
+  "V_optimal": 0.0944,
+  "V_chance": 0.0582,
+  "pct_of_optimal": 0.764,
+  "skill": 0.385,
+  "regret": 0.0223,
+  "human_regret": 0.0559,
+  "beat_player": true,
+  "margin": 0.0199,
+  "sd": 0.0279,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/KOR_GHA_GAME__027m24_Ghana_Salisu_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__027m24_Ghana_Salisu_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__027m24_Ghana_Salisu_anon_map.png"
+  },
+  "options": {
+    "E": 0.0113,
+    "D": 0.0721,
+    "C": 0.0745,
+    "B": 0.0385,
+    "SHOOT": 0.0944
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold Star / A) is facing a very dense wall of opponent defenders (F, G, I, J, K, L) directly in front of the goal. A direct shot from this position has an extremely low probability of success and is highly likely to be blocked, leading to a loss of possession.\n\nLet's evaluate the passing options:\n*   **PASS to B:** Teammate B is positioned dangerously close to the goal, but he is clearly in an offside position relative to the last defenders (F, G) and the ball's position. A pass to B would result in an immediate offside call, giving the ball away cheaply.\n*   **PASS to C:** Teammate C is behind player A and further from the goal. A pass to C would be a backward pass, offering no immediate attacking threat and moving the ball away from goal.\n*   **PASS to D:** Teammate D is positioned outside the penalty area, to the left flank. He is completely unmarked and has significant space to receive the ball. A pass to D would pull the ball away from the congested central area, allowing the team to maintain possession and build a new attack, potentially leading to a cross or a shot from a better angle.\n*   **PASS to E:** Teammate E is also positioned outside the penalty area, to the right flank. Similar to D, he is unmarked and has space. A pass to E would also maintain possession and open up the field.\n\nComparing D and E: Both D and E are good options to recycle possession and create a new attacking phase. However, D is slightly closer to player A, making the pass marginally shorter and potentially more accurate. D is also on the left attacking flank, which can open up the left wing for a cross or a drive towards the goal. Given the congestion, moving the ball wide to an unmarked player is the best strategy to retain possession and create a more promising scoring opportunity than a speculative shot.\n\nTherefore, passing to D is the best option as it maintains possession, avoids the defensive wall, and allows the team to develop an attack from a less congested area.\n\nANSWER: D"
+}

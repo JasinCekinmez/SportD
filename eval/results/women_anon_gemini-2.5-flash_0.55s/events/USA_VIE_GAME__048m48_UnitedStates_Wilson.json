@@ -1,0 +1,43 @@
+{
+  "uid": "USA_VIE_GAME__048m48_UnitedStates_Wilson",
+  "game": "USA_VIE_GAME",
+  "stratum": "high_vaep",
+  "minute": "48:48",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0539,
+  "V_optimal": 0.0539,
+  "V_chance": 0.0215,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0356,
+  "beat_player": true,
+  "margin": 0.0356,
+  "sd": 0.0152,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/USA_VIE_GAME__048m48_UnitedStates_Wilson_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/USA_VIE_GAME__048m48_UnitedStates_Wilson_masked.png",
+    "player_map": "eval/prepped_women/USA_VIE_GAME__048m48_UnitedStates_Wilson_anon_map.png"
+  },
+  "options": {
+    "A": 0.007,
+    "B": 0.0141,
+    "C": 0.0183,
+    "D": 0.0143,
+    "SHOOT": 0.0539
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a prime shooting position, just inside the penalty area and slightly to the right of the center. A red opponent (F) is closing down rapidly from her left, indicating that she needs to act quickly before the shooting lane is fully blocked.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The player is in a direct line to the goal, albeit with a defender closing. A quick, powerful shot could beat the closing defender and challenge the goalkeeper. This is a high-percentage scoring zone in football. The angle is good enough for a shot on target.\n\n2.  **PASS to A:** Player A is wide on the left, outside the penalty area. A pass to A would move the ball away from the goal, requiring A to then either cross or dribble in and shoot from a wider angle. This is less direct than shooting from the current position.\n\n3.  **PASS to B:** Player B is central but just outside the penalty area. He is also being marked by H. A pass to B would be a cutback, taking away attacking momentum and giving the defense more time to reset.\n\n4.  **PASS to C:** Player C is inside the box, to the left, but is being tightly marked by G, who is positioned between C and the goal. A pass to C would likely be intercepted or C would struggle to turn and shoot under such close marking.\n\n5.  **PASS to D:** Player D is deeper inside the penalty area, to the right, but is also tightly marked by K. A through ball to D would be risky and likely intercepted by K or the goalkeeper.\n\nConsidering the immediate pressure and the player's excellent position, a shot is the most decisive action. The window for a shot is closing, but it's still open. A well-executed shot has a higher chance of scoring or forcing a save leading to a rebound than any of the pass options, which either move the ball away from goal or pass to tightly marked teammates.\n\nANSWER: SHOOT"
+}

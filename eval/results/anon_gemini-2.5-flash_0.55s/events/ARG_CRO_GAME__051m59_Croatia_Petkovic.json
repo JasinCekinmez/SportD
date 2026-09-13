@@ -1,0 +1,43 @@
+{
+  "uid": "ARG_CRO_GAME__051m59_Croatia_Petković",
+  "game": "ARG_CRO_GAME",
+  "stratum": "high_vaep",
+  "minute": "51:59",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0353,
+  "V_optimal": 0.0885,
+  "V_chance": 0.0408,
+  "pct_of_optimal": 0.399,
+  "skill": -0.115,
+  "regret": 0.0532,
+  "human_regret": 0.0486,
+  "beat_player": false,
+  "margin": 0.0453,
+  "sd": 0.0234,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ARG_CRO_GAME__051m59_Croatia_Petkovic_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ARG_CRO_GAME__051m59_Croatia_Petkovic_masked.png",
+    "player_map": "eval/prepped/ARG_CRO_GAME__051m59_Croatia_Petković_anon_map.png"
+  },
+  "options": {
+    "D": 0.0431,
+    "C": 0.0187,
+    "B": 0.0184,
+    "A": 0.0353,
+    "SHOOT": 0.0885
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is under immediate pressure from two defenders, H and I, just inside the penalty area. Defender H is directly in his shooting lane, making a shot from his current position very likely to be blocked.\n\nLet's evaluate the options:\n\n*   **SHOOT:** The player is in a dangerous area, but defender H is perfectly positioned to block a direct shot. Attempting a shot here would likely result in the ball being blocked or diverted, wasting the attacking opportunity.\n*   **PASS to A:** Teammate A is positioned slightly ahead and to the left of the gold star, almost at the 6-yard box line and very central. While defender G is nearby, A appears to have enough space to receive a quick, short pass and get a shot off before G can fully close him down. This pass would bypass the immediate defender H and put A in a more central and dangerous position, closer to the goal, with a better angle for a shot.\n*   **PASS to B:** Teammate B is much further back and to the right, outside the box. A pass to B would relieve pressure but would move the ball away from the goal and significantly reduce the immediate scoring threat. This is a safe option but not the best for scoring soon.\n*   **PASS to C:** Teammate C is wide on the left side of the box. The pass would be longer and across the face of the goal, increasing the risk of interception by defenders (K, D, J, M, L). Even if C receives the ball, his angle to goal is less direct than A's, and he would likely need to take another touch or attempt a cross, which is less direct than a central shot.\n*   **PASS to D:** Teammate D is closely marked by defender J and also has M in the vicinity. D is not in a position to receive the ball and immediately create a scoring chance.\n\nConsidering the immediate pressure and the defensive block, the best option is to play a quick, short pass to Teammate A. A is in a prime central position, closer to goal, and has a better immediate shooting opportunity once he receives the ball past the initial defender. This maximizes the chance of scoring quickly without giving the ball away cheaply.\n\nANSWER: A"
+}

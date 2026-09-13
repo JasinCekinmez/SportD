@@ -1,0 +1,43 @@
+{
+  "uid": "ZAM_JPN_GAME__041m35_Japan_Fujino",
+  "game": "ZAM_JPN_GAME",
+  "stratum": "low_vaep",
+  "minute": "41:35",
+  "answer": "A",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0072,
+  "V_optimal": 0.073,
+  "V_chance": 0.0091,
+  "pct_of_optimal": 0.099,
+  "skill": -0.03,
+  "regret": 0.0658,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0604,
+  "sd": 0.0239,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ZAM_JPN_GAME__041m35_Japan_Fujino_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ZAM_JPN_GAME__041m35_Japan_Fujino_masked.png",
+    "player_map": "eval/prepped_women/ZAM_JPN_GAME__041m35_Japan_Fujino_anon_map.png"
+  },
+  "options": {
+    "D": 0.0096,
+    "C": 0.0071,
+    "B": 0.0126,
+    "A": 0.0072,
+    "SHOOT": 0.0091
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Japan's number 15, on the right wing) should deliver a cross into the penalty area to teammate **A**, who is making a well-timed, dangerous run through the center of the box. \n\n**A** has managed to get on the blind side of her defender and is sprinting towards the goal, creating a high-value opportunity to meet a cross first-time. Passing to **B** or **D** is less effective as they are closely marked and in less threatening positions, while **C** is trailing further back.\n\nANSWER: A"
+}

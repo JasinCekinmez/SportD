@@ -1,0 +1,52 @@
+{
+  "uid": "COL_KOR_GAME__080m31_Colombia_Alegría",
+  "game": "COL_KOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "80:31",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.082,
+  "V_optimal": 0.082,
+  "V_chance": 0.0381,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0471,
+  "sd": 0.0294,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__080m31_Colombia_Alegria/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/COL_KOR_GAME__080m31_Colombia_Alegria_masked.png",
+    "player_map": "eval/prepped_women/COL_KOR_GAME__080m31_Colombia_Alegría_anon_map.png"
+  },
+  "options": {
+    "A": 0.0187,
+    "B": 0.0166,
+    "C": 0.0349,
+    "SHOOT": 0.082
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a tight, congested area near the penalty area, surrounded by multiple defenders (red circles). The defensive shape is compact and well-organized, with players positioned to cut off passing lanes and block shots. The immediate options are limited and risky.\n\nPassing to A or B is problematic. Both are positioned very close to the goal line and are under direct pressure from defenders. A is almost directly in front of the goalkeeper, making a pass there a high-risk, low-reward option that would likely be intercepted or blocked. B is slightly further out but still in a crowded zone, with defenders closing in. Neither pass creates a clear, safe channel to a teammate who can exploit space.\n\nPassing to C is the most viable option among the passes. C is positioned further back and to the side, away from the immediate defensive pressure. This creates a better passing lane and allows C to receive the ball in a more comfortable position to either shoot or make a subsequent pass. C is also the only teammate who is not immediately surrounded by defenders, offering a chance to break the defensive line.\n\nHowever, the best option is to SHOOT. The player on the ball is in a position where a well-placed shot has a high probability of scoring. The goalkeeper is positioned centrally, but the angle and proximity to the goal mean that a shot to the near post or a low drive into the bottom corner is likely to beat the keeper. The defenders are too close to intercept a pass, and even if C receives the ball, the defensive shape is too compact to create a clear opportunity. A shot now exploits the momentary lapse in defensive organization and maximizes the chance of scoring before the defense can reorganize.\n\nANSWER: SHOOT"
+}

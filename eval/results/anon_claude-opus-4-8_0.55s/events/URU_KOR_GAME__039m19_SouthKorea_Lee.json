@@ -1,0 +1,53 @@
+{
+  "uid": "URU_KOR_GAME__039m19_SouthKorea_Lee",
+  "game": "URU_KOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "39:19",
+  "answer": "B",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0143,
+  "V_optimal": 0.0522,
+  "V_chance": 0.0268,
+  "pct_of_optimal": 0.274,
+  "skill": -0.491,
+  "regret": 0.0379,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0161,
+  "sd": 0.0168,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/URU_KOR_GAME__039m19_SouthKorea_Lee/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__039m19_SouthKorea_Lee/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__039m19_SouthKorea_Lee/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__039m19_SouthKorea_Lee/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__039m19_SouthKorea_Lee/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__039m19_SouthKorea_Lee/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__039m19_SouthKorea_Lee/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__039m19_SouthKorea_Lee/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__039m19_SouthKorea_Lee/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/URU_KOR_GAME__039m19_SouthKorea_Lee_masked.png",
+    "player_map": "eval/prepped/URU_KOR_GAME__039m19_SouthKorea_Lee_anon_map.png"
+  },
+  "options": {
+    "D": 0.0128,
+    "C": 0.0185,
+    "B": 0.0143,
+    "A": 0.0522,
+    "SHOOT": 0.0361
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this situation carefully.\n\n**Reading the situation:**\nThe gold star player is on the ball just outside/inside the left edge of the penalty area (from the top-down view, x≈15, y≈50), attacking right to left toward the goal at x=0. This is a very advanced, dangerous position near the byline area.\n\n**The defensive shape:**\n- Red opponents F and I are right next to the ball carrier (immediate pressure)\n- Red E is deep near the goal line (x≈2)\n- Red H, G, J are clustered around the penalty spot area\n- Red K is behind/wide\n\n**Teammates:**\n- A (blue) is very close, at x≈12, y≈43 - just ahead and slightly central, but surrounded by red (E, H nearby)\n- B/C are overlapping at x≈17, y≈36 - central, in traffic\n- D is far back at x≈27, y≈58 - deep support, safe but not threatening\n\n**Analysis:**\nThe ball carrier is in a great position near the goal but is being closely pressed by F and I. A shot from this angle (x≈15, near the byline) would be very tight - the goalkeeper (Red at goal) and the angle make a direct shot low-percentage.\n\nTeammate A is closest to goal and central, but is tightly surrounded by defenders E and H - a pass there would likely be intercepted or immediately pressured.\n\nB/C are in central positions around the penalty spot - a cutback pass to that zone is the classic dangerous play. From the final frames, the ball carrier has beaten defenders down the left and a cutback into the central area where a teammate is arriving is high-value. B/C sit right in the prime shooting zone.\n\nGiven the tight angle for a shot and the crowded position of A, the cutback to the central penalty-spot area (B/C) is the highest-value option - it finds a teammate in the best shooting position facing goal.\n\nANSWER: B"
+}

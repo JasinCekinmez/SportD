@@ -1,0 +1,51 @@
+{
+  "uid": "POR_URU_GAME__057m25_Uruguay_Gómez",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "57:25",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0201,
+  "V_optimal": 0.1263,
+  "V_chance": 0.0532,
+  "pct_of_optimal": 0.159,
+  "skill": -0.452,
+  "regret": 0.1062,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1061,
+  "sd": 0.0549,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__057m25_Uruguay_Gomez_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__057m25_Uruguay_Gómez_anon_map.png"
+  },
+  "options": {
+    "B": 0.0201,
+    "A": 0.0131,
+    "SHOOT": 0.1263
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this situation carefully.\n\n**Reading the map:**\n- The gold star (on-ball player) is deep in the attacking third at roughly x=15, y=33, surrounded by red opponents.\n- The player is heavily pressured: D is right beside him (x=13, y=31), E is just below (x=16, y=25), C is to the left (x=4, y=33), H is ahead-right (x=25, y=35), and F/G are above.\n- Teammate A is up at x=18, y=58 — a wide/high position, but marked closely by G and F nearby.\n- Teammate B is behind/beside at x=31, y=31 — deeper (further from goal, back toward midfield), and appears to have space around him. H is the nearest red to B but there's separation.\n\n**Assessing the situation:**\nThe star is surrounded by four to five opponents in a very congested area near his own attacking penalty box corner. Trying to hold or dribble here is high-risk — a giveaway in this zone hands the opponent a dangerous transition.\n\n- **Shooting** is not viable: the player is at x=15, far from the opponent's goal (which is at x=105). Wrong end entirely for a shot on THIS team's target.\n- **Passing to A**: A is advanced but tightly bracketed by G and F. A pass there is contested and risky given the traffic — could be intercepted.\n- **Passing to B**: B is behind the play with clear separation from defenders. This is the safe outlet to escape the press, retain possession, and let the team reset/switch the attack.\n\nThe overriding priority here is escaping a crowded, dangerous area cleanly. B is the secure ball — an open teammate with space to receive and time to look up.\n\nANSWER: B"
+}

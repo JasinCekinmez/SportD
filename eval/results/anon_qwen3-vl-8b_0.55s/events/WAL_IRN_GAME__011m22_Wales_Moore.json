@@ -1,0 +1,52 @@
+{
+  "uid": "WAL_IRN_GAME__011m22_Wales_Moore",
+  "game": "WAL_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "11:22",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0524,
+  "V_optimal": 0.1773,
+  "V_chance": 0.0497,
+  "pct_of_optimal": 0.296,
+  "skill": 0.021,
+  "regret": 0.1249,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1249,
+  "sd": 0.0703,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__011m22_Wales_Moore_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__011m22_Wales_Moore_anon_map.png"
+  },
+  "options": {
+    "A": 0.0106,
+    "B": 0.0159,
+    "C": 0.0146,
+    "D": 0.0272,
+    "E": 0.0524,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, player M) is in a very tight, crowded area just outside the penalty box. The opposition defence is compact and well-organized, with multiple players (red circles G, H, I, J, K, L, N) forming a wall that blocks direct passing lanes and the goalmouth. The space is minimal, and any pass would likely be intercepted or result in a turnover.\n\nLooking at the player map, the only viable passing options are players A, B, C, D, and E. However, their positions are not ideal:\n\n- Player A is deep and far from the goal, making a pass to him a long, risky throw that would likely be intercepted.\n- Player B is positioned centrally but is surrounded by defenders (H, I, J, K, L) and is not in a clear channel to receive the ball.\n- Player C is in a similar position to B, also surrounded and not an option for a quick, safe pass.\n- Player D is slightly more advanced but is still boxed in by defenders G, H, and I, and is not in a position to create a clear scoring opportunity.\n- Player E is the only teammate who is relatively isolated and has space to receive the ball. He is positioned in the center of the penalty area, directly in front of the goal, and is not immediately covered by defenders. He is the only player who can take a shot or make a simple pass into the net.\n\nA shot from player M's position is not advisable. The goalkeeper is in position, and the angle is too tight for a powerful, accurate shot. A shot would likely be blocked or saved.\n\nThe best option is to pass to player E. This pass is the most direct and efficient way to score. Player E is in a position to either score himself or immediately pass to a teammate in a better position. This pass avoids the risk of a turnover and creates a clear scoring opportunity.\n\nANSWER: E"
+}

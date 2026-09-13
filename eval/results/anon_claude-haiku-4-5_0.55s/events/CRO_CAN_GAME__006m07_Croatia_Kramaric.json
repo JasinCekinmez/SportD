@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_CAN_GAME__006m07_Croatia_Kramarić",
+  "game": "CRO_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "6:07",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0134,
+  "V_optimal": 0.0482,
+  "V_chance": 0.0246,
+  "pct_of_optimal": 0.278,
+  "skill": -0.475,
+  "regret": 0.0348,
+  "human_regret": 0.0348,
+  "beat_player": false,
+  "margin": 0.0282,
+  "sd": 0.0131,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__006m07_Croatia_Kramaric_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__006m07_Croatia_Kramarić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0134,
+    "B": 0.0168,
+    "C": 0.02,
+    "SHOOT": 0.0482
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation systematically.\n\n**Reading the Defense and Space:**\n\nFrom the player map, the on-ball team (Blue) is attacking left to right toward x=105. The player with the ball (gold star) is in the right side of the attacking half, approximately at x=100, y=17.\n\n**Positioning Analysis:**\n\n- **Opponent (Red) players:** E, F, I, J, L are clustered around the box in a defensive shape. D is deeper. H appears to be a goalkeeper position.\n- **Teammate (Blue) options:**\n  - **A**: Located at approximately x=90, y=23 - slightly deeper and to the left, closer to the ball but not in an immediate shooting lane\n  - **B**: Located at approximately x=97, y=37 - positioned higher up the field, well away from immediate danger\n  - **C**: Located at approximately x=103, y=38 - furthest from goal, positioned wide/high\n\n**Shot Assessment:**\n\nThe ball carrier is at approximately x=100, y=17, which is very close to the byline on the right side. The shooting angle is extremely tight - nearly perpendicular to goal. The goalkeeper (H) at x=92, y=20 is well-positioned. A shot from this position would likely:\n- Go wide or be easily saved\n- Have very poor conversion probability given the acute angle\n\n**Pass Assessment:**\n\n- **Pass to A**: A is in a deeper, more central position. While not in an ideal shooting position themselves, A would be closer to goal and in a better geometric position to create a chance or shoot. This maintains attacking momentum.\n- **Pass to B or C**: Both are too far from goal and would move the ball away from the danger area rather than toward it.\n\n**Decision:**\n\nThe player is too tight to the byline with an extremely poor shooting angle. The goalkeeper is well-positioned. Passing to **A** moves the ball to a teammate who is closer to goal, more centrally positioned, and can either take a better shot or create for others. This is the highest-probability route to a goal-scoring opportunity.\n\nANSWER: A"
+}

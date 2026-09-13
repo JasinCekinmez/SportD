@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_GER_GAME__064m26_Spain_Willemsen",
+  "game": "ESP_GER_GAME",
+  "stratum": "low_vaep",
+  "minute": "64:26",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1011,
+  "V_optimal": 0.1011,
+  "V_chance": 0.0437,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0558,
+  "sd": 0.0347,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ESP_GER_GAME__064m26_Spain_Willemsen_masked.png",
+    "player_map": "eval/prepped/ESP_GER_GAME__064m26_Spain_Willemsen_anon_map.png"
+  },
+  "options": {
+    "A": 0.0286,
+    "B": 0.0204,
+    "C": 0.0452,
+    "D": 0.023,
+    "SHOOT": 0.1011
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a high-pressing, narrow corridor near the opponent's penalty area. The defensive line is compact and well-organized, with multiple red circles (opponents) tightly packed and closing in. The immediate options for passing are A, B, C, and D.\n\n- **Pass to A**: A is positioned very wide on the left flank, outside the penalty box. While A is a teammate, passing to A would require a long, risky diagonal ball that would likely be intercepted by the nearest defender (J or H) or leave the ball in a dangerous position for the attacker. It does not create a clear scoring opportunity.\n- **Pass to B**: B is positioned centrally but slightly behind the defensive line, near the penalty spot. However, B is surrounded by defenders (E, F, G, H, I, J) and is not in a clear passing lane. The pass would be under immense pressure and likely intercepted.\n- **Pass to C**: C is positioned centrally, just inside the penalty area, but is immediately surrounded by multiple defenders (E, F, G, H, I, J). C is not a safe or effective target, and the pass would be easily blocked or intercepted.\n- **Pass to D**: D is positioned centrally, just inside the penalty area, but is immediately surrounded by multiple defenders (E, F, G, H, I, J). D is not a safe or effective target, and the pass would be easily blocked or intercepted.\n\n**SHOOT**: The player on the ball is positioned in a good shooting position, with the goal in front of him. The goalkeeper is positioned centrally, but the player on the ball has a clear line of sight to the goal. The shot would be a high-percentage chance to score. The defenders are not in a position to block the shot, and the goalkeeper is not in a position to save the shot.\n\nThe best option is to **SHOOT**. The shot is a high-percentage chance to score, and it is the only option that creates a clear scoring opportunity. The pass options are all risky and unlikely to create a clear scoring opportunity.\n\nANSWER: SHOOT"
+}

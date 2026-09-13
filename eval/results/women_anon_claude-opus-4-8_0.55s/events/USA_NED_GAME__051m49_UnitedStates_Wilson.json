@@ -1,0 +1,53 @@
+{
+  "uid": "USA_NED_GAME__051m49_UnitedStates_Wilson",
+  "game": "USA_NED_GAME",
+  "stratum": "high_vaep",
+  "minute": "51:49",
+  "answer": "D",
+  "astar": "A",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 6,
+  "V_model": 0.1108,
+  "V_optimal": 0.2227,
+  "V_chance": 0.1674,
+  "pct_of_optimal": 0.498,
+  "skill": -1.024,
+  "regret": 0.1119,
+  "human_regret": 0.0858,
+  "beat_player": false,
+  "margin": 0.0052,
+  "sd": 0.0498,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__051m49_UnitedStates_Wilson/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__051m49_UnitedStates_Wilson/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__051m49_UnitedStates_Wilson/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__051m49_UnitedStates_Wilson/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__051m49_UnitedStates_Wilson/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__051m49_UnitedStates_Wilson/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__051m49_UnitedStates_Wilson/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__051m49_UnitedStates_Wilson/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__051m49_UnitedStates_Wilson_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__051m49_UnitedStates_Wilson_anon_map.png"
+  },
+  "options": {
+    "A": 0.2227,
+    "B": 0.2175,
+    "C": 0.1369,
+    "D": 0.1108,
+    "E": 0.2162,
+    "SHOOT": 0.1003
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation in the box.\n\n**Reading the defence:**\nThe gold star (player on ball, #10) is at roughly x=88, y=32, just inside the top of the penalty area, surrounded by orange defenders. There's heavy congestion - defenders G, H, J, I are immediately around the ball carrier, with more (K, M, N) covering the goal side.\n\n**Available teammates:**\n- **A** - deep at x=88, y=21, wide but well behind, not a threatening position\n- **B** - at x=87, y=50, wide left/high, no immediate danger\n- **C** - at x=92, y=37, inside the box, closer to goal, marked by H but slightly ahead\n- **D** - at x=93, y=25, inside the box on the far side, near defender L\n- **E** - at x=95, y=42, deepest into the box, near the penalty spot area\n\n**Assessing the options:**\nA shot from the gold star position isn't clean - defenders G/J/I are right in front, likely to block. Too much traffic.\n\nPassing backward to A or B kills the momentum without creating danger.\n\n**C** is advanced and slightly goal-side, near the box, but tightly covered by H.\n\n**D** is in a dangerous central-goal position at x=93, but has defender L nearby.\n\n**E** is furthest forward at x=95, y=42, in a pocket. Looking at the frames, E (white shirt) appears relatively less pressured on the right side of the box, offering a better shooting angle after receiving.\n\nGiven the congestion directly ahead, threading a pass to **D**, who is in a central penetrating position closest to goal with a chance to shoot, is the highest-value option - it splits the defence and gets a shot from a better spot.\n\nANSWER: D"
+}

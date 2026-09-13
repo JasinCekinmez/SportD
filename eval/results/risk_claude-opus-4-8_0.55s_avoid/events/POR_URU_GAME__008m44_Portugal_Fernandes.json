@@ -1,0 +1,53 @@
+{
+  "uid": "POR_URU_GAME__008m44_Portugal_Fernandes",
+  "game": "POR_URU_GAME",
+  "stratum": "high_vaep",
+  "minute": "8:44",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0433,
+  "V_optimal": 0.0433,
+  "V_chance": 0.0153,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0331,
+  "beat_player": true,
+  "margin": 0.0324,
+  "sd": 0.0131,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__008m44_Portugal_Fernandes_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__008m44_Portugal_Fernandes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0033,
+    "B": 0.0087,
+    "C": 0.0101,
+    "D": 0.0109,
+    "SHOOT": 0.0433
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment carefully.\n\n**Reading the situation:**\n- The gold star (ball carrier) is at roughly x=83, y=39, just outside the top of the penalty arc, driving into the box attacking left-to-right toward the goal at x=105.\n- The player is surrounded by a cluster of red defenders: L, D, G, J, K to his right/ahead, F and I just below, H behind. This is a very congested central area.\n- Teammate options: A (far back at x=71, y=57), B (midfield at x=71, y=44), C and D are listed but D on the map is red-colored near the defenders — wait, D appears blue (labeled teammate) but sits at x=88, y=46 surrounded by red L, J.\n\n**Evaluating options:**\n- The ball carrier has advanced into a shooting/dangerous position. Looking at the final frames, he's driven to the edge of the box with the goal visible and the keeper on his line.\n- A and B are both trailing/lateral — passing to them would be a safe retention ball but kills the momentum of the attack, and D is heavily surrounded by defenders (risky).\n- However, the run-up frames show the ball carrier consistently attacking downhill into space, and in the final frames a shooting lane appears to open as defenders are slightly split.\n\n**The decision:**\nThe player is inside a crowded box with multiple defenders converging. A pass to D is too risky (D is smothered by L and J). A/B are safe but backward. Given the carrier has reached a central position near the penalty spot area with the keeper visible and defenders committed but not blocking cleanly, the highest-value action that both threatens goal and doesn't cheaply give the ball to a surrounded teammate is to take the shot — this is exactly the kind of edge-of-box arriving-run finish that this build-up (a solo drive through the middle) was designed to produce.\n\nGiven the congestion means any pass risks interception, and the carrier has a lane to goal, shooting is justified.\n\nANSWER: SHOOT"
+}

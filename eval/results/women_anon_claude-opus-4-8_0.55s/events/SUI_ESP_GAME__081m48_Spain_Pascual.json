@@ -1,0 +1,51 @@
+{
+  "uid": "SUI_ESP_GAME__081m48_Spain_Pascual",
+  "game": "SUI_ESP_GAME",
+  "stratum": "high_vaep",
+  "minute": "81:48",
+  "answer": "E",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 7,
+  "V_model": 0.0252,
+  "V_optimal": 0.0686,
+  "V_chance": 0.0354,
+  "pct_of_optimal": 0.367,
+  "skill": -0.307,
+  "regret": 0.0434,
+  "human_regret": 0.0406,
+  "beat_player": false,
+  "margin": 0.0248,
+  "sd": 0.0154,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_ESP_GAME__081m48_Spain_Pascual/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__081m48_Spain_Pascual/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__081m48_Spain_Pascual/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__081m48_Spain_Pascual/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__081m48_Spain_Pascual/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__081m48_Spain_Pascual_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__081m48_Spain_Pascual_anon_map.png"
+  },
+  "options": {
+    "F": 0.0155,
+    "E": 0.0252,
+    "D": 0.0438,
+    "C": 0.0258,
+    "B": 0.0409,
+    "A": 0.0686,
+    "SHOOT": 0.028
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=15, y=17 — inside the box on the left flank, but surrounded by red defenders (I, M, K, N right around him, O behind).\n\nLet me assess the options:\n\n- **SHOOT:** The angle is tight (near the byline area, y=17 in a wide-ish position), and there's traffic (O, M) plus the goalkeeper. Low percentage with defenders closing.\n\n- **A (x=7, y=17):** Deeper and wider, marked by defender I nearby, closer to the byline with a worse angle. Not a clear improvement.\n\n- **B (x=12, y=28):** Near the penalty spot area but surrounded by reds (H, K, J). Congested.\n\n- **C (x=13, y=39):** Up near the top of the box, but red J and L are around; a pass there travels across traffic.\n\n- **E (x=20, y=15):** Just behind/lateral, an outlet but not a scoring threat immediately, and doesn't advance.\n\n- **F (x=29, y=9):** Wide and deep, safe outlet but slows the attack.\n\nThe critical read: the star is in a crowded spot with a poor shooting angle. Looking at the map, the most dangerous space is centrally around the penalty spot. Teammate B is central but heavily marked. However, the cleanest, most progressive option that keeps possession while opening a better angle is to lay it to a supporting teammate. E is the safest immediate support to recycle and shift the defence, but it's not incisive.\n\nGiven the congestion around the star and that a shot from this angle through bodies is unlikely to score, the best value is a controlled ball to a supporting teammate who can reset the attack. E is unmarked and offers a clean angle to switch or drive centrally.\n\nANSWER: E"
+}

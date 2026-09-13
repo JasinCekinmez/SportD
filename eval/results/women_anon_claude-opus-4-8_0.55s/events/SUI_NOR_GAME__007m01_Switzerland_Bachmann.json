@@ -1,0 +1,52 @@
+{
+  "uid": "SUI_NOR_GAME__007m01_Switzerland_Bachmann",
+  "game": "SUI_NOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "7:01",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0446,
+  "V_optimal": 0.213,
+  "V_chance": 0.103,
+  "pct_of_optimal": 0.209,
+  "skill": -0.53,
+  "regret": 0.1684,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0999,
+  "sd": 0.0763,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__007m01_Switzerland_Bachmann/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_NOR_GAME__007m01_Switzerland_Bachmann_masked.png",
+    "player_map": "eval/prepped_women/SUI_NOR_GAME__007m01_Switzerland_Bachmann_anon_map.png"
+  },
+  "options": {
+    "A": 0.0411,
+    "B": 0.0446,
+    "C": 0.1131,
+    "SHOOT": 0.213
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is right at the edge of the six-yard box, roughly central, around x=98, y=35. Let me read the situation.\n\nLooking at the defensive shape: the on-ball player is surrounded by red opponents — D is right beside on the left, H is directly to the right/behind, and there's a cluster below. The goalkeeper (yellow, off-map to the right) is set.\n\nTeammate options:\n- **A** — essentially on top of the ball carrier (x~99, y~33), tightly marked in the congested central area with defenders F, D, H all around. A pass here goes into a crowd.\n- **B** — deeper and wider, at x~101, y~21, near the top of the six-yard box on the far side. B is somewhat isolated with red I and G nearby but has an angle toward goal.\n- **C** — at x~101, y~28, also in the congestion with defenders J, K, I around.\n\nFrom the final frame and run-up, this is a scramble in the six-yard box. The ball carrier is very close to goal but heavily surrounded, with the keeper and multiple defenders directly in the shooting lane.\n\nA shot from here: the player is basically on the goal line area at a tight angle with bodies packed in front. The keeper is set and defenders are blocking. However — being this close to goal in a scramble, any clean contact toward goal is dangerous, and passing sideways into a packed box risks losing possession cheaply.\n\nWeighing it: A and C are both smothered by defenders. B is the freest teammate with a bit of a lane, positioned at the near post area to potentially finish. Given the ball carrier is closed down by D and H immediately, forcing a shot through bodies is low percentage. The best clean option is to slide it to B who is arriving into space near the post with a better angle to convert.\n\nANSWER: B"
+}

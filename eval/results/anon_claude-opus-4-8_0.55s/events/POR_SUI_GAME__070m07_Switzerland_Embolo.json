@@ -1,0 +1,50 @@
+{
+  "uid": "POR_SUI_GAME__070m07_Switzerland_Embolo",
+  "game": "POR_SUI_GAME",
+  "stratum": "high_vaep",
+  "minute": "70:07",
+  "answer": "F",
+  "astar": "SHOOT",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 6,
+  "n_options": 8,
+  "V_model": 0.0005,
+  "V_optimal": 0.0374,
+  "V_chance": 0.0065,
+  "pct_of_optimal": 0.013,
+  "skill": -0.194,
+  "regret": 0.0369,
+  "human_regret": 0.0343,
+  "beat_player": false,
+  "margin": 0.0323,
+  "sd": 0.0112,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f03.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__070m07_Switzerland_Embolo_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__070m07_Switzerland_Embolo_anon_map.png"
+  },
+  "options": {
+    "G": -0.0005,
+    "F": 0.0005,
+    "E": 0.0005,
+    "D": 0.0033,
+    "C": 0.0051,
+    "B": 0.0017,
+    "A": 0.004,
+    "SHOOT": 0.0374
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 3 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The star player is at roughly (18, 18), deep inside the box but surrounded by red defenders (O right beside him, J, L, A all clustered around). He's under immediate pressure with a defender right on him.\n\nLet me assess the options:\n\n- **SHOOT**: He's at a very tight angle near the byline with multiple defenders and the keeper (H area) blocking. Bodies everywhere. Low percentage, likely blocked.\n- **A**: Blue teammate near (18, 13), also swarmed by red defenders (N, J right there). Congested.\n- **B**: Deep at (17, 4), safe outlet but backward and toward the corner — not dangerous.\n- **C**: At (17, 34), but surrounded by K, M, I reds — covered.\n- **D**: At (20, 42), free-ish but wide and further from goal, marked area behind.\n- **E**: At (26, 9), some space but a lateral/backward pass, defenders nearby.\n- **F**: At (28, 26) — this is the key one. F is in space at the top of the box, relatively unmarked (R and Q are the nearest reds but not tight). A cut-back/pull-back to F gives a clean shooting position in the \"pocket\" central area, which is the highest-value zone.\n- **G**: At (35, 15), also fairly free but wider and further out.\n\nThe classic and highest-value play from this byline position under pressure is the pull-back to the top of the box. F sits centrally around the penalty spot area with time and space, facing goal, with the defence's momentum carrying them toward the near post. That's a textbook cut-back for a clean strike, far better than forcing a blocked shot from a tight angle or feeding into the congested cluster around A.\n\nANSWER: F"
+}

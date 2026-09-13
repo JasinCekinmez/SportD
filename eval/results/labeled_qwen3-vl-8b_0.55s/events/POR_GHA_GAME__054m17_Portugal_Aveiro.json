@@ -1,0 +1,52 @@
+{
+  "uid": "POR_GHA_GAME__054m17_Portugal_Aveiro",
+  "game": "POR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "54:17",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0737,
+  "V_optimal": 0.0737,
+  "V_chance": 0.0423,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.014,
+  "beat_player": true,
+  "margin": 0.014,
+  "sd": 0.0238,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/POR_GHA_GAME/medium_vaep/labeled_image/054m17_Portugal_Aveiro.png",
+    "player_map": "annotation_videos/POR_GHA_GAME/medium_vaep/labeled_image/054m17_Portugal_Aveiro.png"
+  },
+  "options": {
+    "A": 0.0107,
+    "B": 0.0252,
+    "C": 0.0597,
+    "SHOOT": 0.0737
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (I) is in a dangerous, one-on-one situation with the goalkeeper (J) and is being closely marked by a defender (G). The immediate options are to shoot or pass to a teammate. However, the only viable passing options are to A, B, or C.\n\n- **Passing to A:** A is positioned very far away, near the sideline and deep in the defensive half. This is a poor option as it would likely result in a turnover or a long, risky pass that the defense can easily intercept.\n- **Passing to B:** B is positioned near the sideline, but is also deep and not in a position to make an immediate impact. Passing to B would likely be intercepted or result in a poor return pass.\n- **Passing to C:** C is positioned near the penalty spot, but is being marked by a defender (H). While C is a better option than A or B, the defender (H) is very close to C, making a pass to C risky and likely to be intercepted.\n\n**SHOOTING:** The player on the ball (I) is in a position where he can shoot on goal. The goalkeeper (J) is positioned to save the shot, but the player on the ball has a clear shot on goal. The shot is likely to be a goal-scoring opportunity.\n\n**Conclusion:** The best option is to shoot. The player on the ball should shoot on goal. This is the best option as it is the most likely to result in a goal, and it is the only option that is likely to result in a goal.\n\nANSWER: SHOOT"
+}

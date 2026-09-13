@@ -1,0 +1,41 @@
+{
+  "uid": "NED_USA_GAME__048m12_UnitedStates_Weah",
+  "game": "NED_USA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "48:12",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0189,
+  "V_optimal": 0.0482,
+  "V_chance": 0.0276,
+  "pct_of_optimal": 0.392,
+  "skill": -0.42,
+  "regret": 0.0293,
+  "human_regret": 0.0326,
+  "beat_player": true,
+  "margin": 0.0293,
+  "sd": 0.0137,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/NED_USA_GAME__048m12_UnitedStates_Weah_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/NED_USA_GAME__048m12_UnitedStates_Weah_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__048m12_UnitedStates_Weah_anon_map.png"
+  },
+  "options": {
+    "B": 0.0189,
+    "A": 0.0156,
+    "SHOOT": 0.0482
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is just inside the penalty area on the left side. He is attacking right to left.\n\n**Analysis of Options:**\n\n1.  **SHOOT:**\n    *   **Pros:** The player is inside the box, relatively close to the goal. A powerful shot could surprise the goalkeeper.\n    *   **Cons:** The angle is quite narrow from this position, especially if the player is right-footed, making it difficult to aim for the far post. Defender H is closing in quickly, putting pressure on the shot and potentially blocking it. The goalkeeper is also well-positioned to cover the near post. This is a low-percentage shot given the angle and immediate pressure.\n\n2.  **PASS to B:**\n    *   **Pros:** Teammate B is in a much more central and dangerous position, closer to the penalty spot. Looking at the video and the map, B appears to be relatively unmarked and has a clear line of sight to the goal. A pass to B would draw the defenders and goalkeeper out of their current positions and allow B to take a first-time shot or control the ball and shoot from a much better angle, directly in front of the goal. This creates a higher quality scoring chance.\n    *   **Cons:** The pass needs to be accurate to bypass defender H and reach B. Defender E is in the general vicinity of B, but B still has space to receive and shoot.\n\n**Conclusion:**\n\nWhile a shot from the gold star's position is possible, the angle is tight, and a defender is closing fast. Teammate B is in a significantly better central position, almost directly in front of the goal, and has more space and a clearer shooting opportunity. A well-executed pass to B offers a much higher probability of scoring.\n\nANSWER: B"
+}

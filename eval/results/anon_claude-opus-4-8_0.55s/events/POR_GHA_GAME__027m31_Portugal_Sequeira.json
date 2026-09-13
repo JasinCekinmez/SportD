@@ -1,0 +1,53 @@
+{
+  "uid": "POR_GHA_GAME__027m31_Portugal_Sequeira",
+  "game": "POR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "27:31",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0648,
+  "V_optimal": 0.1324,
+  "V_chance": 0.0561,
+  "pct_of_optimal": 0.489,
+  "skill": 0.113,
+  "regret": 0.0676,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0676,
+  "sd": 0.0433,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__027m31_Portugal_Sequeira/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__027m31_Portugal_Sequeira/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__027m31_Portugal_Sequeira/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__027m31_Portugal_Sequeira/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__027m31_Portugal_Sequeira/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__027m31_Portugal_Sequeira/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__027m31_Portugal_Sequeira/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__027m31_Portugal_Sequeira/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__027m31_Portugal_Sequeira_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__027m31_Portugal_Sequeira_anon_map.png"
+  },
+  "options": {
+    "A": 0.0648,
+    "B": 0.0369,
+    "C": 0.0341,
+    "D": 0.0198,
+    "E": 0.0489,
+    "SHOOT": 0.1324
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star player is in a crowded penalty area, roughly at the edge of the six-yard box area (x≈91, y≈37). Let me read the defensive picture.\n\nThe star is completely surrounded by red opponents (H, K, I/M, N, G all very close). A shot from here is heavily blocked - there are multiple defenders between the ball and goal (K, I, M, O near the goal line, plus the keeper). Trying to shoot through that crowd is low-percentage and likely to be blocked or deflected.\n\nNow the passing options:\n- **A** - blue teammate at (~83, 34), just behind the star at the top of the box, in space. He has time and a cleaner angle but it's a backward/square pass into a congested area.\n- **B** - blue teammate at (~89, 24), wide and deeper, marked area but has space around him.\n- **C** - blue at (~78, 53), wide left, far from goal.\n- **D** - blue at (~87, 55), out near the touchline/byline high up, but tightly bracketed by J (red).\n- **E** - buried in the crowd near the goal, essentially unavailable.\n\nThe key insight: the star is under immediate pressure with defenders converging. A shot is smothered. The best value is to lay it back to **A**, who is arriving at the top of the box with space and a clear look at goal - the classic cutback to a supporting runner. From the run-up frames, the ball has been worked to the byline area and the pull-back to the penalty spot is the highest-quality chance, giving A a shooting opportunity against a defense that's ball-watching and collapsed toward the near post.\n\nA beats the shot (blocked), beats B (deeper, worse angle), beats C/D (too wide/far and D is marked).\n\nANSWER: A"
+}

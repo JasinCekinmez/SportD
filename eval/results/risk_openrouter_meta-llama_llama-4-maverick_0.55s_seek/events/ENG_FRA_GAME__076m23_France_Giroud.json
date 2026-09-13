@@ -1,0 +1,53 @@
+{
+  "uid": "ENG_FRA_GAME__076m23_France_Giroud",
+  "game": "ENG_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "76:23",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.1113,
+  "V_optimal": 0.2512,
+  "V_chance": 0.0968,
+  "pct_of_optimal": 0.443,
+  "skill": 0.094,
+  "regret": 0.1399,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1399,
+  "sd": 0.0951,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_FRA_GAME__076m23_France_Giroud_masked.png",
+    "player_map": "eval/prepped/ENG_FRA_GAME__076m23_France_Giroud_anon_map.png"
+  },
+  "options": {
+    "D": 0.019,
+    "C": 0.0582,
+    "B": 0.0441,
+    "A": 0.1113,
+    "SHOOT": 0.2512
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball is part of the team attacking from right to left. The team is denoted by blue circles on the player map, and the opponents are represented by red circles. The gold star indicates the player currently in possession of the ball.\n\n2. **Analyzing the Player Map**: Looking at the player map, we see that the player on the ball (gold star, C) is positioned near the edge of the penalty area. The teammates are labeled A, B, C, and D. Teammate A is closer to the goal and relatively free, positioned near the center of the penalty area. Teammate B is not visible on the map, suggesting they might be off-camera or not in a relevant position at this instant. Teammate C is the player on the ball, and teammate D is further away from the goal and closer to the sideline.\n\n3. **Assessing the Defence**: The opponents (red circles) are E, F, G, I, J, K, and L. They are mostly clustered around the penalty area, with some near the goal and others covering the potential passing lanes. Notably, there are defenders between the player on the ball and the goal, as well as covering some of the teammates.\n\n4. **Evaluating Options**:\n   - **PASS to A**: Teammate A is in a promising position near the goal, relatively free, and could potentially receive a pass that leads to a scoring opportunity. Passing to A could be a high-reward action.\n   - **PASS to B**: Since B is not visible on the map, we cannot assess their position or the viability of passing to them.\n   - **PASS to C**: C is the player on the ball, so passing to themselves is not an option.\n   - **PASS to D**: D is further away from the goal and might not be in as advantageous a position as A for creating an immediate scoring chance.\n   - **SHOOT**: The player on the ball has the option to shoot. However, given their position and the presence of defenders, this might not be the most effective choice.\n\n5. **Decision Making**: The key is to identify the action that offers the highest potential for scoring without giving the ball away cheaply. Passing to A appears to be the most promising option as A is in a relatively free position near the goal, offering a potential scoring opportunity.\n\n6. **Conclusion**: Based on the analysis, the best action for the player on the ball is to pass to teammate A, as this presents a significant scoring opportunity.\n\nANSWER: A"
+}

@@ -1,0 +1,43 @@
+{
+  "uid": "CMR_BRA_GAME__077m00_Cameroon_Choupo-Moting",
+  "game": "CMR_BRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "77:00",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1058,
+  "V_optimal": 0.1058,
+  "V_chance": 0.0396,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0957,
+  "beat_player": true,
+  "margin": 0.071,
+  "sd": 0.033,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CMR_BRA_GAME__077m00_Cameroon_Choupo-Moting_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CMR_BRA_GAME__077m00_Cameroon_Choupo-Moting_masked.png",
+    "player_map": "eval/prepped/CMR_BRA_GAME__077m00_Cameroon_Choupo-Moting_anon_map.png"
+  },
+  "options": {
+    "A": 0.0273,
+    "B": 0.0101,
+    "C": 0.0348,
+    "D": 0.02,
+    "SHOOT": 0.1058
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is positioned just inside the penalty area, slightly right of center, and is directly facing the goal. This is a prime scoring location.\n\nHere's an analysis of the options:\n\n1.  **SHOOT:** The player is in a very good position to shoot. Although opponents J and K are closing down quickly, they are not yet in a direct blocking position, and the player's body is oriented towards the goal, allowing for a quick strike. An immediate, powerful shot could beat the closing defenders and potentially surprise the goalkeeper. Given the central and dangerous location, a shot offers the highest immediate potential for a goal, even with the pressure. A successful shot is the most direct path to scoring.\n\n2.  **PASS to A:** Teammate A is located deeper and to the left of the ball-carrier and is marked by opponent I. A pass to A would move the ball away from the goal and would not create an immediate scoring opportunity.\n\n3.  **PASS to C:** Teammate C is even further back and to the left. While seemingly free, a pass to C would take the ball significantly away from the danger zone and would be a very low-threat option.\n\n4.  **PASS to D:** Teammate D is high and wide on the right wing. A pass to D would be a long, difficult pass, potentially risking interception. Even if successful, D would then need to cross the ball or dribble, which would involve more time and steps, reducing the immediacy of the scoring threat compared to a shot from the current position.\n\n**Conclusion:**\nDespite the immediate pressure from defenders J and K, the player on the ball is in a central, dangerous shooting position. Taking a quick shot is the option that offers the best chance to score soon. The alternative passes (A, C, D) would either move the ball away from the goal, pass to a marked player, or involve a long pass to a wide area, reducing the immediate scoring threat.\n\nANSWER: SHOOT"
+}

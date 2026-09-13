@@ -1,0 +1,42 @@
+{
+  "uid": "MAR_COL_GAME__010m18_Colombia_Ramírez",
+  "game": "MAR_COL_GAME",
+  "stratum": "low_vaep",
+  "minute": "10:18",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0094,
+  "V_optimal": 0.0965,
+  "V_chance": 0.0317,
+  "pct_of_optimal": 0.097,
+  "skill": -0.343,
+  "regret": 0.0871,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0823,
+  "sd": 0.0424,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/MAR_COL_GAME__010m18_Colombia_Ramirez_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__010m18_Colombia_Ramirez_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__010m18_Colombia_Ramírez_anon_map.png"
+  },
+  "options": {
+    "C": 0.0064,
+    "B": 0.0094,
+    "A": 0.0143,
+    "SHOOT": 0.0965
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, yellow #17) is deep inside the penalty area, very close to the byline. An opponent (H, red #2) is directly in front, blocking the most direct path to goal, and the angle to shoot is extremely acute, making a shot a very low-percentage option. The goalkeeper also appears well-positioned to cover the near post.\n\nLet's evaluate the passing options:\n-   **PASS to C (yellow #18):** Teammate C is positioned further out, near the edge of the penalty box. While C has more space, a pass to this player would move the attack away from the goal and would not immediately lead to a \"score soon\" opportunity. It would primarily serve to recycle possession.\n-   **PASS to B (yellow #9):** Teammate B is inside the six-yard box, making a run towards the center of the goal. Although B is marked by opponent J (red #6) and opponent I (red #3) is also in the vicinity, B is in a prime scoring position if the ball reaches him. The pass would be a cut-back or a square pass across the face of goal. This is a difficult pass to execute, as it would need to bypass opponent H (red #2) and potentially opponent J (red #6). However, if successful, B would have a high-probability chance to score immediately.\n\nComparing the options:\n-   A **shot** from the gold star's current position is highly unlikely to result in a goal and has a high chance of being blocked or going wide, thus giving the ball away cheaply.\n-   A **pass to C** would keep possession but would significantly reduce the immediate goal-scoring threat.\n-   A **pass to B** is risky due to the defensive presence, but it offers the highest chance for the team to \"score soon\" if executed correctly. The player on the ball is in a position where a cut-back is a very common and effective attacking strategy. B's run into the central area of the box amplifies this potential. Despite the defensive numbers, a precise, low pass could find B and create a tap-in or a quick shot.\n\nGiven the objective to \"score soon without giving the ball away cheaply,\" a shot is too low percentage. Passing to C is too far from goal to score soon. Therefore, the most impactful option for scoring soon is the pass to B, even though it requires precision. The reward outweighs the risk compared to the other choices.\n\nANSWER: B"
+}

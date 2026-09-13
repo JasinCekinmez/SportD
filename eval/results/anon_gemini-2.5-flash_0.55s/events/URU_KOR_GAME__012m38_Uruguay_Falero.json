@@ -1,0 +1,42 @@
+{
+  "uid": "URU_KOR_GAME__012m38_Uruguay_Falero",
+  "game": "URU_KOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "12:38",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0263,
+  "V_optimal": 0.0739,
+  "V_chance": 0.0295,
+  "pct_of_optimal": 0.356,
+  "skill": -0.071,
+  "regret": 0.0476,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0476,
+  "sd": 0.0297,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/URU_KOR_GAME__012m38_Uruguay_Falero_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/URU_KOR_GAME__012m38_Uruguay_Falero_masked.png",
+    "player_map": "eval/prepped/URU_KOR_GAME__012m38_Uruguay_Falero_anon_map.png"
+  },
+  "options": {
+    "A": 0.0086,
+    "B": 0.0091,
+    "C": 0.0263,
+    "SHOOT": 0.0739
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, J) is just outside the penalty box, slightly to the right of the center. He is being closed down by two opponents (J and L).\n\nLet's evaluate the options:\n\n1.  **SHOOT:** A shot from this position would be difficult. Opponent J is pressing directly, and opponent L is positioned to block the shooting lane to the goal. While not impossible, it's a low-percentage shot given the immediate defensive pressure and blocking bodies. The goalkeeper is also in position.\n\n2.  **PASS to A:** Teammate A is high and wide on the right wing, near the edge of the box. However, A is heavily marked by opponent H, with G also nearby. A pass to A would likely lead to A being dispossessed or forced to play a cross under immediate pressure, which isn't the most direct path to a *soon* scoring opportunity. The pass itself would be long and potentially intercepted.\n\n3.  **PASS to B:** Teammate B is deep and wide on the right flank, well outside the box. He is also marked by opponent F. A pass to B would take the ball away from the goal and require further build-up, thus not leading to a goal *soon*.\n\n4.  **PASS to C:** Teammate C is making a run into the penalty box. C is positioned at x=90, y=34, and the nearest defenders are L (x=93, y=46) and K (x=96, y=38). C is currently *onside* relative to these defenders. A sharp, incisive through pass to C, either on the ground or chipped, could split these defenders and put C in a dangerous scoring position inside the box, potentially one-on-one with the goalkeeper or with a clear shot. This pass offers the highest probability of creating a high-quality scoring chance *soon*. The defenders L and K are slightly out of position to directly intercept a quick diagonal pass to C's run.\n\nConsidering the defensive setup and the movement of the players, a well-executed pass to C represents the best opportunity to create a direct scoring chance.\n\nANSWER: C"
+}

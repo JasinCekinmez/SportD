@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_ZAM_GAME__007m24_Spain_Ayingono",
+  "game": "ESP_ZAM_GAME",
+  "stratum": "high_vaep",
+  "minute": "7:24",
+  "answer": "J",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": -0.0026,
+  "V_optimal": 0.1113,
+  "V_chance": 0.042,
+  "pct_of_optimal": -0.023,
+  "skill": -0.644,
+  "regret": 0.1139,
+  "human_regret": 0.0751,
+  "beat_player": false,
+  "margin": 0.0751,
+  "sd": 0.038,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__007m24_Spain_Ayingono/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_ZAM_GAME__007m24_Spain_Ayingono_masked.png",
+    "player_map": "eval/prepped_women/ESP_ZAM_GAME__007m24_Spain_Ayingono_anon_map.png"
+  },
+  "options": {
+    "A": -0.0026,
+    "B": 0.0232,
+    "C": 0.0362,
+    "SHOOT": 0.1113
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the situation at the decision point.\n\nLooking at the map, the gold star player is at roughly x=100, y=25, deep inside the box on the right side, close to the goal line. The goal is at x=105.\n\nTeammates (blue): A is far away at (93, 62), J is right next to the star at (100, 34), I is very close too but appears... let me recheck. Blue circles are A, J, and I appears red. Let me identify blue vs red carefully.\n\nBlue (T): A (93,62), J (100,34), and one near G area. The passable teammates are A, B, C - but the map shows blue circles as A, J, I(?). \n\nThe star is in a very congested area near the goal line with defenders E, F, D, G, H, K, and the ball carrier is surrounded (F, G, H, I, K are red opponents clustered around).\n\nFrom the run-up frames, this is the Spain #8 attacking, and there's a scramble in the six-yard box. The final frames show a crowd of players in front of goal with the ball being cut back.\n\nThe star is at the goal line/byline at a tight angle (x=100, y=25 — the near post area). Shooting from this extreme angle with a packed box and keeper set is low percentage.\n\nTeammate J is central at (100,34), right in the danger zone in front of goal, but surrounded by red H, K, I. A cutback to J would be into traffic but J is central in a shooting position.\n\nTeammate A is unmarked at (93,62) but that's wide and far back — safe but not dangerous.\n\nGiven the star is at a tight angle near the byline, the classic and highest-value play is the cutback into the central area where a teammate is positioned. J is the central teammate in the box. Despite defenders nearby, a low cutback pull-back to J gives a much better shooting angle than the star's own tight-angle shot.\n\nA shot from this extreme angle is blocked/covered by keeper and defenders. The pass to A is safe but kills the attack. The cutback to J creates the best chance.\n\nANSWER: J"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "ESP_GER_GAME__071m08_Spain_Merodio",
+  "game": "ESP_GER_GAME",
+  "stratum": "medium_vaep",
+  "minute": "71:08",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0488,
+  "V_optimal": 0.0736,
+  "V_chance": 0.0438,
+  "pct_of_optimal": 0.663,
+  "skill": 0.168,
+  "regret": 0.0248,
+  "human_regret": 0.0248,
+  "beat_player": false,
+  "margin": 0.0248,
+  "sd": 0.0231,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__071m08_Spain_Merodio/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ESP_GER_GAME__071m08_Spain_Merodio_masked.png",
+    "player_map": "eval/prepped/ESP_GER_GAME__071m08_Spain_Merodio_anon_map.png"
+  },
+  "options": {
+    "A": 0.009,
+    "B": 0.0488,
+    "SHOOT": 0.0736
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a crowded, high-pressure area just outside the penalty box. The immediate defensive shape is tight: multiple opponents (red circles) are positioned to cut off passing lanes and cover potential receiving areas. Specifically, players H, I, and J are forming a compact defensive wall directly in front of the goal, while D and E are positioned to cut off the angle to the near post. The only viable passing options are A and B, but both are heavily marked and under pressure. Player A is being tracked by I, and player B is being tracked by H. The space for a pass to either is minimal and would likely result in a turnover.\n\nA shot from this position is highly unlikely to be successful. The goalkeeper is positioned centrally, and the angle to the goal is obstructed by the defensive wall. Even if the shot were to be taken, it would be a speculative effort with a very low probability of success, and it would almost certainly be a high-risk, low-reward option.\n\nThe best option is to pass to a teammate who is in a better position to control the play and create a better scoring opportunity. Looking at the player map, player B is the most viable option. Although marked by H, B is positioned slightly further back and has more space to receive the ball and potentially turn and shoot or pass to a teammate. A pass to B would allow the team to retain possession and create a more dangerous attacking situation.\n\nANSWER: B"
+}

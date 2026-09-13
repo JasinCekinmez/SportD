@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_MAR_GAME__040m59_Belgium_Tunga",
+  "game": "BEL_MAR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "40:59",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.011,
+  "V_optimal": 0.036,
+  "V_chance": 0.0146,
+  "pct_of_optimal": 0.306,
+  "skill": -0.17,
+  "regret": 0.025,
+  "human_regret": 0.025,
+  "beat_player": false,
+  "margin": 0.025,
+  "sd": 0.0113,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__040m59_Belgium_Tunga_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__040m59_Belgium_Tunga_anon_map.png"
+  },
+  "options": {
+    "A": 0.0069,
+    "B": 0.0046,
+    "C": 0.011,
+    "SHOOT": 0.036
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense:**\n\nLooking at the player map, the attacking team (blue) is moving left-to-right toward the opponent's goal at x=105. The ball carrier (gold star) is at approximately x=85, y=47.\n\n**Positioning of Teammates:**\n- **A** (x≈80, y≈52): Deep and slightly behind the ball carrier, on the left flank\n- **B** (x≈75, y≈59): Highest up the pitch, well ahead, but quite far from goal still\n- **C** (x≈80, y≈42): Central, slightly deeper than the ball carrier\n\n**Positioning of Opponents:**\n- **G** (x≈95, y≈53): Right side, between the ball carrier and goal\n- **E, D** (x≈82, y≈50-51): Clustered in the center-left, very close to the ball carrier\n- **I, J**: On the flanks deeper\n- **F** (x≈70, y≈23): Sitting deep\n\n**Analysis:**\n\n1. **Shooting:** The ball carrier is at x=85, still ~20m from goal. There are defenders (G, E, D) between him and the goal line. A shot from here would likely be blocked or go wide. Not high quality.\n\n2. **Pass to A:** A is behind the ball carrier and to the left. This is a backwards pass into congestion where E and D are already positioned. Low probability of creating danger.\n\n3. **Pass to B:** B is the furthest forward (x≈75, y≈59), pushing high up the pitch. However, B appears to be ahead of the main attacking play and separated from the developing chance. The pass would be lateral/backwards.\n\n4. **Pass to C:** C is in a central position (x≈80, y≈42), slightly deeper but well-positioned. This keeps possession in a dangerous area with space to move forward, and C is relatively unmarked.\n\n**The Key Insight:**\n\nThe ball carrier has defenders E and D very close. A quick pass to C (in a more central, advanced position) maintains the attack in a dangerous area with better field positioning and keeps options open for a subsequent forward pass or shot. C can receive and immediately look to progress the ball or create space.\n\nPassing to B seems too lateral and disconnected from the immediate attacking momentum.\n\nANSWER: C"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "POR_GHA_GAME__079m20_Portugal_Fernandes",
+  "game": "POR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "79:20",
+  "answer": "D",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.2258,
+  "V_optimal": 0.2258,
+  "V_chance": 0.086,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1159,
+  "sd": 0.0541,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__079m20_Portugal_Fernandes_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__079m20_Portugal_Fernandes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0829,
+    "B": 0.06,
+    "C": 0.1099,
+    "D": 0.0889,
+    "SHOOT": 0.0885
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Defense and Positioning:**\n\nFrom the player map, the on-ball team (blue) is attacking left-to-right toward x=105. The ball carrier (gold star) is at approximately x=90, y=38.\n\n**Available Passing Options:**\n- **A** (x≈88, y≈30): Deep and slightly back, in a safer area\n- **B** (x≈90, y≈38): Appears to be at or very near the ball carrier's position\n- **C** (x≈85, y≈20): Far back, deep position\n- **D** (x≈92, y≈46): Ahead and to the right, in an advanced position\n\n**Opponent (Red) Positioning:**\n- **E** (x≈75, y≈48): Deep on the left side\n- **G** (x≈92, y≈44): Very close to the ball, directly marking\n- **H** (x≈90, y≈40): Immediately adjacent, tight marking\n- **I** (x≈88, y≈36): Central defender in the vicinity\n- **K** (x≈100, y≈36): Far right, deeper\n\n**Space Analysis:**\n\nThe ball carrier is tightly marked by G and H, with I nearby. The defense is compact around the ball.\n\n**D's Position:** D is ahead (x≈92 vs x≈90) and slightly higher (y≈46 vs y≈38), which puts him in a more advanced attacking position. Critically, D appears to have space to receive in a forward, dangerous area with potential to either shoot or continue attacking toward goal.\n\n**Why not SHOOT?**\nThe ball carrier is at x=90 with three defenders (G, H, I) very close. The shooting angle is poor, the ball is not in a clean shooting position, and there are better-placed teammates ahead.\n\n**Why not A or C?**\nBoth are backward or lateral passes that move away from the goal or into deeper, less dangerous areas. These don't help create an immediate scoring threat.\n\n**Why D?**\nD is in an advanced position with space to operate. A pass to D moves the ball forward into a more dangerous area closer to goal, giving the on-ball team better attacking momentum and more options to score.\n\nANSWER: D"
+}

@@ -1,0 +1,50 @@
+{
+  "uid": "MAR_ESP_GAME__034m50_Spain_Moreno",
+  "game": "MAR_ESP_GAME",
+  "stratum": "high_vaep",
+  "minute": "34:50",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.019,
+  "V_optimal": 0.0443,
+  "V_chance": 0.0179,
+  "pct_of_optimal": 0.429,
+  "skill": 0.042,
+  "regret": 0.0253,
+  "human_regret": 0.0331,
+  "beat_player": true,
+  "margin": 0.0253,
+  "sd": 0.0131,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped/MAR_ESP_GAME__034m50_Spain_Moreno_masked.png",
+    "player_map": "eval/prepped/MAR_ESP_GAME__034m50_Spain_Moreno_anon_map.png"
+  },
+  "options": {
+    "D": 0.0037,
+    "C": 0.019,
+    "B": 0.0092,
+    "A": 0.0132,
+    "SHOOT": 0.0443
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball, represented by the gold star, is part of the team attacking from right to left. The team in possession is denoted by blue circles (T), and their opponents are represented by red circles (O).\n\n2. **Analyzing the Player Map**: The map shows the positions of all players at the moment the decision is made. The gold star (player on the ball) is relatively close to the opponent's goal and is positioned near the left side of the penalty area. The teammates (A, B, C, D) are in various positions around them.\n\n3. **Assessing Teammate Positions**:\n   - **A**: Positioned closer to the goal but seems to be under pressure from an opponent.\n   - **B**: Not directly visible in the final frame but based on the sequence, they are moving into a position that could potentially be offside or under pressure.\n   - **C**: Is relatively close to the player on the ball and appears to have some space, having just received a pass or is about to receive one.\n   - **D**: Is further away from the goal and seems to be in a less advantageous position compared to others.\n\n4. **Evaluating the Defense**: The opponents are trying to press and defend against the attack. The defensive shape indicates they are trying to protect their goal, with players positioned to block potential passing lanes and shooting opportunities.\n\n5. **Decision Making**:\n   - The player on the ball has the option to pass to teammates A, B, C, or D, or to shoot.\n   - **Shooting**: The player is in a relatively good position to shoot, with a clear line to the goal, although there are defenders around.\n   - **Passing**: Among the teammates, **C** is the most promising option as they are closer to the goal and potentially in a better position to score after receiving the pass.\n\n6. **Choosing the Best Option**:\n   - Given the proximity to the goal and the defensive pressure, shooting could be a viable option if the player has a clear shot.\n   - However, upon closer inspection of the frames, it becomes evident that the player on the ball is being closely marked, and there isn't a clear shooting lane.\n   - Passing to **C** appears to be the most advantageous move as it maintains possession and potentially creates a scoring opportunity.\n\n7. **Conclusion**: Based on the analysis, the best action for the player on the ball is to pass to **C**, as this maintains possession and potentially creates a scoring chance.\n\nANSWER: C"
+}

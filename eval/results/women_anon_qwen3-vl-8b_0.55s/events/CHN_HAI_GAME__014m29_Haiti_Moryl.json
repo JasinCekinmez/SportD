@@ -1,0 +1,53 @@
+{
+  "uid": "CHN_HAI_GAME__014m29_Haiti_Moryl",
+  "game": "CHN_HAI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "14:29",
+  "answer": "C",
+  "astar": "B",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 7,
+  "V_model": 0.0294,
+  "V_optimal": 0.0434,
+  "V_chance": 0.0238,
+  "pct_of_optimal": 0.677,
+  "skill": 0.285,
+  "regret": 0.014,
+  "human_regret": 0.014,
+  "beat_player": false,
+  "margin": 0.0047,
+  "sd": 0.0116,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_HAI_GAME__014m29_Haiti_Moryl_masked.png",
+    "player_map": "eval/prepped_women/CHN_HAI_GAME__014m29_Haiti_Moryl_anon_map.png"
+  },
+  "options": {
+    "F": 0.0133,
+    "E": 0.0135,
+    "D": 0.0387,
+    "C": 0.0294,
+    "B": 0.0434,
+    "A": 0.0159,
+    "SHOOT": 0.0125
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a crowded, high-pressure area near the opponent’s penalty area. The defensive line is compact and well-organized, with multiple red circles (opponents) tightly marking the blue circles (teammates). The space is extremely limited, and the defenders are positioned to cut off passing lanes and anticipate a shot.\n\nLet’s evaluate the options:\n\n1.  **SHOOT:** This is a high-risk, low-reward option. The goalkeeper is positioned to react, and the angle is narrow. The player has no clear sight of goal, and the defenders are close enough to block or intercept a shot. This is not the best option given the defensive shape.\n\n2.  **PASS to a teammate:**\n    *   **Pass to A, B, C, D, E, F:** The map shows these teammates are all within the defensive wall or immediately adjacent to it. The defenders are positioned to intercept passes to them. For example, passing to C or D would be met by a defender in a direct line. Passing to E or F would be risky as they are not in clear space and would likely be cut off. The only viable option is to pass to **B** or **C**, who are slightly more isolated, but even then, they are under heavy pressure and would need to immediately make a move to create space.\n\n    **The best pass is to C.** C is the only teammate who has a slight separation from the immediate defensive pressure and is positioned to receive the ball in a more open area. While not ideal, C is the most likely to receive the ball and make a decision without being immediately intercepted.\n\n**Why C beats the others:**\n\n*   **C is the most isolated:** While still under pressure, C has more space than A, B, D, E, or F. The defender directly in front of C is not as tightly marking as the defenders in front of the others.\n*   **C is in a better position to create a chance:** After receiving the ball, C can either shoot or pass to a more open teammate (like D or E) who is further from the defensive wall. This is a better option than passing to A, B, D, E, or F, who are all in more dangerous positions.\n*   **C is the best option to avoid giving the ball away cheaply:** Passing to C is the safest option, as it is less likely to be intercepted than a pass to any of the other teammates.\n\n**Conclusion:**\n\nThe best decision is to pass to **C**. This is the most likely to result in a scoring opportunity without giving the ball away cheaply. The player on the ball should pass to C and then immediately look to make a run or pass to a more open teammate.\n\nANSWER: C"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "BRA_SRB_GAME__092m05_Brazil_Jesus",
+  "game": "BRA_SRB_GAME",
+  "stratum": "medium_vaep",
+  "minute": "92:05",
+  "answer": "C",
+  "astar": "B",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0338,
+  "V_optimal": 0.037,
+  "V_chance": 0.022,
+  "pct_of_optimal": 0.914,
+  "skill": 0.787,
+  "regret": 0.0032,
+  "human_regret": 0.0013,
+  "beat_player": false,
+  "margin": 0.0032,
+  "sd": 0.0132,
+  "coinflip": true,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/BRA_SRB_GAME/medium_vaep/labeled_image/092m05_Brazil_Jesus.jpeg",
+    "player_map": "annotation_videos/BRA_SRB_GAME/medium_vaep/labeled_image/092m05_Brazil_Jesus.jpeg"
+  },
+  "options": {
+    "A": 0.0078,
+    "B": 0.037,
+    "C": 0.0338,
+    "SHOOT": 0.0093
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information and images.\n\nThe sequence of still frames (1-9) shows the build-up to the moment when the player with the gold dot receives the ball. We can see that the player is moving towards the right side of the image, with several opponents and teammates around him. The labeled frame provides a clear view of the positions of all players at the exact moment the decision is made.\n\nLooking at the labeled frame, we can see that the player with the gold dot is being challenged by an opponent (E) and has several teammates nearby. The teammates available for a pass are A, B, and C.\n\nUpon closer inspection, we notice that:\n\n- Teammate A is quite far away and not in a particularly advantageous position compared to others.\n- Teammate B is relatively close to the player on the ball but is also being watched by an opponent.\n- Teammate C is closer to the player on the ball than A and is in a relatively open position.\n\nThe defense is somewhat disorganized, with several players out of position or moving towards the player on the ball. However, the goalkeeper (J) is back in goal, and there are defenders between the player on the ball and the goal.\n\nConsidering the options:\n\n1. **PASS to A**: A is quite far away and might be offside or have a difficult run to goal. This pass might not be the most effective given the distance and the defensive setup.\n   \n2. **PASS to B**: B is being watched by an opponent. While B is in a reasonable position, the pass might not be the most effective due to the defensive pressure.\n\n3. **PASS to C**: C is in a relatively open position and closer to the goal than the player on the ball. This pass could be effective as it allows for a potential shot or further progression down the field with less defensive pressure immediately upon receiving the pass.\n\n4. **SHOOT**: The player on the ball is under pressure from E and not in a clear shooting lane. Shooting from this distance and angle might not be the best option given the presence of defenders and the goalkeeper.\n\nGiven these observations, the most effective action would be to pass to **C**, as this teammate is in a relatively better position to progress the attack or potentially create a scoring opportunity with less immediate defensive pressure.\n\nANSWER: C"
+}

@@ -1,0 +1,42 @@
+{
+  "uid": "CMR_SRB_GAME__056m48_Serbia_Milinković-Savić",
+  "game": "CMR_SRB_GAME",
+  "stratum": "medium_vaep",
+  "minute": "56:48",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0694,
+  "V_optimal": 0.0694,
+  "V_chance": 0.0439,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0203,
+  "beat_player": true,
+  "margin": 0.0203,
+  "sd": 0.0165,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CMR_SRB_GAME__056m48_Serbia_Milinkovic-Savic_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CMR_SRB_GAME__056m48_Serbia_Milinkovic-Savic_masked.png",
+    "player_map": "eval/prepped/CMR_SRB_GAME__056m48_Serbia_Milinković-Savić_anon_map.png"
+  },
+  "options": {
+    "C": 0.0378,
+    "B": 0.019,
+    "A": 0.0492,
+    "SHOOT": 0.0694
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball, L, is in a very dangerous position, deep inside the penalty box and close to the goal.\n\nLet's analyze the options:\n\n1.  **SHOOT:** Player L is almost on the 6-yard line, to the left of the goal. Although the angle is somewhat tight, the proximity to the goal means a shot, especially a first-time shot or a quick shot after a single touch, has a high probability of scoring or creating a rebound. The goalkeeper (D) is in position, but no defender is directly in the shooting lane to block a shot to the far post. This is the most direct route to scoring.\n\n2.  **PASS to A:** Teammate A is inside the 6-yard box, but is very tightly marked by opponent F. A pass to A would be difficult to complete without F intercepting or blocking, and even if it reached A, A would be under immediate pressure and likely unable to get a clean shot off. This pass is too risky and offers less reward than L shooting himself.\n\n3.  **PASS to B:** Teammate B is outside the 18-yard box, central. While B has some space, passing to him would move the ball away from the immediate goal-scoring area and give the defense time to reorganize. It's not an immediate scoring threat compared to L's current position.\n\n4.  **PASS to C:** Teammate C is on the edge of the 18-yard box, to the right. Similar to B, passing to C would move the ball further from the goal and reduce the immediate scoring threat.\n\n**Conclusion:** Player L is in the best position to score directly. The highest-percentage play to score soon is a shot from his current location. While the angle isn't perfectly central, the closeness to goal outweighs this, making it a better option than a risky pass to a marked player or a less threatening pass to a player further out.\n\nANSWER: SHOOT"
+}

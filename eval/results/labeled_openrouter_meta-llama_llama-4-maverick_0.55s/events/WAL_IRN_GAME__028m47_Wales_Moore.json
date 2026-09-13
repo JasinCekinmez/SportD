@@ -1,0 +1,49 @@
+{
+  "uid": "WAL_IRN_GAME__028m47_Wales_Moore",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "28:47",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0088,
+  "V_optimal": 0.0392,
+  "V_chance": 0.0117,
+  "pct_of_optimal": 0.224,
+  "skill": -0.104,
+  "regret": 0.0304,
+  "human_regret": 0.0133,
+  "beat_player": false,
+  "margin": 0.0304,
+  "sd": 0.0139,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "annotation_videos/WAL_IRN_GAME/medium_vaep/labeled_image/028m47_Wales_Moore.png",
+    "player_map": "annotation_videos/WAL_IRN_GAME/medium_vaep/labeled_image/028m47_Wales_Moore.png"
+  },
+  "options": {
+    "A": 0.0021,
+    "B": 0.0066,
+    "C": 0.0016,
+    "D": 0.0088,
+    "SHOOT": 0.0392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player with the gold dot is in possession of the ball. We need to assess the positions of his teammates and the opponents to decide the best action.\n\n2. **Analyzing the RUN-UP Frames**: The sequence of still frames (Images 1-5) shows the movement leading up to the moment the decision is made. These frames indicate that the player with the gold dot is receiving the ball and has several teammates and opponents around him. The frames suggest a dynamic situation where players are moving.\n\n3. **Examining the LABELED FRAME (Image 6)**: This frame shows the exact moment of the decision. The player with the gold dot is marked, along with other players labeled A to L. The gold dot is on player \"d\", indicating he is the one with the ball.\n\n4. **Assessing Player Positions**: \n   - The player on the ball (d) is being closely marked by an opponent (l).\n   - Teammate (c) is nearby but also closely marked.\n   - Teammates (a) and (b) are further away, with (a) being relatively free on the left side of the field.\n\n5. **Decision Making**:\n   - **PASS**: The closest teammate (c) is not a good option due to being closely marked. \n   - Teammate (a) is a potential passing option as they are relatively free and could potentially create a scoring opportunity or maintain possession.\n   - **SHOOT**: The distance to the goal and the presence of defenders suggest that shooting might not be the most effective option at this moment.\n\n6. **Choosing the Best Action**: Given the information, passing to a relatively free teammate is a viable strategy. Among the available teammates (A, B, C, D), (A) appears to be the most promising option as they are on the left side and seem to have more space.\n\n7. **Conclusion**: The best action for the player on the ball is to pass to teammate (A), as they are relatively free and could potentially create a scoring opportunity.\n\nANSWER: D"
+}

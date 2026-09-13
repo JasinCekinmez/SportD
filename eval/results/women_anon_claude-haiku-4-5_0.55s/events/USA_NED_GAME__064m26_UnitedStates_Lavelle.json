@@ -1,0 +1,53 @@
+{
+  "uid": "USA_NED_GAME__064m26_UnitedStates_Lavelle",
+  "game": "USA_NED_GAME",
+  "stratum": "high_vaep",
+  "minute": "64:26",
+  "answer": "C",
+  "astar": "C",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 6,
+  "V_model": 0.0593,
+  "V_optimal": 0.0593,
+  "V_chance": 0.022,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0439,
+  "beat_player": true,
+  "margin": 0.0168,
+  "sd": 0.02,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__064m26_UnitedStates_Lavelle/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__064m26_UnitedStates_Lavelle/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__064m26_UnitedStates_Lavelle/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__064m26_UnitedStates_Lavelle/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__064m26_UnitedStates_Lavelle/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__064m26_UnitedStates_Lavelle/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__064m26_UnitedStates_Lavelle/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__064m26_UnitedStates_Lavelle/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__064m26_UnitedStates_Lavelle_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__064m26_UnitedStates_Lavelle_anon_map.png"
+  },
+  "options": {
+    "A": 0.0011,
+    "B": 0.0045,
+    "C": 0.0593,
+    "D": 0.0154,
+    "E": 0.0091,
+    "SHOOT": 0.0425
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me examine this situation systematically.\n\n## Current Position and Field State\n\nThe ball carrier (gold star) is at approximately x=85, y=35, in the right attacking third of the field. The team is attacking left-to-right toward x=105 (the opponent's goal).\n\n## Defensive Shape\n\nThe opponents (red) are clustered around the ball carrier:\n- Defender M is immediately above/beside the ball\n- Defender I is close by\n- Defender H and J are nearby\n- The defense is relatively compact in this area\n\n## Available Teammates Analysis\n\nLooking at the blue team's positions:\n\n- **C** (x≈90, y≈47): High and wide on the right flank, relatively unmarked\n- **A** (x≈65, y≈13): Deep in midfield, far from the action\n- **B** (x≈60, y≈25): Central midfield position, significant distance away\n- **D** (x≈90, y≈30): Close to the ball carrier, likely marked or in congested space\n- **E** (x≈80, y≈7): Far from play in deep position\n\n## Decision Reasoning\n\n**SHOOT Assessment:** The ball carrier is at the edge of the penalty area in a crowded situation with multiple defenders nearby (M, I, H, J). The shot angle is reasonable but not ideal—there's no clear sight line and the space is contested. This is not a high-quality shooting opportunity.\n\n**PASS Assessment:**\n- **C** is the standout option: positioned wide right, high up the field (y≈47), relatively clear of defenders, and only ~10m away. A pass to C creates a crossing opportunity from an advanced wide position with better space to operate.\n- **D** is too close and likely contested\n- **A, B, E** are too far away and in deeper positions, not advancing the attack effectively\n\n## Conclusion\n\n**C** offers the best way to progress the attack. C has space to operate on the flank, is in an advanced attacking position, and a pass there maintains possession momentum while creating a dangerous crossing opportunity. This beats a contested shot from a crowded position.\n\nANSWER: C"
+}

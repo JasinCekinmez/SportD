@@ -1,0 +1,43 @@
+{
+  "uid": "QAT_ECU_GAME__022m05_Ecuador_Jiménez",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "22:05",
+  "answer": "C",
+  "astar": "C",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0419,
+  "V_optimal": 0.0419,
+  "V_chance": 0.027,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0304,
+  "beat_player": true,
+  "margin": 0.001,
+  "sd": 0.0126,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/QAT_ECU_GAME__022m05_Ecuador_Jimenez_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__022m05_Ecuador_Jimenez_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__022m05_Ecuador_Jiménez_anon_map.png"
+  },
+  "options": {
+    "D": 0.0219,
+    "C": 0.0419,
+    "B": 0.0115,
+    "A": 0.0187,
+    "SHOOT": 0.041
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a challenging position. He is just inside the penalty area, but his direct path to goal is blocked by a wall of at least three to four defenders (F, I, J, K). A shot from this position is highly likely to be blocked, wasting a promising attacking moment.\n\nLet's evaluate the passing options:\n*   **A:** Teammate A is deep in the penalty area near the left post, but he is heavily marked by two defenders (E and G) and appears to be in an offside position at the moment the ball is played. A pass to A carries a very high risk of being intercepted or called offside.\n*   **B:** Teammate B is in a central position, close to the six-yard box, but also tightly marked by two defenders (H and L). A pass to B would have to cut through multiple defenders and is very unlikely to reach him effectively.\n*   **D:** Teammate D is outside the penalty area, further to the right. While D has some space, a pass to him would move the ball away from the most dangerous central attacking zone and doesn't immediately set up a better scoring chance.\n*   **C:** Teammate C is just outside the penalty area, slightly behind and central to the player on the ball. Crucially, C has space around him. Although opponent D is nearby, C is not tightly marked and has time to receive the ball, turn, and assess his options.\n\n**The best option is to pass to C.** This pass moves the ball away from the immediate defensive congestion, allowing the attacking team to reset the play from a slightly deeper but less crowded position. C can then take a touch, potentially shoot from outside the box with a clearer view, or look to make another pass to a teammate making a new run. This decision prioritizes retaining possession in a dangerous area and creating a more favorable subsequent attacking opportunity, rather than forcing a low-percentage shot or a high-risk pass into a heavily marked area.\n\nANSWER: C"
+}

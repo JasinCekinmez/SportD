@@ -1,0 +1,53 @@
+{
+  "uid": "AUS_FRA_GAME__030m49_France_Toletti",
+  "game": "AUS_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "30:49",
+  "answer": "A",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0209,
+  "V_optimal": 0.044,
+  "V_chance": 0.0195,
+  "pct_of_optimal": 0.475,
+  "skill": 0.057,
+  "regret": 0.0231,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0159,
+  "sd": 0.0108,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__030m49_France_Toletti_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__030m49_France_Toletti_anon_map.png"
+  },
+  "options": {
+    "D": 0.0112,
+    "C": 0.0136,
+    "B": 0.0236,
+    "A": 0.0209,
+    "SHOOT": 0.0282
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is near the top of the penalty area, x≈20, y≈51, attacking toward the goal on the left (x=0).\n\nLet me read the situation:\n\n**The defence:** Three red opponents are clustered in front of goal — G (right beside the ball at ~17,50), E (~15,41), and F (~15,34). They're compact, guarding the near/central area. The goalkeeper is on the line.\n\n**Teammates available:**\n- **A** (~18,39) — inside the box but tightly marked, sandwiched between E and F. Passing here is into congestion.\n- **B** (~22,31) — at the edge of the box, lower, but has defenders E and F between him and the star. A pass risks being cut out.\n- **C** (~22,58) — behind/level with the ball, higher up the pitch (further from goal). Backwards option, not dangerous.\n- **D** (~30,43) — trailing runner, well behind the play. Safe but non-threatening.\n\n**Shooting:** The star is right at the edge of the box, but defender G is immediately alongside and the three-man red wall plus keeper are directly between the ball and goal. The angle is tight and the shot is heavily blocked. Not the highest-value action from here.\n\n**Best choice:** The key observation from the run-up frames — the blue attacker running in behind on the left (nearest the goal line) is arriving into space. On the map, teammate **A** is the deepest attacker positioned to receive inside the box, but he's marked. However, looking at the shape, the pass that unlocks this is the one played across/behind the last defenders toward a runner attacking the goal.\n\nGiven the options, **B** is making a run into the box toward the byline area with a chance to get behind, but E and F sit in the lane. A is closest to goal and central — a first-time pass or square ball into A gives an immediate shooting chance in front of the keeper, beating the blocked personal shot.\n\nA shot is smothered; C and D are backwards/safe. The ball needs to go forward into the danger zone. A is the man in the highest-value scoring position inside the six/penalty area.\n\nANSWER: A"
+}

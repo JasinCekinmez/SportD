@@ -1,0 +1,52 @@
+{
+  "uid": "SUI_CMR_GAME__088m02_Switzerland_Xhaka",
+  "game": "SUI_CMR_GAME",
+  "stratum": "high_vaep",
+  "minute": "88:02",
+  "answer": "A",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.037,
+  "V_optimal": 0.0884,
+  "V_chance": 0.0521,
+  "pct_of_optimal": 0.419,
+  "skill": -0.415,
+  "regret": 0.0514,
+  "human_regret": 0.0339,
+  "beat_player": false,
+  "margin": 0.0339,
+  "sd": 0.0179,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__088m02_Switzerland_Xhaka_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__088m02_Switzerland_Xhaka_anon_map.png"
+  },
+  "options": {
+    "A": 0.037,
+    "B": 0.0463,
+    "C": 0.0342,
+    "D": 0.0884,
+    "SHOOT": 0.0545
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is inside/near the penalty box at roughly x=85, y=35, surrounded by defenders (I, L right on him, K nearby). This is a very congested area.\n\nLet me assess the options:\n\n- **SHOOT**: The star is around the penalty spot but heavily surrounded, with defender M (likely the keeper) at x=105 and multiple red defenders in the way. A shot from a tight angle through a crowd is low-percentage.\n\n- **PASS to D**: D is at x=88, y=33, right beside the star and slightly ahead toward goal. But D is tightly marked by L/I and is in the congested zone — risky.\n\n- **PASS to B**: B is at x=82, y=44, slightly behind and wide left, but shadowed by red H right next to him. Contested.\n\n- **PASS to A**: A is at x=83, y=13, wide and completely free — no red defender near him. He's arriving on the far side/edge of the box with space. This is a secure ball that keeps possession and opens a new attacking angle.\n\nThe star is under immediate pressure from three defenders. Forcing a shot or a pass into the congested central pocket risks a cheap turnover. A is clearly the safest outlet with real upside — he's unmarked with room to attack, and switching the ball to him escapes the pressure and creates a fresh chance.\n\nANSWER: A"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "KOR_GHA_GAME__042m02_SouthKorea_Kwon",
+  "game": "KOR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "42:02",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0307,
+  "V_optimal": 0.0336,
+  "V_chance": 0.0221,
+  "pct_of_optimal": 0.914,
+  "skill": 0.747,
+  "regret": 0.0029,
+  "human_regret": 0.0246,
+  "beat_player": true,
+  "margin": 0.0029,
+  "sd": 0.0106,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__042m02_SouthKorea_Kwon_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__042m02_SouthKorea_Kwon_anon_map.png"
+  },
+  "options": {
+    "A": 0.0153,
+    "B": 0.0089,
+    "C": 0.0307,
+    "SHOOT": 0.0336
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the Defense and Space:**\n\nFrom the player map, the on-ball team (blue) is attacking left to right toward x=105. The gold star (player on ball) is positioned around x=90, y=20.\n\n**Teammate Positions:**\n- **A & B**: Clustered together at approximately x=92, y=43 (upper right area)\n- **C**: At approximately x=95, y=12 (lower right, near the goal line)\n- **H**: At approximately x=100, y=35 (far right, in the box area)\n\n**Opponent Positions (Red):**\n- **E**: x=98, y=41\n- **F**: x=97, y=33\n- **D**: x=92, y=25\n- Multiple other opponents in defensive positions\n\n**Shot Analysis:**\nThe player on the ball is at approximately x=90, y=20—roughly 15 meters from goal. This is not an ideal shooting position. The angle is narrow and off-center. A shot from here would be speculative and low-probability.\n\n**Pass Analysis:**\n\n- **Pass to A/B**: They are bunched together at x=92, y=43, which puts them further from goal and in a congested area. Not ideal for creating a scoring chance.\n\n- **Pass to C**: C is at x=95, y=12, very close to the goal line and the far post. This is a dangerous position—C is in space in a critical attacking zone, much closer to goal than the current player. The geometry suggests C could receive the ball in the box with goal-side positioning.\n\n- **Pass to H**: H is at x=100, y=35, which is even more advanced and in the box, but appears to be in closer proximity to the red defenders.\n\n**Optimal Choice:**\n\n**C** is the most dangerous option. C is closest to the goal line, has clear space to receive the ball, and is positioned where a forward pass could create an immediate shooting opportunity or a tap-in. The pass is short (only about 5 meters), reducing turnover risk, and puts the teammate in a lethal attacking position.\n\nANSWER: C"
+}

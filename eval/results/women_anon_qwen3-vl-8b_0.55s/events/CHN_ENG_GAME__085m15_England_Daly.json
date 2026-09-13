@@ -1,0 +1,53 @@
+{
+  "uid": "CHN_ENG_GAME__085m15_England_Daly",
+  "game": "CHN_ENG_GAME",
+  "stratum": "medium_vaep",
+  "minute": "85:15",
+  "answer": "H",
+  "astar": "B",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 10,
+  "n_options": 10,
+  "V_model": -0.0003,
+  "V_optimal": 0.0329,
+  "V_chance": 0.0127,
+  "pct_of_optimal": -0.009,
+  "skill": -0.644,
+  "regret": 0.0332,
+  "human_regret": 0.0168,
+  "beat_player": false,
+  "margin": 0.0078,
+  "sd": 0.0101,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_ENG_GAME__085m15_England_Daly/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__085m15_England_Daly/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__085m15_England_Daly/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__085m15_England_Daly/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_ENG_GAME__085m15_England_Daly_masked.png",
+    "player_map": "eval/prepped_women/CHN_ENG_GAME__085m15_England_Daly_anon_map.png"
+  },
+  "options": {
+    "I": 0.0069,
+    "H": -0.0003,
+    "G": 0.0053,
+    "F": 0.0041,
+    "E": 0.0229,
+    "D": 0.025,
+    "C": 0.0094,
+    "B": 0.0329,
+    "A": 0.0178,
+    "SHOOT": 0.0031
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G, H, I.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very tight, crowded midfield area. The opposition is in a compact, well-organized defensive shape, with multiple players positioned to cover potential passing lanes and intercept. The key is to identify the most dangerous and most available passing option that creates a clear scoring opportunity without exposing the team to a turnover.\n\nLet's analyze the options:\n\n1.  **SHOOT:** This is a very poor option. The player is not in a shooting position. The goal is 70+ meters away, and the ball is in the center of the field. There is no space to shoot into, and the goalkeeper is not in a position to be beaten. A shot from here would be a weak, long-range attempt with no chance of success.\n\n2.  **PASS to a teammate:**\n    *   **Passing to A, B, C, D, E, F, G, H, I:** All these options are viable, but we must find the one that creates the most immediate threat.\n    *   **The key insight:** The player on the ball (gold star) is surrounded by opponents (red circles) who are very close. The only teammate who has a clear, unmarked channel to the goal is **H**.\n    *   **Why H?** Player H is positioned in the center of the pitch, slightly to the left of the center circle, and is the only teammate who is not immediately covered by an opponent. The opponents are clustered around the center circle, with one red circle directly in front of H. However, H is in a position to receive the ball and immediately turn to attack the goal. The space between the center circle and the opponent's defensive line is the most dangerous area for the on-ball team to exploit. H is the only player who can receive the ball and immediately create a shot opportunity without being immediately pressured by an opponent.\n\n**Conclusion:**\nThe player on the ball should pass to **H**. This pass creates the most immediate and dangerous scoring opportunity. It avoids the crowded center and exploits the space between the center circle and the opponent's defensive line. It is the best option to create a clear shot without giving the ball away cheaply.\n\nANSWER: H"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "POR_SUI_GAME__054m55_Portugal_Guerreiro",
+  "game": "POR_SUI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "54:55",
+  "answer": "SHOOT",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.1552,
+  "V_optimal": 0.1719,
+  "V_chance": 0.134,
+  "pct_of_optimal": 0.903,
+  "skill": 0.559,
+  "regret": 0.0167,
+  "human_regret": 0.0167,
+  "beat_player": false,
+  "margin": 0.0167,
+  "sd": 0.0312,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/POR_SUI_GAME/medium_vaep/labeled_image/054m55_Portugal_Guerreiro.png",
+    "player_map": "annotation_videos/POR_SUI_GAME/medium_vaep/labeled_image/054m55_Portugal_Guerreiro.png"
+  },
+  "options": {
+    "A": 0.082,
+    "B": 0.1512,
+    "C": 0.1719,
+    "D": 0.1097,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation for Portugal (in red/maroon) against Switzerland.\n\n**Reading the situation:**\n\nThe player on the gold dot is in the penalty area, roughly 12-14 yards out, slightly to the left of center. He has the ball at his feet with defender H closing in from his right side.\n\n**The defensive shape:**\n- The Swiss keeper (J) is positioned near the center of the goal.\n- Defenders G and I are tracking back but are on the far side, not immediately blocking the shooting lane.\n- H is the closest defender, coming across but not yet in front of the ball.\n\n**Assessing my teammates:**\n- A: Far behind, wide left, not in a dangerous position.\n- B: To the upper-left, marked/covered and further from goal.\n- C: On the ground/off-balance near defender H, not a viable option.\n- D: Positioned centrally near the penalty spot area but with defender I very close and the keeper aware — a pass there risks interception.\n\n**The shot assessment:**\nThe player has a relatively clean angle on goal from close range. The keeper (J) is off his line and slightly to one side. H is closing but hasn't yet blocked the lane. Any pass sideways or backward loses the tempo of a dangerous central position and invites the tracking defenders (G, I) to recover.\n\nGiven the proximity to goal, the open shooting angle, and the fact that all passing options are either covered (D, B), off-balance (C), or non-threatening (A), the highest-value action is to strike first-time before H closes the lane and the keeper sets.\n\nA shot from this position, with the keeper not fully set and a clear angle, beats any pass that would slow the attack and allow recovery.\n\nANSWER: SHOOT"
+}

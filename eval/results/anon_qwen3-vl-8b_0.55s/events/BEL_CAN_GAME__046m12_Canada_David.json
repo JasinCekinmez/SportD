@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_CAN_GAME__046m12_Canada_David",
+  "game": "BEL_CAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "46:12",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 6,
+  "V_model": 0.0094,
+  "V_optimal": 0.0836,
+  "V_chance": 0.0306,
+  "pct_of_optimal": 0.112,
+  "skill": -0.4,
+  "regret": 0.0742,
+  "human_regret": 0.0444,
+  "beat_player": false,
+  "margin": 0.0444,
+  "sd": 0.0242,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__046m12_Canada_David/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__046m12_Canada_David/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__046m12_Canada_David/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__046m12_Canada_David/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__046m12_Canada_David/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__046m12_Canada_David/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__046m12_Canada_David/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__046m12_Canada_David/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__046m12_Canada_David_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__046m12_Canada_David_anon_map.png"
+  },
+  "options": {
+    "E": 0.0094,
+    "D": 0.007,
+    "C": 0.0224,
+    "B": 0.0392,
+    "A": 0.0219,
+    "SHOOT": 0.0836
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, labeled 'I' on the map) is in a very advanced attacking position, deep inside the opponent's half, with the ball at his feet. The key is to assess the defensive shape and the available passing lanes.\n\nLooking at the player map, the on-ball team (blue) is attacking from right to left. The player on the ball (I) is surrounded by opponents (red circles: J, K, L, M, N). The immediate area around him is heavily contested. The closest teammate, A, is positioned behind him and is not in a direct passing lane. Teammates B, C, D, and E are further away, but they are all in areas that are either blocked by defenders or require a long, risky pass.\n\nThe most viable passing option is to the teammate labeled 'E'. E is positioned in the opponent's penalty area, near the goal line, and is the only teammate who appears to have a clear path to goal. E is not being marked by an opponent in a way that would block a direct pass. The space between E and the goal is relatively open, and E is the only teammate who is in a position to immediately threaten the goal.\n\nA shot from the current position is not advisable. The goalkeeper is positioned centrally, and the angle is too wide for a precise shot. Moreover, the defensive line is compact and well-organized, making it highly likely that a shot would be saved or blocked.\n\nPassing to E is the optimal choice because it creates a direct scoring opportunity. E is the only teammate who is in a position to receive the ball and score, and the pass to E is the most direct and efficient way to convert the attack into a goal-scoring chance.\n\nANSWER: E"
+}

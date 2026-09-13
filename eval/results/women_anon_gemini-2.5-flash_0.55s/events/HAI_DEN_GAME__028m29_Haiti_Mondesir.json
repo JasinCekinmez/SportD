@@ -1,0 +1,42 @@
+{
+  "uid": "HAI_DEN_GAME__028m29_Haiti_Mondesir",
+  "game": "HAI_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "28:29",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0876,
+  "V_optimal": 0.0876,
+  "V_chance": 0.0302,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0678,
+  "sd": 0.0378,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/HAI_DEN_GAME__028m29_Haiti_Mondesir_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__028m29_Haiti_Mondesir_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__028m29_Haiti_Mondesir_anon_map.png"
+  },
+  "options": {
+    "A": 0.0068,
+    "B": 0.0067,
+    "C": 0.0198,
+    "SHOOT": 0.0876
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a good central attacking position, just outside the penalty box, approximately 10-12 meters from goal. Let's analyze the options:\n\n1.  **PASS to A:** Teammate A is far to the left, deep in the attacking half. A pass to A would be a long, diagonal ball that takes the play wide and further away from the goal. While A is unmarked, this option significantly reduces the immediate scoring threat and requires further build-up. It's too conservative given the current attacking position.\n\n2.  **PASS to C:** Teammate C is close to the goal line on the right side, but is very tightly marked by opponent G. A pass to C would be extremely risky, likely leading to an interception or C being immediately dispossessed. It does not create an advantageous scoring opportunity.\n\n3.  **SHOOT:** The player on the ball is in a prime shooting position, centrally located with a good angle to the goal. While opponents F and H are closing down, there appears to be a window to get a shot off. Shooting from this range and central position offers the most direct and highest probability of scoring, compared to the less opportune passing options. There isn't a teammate in a significantly better, open position to warrant passing instead of shooting.\n\nGiven the attacking player's central position and proximity to goal, and the lack of a clearly superior passing option, shooting is the best decision to maximize the chance of scoring.\n\nANSWER: SHOOT"
+}

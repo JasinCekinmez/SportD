@@ -1,0 +1,53 @@
+{
+  "uid": "NED_POR_GAME__011m49_Netherlands_Beerensteyn",
+  "game": "NED_POR_GAME",
+  "stratum": "low_vaep",
+  "minute": "11:49",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0497,
+  "V_optimal": 0.1631,
+  "V_chance": 0.0747,
+  "pct_of_optimal": 0.305,
+  "skill": -0.284,
+  "regret": 0.1134,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1134,
+  "sd": 0.0578,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f09.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped_women/NED_POR_GAME__011m49_Netherlands_Beerensteyn_masked.png",
+    "player_map": "eval/prepped_women/NED_POR_GAME__011m49_Netherlands_Beerensteyn_anon_map.png"
+  },
+  "options": {
+    "A": 0.0459,
+    "B": 0.0497,
+    "C": 0.0403,
+    "SHOOT": 0.1631
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me read the sequence from the run-up frames and understand the tactical situation.\n\n## Run-up Analysis\nThe frames show Team in red attacking left-to-right. The player on the ball (gold star) is making a progressive movement toward the opponent's box. I can see:\n- Defenders in white are distributed across the back\n- The on-ball player has space to advance\n- Teammates are making supporting runs into advanced positions\n\n## Final Frame & Player Map Analysis\n\nLooking at the player map:\n- **On-ball player (gold star)**: Located around x=95, y=25 - very advanced, near the right touchline\n- **Opponent's goal**: x=105 (right side)\n- **Defender positions**: Clustered around the box but with some gaps\n\n## Available Options:\n\n**A (x≈90, y≈18)**: Positioned deeper, more withdrawn. Pass here would be backwards/lateral - not progressing toward goal.\n\n**B (x≈92, y≈32)**: Positioned in the box area, relatively central. This is an advanced position with potential.\n\n**C (x≈98, y≈27)**: Positioned very close to the ball carrier, in a similar advanced area on the right side.\n\n**SHOOT**: From x=95, y=25, this is outside the box but relatively close. However, the angle is tight on the right flank.\n\n## Key Observations:\n\n1. **B's positioning** is the most dangerous - he's in the central box area where a cutback or diagonal ball creates a high-probability chance\n2. **C is marked/crowded** - too close to the ball, defenders will be tight\n3. **A is too deep** - moving backward loses the momentum of this advanced position\n4. **The shot** from this tight right-side angle, while possible, is less reliable than a pass to B in a more central advanced position\n\nThe defensive shape shows clustering around the near post/right side. A pass to **B** in the more central box area opens up a clearer shooting opportunity with better geometry than a shot from the current position.\n\n**ANSWER: B**"
+}

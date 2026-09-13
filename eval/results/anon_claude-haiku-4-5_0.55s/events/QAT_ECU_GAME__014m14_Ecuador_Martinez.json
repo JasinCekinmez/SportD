@@ -1,0 +1,52 @@
+{
+  "uid": "QAT_ECU_GAME__014m14_Ecuador_Martínez",
+  "game": "QAT_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "14:14",
+  "answer": "A",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1694,
+  "V_optimal": 0.1694,
+  "V_chance": 0.0091,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1564,
+  "sd": 0.0642,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__014m14_Ecuador_Martinez_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__014m14_Ecuador_Martínez_anon_map.png"
+  },
+  "options": {
+    "C": 0.013,
+    "B": 0.0055,
+    "A": 0.0106,
+    "SHOOT": 0.0073
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense and Space:**\n\nFrom the player map, H (on the ball) is positioned at approximately (45m, 41m), just outside the center of the pitch, slightly right of center. He's attacking left toward goal at x=0.\n\n**Opponent Positioning:**\n- I is high and tight at (42m, 58m) - pressing from above\n- J is wider at (48m, 48m)\n- D is at (32m, 47m) - left-center defender\n- E is at (32m, 42m) - left-center defender\n- F is at (33m, 29m) - deeper left\n- G is at (30m, 21m) - deep left\n- C is at (32m, 24m) - between the lines, covering space\n\n**Blue Team Positioning:**\n- A is at (20m, 46m) - deep on the left wing\n- B is at (35m, 58m) - advanced, but appears to be in an offside position relative to the goal line\n- C is at (32m, 24m) - wait, C is marked as RED (opponent)\n- Looking again: My blue players are A, B, and one other\n\nLet me reconsider the map. Blue circles show: B (35, 58), E (32, 42), G (30, 21), and H (45, 41 - the player on ball).\n\nWait - the legend says pass options are A, B, C (all blue). Let me identify correctly from the video frames and map positioning.\n\n**Realistic Assessment:**\n\nLooking at the frames, H has the ball in a central attacking position. The key question is whether:\n- **A** - appears to be making a run on the left flank, deeper, potentially in space\n- **B** - more advanced but possibly marked or in a difficult passing lane\n- **Shoot** - from 40m out with defenders closing\n\n**The Shot Analysis:**\nFrom this distance (~40m from goal), with the goalkeeper positioned and defenders converging (D and E are active), a shot is difficult and low probability.\n\n**The Pass Analysis:**\n- **A** appears to have space on the left and is in a good attacking position to receive and advance\n- This is the classic \"switch play\" or lateral pass that creates attacking rhythm\n- A seems to be the least marked option with clear space to operate\n\nGiven that H is slightly crowded with defenders closing in (I pressing from above, D and E positioned ahead), a quick pass to the unmarked **A** on the left creates the best chance-building opportunity.\n\nANSWER: A"
+}

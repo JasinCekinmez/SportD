@@ -1,0 +1,50 @@
+{
+  "uid": "ARG_CRO_GAME__079m14_Croatia_Petković",
+  "game": "ARG_CRO_GAME",
+  "stratum": "medium_vaep",
+  "minute": "79:14",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 7,
+  "V_model": 0.0014,
+  "V_optimal": 0.0347,
+  "V_chance": 0.0091,
+  "pct_of_optimal": 0.04,
+  "skill": -0.302,
+  "regret": 0.0333,
+  "human_regret": 0.0313,
+  "beat_player": false,
+  "margin": 0.0254,
+  "sd": 0.0104,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ARG_CRO_GAME__079m14_Croatia_Petkovic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__079m14_Croatia_Petkovic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__079m14_Croatia_Petkovic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__079m14_Croatia_Petkovic/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "eval/prepped/ARG_CRO_GAME__079m14_Croatia_Petkovic_masked.png",
+    "player_map": "eval/prepped/ARG_CRO_GAME__079m14_Croatia_Petković_anon_map.png"
+  },
+  "options": {
+    "F": 0.0005,
+    "E": 0.0014,
+    "D": 0.0093,
+    "C": 0.0082,
+    "B": 0.0027,
+    "A": 0.0071,
+    "SHOOT": 0.0347
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me read this situation carefully.\n\nThe gold star is deep inside the box, attacking right-to-left toward the goal (goal at x=0). But looking at the player map, the star is heavily surrounded by red opponents (N, O, I, J, M, P all clustered nearby). This is a congested area.\n\nLet me assess the passing options:\n\n- **A** (x≈15, y≈16): Very close, but surrounded by red (H right next to him, L below). Tightly marked, dangerous to give away.\n- **B** (x≈17, y≈2): Deep and wide near the byline/corner, in space, no red near him. Safe but not immediately dangerous, low xG angle.\n- **C** (x≈19, y≈18): Also tightly packed with reds (H, J, M nearby). Congested.\n- **D** (x≈21, y≈36): Slightly back and out, marked by K (red) right next to him.\n- **E** (x≈26, y≈48): Wide and back, in open space, no reds nearby. Safe outlet.\n- **F** (x≈35, y≈30): Back toward midfield, completely free, lots of space.\n\nThe star is in a very crowded zone with defenders all around. A shot from here (x≈24) is possible but the angle is being crowded and the keeper (from the broadcast frame) is positioned. Looking at the final broadcast frame, there's actually significant space to the left/back-post area, and the keeper is near-post.\n\nThe dribble/shot is heavily contested by the wall of red defenders directly between the star and goal. The safest progressive option that keeps possession and can create a better chance is a pass. F is completely free but going backward. E is free but wide.\n\nGiven the density of defenders right in front of goal and no clear teammate in a shooting-superior position, and that the star himself is boxed in, the best move to retain and reset with a genuinely open man is F — free, facing the play, can switch or recycle. But that concedes the attack.\n\nHowever, looking again — the star is in the box in a dangerous position. A quick shot before the defenders fully close might beat the near-post keeper. But too many bodies block the lane.\n\nThe cleanest value-keeping choice with an open teammate who can still attack is E (open, can cross/cut back).\n\nANSWER: E"
+}

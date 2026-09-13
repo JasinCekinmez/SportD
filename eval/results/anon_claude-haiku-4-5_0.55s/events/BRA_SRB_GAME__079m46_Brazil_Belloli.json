@@ -1,0 +1,53 @@
+{
+  "uid": "BRA_SRB_GAME__079m46_Brazil_Belloli",
+  "game": "BRA_SRB_GAME",
+  "stratum": "low_vaep",
+  "minute": "79:46",
+  "answer": "A",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 6,
+  "V_model": 0.0126,
+  "V_optimal": 0.0637,
+  "V_chance": 0.0242,
+  "pct_of_optimal": 0.198,
+  "skill": -0.294,
+  "regret": 0.0511,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.033,
+  "sd": 0.0151,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/BRA_SRB_GAME__079m46_Brazil_Belloli_masked.png",
+    "player_map": "eval/prepped/BRA_SRB_GAME__079m46_Brazil_Belloli_anon_map.png"
+  },
+  "options": {
+    "A": 0.0126,
+    "B": 0.0292,
+    "C": 0.0308,
+    "D": 0.0282,
+    "E": 0.0182,
+    "SHOOT": 0.0263
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**READING THE POSITION:**\n\nThe on-ball player (gold star) is at approximately x=90, y=12 - on the right flank, deep in the attacking third, near the goal line.\n\n**DEFENSIVE SHAPE:**\n- Red J is directly marking the ball carrier\n- Red I (defender) is between the ball carrier and the goal\n- Red H is in a covering position\n- The goalkeeper (green, far left) is positioned in goal\n\n**ATTACKING SHAPE - BLUE TEAM OPTIONS:**\n\n- **Player A** (x≈85, y≈33): Positioned centrally, reasonable distance away. Not immediately free but moving into space.\n- **Player B** (x≈85, y≈25): Central midfielder, deeper than A. Covered somewhat.\n- **Player C** (x≈90, y≈5): Positioned very close to goal line, slightly deeper/behind the ball carrier - likely offside or in a very tight position.\n- **Player D** (x≈90, y≈45): Far from the ball, high up the field, not in immediate attacking range.\n- **Player E** (x≈95, y≈47): Even further away, not viable.\n\n**SHOOTING ANALYSIS:**\nFrom x=90, y=12 (deep on the flank near goal line):\n- The angle is extremely tight\n- Red J is pressing closely\n- Red I blocks direct shooting lanes toward goal\n- This is not a high-quality shooting position\n\n**PASS ANALYSIS:**\n\nThe clearest option is **Player A** at x≈85, y≈33. This player is:\n- Positioned in the box/near box area (dangerous attacking zone)\n- Moving into attacking space\n- Not tightly marked\n- At a better angle to shoot than the current ball carrier\n- Would receive the ball in a more dangerous position closer to goal\n\n**Why not the others:**\n- C is too close/offside concern\n- B is deeper and more congested\n- D and E are too far from the action\n\nThe ball carrier is in a poor shooting position on the flank with tight marking. The best way to create an immediate scoring chance is to pass to the more centrally-positioned Player A, who is in a better shooting position and has space to operate.\n\nANSWER: A"
+}

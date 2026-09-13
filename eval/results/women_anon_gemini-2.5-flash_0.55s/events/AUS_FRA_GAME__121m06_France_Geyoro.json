@@ -1,0 +1,42 @@
+{
+  "uid": "AUS_FRA_GAME__121m06_France_Geyoro",
+  "game": "AUS_FRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "121:06",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": -0.0134,
+  "V_optimal": 0.0068,
+  "V_chance": -0.0154,
+  "pct_of_optimal": -1.971,
+  "skill": 0.091,
+  "regret": 0.0202,
+  "human_regret": 0.0201,
+  "beat_player": false,
+  "margin": 0.0162,
+  "sd": 0.017,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_FRA_GAME__121m06_France_Geyoro_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__121m06_France_Geyoro_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__121m06_France_Geyoro_anon_map.png"
+  },
+  "options": {
+    "C": -0.0095,
+    "B": -0.0456,
+    "A": -0.0134,
+    "SHOOT": 0.0068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is positioned centrally just outside the penalty box, an area where decisive action is needed. The team is attacking from right to left.\n\nLet's analyze the options:\n\n1.  **SHOOT:** While the player is in a central position, there are several opponents (E, F, and another unlettered defender in yellow) directly in the shooting lane. A shot from this position is highly likely to be blocked, diminishing the chance of scoring and potentially giving away possession cheaply.\n\n2.  **PASS to C:** Player C is behind the player on the ball and deeper on the field. While C is relatively unmarked, passing backward would relieve the immediate pressure on the defense and move the ball further away from the goal, thus delaying or resetting the attack rather than helping the team score soon. This is a safe option for possession but not for immediate goal threat.\n\n3.  **PASS to B:** Player B is wide on the left wing, inside the penalty box. This would be a longer, cross-field pass. While B could potentially deliver a cross or attempt a shot from a tight angle, the pass itself carries a higher risk of interception due to distance, and the subsequent action (cross/wide shot) might be less direct than a central play.\n\n4.  **PASS to A:** Player A is positioned inside the penalty box, slightly ahead and to the left of the player on the ball, making a forward run. Opponent E is marking A closely. However, A is in the most dangerous position among the teammates for a direct goal-scoring opportunity. A well-weighted through ball into the space in front of A, allowing A to run onto it behind opponent E, could put A clean through on goal. This pass requires precision and good timing to beat the defender, but if successful, it has the highest potential to lead to a goal *soon*. While there's a risk of interception due to E's proximity, a precise pass aimed at splitting the defense for A's run is a higher-percentage attacking play than a speculative shot or a wide pass.\n\nConsidering the objective of scoring soon without giving the ball away cheaply, attempting a penetrative pass to A is the best option. It is high-risk, high-reward, but offers the most direct route to a scoring chance among the available choices.\n\nANSWER: A"
+}

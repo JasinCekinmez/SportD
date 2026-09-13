@@ -1,0 +1,43 @@
+{
+  "uid": "USA_VIE_GAME__047m17_UnitedStates_DeMelo",
+  "game": "USA_VIE_GAME",
+  "stratum": "high_vaep",
+  "minute": "47:17",
+  "answer": "SHOOT",
+  "astar": "D",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0106,
+  "V_optimal": 0.0616,
+  "V_chance": 0.0257,
+  "pct_of_optimal": 0.172,
+  "skill": -0.42,
+  "regret": 0.051,
+  "human_regret": 0.0322,
+  "beat_player": false,
+  "margin": 0.036,
+  "sd": 0.017,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/USA_VIE_GAME__047m17_UnitedStates_DeMelo_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/USA_VIE_GAME__047m17_UnitedStates_DeMelo_masked.png",
+    "player_map": "eval/prepped_women/USA_VIE_GAME__047m17_UnitedStates_DeMelo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0146,
+    "B": 0.0161,
+    "C": 0.0255,
+    "D": 0.0616,
+    "SHOOT": 0.0106
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central attacking position, just outside the penalty area. This is a prime zone for a shot on goal.\n\nLet's analyze the options:\n\n*   **Pass to A:** Teammate A is very close but is immediately surrounded by three red defenders (F, H, J). Passing to A would put them under immense pressure with very little space or time to do anything productive, likely leading to a quick loss of possession.\n*   **Pass to B:** Teammate B is wide on the right flank, higher up the pitch. This would require a long diagonal pass across a crowded area, increasing the risk of interception. If B receives the ball, they would be at a very tight angle to the goal, making a direct shot difficult, and a cross might be the only option, but the box is also crowded.\n*   **Pass to C or D:** Both C and D are deeper than the player on the ball, and also appear to be marked (C by L and M, D by M and N). Passing backwards or sideways to these players would slow down the attack, move the ball away from the most dangerous area, and not create a direct scoring opportunity.\n\n*   **Shoot:** The player on the ball is well-positioned, facing the goal, and has a brief window of space before the closest defender (O) fully closes them down. A powerful and accurate shot from this central position offers the most direct and immediate threat to score. While there are defenders around, none are directly in the shooting lane at the exact moment of the decision. Taking a shot here capitalizes on the forward momentum and position, aiming to score directly rather than engaging in further intricate play in a congested area. This is a calculated risk that, if successful, leads directly to a goal, and if blocked, could lead to a rebound or corner.\n\nConsidering the immediate goal threat and the less promising alternatives, a shot is the best option.\n\nANSWER: SHOOT"
+}

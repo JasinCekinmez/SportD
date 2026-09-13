@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_ZAM_GAME__004m00_Spain_Ayingono",
+  "game": "ESP_ZAM_GAME",
+  "stratum": "low_vaep",
+  "minute": "4:00",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0699,
+  "V_optimal": 0.147,
+  "V_chance": 0.0535,
+  "pct_of_optimal": 0.476,
+  "skill": 0.175,
+  "regret": 0.0771,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0771,
+  "sd": 0.0593,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_ZAM_GAME__004m00_Spain_Ayingono/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__004m00_Spain_Ayingono/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__004m00_Spain_Ayingono/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__004m00_Spain_Ayingono/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__004m00_Spain_Ayingono/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__004m00_Spain_Ayingono/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__004m00_Spain_Ayingono/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__004m00_Spain_Ayingono/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__004m00_Spain_Ayingono/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_ZAM_GAME__004m00_Spain_Ayingono_masked.png",
+    "player_map": "eval/prepped_women/ESP_ZAM_GAME__004m00_Spain_Ayingono_anon_map.png"
+  },
+  "options": {
+    "A": 0.0056,
+    "B": 0.0058,
+    "C": 0.0699,
+    "D": 0.0392,
+    "SHOOT": 0.147
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star player is in a very tight spot inside the box, around x=90, y=32, surrounded by red opponents (I, K, L, M all close). The situation shows a low cross or cutback opportunity into a congested penalty area.\n\nLet me read the defensive shape and available teammates:\n\n- **A** and **B** are back near the top of the box (x~88-90, y~53-57), far from goal and offering only a safe recycling option, not a scoring threat.\n- **C** is at x~100, y~35 — right in front of goal but tightly marked by red defenders (K, L, N, M all around). Very congested.\n- **D** — not clearly visible/present as a strong option on the map.\n\nThe star is being closed down by multiple defenders (I directly adjacent). A shot from here at x=90 is at a tight angle with bodies (K, L, C, M) directly between the ball and goal — it would almost certainly be blocked.\n\nLooking at the final frames, the ball appears to be worked to a teammate arriving centrally for a strike. Teammate **C** is closest to goal in a central-ish position. However, C is heavily surrounded.\n\nGiven the star is under immediate pressure from I and the shooting lane is blocked, the best value is a quick cutback/pass to **C** who is central and closest to goal, arriving into the danger zone despite the traffic — this creates the highest-probability scoring chance versus a smothered shot or a backward pass to A/B that kills the momentum.\n\nA shot is blocked; passing back to A/B wastes the penetration. Feeding C in the six-yard region is the aggressive, correct choice.\n\nANSWER: C"
+}

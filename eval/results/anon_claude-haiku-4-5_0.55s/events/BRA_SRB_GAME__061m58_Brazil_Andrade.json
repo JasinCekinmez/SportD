@@ -1,0 +1,53 @@
+{
+  "uid": "BRA_SRB_GAME__061m58_Brazil_Andrade",
+  "game": "BRA_SRB_GAME",
+  "stratum": "low_vaep",
+  "minute": "61:58",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0341,
+  "V_optimal": 0.4569,
+  "V_chance": 0.1224,
+  "pct_of_optimal": 0.075,
+  "skill": -0.264,
+  "regret": 0.4228,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.3696,
+  "sd": 0.1921,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BRA_SRB_GAME__061m58_Brazil_Andrade/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__061m58_Brazil_Andrade/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__061m58_Brazil_Andrade/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__061m58_Brazil_Andrade/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__061m58_Brazil_Andrade/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__061m58_Brazil_Andrade/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__061m58_Brazil_Andrade/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__061m58_Brazil_Andrade/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__061m58_Brazil_Andrade/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BRA_SRB_GAME__061m58_Brazil_Andrade_masked.png",
+    "player_map": "eval/prepped/BRA_SRB_GAME__061m58_Brazil_Andrade_anon_map.png"
+  },
+  "options": {
+    "A": 0.0137,
+    "B": 0.0341,
+    "C": 0.0198,
+    "E": 0.0873,
+    "SHOOT": 0.4569
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Defensive Shape\nThe opponent (Red) has a compressed defensive block near their goal:\n- Multiple defenders (H, K, L, O, I, M) are clustered in and around the penalty area\n- The Red goalkeeper is in position\n- The defense is relatively deep and organized, not high up the pitch\n\n## Blue Team Positioning\nLooking at the available passing options:\n- **A**: Deep and wide left, well away from danger - not in an immediate scoring position\n- **B**: Central, appears to be between the ball carrier (M) and the goal - potentially in a dangerous position but needs to be checked for offside\n- **C**: Right side, appears to be in a wide position\n- **E**: Right side, appears advanced\n\n## Current Situation\n- The ball carrier (M, marked with gold star) is on the right side of the attacking area, approximately 18-20 yards from goal\n- There are multiple Red defenders between M and the goal\n- The space appears congested in the central/right areas\n\n## Shot vs. Pass Assessment\n\n**SHOOT**: From this distance and angle with defenders between the player and goal, a shot would likely be blocked or easily saved. The goalkeeper has time to set.\n\n**PASS OPTIONS**:\n- **B**: Central position could be dangerous if onside. This appears to be the most threatening option as B appears to have space in a central, advanced area - closer to goal than M.\n- **A**: Too deep and wide - wastes the attacking opportunity\n- **C/E**: Both right-sided - would lateral/backwards movement without clear advantage\n\n## Recommendation\n\n**B** appears to be in the most dangerous position - centrally placed and advanced, closer to goal than the current ball carrier. A pass to B creates the most direct threat to score, as B would be in a better position for either a shot or further combination play with support.\n\nANSWER: B"
+}

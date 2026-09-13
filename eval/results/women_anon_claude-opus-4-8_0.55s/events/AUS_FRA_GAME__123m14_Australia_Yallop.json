@@ -1,0 +1,53 @@
+{
+  "uid": "AUS_FRA_GAME__123m14_Australia_Yallop",
+  "game": "AUS_FRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "123:14",
+  "answer": "E",
+  "astar": "E",
+  "human": "E",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.4571,
+  "V_optimal": 0.4571,
+  "V_chance": 0.2575,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.1767,
+  "beat_player": true,
+  "margin": 0.1509,
+  "sd": 0.1255,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__123m14_Australia_Yallop/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__123m14_Australia_Yallop_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__123m14_Australia_Yallop_anon_map.png"
+  },
+  "options": {
+    "A": 0.2371,
+    "B": 0.2564,
+    "D": 0.3062,
+    "E": 0.4571,
+    "SHOOT": 0.0309
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this situation carefully.\n\n**Reading the map:**\n- The gold star (ball carrier) is at roughly x=78, y=32, surrounded heavily by red opponents (F, G, H, I, J all clustered nearby).\n- The ball carrier is under severe pressure - opponents G, F are close on the left/behind, H is behind, I and J are ahead/right.\n\n**Teammate positions:**\n- **A** (blue) is back at x=66, y=48 - a safe backward/lateral option but doesn't advance toward goal.\n- **B** (blue) is at x=75, y=41 - close but has opponent H right beside/above and I nearby. Tightly marked.\n- **D** (blue) is at x=87, y=27 - advanced, near the box edge, but opponent K is right next to him.\n- **E** (blue) is at x=88, y=39 - most advanced, closest to goal, near the penalty area, but opponent L is beside him.\n\n**Reading the run-up frames:**\nThe team is building an attack, moving into the final third. The ball carrier has driven into a congested central area near the top of the box. The defense is compact and numerous around the ball.\n\n**Assessment:**\n- SHOOT is not viable - the star is ~25m out, surrounded, with defenders directly in the shooting lane and no clear sight of goal.\n- Passing to B is risky - B is tightly marked by H and I in a crowded zone.\n- D is advanced but marked by K, and the pass would go through traffic.\n- E is the furthest forward, closest to goal (x=88, near penalty spot area), and although L is near, E is in the most dangerous position to threaten goal.\n\nGiven the heavy congestion around the ball, the best progressive option that maintains attacking threat is E - the most advanced teammate in a goal-threatening position. However, L is right beside E, making it contested.\n\nA is completely free but purely a recycling/safe option that loses momentum. Given the instruction to help score soon without giving the ball away cheaply, and E being marked, the balance favors the forward threat if executable.\n\nE offers the highest scoring potential and, threading the ball to him near the box, beats a backward pass to A and the tightly-marked B.\n\nANSWER: E"
+}

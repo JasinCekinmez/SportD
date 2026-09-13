@@ -1,0 +1,43 @@
+{
+  "uid": "SUI_ESP_GAME__002m04_Spain_Rodríguez",
+  "game": "SUI_ESP_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:04",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0387,
+  "V_optimal": 0.2101,
+  "V_chance": 0.0733,
+  "pct_of_optimal": 0.184,
+  "skill": -0.253,
+  "regret": 0.1714,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1546,
+  "sd": 0.0817,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/SUI_ESP_GAME__002m04_Spain_Rodriguez_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__002m04_Spain_Rodriguez_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__002m04_Spain_Rodríguez_anon_map.png"
+  },
+  "options": {
+    "D": 0.0134,
+    "C": 0.0387,
+    "B": 0.0486,
+    "A": 0.0555,
+    "SHOOT": 0.2101
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (G, gold star) is in a congested area inside the penalty box, approximately 10-12 yards from goal. Opponents K and F are pressing directly, blocking clear shooting lanes. A shot from this position would likely be blocked or saved by the well-positioned goalkeeper.\n\nLet's analyze the passing options:\n\n*   **PASS to A:** Player A is deep and wide on the left flank, outside the box. A pass to A would be a safe option to retain possession but would pull the ball away from the danger zone, significantly delaying any immediate scoring threat. This does not help the team score *soon*.\n*   **PASS to B:** Player B is very close to G, slightly behind and to the left. B is covered by opponent F and potentially K. Passing to B would not create new space or a better angle, and B is facing away from the goal, requiring an additional touch to turn or lay off. This is not an optimal scoring chance.\n*   **PASS to D:** Player D is centrally located, just behind G. D is somewhat marked by opponent I and K. A pass to D would be short and backward, and D's position isn't significantly better than G's for a shot. It does not create a clear path to goal.\n*   **PASS to C:** Player C is positioned at the far post, inside the 18-yard box, and is notably unmarked by any opponent. This is a highly dangerous area. While the direct passing lane for a ground pass is somewhat blocked by defenders (K, F, I) who are focused on G and the near post, a quick, precise chipped pass over these immediate defenders could put C in an excellent position for a tap-in or a clear shot. Given the congestion around G and C's freedom in a prime scoring location, a pass to C offers the highest probability of creating a direct scoring opportunity. The risk of interception for a lifted pass exists, but the potential reward is far greater than a low-percentage shot into traffic or a safe pass that moves the ball away from goal.\n\nConsidering the objective to score *soon* without giving the ball away *cheaply*, a shot into multiple defenders is likely to be given away cheaply and is unlikely to score. A precise pass to C, despite its technical challenge, unlocks the defense and creates a high-probability scoring chance.\n\nANSWER: C"
+}

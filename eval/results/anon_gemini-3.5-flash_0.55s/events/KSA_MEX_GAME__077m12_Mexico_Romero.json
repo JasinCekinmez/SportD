@@ -1,0 +1,41 @@
+{
+  "uid": "KSA_MEX_GAME__077m12_Mexico_Romero",
+  "game": "KSA_MEX_GAME",
+  "stratum": "low_vaep",
+  "minute": "77:12",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1773,
+  "V_optimal": 0.1773,
+  "V_chance": 0.0891,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1178,
+  "sd": 0.0669,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/KSA_MEX_GAME__077m12_Mexico_Romero_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/KSA_MEX_GAME__077m12_Mexico_Romero_masked.png",
+    "player_map": "eval/prepped/KSA_MEX_GAME__077m12_Mexico_Romero_anon_map.png"
+  },
+  "options": {
+    "B": 0.0305,
+    "A": 0.0595,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a prime scoring position inside the penalty area, about 9 meters from goal. \n\n- **SHOOT**: The goalkeeper and several defenders have been drawn toward the near post or are recovering from a slide, leaving the goal largely unguarded. A direct shot from this position is a high-probability opportunity to score.\n- **Pass to A**: Teammate A is positioned very close to the goal line, but he is ahead of the ball and the last defender, making him offside. Even if onside, a pass across the face of the goal would be highly risky with recovering defenders in the path.\n- **Pass to B**: Passing backwards to B would waste a golden opportunity and allow the defense time to reset.\n\nTherefore, the best option is to take the shot immediately.\n\nANSWER: SHOOT"
+}

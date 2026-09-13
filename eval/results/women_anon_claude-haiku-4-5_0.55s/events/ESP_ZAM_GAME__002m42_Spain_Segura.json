@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_ZAM_GAME__002m42_Spain_Segura",
+  "game": "ESP_ZAM_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:42",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1285,
+  "V_optimal": 0.1285,
+  "V_chance": 0.0482,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0715,
+  "sd": 0.0503,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__002m42_Spain_Segura/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_ZAM_GAME__002m42_Spain_Segura_masked.png",
+    "player_map": "eval/prepped_women/ESP_ZAM_GAME__002m42_Spain_Segura_anon_map.png"
+  },
+  "options": {
+    "A": 0.005,
+    "B": 0.0121,
+    "C": 0.0384,
+    "D": 0.057,
+    "SHOOT": 0.1285
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Reading the Defense\n\nLooking at the player map:\n- The on-ball player (★) is in the right attacking third, roughly at x=95, y=44\n- The defense is compressed around the box with opponents E, G, H, I, J, K, L, M nearby\n- This is a congested, high-pressure moment near the goal\n\n## Evaluating Pass Options\n\n**Pass to A (x≈90, y≈55):** \n- Position is high and wide, away from the danger zone\n- This is a backwards/lateral pass that moves away from the goal\n- Loses attacking momentum\n\n**Pass to B (x≈87, y≈48):**\n- Also wide and slightly deeper\n- Moving the ball away from goal-scoring positions\n- Not advancing the attack\n\n**Pass to C (x≈88, y≈30):**\n- Deep position, far from the goal\n- Completely backwards movement\n- Loses all attacking advantage\n\n**Pass to D (x≈93, y≈35):**\n- Central position but deeper than current location\n- Still a backwards pass that retreats from the opportunity\n\n## The Shooting Option\n\nThe on-ball player is:\n- Positioned in the right attacking third (x≈95)\n- Close to the goal line (goal at x=105)\n- At a reasonable elevation (y≈44, roughly middle height)\n- In a **direct shooting position**\n\nFrom this angle and distance, with the defense compressed and distracted, a shot is the most direct threat. The goalkeeper is clearly visible and set, but given the proximity and the defensive congestion, a shot here is a higher percentage play than retreating with any of the available passes.\n\nAll passing options move the ball backwards or laterally away from goal, which surrenders the pressure and attacking advantage. The player has space and position to get a shot away cleanly.\n\nANSWER: SHOOT"
+}

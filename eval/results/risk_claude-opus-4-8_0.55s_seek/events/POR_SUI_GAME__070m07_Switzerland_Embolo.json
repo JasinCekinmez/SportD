@@ -1,0 +1,50 @@
+{
+  "uid": "POR_SUI_GAME__070m07_Switzerland_Embolo",
+  "game": "POR_SUI_GAME",
+  "stratum": "high_vaep",
+  "minute": "70:07",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 8,
+  "V_model": 0.004,
+  "V_optimal": 0.0374,
+  "V_chance": 0.0065,
+  "pct_of_optimal": 0.107,
+  "skill": -0.081,
+  "regret": 0.0334,
+  "human_regret": 0.0343,
+  "beat_player": true,
+  "margin": 0.0323,
+  "sd": 0.0112,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f03.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__070m07_Switzerland_Embolo_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__070m07_Switzerland_Embolo_anon_map.png"
+  },
+  "options": {
+    "G": -0.0005,
+    "F": 0.0005,
+    "E": 0.0005,
+    "D": 0.0033,
+    "C": 0.0051,
+    "B": 0.0017,
+    "A": 0.004,
+    "SHOOT": 0.0374
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 3 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation carefully.\n\n**Reading the map:**\n- The gold star (on-ball player) is at roughly x=17, y=18, deep inside/near the penalty area, attacking right-to-left toward goal at x=0.\n- The opponents (red) are packed heavily around the box: H, K, M, C-area, I, L, J, A-area, N, O, Q, R all clustered in the danger zone.\n- The player is surrounded — O is right next to the star, Q is just behind, J and L are close by. This is a very congested area.\n\n**Teammate options:**\n- A: at ~x=13, y=13 — very close, in the box, but surrounded by red (J, N nearby). Tight.\n- B: at ~x=17, y=4 — wide left, near the byline, in space at the bottom. Could be a cutback option.\n- C: at ~x=16, y=35 — near the box edge but red M, K around.\n- D: at ~x=20, y=42 — free-ish but far and wide.\n- E: at ~x=25, y=9 — some space, deeper.\n- F: at ~x=28, y=26 — open space, but pulling away from goal.\n- G: at ~x=35, y=15 — open but far from goal.\n\n**Assessment:**\nThe star is deep near the goal but heavily crowded. Shooting is nearly impossible with bodies (O, Q) immediately blocking. \n\nLooking at the frames, this is a crowded box moment. The highest-value play is finding a teammate in a dangerous shooting position. Player A is in the box but marked. Player B is at the byline — a cutback there is low angle.\n\nThe most penetrating, high-upside ball that keeps the move alive in the danger zone: A is closest to goal in the six-yard region despite pressure, but the star is under immediate pressure from O next to him.\n\nGiven the congestion right on the ball, a quick pass to **A** who is closest to goal and in a shooting position keeps the ball in the most dangerous zone.\n\nANSWER: A"
+}

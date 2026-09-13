@@ -1,0 +1,43 @@
+{
+  "uid": "SUI_CMR_GAME__019m00_Switzerland_Freuler",
+  "game": "SUI_CMR_GAME",
+  "stratum": "low_vaep",
+  "minute": "19:00",
+  "answer": "C",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0055,
+  "V_optimal": 0.03,
+  "V_chance": 0.0102,
+  "pct_of_optimal": 0.183,
+  "skill": -0.236,
+  "regret": 0.0245,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0229,
+  "sd": 0.0117,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/SUI_CMR_GAME__019m00_Switzerland_Freuler_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__019m00_Switzerland_Freuler_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__019m00_Switzerland_Freuler_anon_map.png"
+  },
+  "options": {
+    "A": 0.0031,
+    "B": 0.0071,
+    "C": 0.0055,
+    "D": 0.03,
+    "SHOOT": 0.0052
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central midfield position, just past the halfway line, and is looking to advance the attack.\n\nHere's an analysis of the available options:\n\n1.  **SHOOT:** The player is very far from the goal (approximately 40 yards out). There are multiple defenders between the ball and the goal, and the goalkeeper. A shot from this distance and position has an extremely low probability of scoring and would likely result in a turnover, failing the \"without giving the ball away cheaply\" criterion.\n\n2.  **Pass to A:** Teammate A is positioned slightly behind and to the left of the player on the ball. Opponent E is very close to A, making a pass to A risky as A would immediately be under pressure, and it would not significantly advance the play towards the opponent's goal.\n\n3.  **Pass to B:** Teammate B is further up the pitch, but is heavily marked by two opponents (G and J). A pass to B would be difficult to complete and B would likely be dispossessed immediately, making it a high-risk, low-reward option.\n\n4.  **Pass to D:** Teammate D is also further up the pitch, but is being closely marked by opponent I. The passing lane is also congested with opponent H nearby. This pass carries a high risk of interception.\n\n5.  **Pass to C:** Teammate C is positioned wide on the right wing, significantly ahead of the ball carrier (around x=75, y=65). Crucially, C appears to be in considerable open space. There are no immediate defenders challenging C, nor are there any opponents directly in the passing lane. A pass to C would advance the ball into a dangerous area of the attacking third, allowing C to run onto the ball, potentially dribble down the wing, or look for a cross into the box. This option offers the best balance of advancing the play, maintaining possession, and creating a potential scoring opportunity because it targets a teammate in space.\n\nTherefore, passing to C is the optimal decision to help the team score soon without giving the ball away cheaply.\n\nANSWER: C"
+}

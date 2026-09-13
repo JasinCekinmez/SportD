@@ -1,0 +1,52 @@
+{
+  "uid": "CMR_SRB_GAME__056m48_Serbia_Milinković-Savić",
+  "game": "CMR_SRB_GAME",
+  "stratum": "medium_vaep",
+  "minute": "56:48",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0694,
+  "V_optimal": 0.0694,
+  "V_chance": 0.0439,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0203,
+  "beat_player": true,
+  "margin": 0.0203,
+  "sd": 0.0165,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CMR_SRB_GAME__056m48_Serbia_Milinkovic-Savic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__056m48_Serbia_Milinkovic-Savic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__056m48_Serbia_Milinkovic-Savic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__056m48_Serbia_Milinkovic-Savic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__056m48_Serbia_Milinkovic-Savic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__056m48_Serbia_Milinkovic-Savic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__056m48_Serbia_Milinkovic-Savic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__056m48_Serbia_Milinkovic-Savic/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__056m48_Serbia_Milinkovic-Savic/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CMR_SRB_GAME__056m48_Serbia_Milinkovic-Savic_masked.png",
+    "player_map": "eval/prepped/CMR_SRB_GAME__056m48_Serbia_Milinković-Savić_anon_map.png"
+  },
+  "options": {
+    "C": 0.0378,
+    "B": 0.019,
+    "A": 0.0492,
+    "SHOOT": 0.0694
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment carefully.\n\n**The situation:** The gold star player (T) has just broken into the penalty area, attacking right to left toward the goal (x=0). Looking at the final frames, this is a player who has dribbled into the box with the goalkeeper coming out.\n\n**Reading the defense and positions:**\n- The star is at approximately x=12, y=23 - well inside the penalty area, close to goal.\n- The goalkeeper (D at x=1, y=33) has come off his line and is committed toward the near side.\n- Defenders E, F, H, I surround the star, with I (x=15, y=24) tight right on him.\n- Teammate A (x=14, y=35) is inside the box but flanked by defenders E and F - covered.\n- Teammate B (x=17, y=10) is out wide/deep, behind the play with defender J nearby.\n- Teammate C (x=22, y=22) is trailing behind the ball, further from goal.\n\n**Evaluating options:**\n- **Pass to A:** A is in a good central position but is surrounded/marked by defenders E and F. Threading it there is risky and A isn't clearly free.\n- **Pass to B or C:** Both are further from goal and would pass up the immediate scoring chance - moving backward away from the danger.\n- **SHOOT:** The star is inside the box, very close to goal, and critically the goalkeeper (D) has advanced off his line and is positioned toward the near side, leaving space. From the final frames the shooting angle is available before defender I fully closes down.\n\nGiven the star is in the penalty area with the keeper committed/off his line and defenders converging (meaning any hesitation loses the chance), the best decision is to shoot now. A pass to marked A or backward to B/C surrenders a prime opportunity.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,42 @@
+{
+  "uid": "CRO_CAN_GAME__001m08_Canada_Davies",
+  "game": "CRO_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "1:08",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1139,
+  "V_optimal": 0.1139,
+  "V_chance": 0.0687,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0086,
+  "sd": 0.0424,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_CAN_GAME__001m08_Canada_Davies_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__001m08_Canada_Davies_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__001m08_Canada_Davies_anon_map.png"
+  },
+  "options": {
+    "C": 0.0105,
+    "B": 0.1053,
+    "A": 0.0449,
+    "SHOOT": 0.1139
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a highly advantageous position, just inside the penalty area, slightly to the left of the center.\n\nLet's analyze the options:\n\n1.  **SHOOT:** The player is inside the box, relatively central, and facing the goal. While opponent H is directly in front, attempting to block, there is still a window for a quick, powerful, or well-placed shot. The goalkeeper D is covering the near post, but the far post or a shot with power could still be effective. This is the most direct way to threaten the goal from this position.\n\n2.  **PASS to A:** Teammate A is further left and slightly deeper, outside the immediate scoring zone. A pass to A would be a backward pass, taking the ball away from the goal, and A would then face a more crowded area with opponent G nearby. This would significantly reduce the immediate scoring threat.\n\n3.  **PASS to B:** Teammate B is closer to the goal line, slightly ahead and to the left of the player on the ball. However, opponent H is very close to B, making a pass risky and B's subsequent angle for a shot extremely acute. It's unlikely B would have a better shooting opportunity than the player currently on the ball; in fact, it would be worse.\n\n4.  **PASS to C:** Teammate C is far out on the right, well outside the penalty area. This would be a completely backward pass, moving the ball away from goal and relieving all pressure on the defense.\n\nConsidering the immediate proximity to the goal and the direct line of sight, the player on the ball is in the best position to take a shot. Although a defender is in front, a quick and decisive shot has the highest probability of either scoring or creating a dangerous rebound, corner, or save. Passes to teammates A, B, or C would either move the ball into a less dangerous position or to a teammate with a much tighter angle.\n\nANSWER: SHOOT"
+}

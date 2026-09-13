@@ -1,0 +1,42 @@
+{
+  "uid": "JPN_CRC_GAME__034m56_Japan_Shimizu",
+  "game": "JPN_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "34:56",
+  "answer": "A",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.017,
+  "V_optimal": 0.0482,
+  "V_chance": 0.023,
+  "pct_of_optimal": 0.353,
+  "skill": -0.239,
+  "regret": 0.0312,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0278,
+  "sd": 0.0171,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/JPN_CRC_GAME__034m56_Japan_Shimizu_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/JPN_CRC_GAME__034m56_Japan_Shimizu_masked.png",
+    "player_map": "eval/prepped_women/JPN_CRC_GAME__034m56_Japan_Shimizu_anon_map.png"
+  },
+  "options": {
+    "A": 0.017,
+    "B": 0.0482,
+    "C": 0.0204,
+    "SHOOT": 0.0065
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold Star / F) is in a wide-right, deep position, under immediate pressure from opponent H. A shot from this distance and angle is highly improbable and would be a cheap giveaway. Therefore, a pass is the only viable option.\n\nLet's evaluate the passing options:\n\n1.  **SHOOT:** This is not a viable option. The player is too far from the goal, at a very wide angle, and under immediate pressure. A shot from this position has an extremely low probability of scoring and a high probability of being blocked or going wide, which would be a cheap loss of possession.\n\n2.  **PASS to B:** Teammate B is in a central position, but deeper than A or C, and is tightly marked by opponent G, who is directly in the passing lane. B is also facing away from the goal. A pass to B would be difficult to execute, highly susceptible to interception, and even if successful, would likely force B to pass backward or attempt a difficult turn under pressure, making it a low-threat option for scoring soon.\n\n3.  **PASS to C:** Teammate C is also in a central position, tightly marked by opponent J. Similar to B, C is likely facing away from the goal or would have very limited options upon receiving the ball under immediate pressure. The passing lane is congested. This option also has a low probability of leading to a scoring chance.\n\n4.  **PASS to A:** Teammate A is positioned highest up the pitch, inside the penalty area, in a dangerous central attacking zone. A is marked by opponent I, and opponent J is also nearby, making the pass difficult. However, despite being marked, A is in the most advanced and threatening position of the available options. A precise, perhaps aerial, pass to A could bypass the immediate defenders and put the ball into a position where A could potentially shoot, lay off, or draw a foul. While a high-risk pass due to its length and the density of defenders, it offers the highest potential reward for creating an immediate scoring opportunity. The other pass options (B, C) are unlikely to lead to a shot on goal soon, even if successful.\n\nGiven the objective to \"help his team score soon without giving the ball away cheaply,\" the pass to A is the most ambitious and potentially rewarding option. Although difficult, a successful pass to A puts the ball in a dangerous area, which aligns with the goal of \"scoring soon.\" The alternatives (passing to B or C, or shooting) are either too low-probability for scoring, too easily intercepted, or too far from the goal to be considered better.\n\nANSWER: A"
+}

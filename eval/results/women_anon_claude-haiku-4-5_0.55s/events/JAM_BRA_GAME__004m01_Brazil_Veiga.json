@@ -1,0 +1,51 @@
+{
+  "uid": "JAM_BRA_GAME__004m01_Brazil_Veiga",
+  "game": "JAM_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "4:01",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0613,
+  "V_optimal": 0.1494,
+  "V_chance": 0.0763,
+  "pct_of_optimal": 0.41,
+  "skill": -0.205,
+  "regret": 0.0881,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.088,
+  "sd": 0.0569,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/JAM_BRA_GAME__004m01_Brazil_Veiga/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__004m01_Brazil_Veiga/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__004m01_Brazil_Veiga/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__004m01_Brazil_Veiga/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__004m01_Brazil_Veiga/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__004m01_Brazil_Veiga/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__004m01_Brazil_Veiga/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__004m01_Brazil_Veiga/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__004m01_Brazil_Veiga/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/JAM_BRA_GAME__004m01_Brazil_Veiga_masked.png",
+    "player_map": "eval/prepped_women/JAM_BRA_GAME__004m01_Brazil_Veiga_anon_map.png"
+  },
+  "options": {
+    "B": 0.0613,
+    "A": 0.0181,
+    "SHOOT": 0.1494
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense and Field Position:**\n\nFrom the player map, the on-ball player (gold star, marked as H) is positioned around x=15, y=28 - well outside the penalty box on the left wing, quite deep in the attacking half but not dangerously close to goal yet.\n\n**Opponent Shape:**\n- Red opponents (J, I, C, D, E, G) are spread across the field\n- The nearest defender appears to be several meters away\n- No immediate pressing threat visible on the ball carrier\n\n**Teammate Positioning:**\n- **Player A** (x≈20, y≈22): Positioned nearby, appears to be in a deeper/lateral position\n- **Player B** (x≈15, y≈37): Positioned higher up the pitch, deeper into attacking territory and ahead of the ball carrier\n- **Player H** (on the ball): Wide position, good possession but outside the box\n\n**Spacing and Passing Lanes:**\nLooking at the run-up frames, player B has been moving into space ahead of H. B appears to have room to receive and could be moving into a more advanced attacking position. Player A is in a more withdrawn position.\n\n**Key Consideration:**\nH is too far from goal to shoot effectively (roughly 45m out on the wing). A direct shot here would have very low probability of success - it's too far and the angle is poor.\n\nThe better option is to move the ball forward to a teammate in a more advanced position. **Player B is ahead and appears to have space** to receive and drive toward goal, creating a more dangerous attacking opportunity.\n\n**Conclusion:**\nA pass to B maintains possession, moves the ball forward into more dangerous territory, and gives a teammate in a more advanced position the chance to create a shooting opportunity. This is superior to an unlikely long-range shot from the wing.\n\nANSWER: B"
+}

@@ -1,0 +1,42 @@
+{
+  "uid": "BEL_MAR_GAME__074m43_Morocco_Ounahi",
+  "game": "BEL_MAR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "74:43",
+  "answer": "A",
+  "astar": "A",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0357,
+  "V_optimal": 0.0357,
+  "V_chance": 0.0201,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0051,
+  "beat_player": true,
+  "margin": 0.0051,
+  "sd": 0.0125,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_MAR_GAME__074m43_Morocco_Ounahi_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__074m43_Morocco_Ounahi_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__074m43_Morocco_Ounahi_anon_map.png"
+  },
+  "options": {
+    "C": 0.0077,
+    "B": 0.0305,
+    "A": 0.0357,
+    "SHOOT": 0.0065
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central attacking position, just outside the penalty box. He is being closed down by opponent O (I) from the front.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** While in a decent central area, O (I) is closing the space quickly, and other defenders are also present around the box. A shot would need to be very precise and powerful to beat the goalkeeper through the traffic, and there's a high chance of it being blocked. The immediate pressure makes this a high-risk option.\n\n2.  **PASS to T (B):** T (B) is very wide on the right flank and deep, almost at the attacking third's edge. He is also marked by O (H). A pass to T (B) would move the ball significantly away from the goal, reducing the immediate scoring threat and offering little chance to create a goal-scoring opportunity soon.\n\n3.  **PASS to T (C):** T (C) is on the left flank, in a somewhat advanced position, but he appears to be marked tightly by O (G), with O (J) also nearby. The pass would also be relatively long and across the field, making it riskier. Even if he receives it, he'd be under immediate pressure with limited options for a follow-up action. His position also looks potentially offside relative to the last defender, although it's hard to judge definitively from the map.\n\n4.  **PASS to T (A):** T (A) is centrally located, slightly behind the player on the ball. Although opponents O (E) and O (F) are relatively close, they are not directly on T (A). A simple layoff pass to T (A) would relieve the immediate pressure on the ball-carrier. T (A) would then receive the ball facing the goal in a central area with more time and space to assess his options. From that position, T (A) could either shoot, make a through pass, or keep possession and build the attack. This is a low-risk pass that keeps possession in a dangerous area and allows the attack to progress, potentially leading to a better scoring chance.\n\nGiven the immediate pressure on the gold star player and the relatively better space and view of the goal for T (A), a simple layoff pass to T (A) is the most effective choice to maintain possession and create a good follow-up opportunity.\n\nANSWER: A"
+}

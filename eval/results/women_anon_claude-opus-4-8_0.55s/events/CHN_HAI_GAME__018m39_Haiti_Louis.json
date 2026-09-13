@@ -1,0 +1,53 @@
+{
+  "uid": "CHN_HAI_GAME__018m39_Haiti_Louis",
+  "game": "CHN_HAI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "18:39",
+  "answer": "F",
+  "astar": "SHOOT",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 5,
+  "n_options": 6,
+  "V_model": 0.0063,
+  "V_optimal": 0.0341,
+  "V_chance": 0.0173,
+  "pct_of_optimal": 0.185,
+  "skill": -0.658,
+  "regret": 0.0278,
+  "human_regret": 0.0278,
+  "beat_player": false,
+  "margin": 0.0031,
+  "sd": 0.0111,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_HAI_GAME__018m39_Haiti_Louis/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__018m39_Haiti_Louis/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__018m39_Haiti_Louis/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__018m39_Haiti_Louis/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__018m39_Haiti_Louis/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__018m39_Haiti_Louis/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__018m39_Haiti_Louis/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__018m39_Haiti_Louis/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_HAI_GAME__018m39_Haiti_Louis_masked.png",
+    "player_map": "eval/prepped_women/CHN_HAI_GAME__018m39_Haiti_Louis_anon_map.png"
+  },
+  "options": {
+    "F": 0.0063,
+    "E": 0.0054,
+    "C": 0.0138,
+    "B": 0.0134,
+    "A": 0.031,
+    "SHOOT": 0.0341
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Reading the situation:\n\nThe on-ball player (gold star) is at roughly x=23, y=43, in a crowded area near the top of the penalty box, surrounded by red defenders (M, J, L, C, P all close). This is a congested central zone with lots of pressure.\n\nLet me assess the passing options:\n\n- **A** (x=17, y=27): Deep, near the byline, tightly marked by H and G nearby. Backward/lateral into traffic — low value, and covered.\n- **B** (x=15, y=42): Behind the star toward the goal side, but surrounded by red (I, G, C). Very congested, easy to lose.\n- **C** (x=18, y=38): Extremely close to the star and marked by L right next to him. Too tight, defenders would swarm.\n- **E** (x=27, y=49): Slightly behind and to the side, but red P is right on top of him. Marked.\n- **F** (x=30, y=36): This is the key one. F is out to the side/behind, in relatively open space. The nearest red defender (O at x=25, y=25) is well away. F has room to receive facing the play and can then attack or recycle possession cleanly.\n\nThe defence is packed centrally, so trying to force a shot or a pass through the cluster of M/J/L/C invites a turnover in a dangerous area. A shot from here is heavily blocked — multiple red bodies are directly between the star and goal, and the angle is tight.\n\nF is the only genuinely free teammate with time and space to receive, keep the ball alive, and reset the attack or drive at a now-stretched defence. It relieves the pressure without giving the ball away cheaply.\n\nANSWER: F"
+}

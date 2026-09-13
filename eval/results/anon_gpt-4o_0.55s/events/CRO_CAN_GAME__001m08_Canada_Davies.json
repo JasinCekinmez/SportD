@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_CAN_GAME__001m08_Canada_Davies",
+  "game": "CRO_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "1:08",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.1053,
+  "V_optimal": 0.1139,
+  "V_chance": 0.0687,
+  "pct_of_optimal": 0.924,
+  "skill": 0.81,
+  "regret": 0.0086,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0086,
+  "sd": 0.0424,
+  "coinflip": true,
+  "errored": false,
+  "model": "gpt-4o",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__001m08_Canada_Davies/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__001m08_Canada_Davies_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__001m08_Canada_Davies_anon_map.png"
+  },
+  "options": {
+    "C": 0.0105,
+    "B": 0.1053,
+    "A": 0.0449,
+    "SHOOT": 0.1139
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To decide the best action for the player on the ball, let's analyze the current situation:\n\n1. **RUN-UP**: The sequence of frames shows the player in possession moving quickly down the right flank. He approaches the final third with multiple teammates making forward runs.\n\n2. **FINAL FRAME**: The player has several options:\n   - **A (to the left by the sideline)**: Positioned wide, closer to the goal line but with two defenders nearby.\n   - **B (central, near the top of the box)**: Directly in the center, possibly marked but with a clear path due to the defender's current positions.\n   - **C (forward and central, heading towards the goal)**: Slightly deeper than A, but appears well-covered.\n\n3. **PLAYER MAP**: \n   - The player on the ball is close to defender E, but maintaining space from the rest of the defenders.\n   - Player B is central and could potentially create a scoring opportunity if he receives the ball.\n   - Player C has two defenders close by, limiting the passing lane.\n\n4. **Analysis**:\n   - **Pass to A**: This could lead to a crossing opportunity but risks losing possession with the defenders closing in.\n   - **Pass to C**: Not advisable because C is well-covered by the defense.\n   - **Pass to B**: B has a more advantageous position at the top of the box. Passing to B opens up possibilities for a quick shot or combination play.\n   - **Shoot**: The angle and distance are challenging. A pass seems more strategic for a high-percentage scoring chance.\n\nConsidering the options, passing to B would provide a good opportunity to maintain possession and potentially score from a better position.\n\nANSWER: B"
+}

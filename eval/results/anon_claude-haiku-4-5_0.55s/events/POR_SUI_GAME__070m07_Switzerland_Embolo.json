@@ -1,0 +1,50 @@
+{
+  "uid": "POR_SUI_GAME__070m07_Switzerland_Embolo",
+  "game": "POR_SUI_GAME",
+  "stratum": "high_vaep",
+  "minute": "70:07",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 8,
+  "V_model": 0.0033,
+  "V_optimal": 0.0374,
+  "V_chance": 0.0065,
+  "pct_of_optimal": 0.088,
+  "skill": -0.104,
+  "regret": 0.0341,
+  "human_regret": 0.0343,
+  "beat_player": true,
+  "margin": 0.0323,
+  "sd": 0.0112,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f03.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__070m07_Switzerland_Embolo_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__070m07_Switzerland_Embolo_anon_map.png"
+  },
+  "options": {
+    "G": -0.0005,
+    "F": 0.0005,
+    "E": 0.0005,
+    "D": 0.0033,
+    "C": 0.0051,
+    "B": 0.0017,
+    "A": 0.004,
+    "SHOOT": 0.0374
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 3 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking moment systematically.\n\n**Reading the position:**\n- Blue team (T) is attacking left toward x=0\n- Player with ball (gold star) is at approximately (18, 19)\n- This is a left-wing attacking area, relatively deep in the opponent's half\n\n**Analyzing the defense:**\n- Red defenders are scattered: H(12,34), K(14,37), M(13,39), I(14,28), L(15,22), R(28,37), Q(28,20), O(28,19), N(15,10)\n- The goalkeeper appears to be in position\n- Red has defenders covering the central and right areas\n\n**Identifying free teammates:**\n- **A** (15, 14): Close by, slightly deeper. Marked by N but not tightly\n- **B** (15, 4): Very deep, unmarked but far from goal - low-percentage option\n- **C** (16, 34): Marked tightly by K and M\n- **D** (19, 42): Highest up the field, appears relatively free\n- **E** (28, 9): Far right side, deep position\n- **F** (27, 25): Central area, some space\n- **G** (28, 15): Central area, appears open\n- **L** and other defenders nearby\n\n**Evaluating the pass options:**\n- **D**: High up the field at (19, 42), appears unmarked in a dangerous attacking position - this could create a clear chance\n- **F** and **G**: Central positions but further from goal, less penetrative\n- **A**: Close support but not progressing the attack effectively\n- Shot: From (18, 19), the angle is wide and the goalkeeper is well-positioned; low xG\n\n**Shape of play:**\nThe defense is somewhat disorganized with scattered positioning. D has pushed forward and appears to have space ahead. This is a transitional moment where a quick vertical pass to D would be more dangerous than a side-to-side pass or shot from a wide angle.\n\n**The choice:**\nPassing to D (the highest, furthest forward teammate who appears unmarked) creates the best chance to move into the box with goal-side positioning. This beats a wide-angle shot and beats lateral passes that don't progress toward goal.\n\nANSWER: D"
+}

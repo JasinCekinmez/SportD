@@ -1,0 +1,42 @@
+{
+  "uid": "CRO_BRA_GAME__046m51_Brazil_Militão",
+  "game": "CRO_BRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "46:51",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0194,
+  "V_optimal": 0.0933,
+  "V_chance": 0.039,
+  "pct_of_optimal": 0.208,
+  "skill": -0.362,
+  "regret": 0.0739,
+  "human_regret": 0.0632,
+  "beat_player": false,
+  "margin": 0.0632,
+  "sd": 0.0288,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_BRA_GAME__046m51_Brazil_Militao_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__046m51_Brazil_Militao_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__046m51_Brazil_Militão_anon_map.png"
+  },
+  "options": {
+    "C": 0.0133,
+    "B": 0.0194,
+    "A": 0.0301,
+    "SHOOT": 0.0933
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, Neymar) is in a very tight position near the byline, deep inside the penalty area. He has just dribbled past a defender, drawing immediate pressure from opponent I, who is directly in front of him, blocking a direct shot on goal from this acute angle. The goalkeeper also appears to have the near post well covered.\n\nLet's evaluate the options:\n\n*   **SHOOT:** A shot from this position is extremely low percentage. The angle is very tight, and defender I is directly in the shooting lane, making it difficult to get a clean strike on goal.\n\n*   **PASS to A:** Player A is centrally located near the 6-yard box, a prime scoring position. However, A is being tightly marked by opponent F. More importantly, the passing lane to A is congested, with opponent I and H potentially intercepting a pass into that central area. While A is close to goal, the pass itself is high-risk.\n\n*   **PASS to B:** Player B is positioned further back and slightly wider, at the edge of the 6-yard box, but still inside the penalty area. He appears to have more space than A, as opponent G is not marking him tightly. A pass to B would be a cut-back pass, providing B with a better angle for a shot than the gold star has, and also giving B a moment to potentially control the ball and make a decision without immediate, tight pressure. This pass seems less risky than to A, as the path around defender I and H is more open. B receiving the ball in this position significantly increases the team's chance to score.\n\n*   **PASS to C:** Player C is completely unmarked but is positioned well outside the penalty area, far from the goal. A pass to C would essentially reset the attack, moving the ball away from a dangerous area and allowing the defense to regroup, which contradicts the goal of scoring soon.\n\nConsidering the immediate pressure, the tight angle for a shot, and the positions of teammates and defenders, a cut-back pass to **B** offers the best balance of safety and offensive threat. B is in a good position, has more space than A, and can either take a shot or set up another teammate.\n\nANSWER: B"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "ENG_IRN_GAME__020m12_Iran_Taremi",
+  "game": "ENG_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "20:12",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.018,
+  "V_optimal": 0.0445,
+  "V_chance": 0.021,
+  "pct_of_optimal": 0.404,
+  "skill": -0.13,
+  "regret": 0.0265,
+  "human_regret": 0.027,
+  "beat_player": true,
+  "margin": 0.0185,
+  "sd": 0.0128,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__020m12_Iran_Taremi/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_IRN_GAME__020m12_Iran_Taremi_masked.png",
+    "player_map": "eval/prepped/ENG_IRN_GAME__020m12_Iran_Taremi_anon_map.png"
+  },
+  "options": {
+    "D": 0.0024,
+    "C": 0.018,
+    "B": 0.0259,
+    "A": 0.0144,
+    "SHOOT": 0.0445
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this carefully. The gold star player is deep in his own defensive third (around x=20, near his own goal), attacking right to left. This looks like a build-up from a goalkeeper distribution or a deep recovery, with heavy opponent pressure.\n\nLooking at the map:\n- Star is at ~x=20, y=40, surrounded by red opponents (E, I, H, G all close)\n- Teammate A is at x=25, y=51 — close but marked by E nearby\n- Teammate B is at x=27, y=34 — close, slightly ahead/left, with G pressing nearby\n- Teammate C is at x=35, y=41 — most open, in space toward midfield, no immediate red marker right on him\n- Teammate D is at x=33, y=57 — flanked by J and K (two reds), heavily covered\n\nThe star is under intense pressure with red players swarming (E, I, H). This is a dangerous area to lose the ball — right in front of his own goal. But the instruction favors the ambitious ball that breaks pressure.\n\nOption D is heavily marked by two reds (J and K) — risky, could be intercepted and lead to a chance against.\n\nOption A is close but E is right there — a short pass into a congested area.\n\nOption B is close and slightly wide left, but G is nearby pressing.\n\nOption C sits in the most space, ahead into midfield, and would carry the ball away from the congested defensive zone into open territory where the team can progress. It breaks the press cleanly and moves the ball forward toward the halfway line where there's room.\n\nGiven the star is in his own third under heavy pressure, the priority is escaping the press into space — but valuably. C offers both escape AND forward progression into open field, the highest upside without the interception risk of D.\n\nANSWER: C"
+}

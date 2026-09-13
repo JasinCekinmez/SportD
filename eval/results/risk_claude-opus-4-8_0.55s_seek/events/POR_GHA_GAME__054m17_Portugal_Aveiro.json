@@ -1,0 +1,52 @@
+{
+  "uid": "POR_GHA_GAME__054m17_Portugal_Aveiro",
+  "game": "POR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "54:17",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0597,
+  "V_optimal": 0.0737,
+  "V_chance": 0.0423,
+  "pct_of_optimal": 0.81,
+  "skill": 0.554,
+  "regret": 0.014,
+  "human_regret": 0.014,
+  "beat_player": false,
+  "margin": 0.014,
+  "sd": 0.0238,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__054m17_Portugal_Aveiro_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__054m17_Portugal_Aveiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.0107,
+    "B": 0.0252,
+    "C": 0.0597,
+    "SHOOT": 0.0737
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to assess the gold star player's position and options.\n\n**Situation:** The gold star is deep in the box, near the right edge at about x=103, y=46 — very close to the byline/goal-line, right next to the goal (which is at x=105). There are defenders (G, F, H, J) clustered tightly around him and the near post area.\n\n**The angle:** From this position near the byline and post, the shooting angle is extremely tight. The keeper is at his near post, and multiple defenders (G right beside him) are packed in. A shot from here has very little of the goal to aim at and would likely be blocked or saved.\n\n**Teammates:**\n- **A** (x=90, y=52) — arriving at the top-left of the box, but marked closely by defender D. Reasonably open-ish behind.\n- **B** (x=88, y=41) — central, edge of the box, but red E is right beside him.\n- **C** (x=95, y=32) — this is the key one. C is arriving on the far side of the penalty spot, in space. Looking at the frames, the far side is relatively open, and a cut-back or pull-back across the face of goal to a runner arriving centrally is the classic high-value play from this byline position.\n\n**Reasoning:** The player has driven to the byline where his own shot angle is dead. The highest-value action from this exact spot is the cut-back. C is positioned centrally, arriving into the penalty-spot zone with the defence turned toward the ball and facing their own goal. A pulled-back pass to C offers a shot at a much more open goal with defenders and keeper wrong-footed. This is far more dangerous than a low-percentage shot from a near-zero angle.\n\nBetween B and C: B is nearer but marked by E and slightly deeper; C is arriving in the pocket centrally with the goal open. C is the more penetrating, higher-upside cut-back target.\n\nANSWER: C"
+}

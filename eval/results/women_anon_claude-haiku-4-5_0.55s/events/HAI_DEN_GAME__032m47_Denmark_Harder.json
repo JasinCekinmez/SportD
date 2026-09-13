@@ -1,0 +1,50 @@
+{
+  "uid": "HAI_DEN_GAME__032m47_Denmark_Harder",
+  "game": "HAI_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "32:47",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0338,
+  "V_optimal": 0.082,
+  "V_chance": 0.0548,
+  "pct_of_optimal": 0.412,
+  "skill": -0.772,
+  "regret": 0.0482,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0334,
+  "sd": 0.0211,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__032m47_Denmark_Harder/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__032m47_Denmark_Harder/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__032m47_Denmark_Harder/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__032m47_Denmark_Harder/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__032m47_Denmark_Harder/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__032m47_Denmark_Harder/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__032m47_Denmark_Harder/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__032m47_Denmark_Harder/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__032m47_Denmark_Harder_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__032m47_Denmark_Harder_anon_map.png"
+  },
+  "options": {
+    "B": 0.0338,
+    "A": 0.0486,
+    "SHOOT": 0.082
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Defense and Space\n\nLooking at the player map:\n- **H** (gold star) is the ball carrier, positioned around (18m, 38m) in the attacking third, left side\n- **A** is deeper and wider on the left flank, around (14m, 46m) - further from goal\n- **B** is to the right and slightly deeper, around (28m, 30m) - in a more advanced central position\n- The defensive block is concentrated in the left half, with red players (C, D, E, F, G, I, J, K) forming a compact shape around and behind the ball carrier\n\n## Evaluating the Options\n\n**SHOOT:**\n- H is approximately 18m from goal (x=18)\n- Positioned on the left wing/flank\n- Heavily pressured with defenders (D, E, F) very close\n- Poor shooting angle from the flank; no clear sightline to goal\n- High risk of poor contact or block given proximity to defenders\n\n**PASS to A:**\n- A is deeper and on the perimeter\n- Moving away from goal (further left)\n- Pass would go backward/sideways, losing attacking momentum\n- Does not improve the situation\n\n**PASS to B:**\n- B is the most advanced of available passing options\n- Positioned more centrally (x≈28m) and deeper toward goal\n- Creating an attacking opportunity in a less congested area\n- Ball movement toward goal with better passing lane available\n- B has space to receive and can drive forward into a clearer area\n\n## Conclusion\n\nH is too tightly marked and poorly positioned for an effective shot. The compactness of the defensive shape means any shot would likely be blocked. **B is in the most promising position** - more advanced, more central, and with clearer space to receive the ball and continue the attack. A pass to B shifts the ball to a better attacking position without turning it over under pressure.\n\nANSWER: B"
+}

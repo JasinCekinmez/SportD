@@ -1,0 +1,52 @@
+{
+  "uid": "ENG_IRN_GAME__055m04_Iran_Jahanbakhsh",
+  "game": "ENG_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "55:04",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1313,
+  "V_optimal": 0.1313,
+  "V_chance": 0.0437,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1046,
+  "sd": 0.0578,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh_masked.png",
+    "player_map": "eval/prepped/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh_anon_map.png"
+  },
+  "options": {
+    "C": 0.0008,
+    "B": 0.0159,
+    "A": 0.0267,
+    "SHOOT": 0.1313
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, player I) is right in front of goal, just outside the six-yard box, having burst in behind the defence. Let me read the situation.\n\nLooking at the final frame and map: the attacker has received the ball in a dangerous central position, close to goal. The goalkeeper is off his line and closing down. There are defenders (D, F, G, E, H, J - all red) collapsing back around him, but critically the attacker has a moment where he's essentially through with the keeper committed.\n\nLet me evaluate the passing options:\n- **A** is behind and to the side (around x=11, y=22), deeper and not in a better shooting position - passing there wastes the advantage and invites the recovering defenders (H, J) to intercept.\n- **B** is right beside the ball carrier but heavily surrounded by red (F, G immediately adjacent) - a pass there is very likely to be blocked or dispossessed.\n- **C** is deep and wide (x=18, y=12), well behind the play - a backward pass that kills the attack entirely.\n\nThe attacker is in the golden zone, roughly 8-10 meters from goal, central, with the keeper drawn out and committed. Every passing option either goes backward or into congestion. The defenders are recovering but haven't yet blocked the shooting lane to goal. This is exactly the moment to shoot before the retreating defenders (D, F, G) close the angle.\n\nA shot here beats every pass: the teammates are all in worse positions, the lanes to them are contested, and delaying to pass gives the recovering red wall time to block. Take the shot now while the keeper is exposed.\n\nANSWER: SHOOT"
+}

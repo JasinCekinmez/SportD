@@ -1,0 +1,52 @@
+{
+  "uid": "KSA_MEX_GAME__075m39_Mexico_Alvarado",
+  "game": "KSA_MEX_GAME",
+  "stratum": "low_vaep",
+  "minute": "75:39",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0885,
+  "V_optimal": 0.0885,
+  "V_chance": 0.0622,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0294,
+  "sd": 0.0181,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KSA_MEX_GAME__075m39_Mexico_Alvarado_masked.png",
+    "player_map": "eval/prepped/KSA_MEX_GAME__075m39_Mexico_Alvarado_anon_map.png"
+  },
+  "options": {
+    "C": 0.0591,
+    "B": 0.0429,
+    "A": 0.0585,
+    "SHOOT": 0.0885
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball is part of the team attacking from right to left. The Player Map provides a snapshot of the positions of all players at the decision point.\n\n2. **Analyzing the Player Map**: \n   - The gold star represents the player on the ball.\n   - Blue circles (A, B, C) are teammates.\n   - Red circles are opponents.\n\n3. **Positions and Movements**:\n   - The player on the ball (gold star) is positioned near the left edge of the penalty area, relatively close to the goal.\n   - Teammate A is closer to the goal but appears to be under pressure from an opponent.\n   - Teammate B is further away from the goal and seems to have some space but is not as close to the goal as A or the player on the ball.\n   - Teammate C is positioned similarly to A, near the edge of the penalty area, and is also under some pressure.\n\n4. **Assessing Options**:\n   - **PASS to A**: A is in a relatively good position to score but is under pressure. Passing to A could be risky if the opponent closes down quickly.\n   - **PASS to B**: B is further away and not in a scoring position as favorable as A or the player on the ball. This pass might not be as effective in creating a scoring opportunity soon.\n   - **PASS to C**: C is similarly positioned to A and could potentially create a scoring chance. However, like A, C is under pressure.\n   - **SHOOT**: The player on the ball has a clear sight of the goal and is relatively close. The decision to shoot depends on the goalkeeper's position and the player's shooting ability.\n\n5. **Decision Making**:\n   - The Player Map shows that the player on the ball is in a good position to shoot, with a relatively clear path to the goal.\n   - The opponents are closing in, making a pass to A or C risky due to the pressure they are under.\n   - Shooting from this position could be more effective than passing to a teammate who is under pressure.\n\n6. **Conclusion**: Given the proximity to the goal and the pressure on teammates A and C, the most effective action would be to shoot. This decision maximizes the chance of scoring without giving the ball away cheaply.\n\nANSWER: SHOOT"
+}

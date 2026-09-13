@@ -1,0 +1,53 @@
+{
+  "uid": "POR_SUI_GAME__081m43_Switzerland_Okafor",
+  "game": "POR_SUI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "81:43",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 6,
+  "n_options": 6,
+  "V_model": 0.0025,
+  "V_optimal": 0.0271,
+  "V_chance": 0.0131,
+  "pct_of_optimal": 0.092,
+  "skill": -0.759,
+  "regret": 0.0246,
+  "human_regret": 0.0233,
+  "beat_player": false,
+  "margin": 0.0005,
+  "sd": 0.0106,
+  "coinflip": true,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__081m43_Switzerland_Okafor/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__081m43_Switzerland_Okafor/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__081m43_Switzerland_Okafor/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__081m43_Switzerland_Okafor/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__081m43_Switzerland_Okafor/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__081m43_Switzerland_Okafor/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__081m43_Switzerland_Okafor/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__081m43_Switzerland_Okafor/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "annotation_videos/POR_SUI_GAME/medium_vaep/labeled_image/081m43_Switzerland_Okafor.png",
+    "player_map": "annotation_videos/POR_SUI_GAME/medium_vaep/labeled_image/081m43_Switzerland_Okafor.png"
+  },
+  "options": {
+    "E": 0.0034,
+    "D": 0.0025,
+    "C": 0.0026,
+    "B": 0.0165,
+    "A": 0.0266,
+    "SHOOT": 0.0271
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player with the gold dot is in possession of the ball. The task is to decide whether this player should pass to one of his teammates (A, B, C, D, E) or shoot.\n\n2. **Analyzing the RUN-UP**: The sequence of 8 still frames provides a chronological view of the game's progression leading up to the decision point. By examining these frames, we can observe the movements of both the player on the ball and the opposing team's defenders.\n\n3. **Examining the LABELED FRAME**: The labeled frame at the exact instant of the decision shows the positions of all players on the field. The player on the ball is marked with a gold dot, and potential teammates to pass to are labeled A, B, C, D, and E.\n\n4. **Assessing the Defence**: Looking at the labeled frame, we see that the player on the ball (gold dot) is being closely marked by a defender (I). The defensive team's shape and positioning are crucial. The defenders are generally well-positioned, but there are areas of the field that are less congested.\n\n5. **Identifying Free Teammates and Space**: \n   - Teammate A is relatively central and not closely marked but is quite far from the goal.\n   - Teammate B is on the right flank, somewhat isolated, and has a defender (G) nearby.\n   - Teammate C is far to the right and appears to have some space but is also quite far from the goal and not directly in a scoring position.\n   - Teammate D is moving forward on the left side, has some space, and is closer to the goal than the player on the ball.\n   - Teammate E is far from the action and not in a direct scoring position.\n\n6. **Evaluating Options**:\n   - **PASS**: The most promising pass seems to be to teammate D, who is moving into a more advantageous position relative to the goal and has some space to operate.\n   - **SHOOT**: The player on the ball is relatively close to the goal, but there's a defender (I) very close, potentially blocking a shot or pressuring the player into a less optimal shooting position.\n\n7. **Decision Making**: Considering the positions and movements observed, passing to D appears to be the most advantageous move. D is in a better position to potentially create a scoring opportunity, either by shooting or by drawing defenders and creating space for other teammates.\n\n8. **Conclusion**: The player on the ball should pass to D. This decision is based on D's relative freedom, movement into a more advantageous position, and the potential to create a scoring opportunity.\n\nANSWER: D"
+}

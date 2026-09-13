@@ -1,0 +1,53 @@
+{
+  "uid": "NED_QAT_GAME__003m22_Netherlands_Blind",
+  "game": "NED_QAT_GAME",
+  "stratum": "low_vaep",
+  "minute": "3:22",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0202,
+  "V_optimal": 0.0981,
+  "V_chance": 0.0404,
+  "pct_of_optimal": 0.206,
+  "skill": -0.35,
+  "regret": 0.0779,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0635,
+  "sd": 0.0345,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_QAT_GAME__003m22_Netherlands_Blind/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__003m22_Netherlands_Blind/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__003m22_Netherlands_Blind/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__003m22_Netherlands_Blind/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__003m22_Netherlands_Blind/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__003m22_Netherlands_Blind/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__003m22_Netherlands_Blind/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__003m22_Netherlands_Blind/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__003m22_Netherlands_Blind/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_QAT_GAME__003m22_Netherlands_Blind_masked.png",
+    "player_map": "eval/prepped/NED_QAT_GAME__003m22_Netherlands_Blind_anon_map.png"
+  },
+  "options": {
+    "A": 0.0179,
+    "B": 0.0202,
+    "C": 0.0346,
+    "D": 0.0311,
+    "SHOOT": 0.0981
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is right in front of goal, at about x=101, y=43, essentially on the goal line area with the keeper committed.\n\nReading the scene: this is a scramble/cutback situation deep in the box. The ball carrier is very close to goal but surrounded by red defenders (H, K, L, J right on top of him) and appears to be at a tight angle near the byline. The keeper has been drawn across.\n\nLooking at the teammates:\n- A is deep at the penalty spot area (x~90, y~24), well positioned in space but far from goal.\n- B is on the edge of the box (x~93, y~35), fairly open.\n- D is behind/beside the goal area (x~96, y~33), tightly marked by M and near defenders.\n\nFrom the final frame, the ball is being worked back across goal. The shooter has bodies right in front of him at a very tight angle — a direct shot is heavily blocked by the cluster of white defenders and the covering keeper.\n\nThe cutback to B on the edge of the box is the classic high-value option: B is arriving with space, defenders are ball-watching and facing their own goal, and a laid-back ball gives a clean strike into an open net area where the keeper is out of position. This beats forcing a shot through a crowd at a bad angle, and beats passing to A (too deep) or D (marked and no better angle).\n\nANSWER: B"
+}

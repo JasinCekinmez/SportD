@@ -1,0 +1,51 @@
+{
+  "uid": "CRO_CAN_GAME__019m50_Croatia_Kramarić",
+  "game": "CRO_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "19:50",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0213,
+  "V_optimal": 0.0726,
+  "V_chance": 0.0297,
+  "pct_of_optimal": 0.293,
+  "skill": -0.197,
+  "regret": 0.0513,
+  "human_regret": 0.0621,
+  "beat_player": true,
+  "margin": 0.0513,
+  "sd": 0.0237,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__019m50_Croatia_Kramaric/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__019m50_Croatia_Kramaric/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__019m50_Croatia_Kramaric/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__019m50_Croatia_Kramaric/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__019m50_Croatia_Kramaric/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__019m50_Croatia_Kramaric/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__019m50_Croatia_Kramaric/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__019m50_Croatia_Kramaric/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__019m50_Croatia_Kramaric_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__019m50_Croatia_Kramarić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0102,
+    "B": 0.0149,
+    "C": 0.0213,
+    "SHOOT": 0.0726
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at this moment carefully.\n\nThe gold star player is in the penalty area, roughly at x=98, y=24, with the ball. The goalkeeper (J on the map is red, but the keeper is at the far right) is guarding the near post area.\n\nLet me assess the situation:\n- The player on the ball is inside the box, close to goal but at a tight angle (near the endline area).\n- Teammate A is out near the top of the box (x=90, y=29), fairly open but facing away from goal, not a scoring position.\n- Teammate B is deep in the box (x=93, y=41), marked closely by defender D right next to him.\n- Teammate C is at (x=101, y=37), in a central position closer to the goal, but surrounded by defenders (I, G nearby).\n\nFrom the final frame, the ball has been played/crossed into the box and there's a cluster of players. The shooter is at a very tight angle near the byline. A shot from this position (star at y=24, near the endline) would be at an extremely acute angle with defenders and the keeper covering the near post.\n\nTeammate C is more central and closer to the danger zone in front of goal, but heavily surrounded by red defenders (I, G, E). A pass there is contested.\n\nTeammate B is closest to goal-side but marked by D.\n\nGiven the tight angle for a shot, cutting the ball back to a central, onrushing teammate is the higher-value play. C is central in front of goal — a cutback/pull-back to that zone creates a much better shooting chance than the acute-angle shot, even though defenders are near.\n\nANSWER: C"
+}

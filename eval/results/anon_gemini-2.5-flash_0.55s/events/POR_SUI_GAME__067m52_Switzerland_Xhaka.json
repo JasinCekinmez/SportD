@@ -1,0 +1,43 @@
+{
+  "uid": "POR_SUI_GAME__067m52_Switzerland_Xhaka",
+  "game": "POR_SUI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "67:52",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.068,
+  "V_optimal": 0.068,
+  "V_chance": 0.0325,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0304,
+  "beat_player": true,
+  "margin": 0.0304,
+  "sd": 0.0178,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_SUI_GAME__067m52_Switzerland_Xhaka_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_SUI_GAME__067m52_Switzerland_Xhaka_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__067m52_Switzerland_Xhaka_anon_map.png"
+  },
+  "options": {
+    "D": 0.0376,
+    "C": 0.0149,
+    "B": 0.0177,
+    "A": 0.0242,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, white #23) is in a dangerous central position just inside the penalty box, approximately 15-20 yards from goal. He has just dribbled past a defender, creating a moment of space and an opportunity to strike.\n\nLet's evaluate the options:\n\n1.  **PASS to A (white #26):** Teammate A is slightly ahead and to the left of the player on the ball. However, he is tightly marked by red player K (#15) who is directly between A and the ball. A pass here is very risky, likely to be intercepted, or immediately lead to A losing possession. Furthermore, A is not facing the goal and would need an extra touch to turn and shoot, giving defenders more time to recover.\n\n2.  **PASS to B (white #10):** Teammate B is deep inside the box near the byline on the far left. The angle to goal from B's position is extremely tight, making a shot very difficult. Additionally, red player E (#2) is covering B, and the pass would have to navigate through several defenders. This is a low-percentage option for an immediate scoring chance.\n\n3.  **PASS to C (white #11):** Teammate C is wide on the left flank, at the edge of the box. While C appears relatively free, a pass to this player would take the ball away from the central attacking zone and reduce the immediate goal threat. C would then need to dribble further, cross, or pass back, delaying the attack.\n\n4.  **PASS to D (white #13):** Teammate D is behind the player on the ball, further from goal, and marked by red player H (#8). A backward pass to D would slow down the attack, move the ball away from goal, and not improve the scoring opportunity.\n\n5.  **SHOOT:** The player on the ball is in a prime shooting position. He has just created space for himself by taking a touch forward. While there are defenders (F, K, G) closing in, a quick, powerful, and well-placed shot could find its way through. The goalkeeper (J) is visible but may have limited time to react to a sudden strike from this range. Given the lack of a clearly superior passing option to a teammate in a better or equally good scoring position, and the player's direct path to goal, a shot is the most direct and threatening action.\n\nTherefore, the best option for the player on the ball is to shoot, aiming to capitalize on his immediate proximity to the goal and the momentary gap he has created.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__017m59_Switzerland_Araya",
+  "game": "SUI_CMR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "17:59",
+  "answer": "B",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0211,
+  "V_optimal": 0.0538,
+  "V_chance": 0.0304,
+  "pct_of_optimal": 0.392,
+  "skill": -0.398,
+  "regret": 0.0327,
+  "human_regret": 0.0012,
+  "beat_player": false,
+  "margin": 0.0032,
+  "sd": 0.0175,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__017m59_Switzerland_Araya/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__017m59_Switzerland_Araya/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__017m59_Switzerland_Araya/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__017m59_Switzerland_Araya/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__017m59_Switzerland_Araya/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__017m59_Switzerland_Araya/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__017m59_Switzerland_Araya/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__017m59_Switzerland_Araya/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__017m59_Switzerland_Araya_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__017m59_Switzerland_Araya_anon_map.png"
+  },
+  "options": {
+    "A": 0.0065,
+    "B": 0.0211,
+    "C": 0.0202,
+    "D": 0.0538,
+    "E": 0.0507,
+    "SHOOT": 0.0302
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star player is in a wide/deep position on the right, near the byline area, having carried the ball forward down the wing (visible from the run-up sequence showing #7 driving into the box).\n\nLet me read the situation:\n\n- The star is high and wide on the right, past the defensive line.\n- Teammate B is centrally positioned around the penalty spot area (x≈88, y≈45), fairly open with defenders H and K nearby but not tight.\n- Teammate D is close to B (x≈100, y≈45), inside the box.\n- Teammate C is deep in the box (x≈89, y≈32), around the penalty spot, but with defenders N and M immediately adjacent.\n- Teammate A is far back (x≈83, y≈16), too deep to threaten.\n\nThe star is very wide and near the byline — a shot from this angle is poor (tight angle, keeper covers near post). Shooting is not the answer.\n\nThe best value is a cutback/pass into the danger zone. Teammate B is arriving centrally with a bit of space in front of the penalty spot, in a prime shooting position, and the defenders around B are recovering rather than set. C is more crowded (N and M right on him). D is also an option but slightly wider/deeper and more marked by K.\n\nB occupies the classic cutback zone — the most dangerous scoring position with time to strike.\n\nANSWER: B"
+}

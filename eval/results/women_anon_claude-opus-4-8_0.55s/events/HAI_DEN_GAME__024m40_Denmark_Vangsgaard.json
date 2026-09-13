@@ -1,0 +1,52 @@
+{
+  "uid": "HAI_DEN_GAME__024m40_Denmark_Vangsgaard",
+  "game": "HAI_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "24:40",
+  "answer": "A",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0325,
+  "V_optimal": 0.0425,
+  "V_chance": 0.0189,
+  "pct_of_optimal": 0.765,
+  "skill": 0.577,
+  "regret": 0.01,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.01,
+  "sd": 0.013,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__024m40_Denmark_Vangsgaard_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__024m40_Denmark_Vangsgaard_anon_map.png"
+  },
+  "options": {
+    "D": 0.0099,
+    "C": 0.0085,
+    "B": 0.0305,
+    "A": 0.0325,
+    "SHOOT": 0.0129
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this counter-attacking situation carefully.\n\n**Reading the situation:**\nThe gold star player (H's position area) is on the ball around x=27, y=51, attacking right to left toward goal (x=0). This looks like a broken-play/transition moment with players scattered across midfield.\n\n**The defensive shape:**\n- Red opponents F, H, K are clustered right around the ball carrier - immediate pressure.\n- Red E is deep back near x=9, y=43 (last line defender/covering the goal side).\n- Red G is close, near teammate A.\n- Red L is high/behind.\n\n**My teammates (blue) options:**\n- **A** (x=24, y=33): Deep and wide-left, but has red G right next to him marking closely. Also further from the immediate action.\n- **B** (x=25, y=66): Wide right, high up near the touchline, fairly isolated but not advancing toward goal - a lateral/backward option.\n- **C**: Not clearly available on the map.\n- **D** (x=32, y=50): This is BEHIND the ball carrier (to the right, away from goal). Passing to D goes backward, away from the attack.\n\n**The key insight:**\nThe ball carrier is being pressured by three red players (F, H, K), so holding or dribbling into that crowd is risky. Looking downfield toward goal, red E is the deepest defender. Teammate A is the most advanced blue option toward the attacking direction (lower x = closer to goal), and though G is near him, A is positioned to receive and continue the attack down the left channel.\n\nPassing to D goes backward. B is a sideways/backward escape with no penetration. A is the only option that keeps the attack moving toward goal while escaping the three-player press around the ball.\n\nA shot from ~27m out at a tight angle with defenders between me and goal is not on.\n\nThe pass to A advances play, breaks the immediate pressure, and pushes into the left channel where space exists toward goal.\n\nANSWER: A"
+}

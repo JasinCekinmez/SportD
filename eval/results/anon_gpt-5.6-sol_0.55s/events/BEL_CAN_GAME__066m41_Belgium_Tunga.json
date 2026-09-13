@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_CAN_GAME__066m41_Belgium_Tunga",
+  "game": "BEL_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "66:41",
+  "answer": "B",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0556,
+  "V_optimal": 0.146,
+  "V_chance": 0.1074,
+  "pct_of_optimal": 0.381,
+  "skill": -1.345,
+  "regret": 0.0904,
+  "human_regret": 0.0136,
+  "beat_player": false,
+  "margin": 0.0136,
+  "sd": 0.033,
+  "coinflip": true,
+  "errored": false,
+  "model": "gpt-5.6-sol",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__066m41_Belgium_Tunga_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__066m41_Belgium_Tunga_anon_map.png"
+  },
+  "options": {
+    "A": 0.0958,
+    "B": 0.0556,
+    "C": 0.146,
+    "SHOOT": 0.1324
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Pass to **B**. He is onside, advanced inside the box, and has the clearest passing lane away from the defender closing the ball. He can receive with space to shoot or square across goal.\n\nA is relatively free but the immediate defender is positioned in that passing direction, making the release easier to intercept. C is in the crowded central channel, closely controlled by F with H behind. Shooting is also inferior because the nearby defender can block and the central route to goal is packed.\n\nANSWER: B"
+}

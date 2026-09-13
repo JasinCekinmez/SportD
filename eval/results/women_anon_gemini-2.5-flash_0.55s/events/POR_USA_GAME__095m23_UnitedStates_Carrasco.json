@@ -1,0 +1,40 @@
+{
+  "uid": "POR_USA_GAME__095m23_UnitedStates_Carrasco",
+  "game": "POR_USA_GAME",
+  "stratum": "high_vaep",
+  "minute": "95:23",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 2,
+  "V_model": 0.147,
+  "V_optimal": 0.147,
+  "V_chance": 0.0911,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.111,
+  "beat_player": true,
+  "margin": 0.1119,
+  "sd": 0.0525,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/POR_USA_GAME__095m23_UnitedStates_Carrasco_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__095m23_UnitedStates_Carrasco_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__095m23_UnitedStates_Carrasco_anon_map.png"
+  },
+  "options": {
+    "A": 0.0352,
+    "SHOOT": 0.147
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very advanced position, just inside the penalty area and relatively close to the goal line. Their team is attacking right to left.\n\nLet's analyze the options:\n\n1.  **PASS to A:** Teammate A is located directly in front of goal, but is heavily marked by two red opponents, E and D, who are very close to A. Passing to A would require threading the ball through a very congested area, making an interception highly probable. Even if A were to receive the ball, they would be under immediate pressure with little space to turn or shoot effectively. This pass carries a very high risk of turning over possession cheaply in a dangerous area.\n\n2.  **SHOOT:** The player on the ball is at a relatively acute angle to the goal, but is extremely close to the goal. While defender B is attempting to close down, the player on the ball has the momentum and is already past B's initial defensive line. From this proximity, even a slightly acute angle offers a significant goal-scoring opportunity with a powerful or well-placed shot. The defenders are primarily focused on blocking the central area and marking A, which leaves a direct shooting path for the player on the ball as they move towards goal. Given the congestion around Teammate A, a shot represents a more direct and less risky path to creating a scoring chance compared to a pass that is very likely to be intercepted.\n\nConsidering the high risk of interception for a pass to A, and the player's own dangerous position close to goal, a shot is the better option to create a scoring opportunity without giving away possession cheaply.\n\nANSWER: SHOOT"
+}

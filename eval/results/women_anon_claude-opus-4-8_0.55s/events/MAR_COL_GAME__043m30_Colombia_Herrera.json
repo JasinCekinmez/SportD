@@ -1,0 +1,50 @@
+{
+  "uid": "MAR_COL_GAME__043m30_Colombia_Herrera",
+  "game": "MAR_COL_GAME",
+  "stratum": "low_vaep",
+  "minute": "43:30",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 2,
+  "V_model": 0.0951,
+  "V_optimal": 0.0951,
+  "V_chance": 0.0656,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.059,
+  "sd": 0.0278,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/MAR_COL_GAME__043m30_Colombia_Herrera/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__043m30_Colombia_Herrera/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__043m30_Colombia_Herrera/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__043m30_Colombia_Herrera/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__043m30_Colombia_Herrera/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__043m30_Colombia_Herrera/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__043m30_Colombia_Herrera/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__043m30_Colombia_Herrera/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__043m30_Colombia_Herrera/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__043m30_Colombia_Herrera_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__043m30_Colombia_Herrera_anon_map.png"
+  },
+  "options": {
+    "A": 0.0361,
+    "SHOOT": 0.0951
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is right in the heart of the penalty area, very close to goal. Looking at the sequence, the Colombian attacker has driven into the box past the byline area and is now central, around 8-10m from goal with the keeper positioned.\n\nLet me read the situation:\n\n- The star is surrounded by red defenders (C, D, E, F, G, H) - it's congested.\n- Teammate A (blue) is slightly higher and to the star's right, near the top of the box, but is also flanked by defenders D, C, E.\n- The keeper (I appears to be a defender out at midfield; the actual keeper is in goal in the frames).\n\nFrom the final frames, the ball carrier has cut inside into a shooting position. The angle is tight but the player is genuinely close to goal. Teammate A is not clearly free - they're marked and passing sideways/backward into a crowd risks losing the ball and killing the momentum.\n\nThe obvious alternative is passing to A, but A is covered by multiple defenders (C, D, E cluster around) and is no closer to goal than the shooter. A pass there just invites pressure and offers no better angle.\n\nGiven the ball carrier is already inside the box with a sight of goal, the momentum is forward, and the keeper is the only thing to beat, taking the shot immediately is the highest-value action before defenders collapse. Hesitating to pass into a red cluster wastes the penetration already achieved.\n\nANSWER: SHOOT"
+}

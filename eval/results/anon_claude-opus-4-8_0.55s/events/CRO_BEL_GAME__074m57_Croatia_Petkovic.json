@@ -1,0 +1,47 @@
+{
+  "uid": "CRO_BEL_GAME__074m57_Croatia_Petković",
+  "game": "CRO_BEL_GAME",
+  "stratum": "high_vaep",
+  "minute": "74:57",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0281,
+  "V_optimal": 0.0963,
+  "V_chance": 0.0456,
+  "pct_of_optimal": 0.292,
+  "skill": -0.345,
+  "regret": 0.0682,
+  "human_regret": 0.0682,
+  "beat_player": false,
+  "margin": 0.0682,
+  "sd": 0.0324,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__074m57_Croatia_Petkovic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__074m57_Croatia_Petkovic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__074m57_Croatia_Petkovic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__074m57_Croatia_Petkovic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__074m57_Croatia_Petkovic/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__074m57_Croatia_Petkovic_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__074m57_Croatia_Petković_anon_map.png"
+  },
+  "options": {
+    "A": 0.0124,
+    "B": 0.0281,
+    "SHOOT": 0.0963
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Reading the situation:\n\nThe gold star player is in a very tight position, close to the goal but surrounded by red defenders. Looking at the map, he's at roughly x=100, y=45 — inside the box near the right side of goal, but he has defenders H, D/G immediately on top of him. A shot from this angle, hemmed in by multiple defenders with the goalkeeper set, is low-percentage and likely to be blocked.\n\nTeammate options:\n- **A** is at roughly x=87, y=53 — behind the play, up near the top of the box, but he's fairly isolated and passing backward/sideways loses the attacking momentum. Not dangerous.\n- **B** is at roughly x=93, y=32 — central, just outside the six-yard area, in the heart of the box. He's flanked by defenders E and F, but he's in a far more dangerous, central goal-facing position than the star currently occupies.\n\nThe star is jammed against defenders with almost no shooting lane. Looking at the final frames, the ball carrier has cut in from the byline area and there are red shirts crowding him. A shot here is very likely blocked given H and the covering defenders directly in front.\n\nB is central, closer to the middle of the goal, and a cutback/square pass into that central zone is the classic high-value play — it drags the keeper and gives a teammate a cleaner strike from a better angle than the star has. Even with defenders near B, a low cutback into central space beats forcing a shot from a squeezed angle.\n\nA shot doesn't beat the cutback because the star's angle is tight and the lane is congested. Passing to A concedes territory. B is the productive ball into a scoring zone.\n\nANSWER: B"
+}

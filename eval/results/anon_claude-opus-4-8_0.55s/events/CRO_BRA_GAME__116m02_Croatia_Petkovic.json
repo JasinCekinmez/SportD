@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_BRA_GAME__116m02_Croatia_Petković",
+  "game": "CRO_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "116:02",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0235,
+  "V_optimal": 0.1263,
+  "V_chance": 0.0429,
+  "pct_of_optimal": 0.186,
+  "skill": -0.232,
+  "regret": 0.1028,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0906,
+  "sd": 0.0497,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__116m02_Croatia_Petkovic/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__116m02_Croatia_Petkovic_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__116m02_Croatia_Petković_anon_map.png"
+  },
+  "options": {
+    "A": 0.01,
+    "C": 0.0235,
+    "D": 0.0357,
+    "E": 0.0188,
+    "SHOOT": 0.1263
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze the situation carefully.\n\n**Reading the scene:**\nThe gold star player is on the ball in a dangerous position, roughly at the edge/inside of the penalty box (x≈89, y≈35), attacking left to right toward the goal at x=105.\n\n**The defensive shape:**\n- Defender G (red) is right next to the ball carrier on the left\n- Defenders H, J are close on the right side\n- Defender K is ahead near the box\n- Defender L is deep near the goal line\n- The goalkeeper is on his line\n\n**Teammate positions:**\n- A: further back, near y=53, x≈85 (behind play, wide)\n- C: high up at x≈92, y≈51 (near the goal, but marked by I and E nearby)\n- D: right beside the ball carrier at x≈90, y≈32 (very close, tightly surrounded by H, J)\n- E: at x≈100, y≈50, deep near goal line but red defenders I, K around\n\n**Evaluating options:**\n\n- **SHOOT:** The ball carrier is at the top of the box with defenders G, H, J immediately around him. The angle is decent but there are bodies to get through, and the goalkeeper is set. Not the cleanest look.\n\n- **Pass to C:** C is advanced near x=92, y=51, closer to goal on the right channel. However, red I and E are near him.\n\n- **Pass to D:** D is immediately adjacent but completely surrounded by defenders H and J - a pass there gets swallowed.\n\n- **Pass to E:** E is deepest at x≈100, near the goal line, but surrounded by red defenders.\n\n**Best judgment:**\nC is in the most advanced central-right position closest to goal with a chance to receive and attack. But looking at the run-up frames, the ball carrier has burst into the box with support. A shot here is contested. C offers a better goal-scoring position slightly ahead and central, cutting across the defense.\n\nGiven the crowding around D and E, and C being furthest forward toward goal with separation, the pass to C creates the highest-value chance.\n\nANSWER: C"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_BEL_GAME__064m29_Croatia_Petković",
+  "game": "CRO_BEL_GAME",
+  "stratum": "high_vaep",
+  "minute": "64:29",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0214,
+  "V_optimal": 0.1393,
+  "V_chance": 0.0449,
+  "pct_of_optimal": 0.154,
+  "skill": -0.249,
+  "regret": 0.1179,
+  "human_regret": 0.1283,
+  "beat_player": true,
+  "margin": 0.1093,
+  "sd": 0.0453,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__064m29_Croatia_Petkovic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__064m29_Croatia_Petkovic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__064m29_Croatia_Petkovic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__064m29_Croatia_Petkovic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__064m29_Croatia_Petkovic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__064m29_Croatia_Petkovic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__064m29_Croatia_Petkovic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__064m29_Croatia_Petkovic/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__064m29_Croatia_Petkovic/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__064m29_Croatia_Petkovic_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__064m29_Croatia_Petković_anon_map.png"
+  },
+  "options": {
+    "A": 0.0095,
+    "B": 0.0214,
+    "C": 0.0242,
+    "D": 0.0301,
+    "SHOOT": 0.1393
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Reading the Defence\n\nLooking at the player map:\n- The on-ball player (gold star) is positioned around x=52, y=34 (midfield area)\n- The opponent defence is clustered tightly around the penalty box (x=85-105)\n- Red players: A, L, K, F, G, J, M are all compressed in a defensive block near goal\n- The goalkeeper is positioned at the goal line\n\n## Assessing Each Passing Option\n\n**Player A (x≈100, y≈45):** Far upfield on the right flank, but appears isolated and likely offside or too advanced to receive a pass safely without losing possession.\n\n**Player B (x≈90, y≈38):** Central, relatively free, positioned between the defence. This is a viable pass into attacking space.\n\n**Player C (x≈95, y≈53):** High and right, appears to be deeper than the defensive line but in a wide position. Could receive but limited direct threat.\n\n**Player D:** Not clearly visible on the map, appears to be off-screen or not in a useful position.\n\n## Space Analysis\n\nThe red defence is tightly packed in a low block around the penalty area. There is:\n- Limited space for a direct shot from 52m out (too far, poor angle)\n- Some passing lanes into midfield (B)\n- The defence is compact but not sufficiently advanced to press the ball carrier\n\n## Shot Assessment\n\nA shot from this distance (≈52m from goal) is extremely low percentage. The goalkeeper has time to set, and the shooting angle is poor.\n\n## Decision\n\n**PASS to B** is the best option. Player B is:\n1. In a relatively free pocket of space in the attacking midfield\n2. Closer to goal than the current position\n3. Can drive forward or create a better shooting opportunity\n4. Maintains possession while advancing the team's attacking position\n\nA pass to B keeps possession, moves the ball closer to goal, and puts the team in a better position to create a genuine scoring chance.\n\nANSWER: B"
+}

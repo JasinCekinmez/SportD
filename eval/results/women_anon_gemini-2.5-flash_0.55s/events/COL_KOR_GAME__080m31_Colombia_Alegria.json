@@ -1,0 +1,42 @@
+{
+  "uid": "COL_KOR_GAME__080m31_Colombia_Alegría",
+  "game": "COL_KOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "80:31",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.082,
+  "V_optimal": 0.082,
+  "V_chance": 0.0381,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0471,
+  "sd": 0.0294,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/COL_KOR_GAME__080m31_Colombia_Alegria_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/COL_KOR_GAME__080m31_Colombia_Alegria_masked.png",
+    "player_map": "eval/prepped_women/COL_KOR_GAME__080m31_Colombia_Alegría_anon_map.png"
+  },
+  "options": {
+    "A": 0.0187,
+    "B": 0.0166,
+    "C": 0.0349,
+    "SHOOT": 0.082
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is positioned just outside the penalty box, slightly to the right of center. This is a prime location for a shot on goal.\n\nLet's evaluate the options:\n\n1.  **PASS to A:** Teammate A is inside the box, closer to goal, but is tightly marked by opponent E, who is goal-side. Opponent F is also nearby, ready to cover. A would receive the ball under immediate pressure, likely with their back to goal or needing to turn, making a clean shot very difficult. The passing lane to A is also somewhat constricted by opponent H and F.\n\n2.  **PASS to B:** Teammate B is further back, outside the box, and more central. While B is not as tightly marked as A, receiving the ball here moves the attack away from the goal and B is not in a position to immediately threaten the goal. This would be a safer pass but sacrifices attacking momentum.\n\n3.  **PASS to C:** Teammate C is very wide on the right, almost on the byline and very close to the goal. While C might be momentarily open if the pass can get there, the angle to goal is extremely tight, making a shot virtually impossible. C's only real option from there would be a low-percentage cross or cut-back, which opponents H and I are well-positioned to defend.\n\n4.  **SHOOT:** The player on the ball (gold star) has a clear sight of goal from about 18-20 yards out. While opponent H is closing down, there appears to be a shooting lane, especially towards the left side of the goal, away from the cluster of defenders F and I. The distance is good for a powerful shot, and no other teammate is in a better, less-marked position to take an immediate shot. Given the difficulty of creating a better shooting opportunity via a pass to A, B, or C, taking a shot directly is the most direct and highest-potential option to score.\n\nConsidering the defensive setup, the gold star player has the best angle and space for an immediate shot compared to passing options that either move the ball away from the goal or put a teammate under immediate, heavy pressure.\n\nANSWER: SHOOT"
+}

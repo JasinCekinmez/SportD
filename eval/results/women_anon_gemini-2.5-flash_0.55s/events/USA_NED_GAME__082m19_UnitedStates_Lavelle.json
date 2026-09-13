@@ -1,0 +1,42 @@
+{
+  "uid": "USA_NED_GAME__082m19_UnitedStates_Lavelle",
+  "game": "USA_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "82:19",
+  "answer": "C",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0482,
+  "V_optimal": 0.0482,
+  "V_chance": 0.0073,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0344,
+  "sd": 0.017,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/USA_NED_GAME__082m19_UnitedStates_Lavelle_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__082m19_UnitedStates_Lavelle_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__082m19_UnitedStates_Lavelle_anon_map.png"
+  },
+  "options": {
+    "A": -0.0003,
+    "B": 0.0056,
+    "C": 0.0138,
+    "SHOOT": 0.0102
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (I, gold star) is in a wide-right position, deep in the attacking third, around (83, 58) on the map. She is attacking from left to right.\n\nLet's analyze the available options:\n\n1.  **SHOOT:** Player I's position is very wide with a tight angle to the goal. There are multiple opponents (D, E, F) very close to her, making a shot extremely difficult and likely to be blocked. A direct shot from this position has a very low probability of scoring and a high chance of being wasteful.\n\n2.  **PASS to B:** Teammate B is positioned much deeper and wider at (77, 31). Opponent H (78, 30) is closely marking B. A pass to B would move the ball backward and away from the goal, failing to advance the attack or create an immediate scoring opportunity. It's a safe but non-penetrative option.\n\n3.  **PASS to C:** Teammate C is at (85, 47). This position is ahead of player I in the direction of attack (higher x-coordinate) and more central (lower y-coordinate). C is effectively just inside the penalty area, to the right of the center. The angle to the goal from C's position is significantly better than from I's position. While there are opponents (G, J) in the general vicinity, C is not as tightly marked as player I. A well-weighted pass to C could put her in a dangerous position to take a shot, make a cut-back pass, or find another teammate arriving. This pass offers the best balance of potential reward for scoring soon, without being excessively risky compared to a shot.\n\nConsidering the tight marking on player I and the poor shooting angle, a shot is not the best option. Passing back to B would relieve pressure but would not help in scoring soon. Passing to C presents the best opportunity to penetrate the defense and create a more threatening attacking situation.\n\nANSWER: C"
+}

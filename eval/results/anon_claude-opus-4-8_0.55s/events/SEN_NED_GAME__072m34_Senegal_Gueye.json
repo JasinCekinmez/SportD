@@ -1,0 +1,53 @@
+{
+  "uid": "SEN_NED_GAME__072m34_Senegal_Gueye",
+  "game": "SEN_NED_GAME",
+  "stratum": "medium_vaep",
+  "minute": "72:34",
+  "answer": "D",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0609,
+  "V_optimal": 0.1421,
+  "V_chance": 0.0737,
+  "pct_of_optimal": 0.429,
+  "skill": -0.186,
+  "regret": 0.0812,
+  "human_regret": 0.0158,
+  "beat_player": false,
+  "margin": 0.0158,
+  "sd": 0.0513,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__072m34_Senegal_Gueye/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/SEN_NED_GAME__072m34_Senegal_Gueye_masked.png",
+    "player_map": "eval/prepped/SEN_NED_GAME__072m34_Senegal_Gueye_anon_map.png"
+  },
+  "options": {
+    "A": 0.0179,
+    "B": 0.0211,
+    "C": 0.1421,
+    "D": 0.0609,
+    "SHOOT": 0.1263
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=90, y=32, just inside the box on the left edge, tightly surrounded by red defenders (G, H right next to him, E just above). He's in a very congested area with multiple opponents pressuring him.\n\nLet me assess the passing options:\n\n- **A** (x~89, y~47): Wide left, further from goal, and marked by red F/J nearby. Sideways/backward pass, doesn't advance the attack.\n- **B** (x~93, y~50): High and wide, marked, and a difficult passing lane through traffic. Poor angle to goal.\n- **C** (x~100, y~34): Deep near the goal line, close to defender L, and the passing lane is cluttered with reds K, H. Risky.\n- **D** (x~102, y~40): Furthest advanced, near the penalty spot area, ahead of the ball carrier toward goal. This is a threatening position, but there are reds (I, K) between the ball and D.\n\nShooting from here (x=90) is a very tight angle from the edge of the box, with defenders directly in front (G, H blocking) and the keeper (L) positioned. A shot would almost certainly be blocked or saved.\n\nThe most dangerous option is **D**, who is centrally advanced near the penalty spot with a clear shooting position if reached. However, the lane is congested. \n\nGiven the crowd of defenders immediately around the ball and the tight shooting angle, the best value comes from finding the advanced central runner. D is in the most dangerous scoring position, closer to goal centrally, and represents the best chance to score soon rather than forcing a low-percentage shot or a lateral pass.\n\nANSWER: D"
+}

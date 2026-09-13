@@ -1,0 +1,53 @@
+{
+  "uid": "POR_SUI_GAME__067m52_Switzerland_Xhaka",
+  "game": "POR_SUI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "67:52",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0177,
+  "V_optimal": 0.068,
+  "V_chance": 0.0325,
+  "pct_of_optimal": 0.26,
+  "skill": -0.416,
+  "regret": 0.0503,
+  "human_regret": 0.0304,
+  "beat_player": false,
+  "margin": 0.0304,
+  "sd": 0.0178,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__067m52_Switzerland_Xhaka/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__067m52_Switzerland_Xhaka_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__067m52_Switzerland_Xhaka_anon_map.png"
+  },
+  "options": {
+    "D": 0.0376,
+    "C": 0.0149,
+    "B": 0.0177,
+    "A": 0.0242,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation carefully.\n\n**Reading the situation:**\nThe gold star (on-ball player) is inside the penalty box area, roughly 17m from the goal (attacking right to left, goal at x=0). He's surrounded by red defenders - G, K, F, H are all clustered tightly around him. This is a congested area near the edge of the six-yard box.\n\n**Assessing the defensive shape:**\n- The ball carrier is heavily pressured with multiple opponents (K, F, G, H) in immediate proximity.\n- E is a red defender near the goal at (2, 31).\n- The keeper is on the goal line.\n\n**Evaluating my teammates:**\n- **A** (14, 22): Very close but essentially on top of the ball carrier, surrounded by red (F right below, K adjacent). Congested.\n- **B** (16, 10): Behind and to the side, in space near the bottom of the box. Less crowded but wide angle.\n- **C** (21, 54): Far wide on the flank, no immediate threat, and away from goal.\n- **D** (26, 38): In space, but further from goal and not a scoring position.\n\n**The key insight:**\nLooking at the final frame and run-up, the ball carrier is driving toward the byline/goal with defenders converging. Player A is closest but tightly marked. However, B is positioned in genuine space below, arriving into the box with a clear angle - a cutback to B could set up a shot from the penalty spot area with defenders committed goal-side.\n\nGiven the congestion and that the ball carrier is being closed down by K and F immediately, a direct shot from a tight angle with bodies in front is low percentage. The highest-value penetrating option is the cutback to **B**, who is arriving unmarked into a central shooting position while all the red defenders are ball-side and committed. This breaks the game open with a clean look at goal.\n\nANSWER: B"
+}

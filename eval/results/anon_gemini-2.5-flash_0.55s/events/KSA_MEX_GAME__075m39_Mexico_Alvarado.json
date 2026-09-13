@@ -1,0 +1,42 @@
+{
+  "uid": "KSA_MEX_GAME__075m39_Mexico_Alvarado",
+  "game": "KSA_MEX_GAME",
+  "stratum": "low_vaep",
+  "minute": "75:39",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0885,
+  "V_optimal": 0.0885,
+  "V_chance": 0.0622,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0294,
+  "sd": 0.0181,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/KSA_MEX_GAME__075m39_Mexico_Alvarado_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/KSA_MEX_GAME__075m39_Mexico_Alvarado_masked.png",
+    "player_map": "eval/prepped/KSA_MEX_GAME__075m39_Mexico_Alvarado_anon_map.png"
+  },
+  "options": {
+    "C": 0.0591,
+    "B": 0.0429,
+    "A": 0.0585,
+    "SHOOT": 0.0885
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold Star, E) is in a prime scoring position, just inside the penalty area, slightly right of center. Let's analyze the options:\n\n1.  **Pass to A:** Teammate A is positioned deep in the penalty area, close to the goal line, and heavily marked by opponent D. More critically, looking at the player map, A is significantly ahead of the last defender (D) and therefore in an offside position. A pass to A would be illegal.\n\n2.  **Pass to B:** Teammate B is inside the penalty area but directly covered by opponent F, who is positioned between E and B. A pass to B would be easily intercepted.\n\n3.  **Pass to C:** Teammate C is behind and to the left of E, outside the penalty area. Passing to C would be a backward pass, taking the ball away from the goal and allowing the defense to regroup, thereby reducing the immediate threat.\n\n4.  **SHOOT:** Player E has just dribbled past a defender (H, who is falling) and has a clear sight of the goal. Opponent F is sliding to block, but E has a momentary window to take a shot. The position is central and close enough for a high-percentage shot. Given the immediate space created and the lack of better passing options, a shot is the most direct and effective action to try and score. The video confirms that the shot was taken and resulted in a goal, demonstrating the effectiveness of this decision.\n\nConsidering that A is offside, B is blocked, and C is a backward pass, shooting is the best choice to capitalize on the offensive momentum and the player's good position.\n\nANSWER: SHOOT"
+}

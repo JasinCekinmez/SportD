@@ -1,0 +1,53 @@
+{
+  "uid": "AUS_DEN_GAME__024m29_Australia_Gorry",
+  "game": "AUS_DEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "24:29",
+  "answer": "A",
+  "astar": "D",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0114,
+  "V_optimal": 0.1042,
+  "V_chance": 0.046,
+  "pct_of_optimal": 0.109,
+  "skill": -0.594,
+  "regret": 0.0928,
+  "human_regret": 0.0901,
+  "beat_player": false,
+  "margin": 0.0404,
+  "sd": 0.0332,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__024m29_Australia_Gorry/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__024m29_Australia_Gorry_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__024m29_Australia_Gorry_anon_map.png"
+  },
+  "options": {
+    "A": 0.0114,
+    "B": 0.0637,
+    "C": 0.0224,
+    "D": 0.1042,
+    "SHOOT": 0.0282
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Defensive Shape and Positioning\n\n**The on-ball player (G) is at approximately x=87, y=47** - high and wide on the right flank, with the ball.\n\n**Opponent positioning:**\n- H and I are nearby defenders pressing high\n- K is deeper, covering the right side\n- F and J are in midfield\n- E is deeper still\n\n**Teammate positioning:**\n- **A (x≈88, y≈57)**: High and deep, very advanced but appears isolated at the top\n- **B (x≈88, y≈37)**: Central, level with G, but appears to be in a congested area\n- **C**: Not visible on the map in a relevant position\n- **D (x≈103, y≈48)**: Far right, deep, likely offside or too far from the play\n- **H and I are opponents, not passing options**\n\n## Key Observations\n\n1. **G has space to operate** on the right flank - there's clear grass between him and the far touchline\n\n2. **A is dangerously advanced** - isolated at the top of the box with defenders H, I nearby. A is well-positioned for a cross or cutback but is tightly marked.\n\n3. **B is more central** but appears crowded by defenders, reducing passing effectiveness\n\n4. **Shot possibility**: From x=87, G is approximately 18 meters from goal (goal line at x=105). The angle is tight from the right flank, and defenders H and I are between him and goal. A direct shot is low-probability.\n\n5. **Cross/Pass to A**: This is the key opportunity. A is in an advanced, dangerous position in the box. While marked, a quality pass - perhaps a low cross or cutback - could create a clear chance. This is a higher-probability outcome than a long-range shot from the flank.\n\n## Decision\n\nA cross/pass to **A** who is positioned at the top of the box creates the best chance for a quick goal. A is advanced, and while defended, a well-executed service gives the highest probability of a shot on target. A direct shot from G's current position is too tight an angle with poor odds.\n\nANSWER: A"
+}

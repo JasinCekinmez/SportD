@@ -1,0 +1,51 @@
+{
+  "uid": "DEN_TUN_GAME__077m50_Tunisia_Jebali",
+  "game": "DEN_TUN_GAME",
+  "stratum": "high_vaep",
+  "minute": "77:50",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0895,
+  "V_optimal": 0.0895,
+  "V_chance": 0.0369,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0659,
+  "beat_player": true,
+  "margin": 0.0593,
+  "sd": 0.0286,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/DEN_TUN_GAME__077m50_Tunisia_Jebali/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__077m50_Tunisia_Jebali/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__077m50_Tunisia_Jebali/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__077m50_Tunisia_Jebali/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__077m50_Tunisia_Jebali/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__077m50_Tunisia_Jebali/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__077m50_Tunisia_Jebali/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__077m50_Tunisia_Jebali/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/DEN_TUN_GAME__077m50_Tunisia_Jebali_masked.png",
+    "player_map": "eval/prepped/DEN_TUN_GAME__077m50_Tunisia_Jebali_anon_map.png"
+  },
+  "options": {
+    "C": 0.007,
+    "B": 0.021,
+    "A": 0.0302,
+    "SHOOT": 0.0895
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense & Player Positions:**\n\nFrom the player map, the on-ball player (gold star) is at approximately (18, 42) on the left side of the field. He's attacking left toward the opponent's goal at x=0.\n\n- **Player A** (at ~18, 42) - this appears to be the on-ball player himself\n- **Player B** (at ~28, 50) - positioned deeper/higher up the pitch, away from goal\n- **Player C** (at ~25, 58) - even further away, highest positioned\n- **Opponent positions**: Multiple red defenders clustered around the ball area (H, I, E around 15-20m) with others deeper\n\n**Analyzing the Passing Options:**\n\n1. **Pass to B**: B is at roughly (28, 50) - this is a backward/lateral pass to a player who is actually further from goal and in a deeper position. Not helpful for immediate attacking.\n\n2. **Pass to C**: C is at (25, 58) - even worse positioned, furthest from goal of all options. Would be moving the ball away from the danger zone.\n\n3. **SHOOT**: The player is at the edge of the penalty box with the ball at his feet. Looking at the run-up frames, he's been making forward runs and has momentum toward goal. However, he appears to be in a crowded area with multiple defenders (H, I, E) very close.\n\n**The Critical Issue:**\n\nThe on-ball player is surrounded by defenders in tight space. Passes to B and C both move the ball away from the goal and away from the immediate attacking opportunity. However, the player has clear possession and momentum.\n\nLooking at the geometry: the player has the ball in attacking space but is crowded. B is in a slightly more advanced position and could create a clearer shooting opportunity from a different angle. But the immediate shooting opportunity from this position, while crowded, may be the best chance before the defense closes down further.\n\nGiven the congested area and that both passing options move backward/sideways away from goal, while the player has momentum and space to attempt a shot despite the defenders nearby:\n\n**ANSWER: SHOOT**"
+}

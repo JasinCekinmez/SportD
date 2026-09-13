@@ -1,0 +1,41 @@
+{
+  "uid": "AUS_FRA_GAME__028m13_France_Sommer",
+  "game": "AUS_FRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "28:13",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.004,
+  "V_optimal": 0.0285,
+  "V_chance": 0.0117,
+  "pct_of_optimal": 0.14,
+  "skill": -0.461,
+  "regret": 0.0245,
+  "human_regret": 0.0231,
+  "beat_player": false,
+  "margin": 0.0245,
+  "sd": 0.0106,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_FRA_GAME__028m13_France_Sommer_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__028m13_France_Sommer_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__028m13_France_Sommer_anon_map.png"
+  },
+  "options": {
+    "B": 0.004,
+    "A": 0.0027,
+    "SHOOT": 0.0285
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (D) is in a wide position, just outside the penalty box, with a very tight angle to shoot directly at goal. Opponent C is closing down quickly, making a shot or dribble challenging.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** A shot from this position would be very difficult. The angle is extremely tight, and there are multiple defenders (F, G, H, I, J) in the box, potentially blocking the shot. Opponent C is also pressing D, further limiting her options and making it harder to get a clean strike. The probability of scoring or even hitting the target from here is low, and there's a high risk of losing possession cheaply.\n\n2.  **PASS to A:** Teammate A is positioned very deep on the left wing, almost on the goal line. Passing to A would take the ball away from the goal and into a less threatening area. A would then need to cross or cut back, facing immediate defensive pressure, which might restart the attack from a difficult position and slow down the momentum.\n\n3.  **PASS to B:** Teammate B is positioned more centrally, on the edge of the penalty area. While not completely free, B has space to receive the ball and is facing the goal. A pass to B would move the ball into a much more dangerous central attacking zone, allowing B to potentially turn and shoot, dribble into the box, or combine with other teammates. This pass bypasses the immediate pressure on D from opponent C and puts the ball in a position where a direct goal-scoring opportunity is more likely to arise. The pass lane to B appears relatively open.\n\nConsidering the tight angle for a shot and the less threatening position of A, passing to B offers the best chance to progress the attack into a dangerous area and create a quality scoring opportunity.\n\nANSWER: B"
+}

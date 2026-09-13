@@ -1,0 +1,41 @@
+{
+  "uid": "ENG_IRN_GAME__089m01_England_Grealish",
+  "game": "ENG_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "89:01",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.1246,
+  "V_optimal": 0.2777,
+  "V_chance": 0.1533,
+  "pct_of_optimal": 0.449,
+  "skill": -0.231,
+  "regret": 0.1531,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1531,
+  "sd": 0.0963,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_IRN_GAME__089m01_England_Grealish_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/ENG_IRN_GAME/low_vaep/labeled_image/089m01_England_Grealish.jpeg",
+    "player_map": "annotation_videos/ENG_IRN_GAME/low_vaep/labeled_image/089m01_England_Grealish.jpeg"
+  },
+  "options": {
+    "A": 0.1246,
+    "B": 0.0576,
+    "SHOOT": 0.2777
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Based on the positioning of the defenders and the goalkeeper, the player on the ball (Callum Wilson, marked with the gold dot) should make the unselfish decision to assist his teammate:\n\n* **Why not SHOOT:** The goalkeeper (D) has come off his line to close down the angle, and a defender (F) is recovering quickly to pressure him from behind. A shot from this position is high-risk and has a significant chance of being blocked or saved.\n* **Why PASS to A (Jack Grealish):** Teammate A is completely unmarked in the center of the box. Since he is positioned behind the line of the ball at the moment of the pass, there is no risk of offside. Passing to A provides a simple tap-in into an empty net, guaranteeing a goal.\n\nANSWER: A"
+}

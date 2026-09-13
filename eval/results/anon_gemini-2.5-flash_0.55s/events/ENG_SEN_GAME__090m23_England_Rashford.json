@@ -1,0 +1,43 @@
+{
+  "uid": "ENG_SEN_GAME__090m23_England_Rashford",
+  "game": "ENG_SEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "90:23",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.2859,
+  "V_optimal": 0.2859,
+  "V_chance": 0.0859,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.2197,
+  "sd": 0.1191,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_SEN_GAME__090m23_England_Rashford_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_SEN_GAME__090m23_England_Rashford_masked.png",
+    "player_map": "eval/prepped/ENG_SEN_GAME__090m23_England_Rashford_anon_map.png"
+  },
+  "options": {
+    "A": 0.0427,
+    "B": 0.0108,
+    "C": 0.024,
+    "D": 0.0663,
+    "SHOOT": 0.2859
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (J) is inside the penalty area, in a central position. He has just received the ball and is facing the goal.\n\nLet's analyze the options:\n\n1.  **SHOOT:** J is surrounded by several defenders (L, K, M) who are close and would likely block a direct shot. The path to the goal is congested, and the angle isn't wide open. However, taking a shot from this position is a direct attempt at goal and tests the defense/goalkeeper.\n\n2.  **PASS to A or B:** Both A and B are outside the penalty box and wide on the left. Passing to them would take the ball away from the immediate dangerous area and would require rebuilding the attack, which doesn't fit the \"score soon\" objective.\n\n3.  **PASS to C:** C is inside the box but heavily marked by red players G and H. A pass to C would be very difficult and risky, likely resulting in an interception or immediate loss of possession.\n\n4.  **PASS to D:** D is a teammate in a very advanced, central position, almost on the goal line. However, D is extremely crowded by red players F and H, and the passing lane from J to D is completely blocked by red players L, M, and K. This pass is highly improbable to succeed and would almost certainly be intercepted.\n\n**Decision:**\nConsidering the immediate pressure and the congested options for passing to teammates within the box (C and D), a shot, while difficult, is the most direct attempt at goal. Passing to A or B would move the attack too wide and reset the build-up. The passes to C and D are extremely high risk due to the number of defenders blocking the lanes and marking the players. J is in a position where a quick, opportunistic shot, even if blocked, maintains some pressure and is less likely to result in a cheap turnover than attempting a pass into a wall of defenders. The best available option, given the crowded situation and lack of clear passing lanes to dangerous areas, is to take the shot.\n\nANSWER: SHOOT"
+}

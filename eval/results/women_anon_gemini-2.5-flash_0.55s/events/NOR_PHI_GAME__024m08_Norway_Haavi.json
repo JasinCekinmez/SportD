@@ -1,0 +1,43 @@
+{
+  "uid": "NOR_PHI_GAME__024m08_Norway_Haavi",
+  "game": "NOR_PHI_GAME",
+  "stratum": "high_vaep",
+  "minute": "24:08",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0115,
+  "V_optimal": 0.0703,
+  "V_chance": 0.0234,
+  "pct_of_optimal": 0.164,
+  "skill": -0.253,
+  "regret": 0.0588,
+  "human_regret": 0.052,
+  "beat_player": false,
+  "margin": 0.052,
+  "sd": 0.0218,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/NOR_PHI_GAME__024m08_Norway_Haavi_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/NOR_PHI_GAME__024m08_Norway_Haavi_masked.png",
+    "player_map": "eval/prepped_women/NOR_PHI_GAME__024m08_Norway_Haavi_anon_map.png"
+  },
+  "options": {
+    "A": 0.008,
+    "B": 0.0115,
+    "C": 0.0087,
+    "D": 0.0183,
+    "SHOOT": 0.0703
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The instructions provided contain contradictory information regarding team colors and player identification. To provide the best possible answer, I must make some assumptions:\n\n1.  **Who is the player on the ball?** The question states, \"The player on the ball is the gold star.\" On the `PLAYER MAP`, player J is the gold star. Therefore, the decision is for player J.\n2.  **Who are the teammates for passing options?** The question states, \"PASS to one of his lettered teammates (the blue circles on the map).\" This explicitly identifies players A, B, and C as J's teammates, regardless of the conflicting color legend provided (which states \"Blue = on-ball team\" and \"Red = opponents\", while J is red). For the purpose of answering, I will consider A, B, and C as J's teammates.\n3.  **Which team is attacking?** The arrow on the map indicates the attacking direction is LEFT to RIGHT. The video also shows the team wearing red (J's team) attacking from left to right.\n4.  **Who are the opponents?** All other unlettered players shown as red circles (E, F, G, H, I, K, L) and the goalkeeper (M) are opponents.\n\nNow, let's analyze player J's options from their position on the map (approximately x=92, y=48):\n\n*   **PASS to A:** Player A is positioned centrally but far back (around x=75, y=14), outside the penalty box. A is also covered by opponents E and F. A pass here would take the ball away from the danger area and is unlikely to lead to an immediate scoring opportunity.\n*   **PASS to B:** Player B is positioned more centrally inside the penalty box (around x=92, y=34). While B is marked by opponent G, a short, sharp pass could allow B to receive the ball in a much better shooting position than J. B's angle to goal is significantly better, and a quick first-time shot or a single touch could create a high-percentage chance. The video clip actually shows player J (red #10) making a pass from this wide position to a teammate in a more central position (similar to B), who then takes the shot.\n*   **PASS to C:** Player C is positioned wide left (around x=90, y=20), outside the box, and covered by opponent H. This is too far from goal and not a viable option for scoring soon.\n*   **SHOOT:** Player J is at a very acute angle to the goal. Opponent K is also positioned to block a direct shot. A shot from J's current position would be a very low-percentage attempt, likely to be blocked, saved, or go wide of the goal.\n\n**Conclusion:**\nConsidering the options, passing to B is the most advantageous. B is in a much more central and dangerous area, offering a significantly better angle for a shot compared to J's current position. Despite being marked by G, a well-weighted pass could allow B to get a shot off quickly, creating the best immediate scoring chance. This action is also consistent with the flow of play seen in the video clip.\n\nANSWER: B"
+}

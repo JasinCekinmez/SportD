@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_ZAM_GAME__021m18_Spain_Segura",
+  "game": "ESP_ZAM_GAME",
+  "stratum": "medium_vaep",
+  "minute": "21:18",
+  "answer": "A",
+  "astar": "D",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0073,
+  "V_optimal": 0.044,
+  "V_chance": 0.0187,
+  "pct_of_optimal": 0.166,
+  "skill": -0.453,
+  "regret": 0.0367,
+  "human_regret": 0.0222,
+  "beat_player": false,
+  "margin": 0.0222,
+  "sd": 0.0124,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__021m18_Spain_Segura/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_ZAM_GAME__021m18_Spain_Segura_masked.png",
+    "player_map": "eval/prepped_women/ESP_ZAM_GAME__021m18_Spain_Segura_anon_map.png"
+  },
+  "options": {
+    "A": 0.0073,
+    "B": 0.0116,
+    "C": 0.0217,
+    "D": 0.044,
+    "SHOOT": 0.0091
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Defensive Shape\nThe opponent (red) has a compact defensive block in the box, but they are withdrawing and not pressing aggressively on the ball. The goalkeeper is set.\n\n## Player Positions (on the map):\n- **F (gold star)**: Ball carrier at approximately (68, 42) - just outside the box on the right side\n- **A**: Upper right at (77, 45) - wide and high\n- **D**: Central at (78, 33) - deeper, central area\n- **C**: Lower right at (80, 13) - deep on the wing\n- **B**: Behind and to the left at (45, 44) - trailing play\n\n## Key Observations:\n\n1. **Space analysis**: The ball is on the right side, relatively advanced. There is a vertical line of blue players (A, D, C) creating options.\n\n2. **Player A**: Positioned to the right and slightly forward - appears to have some separation from defenders but is quite wide and the angle is tight.\n\n3. **Player D**: Central and deeper - could receive in space but is behind the ball.\n\n4. **Player C**: Far too deep and wide - not a useful option in this moment.\n\n5. **Shot option**: From the ball's current position (~68m from goal), this is outside the optimal shooting range. The ball carrier is tight to the touchline and at an awkward angle.\n\n## Critical Assessment:\n\nThe most dangerous option is **PASS to A**. Player A is:\n- Clearly free of immediate defenders\n- Positioned where they can receive and immediately face goal\n- Close enough to take a shot or create in the next phase\n- Moving in a forward, goal-threatening direction\n\nA shot now is premature - the angle is poor and from 37m out. Passing to D is backwards-oriented. C is too far back.\n\nThe pass to A creates an immediate threat with the ball in a more advanced, central position.\n\nANSWER: A"
+}

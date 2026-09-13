@@ -1,0 +1,53 @@
+{
+  "uid": "QAT_ECU_GAME__020m25_Ecuador_Martínez",
+  "game": "QAT_ECU_GAME",
+  "stratum": "high_vaep",
+  "minute": "20:25",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0288,
+  "V_optimal": 0.0687,
+  "V_chance": 0.0293,
+  "pct_of_optimal": 0.419,
+  "skill": -0.014,
+  "regret": 0.0399,
+  "human_regret": 0.038,
+  "beat_player": false,
+  "margin": 0.0399,
+  "sd": 0.0187,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__020m25_Ecuador_Martinez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__020m25_Ecuador_Martinez_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__020m25_Ecuador_Martínez_anon_map.png"
+  },
+  "options": {
+    "D": 0.0151,
+    "C": 0.0119,
+    "B": 0.0222,
+    "A": 0.0288,
+    "SHOOT": 0.0687
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the Field State:**\n\nFrom the player map, the on-ball team (blue, in yellow shirts) is attacking left toward x=0. The player on the ball (E, marked with gold star) is at approximately (18, 43) in the left attacking third.\n\n**Opponent Shape:**\n- I (red) is deep at (20, 57) - high and wide\n- H (red) is at (22, 44) - very close to E, directly marking\n- G (red) is at (18, 28) - dropping into the box\n- J (red) is at (30, 34) - central\n- K (red) is at (40, 20) - deeper, right side\n\n**Available Teammates:**\n- A (blue) at (15, 52) - high and wide on the left wing, fairly open\n- B (blue) at (20, 41) - very close to E, nearly in the same space\n- C (blue) at (25, 23) - deeper, in a more central position\n- D (blue) at (35, 34) - right side of field, relatively isolated\n\n**Analysis:**\n\n**Against SHOOT:** E is in the left attacking third, roughly 18-20m from goal at an awkward angle. This is not a high-quality shooting position - the angle is poor and a shot is unlikely to be on target with defenders nearby.\n\n**Against PASS to A:** A is high and wide on the left, but this is a backward/lateral pass that doesn't advance the ball meaningfully toward goal and would stall momentum.\n\n**Against PASS to B:** B is essentially in the same area as E, clustered together. This doesn't create space or penetration.\n\n**Against PASS to C:** C is deeper and more central (25, 23), but is in proximity to defender G who is already in the box at (18, 28). This pass would be going backward.\n\n**PASS to D:** D is at (35, 34) - significantly to the right and deeper. However, D appears somewhat isolated and the pass would be lateral/backward.\n\n**The Best Option:**\n\nLooking at the run-up frames, there's clear forward momentum and attacking intent. The space appears to be **behind the defensive line** on the left side where A is positioned. However, given H is marking E tightly, a **pass to A** would be the most logical - it's a sideways pass to a relatively free player on the wing who could then drive or cross.\n\nActually, reconsidering: **C at (25, 23)** is more advanced and centralized despite proximity to G. If the timing is right, C could receive and turn quickly into a dangerous position.\n\nThe clearest play is **PASS to A** - the left wing is open, A has space, and from there the team can build a crossing or cutback opportunity.\n\nANSWER: A"
+}

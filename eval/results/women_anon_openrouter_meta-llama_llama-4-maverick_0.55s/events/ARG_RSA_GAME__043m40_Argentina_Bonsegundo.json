@@ -1,0 +1,52 @@
+{
+  "uid": "ARG_RSA_GAME__043m40_Argentina_Bonsegundo",
+  "game": "ARG_RSA_GAME",
+  "stratum": "high_vaep",
+  "minute": "43:40",
+  "answer": "D",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 7,
+  "V_model": 0.0689,
+  "V_optimal": 0.0689,
+  "V_chance": 0.0305,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0404,
+  "beat_player": true,
+  "margin": 0.0325,
+  "sd": 0.0162,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ARG_RSA_GAME__043m40_Argentina_Bonsegundo/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__043m40_Argentina_Bonsegundo/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__043m40_Argentina_Bonsegundo/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__043m40_Argentina_Bonsegundo/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__043m40_Argentina_Bonsegundo/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__043m40_Argentina_Bonsegundo/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ARG_RSA_GAME__043m40_Argentina_Bonsegundo_masked.png",
+    "player_map": "eval/prepped_women/ARG_RSA_GAME__043m40_Argentina_Bonsegundo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0144,
+    "B": 0.0227,
+    "C": 0.0148,
+    "D": 0.0689,
+    "E": 0.028,
+    "F": 0.0364,
+    "SHOOT": 0.0285
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball is part of the team attacking from left to right. The player map provides a top-down view of the players' positions at the moment the decision is made.\n\n2. **Analyzing the Player Map**: \n   - The on-ball team (T) is represented by blue circles and is attacking towards the right.\n   - The opponents (O) are represented by red circles.\n   - The gold star indicates the player on the ball, who is labeled as \"J\".\n   - The teammates of \"J\" are labeled A, B, D, E, and F.\n\n3. **Assessing Player Positions**:\n   - \"J\" is positioned near the right side of the field, relatively close to the opponent's goal.\n   - \"D\" is closer to the goal than \"J\" and is positioned more centrally, between two opponents.\n   - \"E\" is further back and to the left of \"J\", not in a more advanced position.\n   - \"F\" is near the touchline on the right side, closer to the goal than \"J\" but potentially in an offside position or very close to the defender \"O\".\n\n4. **Evaluating Options**:\n   - **PASS to A**: \"A\" is far back and not in a position to receive a pass that would lead to a scoring opportunity soon.\n   - **PASS to B**: \"B\" is even further back than \"A\" and not a viable option for a quick scoring chance.\n   - **PASS to D**: \"D\" is in a central position and closer to the goal than \"J\". Although \"D\" is between two opponents, a well-timed pass could create a scoring opportunity if \"D\" can receive the ball effectively.\n   - **PASS to E**: \"E\" is not in a more advanced position than \"J\" and is closely marked by an opponent, making this pass less likely to create a scoring chance.\n   - **PASS to F**: \"F\" is near the touchline and close to the goal but is very close to the defender \"O\". The risk of \"F\" being offside or the pass being intercepted is high.\n   - **SHOOT**: The player on the ball, \"J\", has a relatively central position and is not extremely close to the goal. The decision to shoot depends on the angle and the position of the goalkeeper.\n\n5. **Making the Decision**:\n   - The best option should create a scoring opportunity without giving the ball away cheaply.\n   - \"D\" is the most advanced teammate who could potentially receive the ball in a dangerous position. Although \"D\" is between two opponents, a pass to \"D\" could be effective if executed correctly.\n\nGiven the positions and the context, passing to \"D\" appears to be the most viable option as it potentially creates a scoring opportunity. \"D\" is in a more central and advanced position relative to \"J\", and while there are opponents nearby, a precise pass could allow \"D\" to continue the attack effectively.\n\nANSWER: D"
+}

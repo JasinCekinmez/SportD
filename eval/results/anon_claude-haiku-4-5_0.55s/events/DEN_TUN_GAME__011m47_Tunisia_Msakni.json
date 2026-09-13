@@ -1,0 +1,52 @@
+{
+  "uid": "DEN_TUN_GAME__011m47_Tunisia_Msakni",
+  "game": "DEN_TUN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "11:47",
+  "answer": "E",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 6,
+  "V_model": 0.0332,
+  "V_optimal": 0.0878,
+  "V_chance": 0.0627,
+  "pct_of_optimal": 0.378,
+  "skill": -1.178,
+  "regret": 0.0546,
+  "human_regret": 0.0143,
+  "beat_player": false,
+  "margin": 0.0117,
+  "sd": 0.0181,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/DEN_TUN_GAME__011m47_Tunisia_Msakni/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__011m47_Tunisia_Msakni/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__011m47_Tunisia_Msakni/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__011m47_Tunisia_Msakni/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__011m47_Tunisia_Msakni/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__011m47_Tunisia_Msakni/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__011m47_Tunisia_Msakni/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/DEN_TUN_GAME__011m47_Tunisia_Msakni_masked.png",
+    "player_map": "eval/prepped/DEN_TUN_GAME__011m47_Tunisia_Msakni_anon_map.png"
+  },
+  "options": {
+    "E": 0.0332,
+    "D": 0.0762,
+    "C": 0.0878,
+    "B": 0.0631,
+    "A": 0.0426,
+    "SHOOT": 0.0735
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense and Field Position:**\n\nFrom the player map, the on-ball player (gold star) is in the left side of the attacking third, approximately at x=24, y=25. The team is attacking right to left toward the opponent's goal at x=0.\n\n**Identifying Teammate Positions:**\n- A: Far left, x≈5, y≈40 - deep/wide\n- B: Central-left, x≈10, y≈30 - relatively deep\n- C: Central, x≈18, y≈28 - closer to play\n- D: Central-left, x≈13, y≈33 - close by\n- E: Right side, x≈25, y≈27 - very close, nearly level or slightly deeper\n\n**Identifying Opponent Positioning:**\n- Multiple red players (O) clustered around x=5-20, y=25-35, defending the box\n- The defense is compact and well-organized in the left penalty area\n- There appears to be defensive coverage across the danger zone\n\n**Analyzing Space and Options:**\n\n1. **SHOOT**: From x≈24, y≈25, this is roughly 24m from goal, slightly off-center. With defenders between the ball and goal, and from this distance/angle, a shot is speculative and low-probability.\n\n2. **PASS to A**: A is in space but very wide and deep (x=5, y=40) - far from the goal, would be a backwards/sideways pass.\n\n3. **PASS to B**: Deep option at x≈10, y≈30 - still in congested area with defender coverage.\n\n4. **PASS to C**: At x≈18, y≈28, slightly deeper than current position. Still in the defensive congestion, not clearly open.\n\n5. **PASS to D**: Nearby at x≈13, y≈33. Could be a lateral or slightly backwards option.\n\n6. **PASS to E**: At x≈25, y≈27 - this player is essentially level or very close positionally to the ball carrier. Looking at the run-up frames, E appears to be making a run into space on the right side, showing movement and urgency.\n\n**The Key Insight:**\nThe defense is compressed on the left/central area. Player E on the right appears to have space and is showing movement. A pass to E would:\n- Move the ball to a less congested area\n- Maintain attacking momentum\n- Utilize space that the defense hasn't covered\n- Create a fresh attacking opportunity with better shooting angles\n\nGiven the compact defense in the center-left and E's positioning with apparent space, an accurate pass to E maintains possession while opening up better attacking angles.\n\nANSWER: E"
+}

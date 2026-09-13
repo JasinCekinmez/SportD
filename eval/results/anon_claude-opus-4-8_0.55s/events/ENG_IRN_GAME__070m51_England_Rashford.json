@@ -1,0 +1,52 @@
+{
+  "uid": "ENG_IRN_GAME__070m51_England_Rashford",
+  "game": "ENG_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "70:51",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0299,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0574,
+  "pct_of_optimal": 0.193,
+  "skill": -0.282,
+  "regret": 0.1253,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1228,
+  "sd": 0.0642,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_IRN_GAME__070m51_England_Rashford/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__070m51_England_Rashford/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__070m51_England_Rashford/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__070m51_England_Rashford/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__070m51_England_Rashford/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__070m51_England_Rashford/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__070m51_England_Rashford/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__070m51_England_Rashford/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__070m51_England_Rashford/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_IRN_GAME__070m51_England_Rashford_masked.png",
+    "player_map": "eval/prepped/ENG_IRN_GAME__070m51_England_Rashford_anon_map.png"
+  },
+  "options": {
+    "A": 0.0123,
+    "B": 0.0299,
+    "C": 0.0323,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at this moment carefully.\n\nThe gold star player has just entered the box on the right side, driving toward goal with the ball at his feet. Let me read the situation.\n\n**Position of the ball carrier:** He's in the right side of the penalty area, around x=98, y=27, angling toward the goal (which is to the right, x=105).\n\n**The defense:** Red defenders H and J are right in front of him near the goal line area, plus I trailing behind him. The keeper is off his line, positioned to narrow the near-post angle.\n\n**Teammates:**\n- **A** is deep, back near x=88, y=35 - too far out, passing back kills the momentum.\n- **B** is central at x=93, y=37, with defender coverage nearby (G, D).\n- **G** appears mislabeled but B is the realistic central option.\n\n**The key read:** Looking at the final broadcast frame, the keeper has come out and committed toward the near post to close the shooting angle. Teammate #7 (likely A) is arriving at the far post completely unmarked, and #20 (B) is central in the box. \n\nThe ball carrier's shooting angle is tight - defenders H and J are between him and the goal, and the keeper has narrowed the near post. A shot from this angle into a crowded near-post area with the keeper set is low percentage.\n\nThe cutback/square pass to the central runner (B) who is arriving unmarked into the penalty spot area is the far higher-value play - it's the classic pull-back to a teammate facing an open goal with the keeper committed to the near side.\n\nB is the free man in a dangerous central position with the keeper drawn away.\n\nANSWER: B"
+}

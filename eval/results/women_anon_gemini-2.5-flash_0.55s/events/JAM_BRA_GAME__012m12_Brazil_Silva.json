@@ -1,0 +1,42 @@
+{
+  "uid": "JAM_BRA_GAME__012m12_Brazil_Silva",
+  "game": "JAM_BRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "12:12",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0135,
+  "V_optimal": 0.0552,
+  "V_chance": 0.0269,
+  "pct_of_optimal": 0.245,
+  "skill": -0.472,
+  "regret": 0.0417,
+  "human_regret": 0.0417,
+  "beat_player": false,
+  "margin": 0.0302,
+  "sd": 0.0161,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/JAM_BRA_GAME__012m12_Brazil_Silva_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/JAM_BRA_GAME__012m12_Brazil_Silva_masked.png",
+    "player_map": "eval/prepped_women/JAM_BRA_GAME__012m12_Brazil_Silva_anon_map.png"
+  },
+  "options": {
+    "C": 0.0135,
+    "B": 0.0138,
+    "A": 0.025,
+    "SHOOT": 0.0552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold Star / H) is currently in a congested area, with an opponent (J) very close behind and another (K) to their left. Shooting from this position would be difficult, requiring a quick turn under pressure and facing potential blocks from J and K, or a save from goalkeeper D.\n\nLet's evaluate the passing options:\n\n*   **PASS to A:** Teammate A is in a central position in front of goal but is tightly marked by opponent E. A pass to A would likely be intercepted or put A under immediate pressure, making a shot or further play difficult.\n*   **PASS to B:** Teammate B is near the right post but is very tightly marked by opponent I. A pass to B carries a high risk of interception, and B would be at a very tight angle to shoot.\n*   **PASS to C:** Teammate C is making a smart run from the left, moving into space slightly behind H and to the left. Opponents G and K are not directly marking C. If H makes a short, precise pass to C, C would receive the ball facing the goal with a better angle and potentially more time to take a shot than H currently has. This pass exploits the movement and the space created, offering the highest chance of a clear shot on goal.\n\nConsidering the defensive pressure on H and the tight marking on A and B, a pass to C is the most intelligent option to create a high-quality scoring opportunity.\n\nANSWER: C"
+}

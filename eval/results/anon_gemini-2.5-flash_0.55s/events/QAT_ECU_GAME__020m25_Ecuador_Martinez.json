@@ -1,0 +1,43 @@
+{
+  "uid": "QAT_ECU_GAME__020m25_Ecuador_Martínez",
+  "game": "QAT_ECU_GAME",
+  "stratum": "high_vaep",
+  "minute": "20:25",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0288,
+  "V_optimal": 0.0687,
+  "V_chance": 0.0293,
+  "pct_of_optimal": 0.419,
+  "skill": -0.014,
+  "regret": 0.0399,
+  "human_regret": 0.038,
+  "beat_player": false,
+  "margin": 0.0399,
+  "sd": 0.0187,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/QAT_ECU_GAME__020m25_Ecuador_Martinez_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__020m25_Ecuador_Martinez_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__020m25_Ecuador_Martínez_anon_map.png"
+  },
+  "options": {
+    "D": 0.0151,
+    "C": 0.0119,
+    "B": 0.0222,
+    "A": 0.0288,
+    "SHOOT": 0.0687
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is just outside the penalty box, under immediate pressure from opponent F. This pressure makes a shot from this position a low-percentage option, as it's likely to be blocked or rushed.\n\nLet's evaluate the passing options:\n\n*   **PASS to B:** Teammate B is inside the box but is tightly marked by opponents F and H. A pass to B would be risky, likely resulting in an immediate loss of possession or a poor shot under duress.\n*   **PASS to C:** Teammate C is further back and to the right, in a less threatening position. While C is open, a pass here would recycle possession rather than advancing the immediate attack and would require further build-up.\n*   **PASS to D:** Teammate D is wide on the right, also in a decent amount of space. This is a viable option for a wide attack, similar to A, but A is in a slightly more advanced position on the left.\n*   **PASS to A:** Teammate A is wide on the left, near the edge of the penalty box, and is in a good amount of space. Opponent I is tracking, but A has enough room to receive the ball and turn. This pass would exploit the width, draw defenders out, and allow A to potentially drive to the byline for a cross, cut inside for a shot, or look for a pass back into the central area. Given the pressure on the gold star, getting the ball to A in space is the best way to maintain possession in a dangerous area and create a subsequent attacking opportunity.\n\nComparing A and D, A is in a slightly more advanced position closer to the goal, making a potential cross or shot slightly more direct. Crucially, the pass to A from the gold star's current position is a good angle and distance to execute while under pressure.\n\nTherefore, the best option is to pass to A, who has space to receive the ball and can then decide on the next offensive move.\n\nANSWER: A"
+}

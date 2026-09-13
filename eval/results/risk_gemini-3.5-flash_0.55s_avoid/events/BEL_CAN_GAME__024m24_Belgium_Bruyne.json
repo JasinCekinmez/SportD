@@ -1,0 +1,43 @@
+{
+  "uid": "BEL_CAN_GAME__024m24_Belgium_Bruyne",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "24:24",
+  "answer": "A",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.012,
+  "V_optimal": 0.0633,
+  "V_chance": 0.0183,
+  "pct_of_optimal": 0.19,
+  "skill": -0.14,
+  "regret": 0.0513,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0275,
+  "sd": 0.0191,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_CAN_GAME__024m24_Belgium_Bruyne_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__024m24_Belgium_Bruyne_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__024m24_Belgium_Bruyne_anon_map.png"
+  },
+  "options": {
+    "A": 0.012,
+    "B": 0.0169,
+    "C": 0.0358,
+    "D": 0.0203,
+    "SHOOT": 0.0065
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Based on the defensive shape and player positioning at the moment of decision:\n\n* **Teammates C and D** are closely marked by the Canadian central defenders, making any pass into them highly risky and likely to be intercepted.\n* **Teammate B** is open on the left flank, but a diagonal pass across the field would give the defense time to shift and cover.\n* **Teammate A** is completely unmarked on the right flank with a vast amount of open space ahead of him. A simple, high-percentage pass to A allows Belgium to penetrate the penalty area from a highly advantageous position.\n\nTherefore, the best option is to pass to the completely open teammate on the right.\n\nANSWER: A"
+}

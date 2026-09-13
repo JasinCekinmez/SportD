@@ -1,0 +1,53 @@
+{
+  "uid": "JAM_BRA_GAME__000m56_Brazil_Oliveira",
+  "game": "JAM_BRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "0:56",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0115,
+  "V_optimal": 0.078,
+  "V_chance": 0.0262,
+  "pct_of_optimal": 0.147,
+  "skill": -0.283,
+  "regret": 0.0665,
+  "human_regret": 0.0669,
+  "beat_player": true,
+  "margin": 0.059,
+  "sd": 0.0245,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/JAM_BRA_GAME__000m56_Brazil_Oliveira/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__000m56_Brazil_Oliveira/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__000m56_Brazil_Oliveira/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__000m56_Brazil_Oliveira/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__000m56_Brazil_Oliveira/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__000m56_Brazil_Oliveira/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__000m56_Brazil_Oliveira/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__000m56_Brazil_Oliveira/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__000m56_Brazil_Oliveira/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/JAM_BRA_GAME__000m56_Brazil_Oliveira_masked.png",
+    "player_map": "eval/prepped_women/JAM_BRA_GAME__000m56_Brazil_Oliveira_anon_map.png"
+  },
+  "options": {
+    "D": 0.0141,
+    "C": 0.0082,
+    "B": 0.0115,
+    "A": 0.0191,
+    "SHOOT": 0.078
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, K) is in a crowded, high-pressure area just outside the penalty box. The immediate decision is whether to shoot or pass. A shot from this position is highly unlikely to beat the goalkeeper, as the angle is narrow, the defender (H) is positioned to block, and the goalkeeper is already in a good stance. The shot is a low-percentage option.\n\nThe best option is to pass to a teammate who is in a better position to continue the attack. Looking at the player map, the most viable passing options are:\n\n- **A (right of K)**: Positioned well, but is being actively marked by an opponent (H) and is not in a clear space to receive and immediately attack.\n- **B (left of K)**: This player is moving into space, but is also being marked and is not the best option for a direct pass.\n- **C (behind K)**: This player is not in a good position to receive a pass and is too far back to be a threat.\n- **D (far left)**: This player is in a good position to receive a pass and attack the goal, but is not the best option for a direct pass.\n\nThe best option is to pass to **B**. B is moving into space and is not being marked as tightly as A. A pass to B would allow the team to continue the attack and create a better chance to score.\n\nANSWER: B"
+}

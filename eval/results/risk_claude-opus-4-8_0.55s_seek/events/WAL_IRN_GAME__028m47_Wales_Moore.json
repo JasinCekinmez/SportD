@@ -1,0 +1,49 @@
+{
+  "uid": "WAL_IRN_GAME__028m47_Wales_Moore",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "28:47",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0088,
+  "V_optimal": 0.0392,
+  "V_chance": 0.0117,
+  "pct_of_optimal": 0.224,
+  "skill": -0.104,
+  "regret": 0.0304,
+  "human_regret": 0.0133,
+  "beat_player": false,
+  "margin": 0.0304,
+  "sd": 0.0139,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__028m47_Wales_Moore_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__028m47_Wales_Moore_anon_map.png"
+  },
+  "options": {
+    "A": 0.0021,
+    "B": 0.0066,
+    "C": 0.0016,
+    "D": 0.0088,
+    "SHOOT": 0.0392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this situation carefully.\n\nThe gold star player is on the ball at roughly x=83, y=42, deep in attacking territory near the penalty area edge, but he's got defender K right beside him (a red opponent). He's under immediate pressure.\n\nLet me look at the teammates:\n- **A** is at (57, 39) - deep, behind the play, near the halfway line. Safe but backward, no penetration.\n- **B** is at (60, 57) - wide left, also fairly deep and away from goal.\n- **C** is at (65, 16) - low position, marked by opponent I right next to him.\n- **D** is at (72, 30) - central, in a promising pocket between defenders, ahead of most of the opposition's midfield.\n\nLooking at the defensive shape: the opponents (red) are numerous and getting back - this is a transition/counter-attack situation. The star player is advanced but immediately contested by K. Shooting is not viable - he's at a tight angle, far from goal (~22m), with a defender on him and no clear sight of goal.\n\nD is the most interesting option. D is positioned centrally at (72, 30), in space between the recovering defenders. A pass to D would keep the attack alive centrally, and D has a runner situation developing. However, H (red) is nearby at (68, 33) and could intercept.\n\nGiven the star is pressured by K and running out of options going forward, the best value is maintaining the attack with penetration. D is in the most dangerous central pocket with a chance to drive at the retreating defense.\n\nANSWER: D"
+}

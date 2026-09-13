@@ -1,0 +1,53 @@
+{
+  "uid": "JPN_CRC_GAME__026m27_Japan_Tanaka",
+  "game": "JPN_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "26:27",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0583,
+  "V_optimal": 0.1333,
+  "V_chance": 0.0643,
+  "pct_of_optimal": 0.437,
+  "skill": -0.086,
+  "regret": 0.075,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0721,
+  "sd": 0.0421,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/JPN_CRC_GAME__026m27_Japan_Tanaka/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__026m27_Japan_Tanaka/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__026m27_Japan_Tanaka/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__026m27_Japan_Tanaka/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__026m27_Japan_Tanaka/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__026m27_Japan_Tanaka/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__026m27_Japan_Tanaka/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__026m27_Japan_Tanaka/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__026m27_Japan_Tanaka/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/JPN_CRC_GAME__026m27_Japan_Tanaka_masked.png",
+    "player_map": "eval/prepped_women/JPN_CRC_GAME__026m27_Japan_Tanaka_anon_map.png"
+  },
+  "options": {
+    "A": 0.0612,
+    "B": 0.0399,
+    "C": 0.0583,
+    "D": 0.0286,
+    "SHOOT": 0.1333
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at this moment carefully.\n\nThe gold star is right at the top of the six-yard box area, roughly x=98, y=37, surrounded by defenders. This is a very congested central area inside the box.\n\nLet me assess the situation:\n- The star player is in a crowded zone with red defenders F, C, I, E, K, G all nearby.\n- Teammate A is just to the left/behind (x=96, y=34), tightly marked by red E and near the traffic.\n- Teammate B is deeper and lower (x=95, y=27), also surrounded by red G and I.\n- Teammate C is low near the six-yard box (x=98, y=29), sandwiched by red G and I - covered.\n- Teammate D is out wide/high at x=100, y=54, near the top corner of the box with red J right next to her - marked and far from goal.\n\nThe goalkeeper is off to the right (x=105 side). From the broadcast final frame, the ball carrier is in the box with defenders converging, and there's a visible passing option low across the goal.\n\nLooking at the shot possibility: the star is at roughly x=98, close to goal (goal at x=105), but the angle is tight and there are multiple red bodies (K, I) between the star and the near post/goal. A shot here would likely be blocked given the wall of defenders.\n\nThe best option is to slide the ball across the face of goal. Teammate C is positioned low in the six-yard box in a dangerous central position for a tap-in, but is tightly covered by G and I. \n\nGiven the congestion, D is too wide and marked, B is deep. The most immediately dangerous, goal-threatening option that beats a blocked shot is the low cross/pass to C who is closest to goal in a finishing position despite the marking - but the coverage is heavy.\n\nActually, reconsidering - a shot from this central position 7 meters from goal, even with bodies around, is often the highest-value action before defenders fully close. But the two red players K and I are directly in the shooting lane toward the goal.\n\nPlaying to A keeps possession but doesn't advance the threat. The best scoring chance is squaring to C in the six-yard box.\n\nANSWER: C"
+}

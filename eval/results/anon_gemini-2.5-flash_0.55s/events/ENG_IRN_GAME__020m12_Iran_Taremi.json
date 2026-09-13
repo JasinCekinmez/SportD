@@ -1,0 +1,43 @@
+{
+  "uid": "ENG_IRN_GAME__020m12_Iran_Taremi",
+  "game": "ENG_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "20:12",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0445,
+  "V_optimal": 0.0445,
+  "V_chance": 0.021,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.027,
+  "beat_player": true,
+  "margin": 0.0185,
+  "sd": 0.0128,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_IRN_GAME__020m12_Iran_Taremi_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_IRN_GAME__020m12_Iran_Taremi_masked.png",
+    "player_map": "eval/prepped/ENG_IRN_GAME__020m12_Iran_Taremi_anon_map.png"
+  },
+  "options": {
+    "D": 0.0024,
+    "C": 0.018,
+    "B": 0.0259,
+    "A": 0.0144,
+    "SHOOT": 0.0445
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central, dangerous position just outside the penalty area, which is a prime location for a shot. While a couple of red defenders (G and I) are closing in, they are not yet directly on him, and he has a small window to get a shot off.\n\nLet's evaluate the passing options:\n*   **PASS to A:** Teammate A is inside the box, but heavily marked by two red defenders (E and I). A pass to A would be very difficult to complete without being intercepted or A being dispossessed immediately. This is a high-risk, low-reward pass.\n*   **PASS to B:** Teammate B is deeper and to the right, further away from goal. A pass to B would move the ball away from the immediate threat area and reset the attack, reducing the current scoring potential.\n*   **PASS to C:** Similar to B, C is wider and deeper, and a pass here would also move the ball away from goal, diminishing the immediate threat.\n*   **PASS to D:** Teammate D is in an advanced wide position but is also covered by a red defender (J). A long pass to D carries a higher risk of interception and might not lead to an immediate scoring chance.\n\nConsidering the immediate options, the player on the ball is in the most threatening position. While there are defenders in front, a quick shot can test the goalkeeper, potentially leading to a goal, a rebound, or a corner. None of the passing options offer a significantly better chance of scoring or maintaining possession in a more dangerous area. Passing to A is too risky, and passing to B, C, or D moves the ball away from the central scoring zone. Therefore, taking a shot is the most direct way to capitalize on the current advantageous position.\n\nANSWER: SHOOT"
+}

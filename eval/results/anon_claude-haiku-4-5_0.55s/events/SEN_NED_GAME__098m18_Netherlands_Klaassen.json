@@ -1,0 +1,51 @@
+{
+  "uid": "SEN_NED_GAME__098m18_Netherlands_Klaassen",
+  "game": "SEN_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "98:18",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 2,
+  "V_model": 0.0468,
+  "V_optimal": 0.1671,
+  "V_chance": 0.107,
+  "pct_of_optimal": 0.28,
+  "skill": -1.0,
+  "regret": 0.1203,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1203,
+  "sd": 0.0567,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SEN_NED_GAME__098m18_Netherlands_Klaassen/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__098m18_Netherlands_Klaassen/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__098m18_Netherlands_Klaassen/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__098m18_Netherlands_Klaassen/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__098m18_Netherlands_Klaassen/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__098m18_Netherlands_Klaassen/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__098m18_Netherlands_Klaassen/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__098m18_Netherlands_Klaassen/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__098m18_Netherlands_Klaassen/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__098m18_Netherlands_Klaassen/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/SEN_NED_GAME__098m18_Netherlands_Klaassen_masked.png",
+    "player_map": "eval/prepped/SEN_NED_GAME__098m18_Netherlands_Klaassen_anon_map.png"
+  },
+  "options": {
+    "A": 0.0468,
+    "SHOOT": 0.1671
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Run-up:**\nThe sequence shows the ball carrier (C, the gold star) moving into the left side of the box with the ball. Teammates A, B, and D are nearby in support positions. The defense (red) is compressed around the ball and in the box.\n\n**Final Frame Analysis:**\n- Player C (on ball) is in the left side of the penalty box, roughly at x=10-15m, y=28-32m\n- Player A is to the right and slightly higher, around x=18m, y=42m - appearing relatively free\n- Players B and D are tightly marked or in congested areas\n- The goalkeeper is visible and positioned in the goal\n\n**Defensive Shape:**\nThe opponent defense (red) is clustered around the ball carrier and the immediate box area. They have compressed to cover the most dangerous attacking players.\n\n**Key Assessment:**\n\nLooking at the positioning:\n- **Shooting option**: C is roughly 15-18 yards out from goal at a tight angle on the left. The goalkeeper is positioned to cover this side. A direct shot from here is difficult - narrow angle, distance, and goalkeeper positioning make this a low-probability chance.\n\n- **Pass to A**: A appears to have moved into a higher, more central position (around x=18, y=42m), which would place them closer to goal than C. While A isn't perfectly clear, they are relatively less marked than the crowded area around C. A pass could find A in a better shooting position with more central approach.\n\n**Why A over shooting:**\n- C's shooting position is too tight and far (angled, 15+ yards)\n- A is in a more advanced, central position offering a better angle and closer range\n- The pass to A maintains possession in a dangerous area while moving to a higher-quality shooting opportunity\n- Given the compressed defense, playing the ball laterally/forward to A disrupts the defensive shape\n\n**Why not B or D:**\n- They appear heavily marked or in lower-percentage positions\n\nANSWER: A"
+}

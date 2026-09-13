@@ -1,0 +1,50 @@
+{
+  "uid": "HAI_DEN_GAME__099m03_Denmark_Jensen",
+  "game": "HAI_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "99:03",
+  "answer": "A",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.0458,
+  "V_optimal": 0.0458,
+  "V_chance": 0.0143,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0199,
+  "sd": 0.0155,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__099m03_Denmark_Jensen_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__099m03_Denmark_Jensen_anon_map.png"
+  },
+  "options": {
+    "B": 0.0108,
+    "A": 0.0259,
+    "SHOOT": 0.0061
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**READING THE SITUATION:**\n\nLooking at the player map, the on-ball player (gold star, player F) is at approximately x=45, y=23, attacking left toward x=0 (their goal).\n\n**DEFENSIVE SHAPE:**\n- Opponent E is at roughly x=40, y=42\n- Opponent C is at x=38, y=31\n- Opponent D is at x=42, y=21 (very close to the ball)\n- Opponent H is at x=48, y=40\n- Opponent G is at x=45, y=10\n\n**ATTACKING OPTIONS:**\n- Player A (blue) is at approximately x=35, y=35 - well positioned but deeper\n- Player B (blue) is at approximately x=48, y=28 - very close, slightly to the right/behind\n- Player H (red opponent) blocks much of the advanced space\n\n**ANALYSIS:**\n\nFrom the run-up frames, I can see:\n1. Player F has the ball in space at the edge of the attacking third\n2. Opponent D is closing quickly and is dangerously close to the ball\n3. The blue team is moving forward with momentum\n4. Player B is making a run into a deeper position\n\n**SHOT ASSESSMENT:**\nFrom x=45, y=23, a shot would need to navigate past the goalkeeper. However, the positioning is still relatively far from goal (approximately 55m away), and there's a defender (D) right on the ball. A rushed shot here is unlikely to be clean or accurate given the pressure.\n\n**PASS ASSESSMENT:**\n- **To B**: B is positioned at x=48, y=28, which is actually slightly behind and to the right. This doesn't provide a meaningful advance toward goal.\n- **To A**: A is at x=35, y=35, moving into space away from the closest defenders. This creates a cleaner passing lane and gets the ball to a player in better attacking position with more time to execute.\n\nThe pressure from opponent D is immediate. The best option is to switch play or move the ball quickly to a teammate with space. Player A offers a better attacking platform with space to operate.\n\nANSWER: A"
+}

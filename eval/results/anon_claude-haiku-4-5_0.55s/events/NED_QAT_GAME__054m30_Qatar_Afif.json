@@ -1,0 +1,52 @@
+{
+  "uid": "NED_QAT_GAME__054m30_Qatar_Afif",
+  "game": "NED_QAT_GAME",
+  "stratum": "high_vaep",
+  "minute": "54:30",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0083,
+  "V_optimal": 0.0482,
+  "V_chance": 0.0194,
+  "pct_of_optimal": 0.172,
+  "skill": -0.387,
+  "regret": 0.0399,
+  "human_regret": 0.0388,
+  "beat_player": false,
+  "margin": 0.0355,
+  "sd": 0.0155,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_QAT_GAME__054m30_Qatar_Afif/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__054m30_Qatar_Afif/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__054m30_Qatar_Afif/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__054m30_Qatar_Afif/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__054m30_Qatar_Afif/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__054m30_Qatar_Afif/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__054m30_Qatar_Afif/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__054m30_Qatar_Afif/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__054m30_Qatar_Afif/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_QAT_GAME__054m30_Qatar_Afif_masked.png",
+    "player_map": "eval/prepped/NED_QAT_GAME__054m30_Qatar_Afif_anon_map.png"
+  },
+  "options": {
+    "C": 0.0085,
+    "B": 0.0083,
+    "A": 0.0127,
+    "SHOOT": 0.0482
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the field position:**\n- Player D (on the ball, gold star) is in the left side of the attacking third, roughly 15m from goal\n- The team is attacking left (towards x=0)\n- Three passing options visible: A, B, C\n\n**Defensive shape analysis:**\n- Red opponents (H, I, J, K, E, F) are clustered in a defensive block\n- The defense is relatively compact around the penalty area\n- Looking at depth: opponent H is high, but there's a gap between the midfield press and the box\n\n**Evaluating each option:**\n\n**Option A:** Located deep and wide right (around x=30, y=10). This is an extremely backward pass to a player in a passive position. No immediate attacking threat. Poor option.\n\n**Option B:** Positioned higher and more advanced (around x=20, y=38). B is in a deeper zone but has some forward positioning. However, B appears to be in or near the congested defensive area where opponents are tightly packed (I, J nearby).\n\n**Option C:** Located at approximately x=25, y=38. C is similarly positioned to B, in the attacking third but still in a crowded area with opponents around.\n\n**Shooting analysis:**\nFrom D's position (~x=15, y=15), roughly 20+ meters from goal with the defensive block ahead, a shot here is unlikely to be clear or high-quality. The angle is poor and distance is significant.\n\n**The critical issue:** All three passing options (A, B, C) are relatively deep or in congested space. However, **B appears to be the most advanced player in a position to receive and turn/move toward goal**, despite the defensive proximity. B is higher up the field than the others and could potentially link play or create a chance with the ball at their feet.\n\nA is too deep and backwards. C is congested. B offers the best chance to maintain attacking momentum with a player who has forward positioning.\n\n**ANSWER: B**"
+}

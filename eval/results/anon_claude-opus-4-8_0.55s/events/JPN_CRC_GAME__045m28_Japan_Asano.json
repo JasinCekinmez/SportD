@@ -1,0 +1,53 @@
+{
+  "uid": "JPN_CRC_GAME__045m28_Japan_Asano",
+  "game": "JPN_CRC_GAME",
+  "stratum": "medium_vaep",
+  "minute": "45:28",
+  "answer": "C",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0577,
+  "V_optimal": 0.1092,
+  "V_chance": 0.0629,
+  "pct_of_optimal": 0.528,
+  "skill": -0.111,
+  "regret": 0.0515,
+  "human_regret": 0.0197,
+  "beat_player": false,
+  "margin": 0.0197,
+  "sd": 0.0297,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/JPN_CRC_GAME__045m28_Japan_Asano_masked.png",
+    "player_map": "eval/prepped/JPN_CRC_GAME__045m28_Japan_Asano_anon_map.png"
+  },
+  "options": {
+    "A": 0.0225,
+    "B": 0.0675,
+    "C": 0.0577,
+    "D": 0.1092,
+    "E": 0.0307,
+    "SHOOT": 0.0895
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very tight, congested area just inside the box, roughly at the penalty spot's depth on the left-center. Let me read the situation.\n\nLooking at the map, the star is surrounded — defender J is right next to him, and there's a wall of red (K, L, N, O, M) between him and the goal. Teammate B is immediately behind/beside him at nearly the same spot (deep, left of goal). Teammate D is just ahead and to the right at (91, 30), but D is tightly marked by the cluster of defenders (J, N).\n\nTeammate C is the interesting one — at (90, 50), advanced and wide right, apparently in space away from the congestion. But C is level with or ahead of the last line and could be marginal; still, from the frames C looks to be an outlet who is relatively free on the far side.\n\nA shot from the star's position is heavily blocked — defender J is right on him and the goalmouth is crowded with red bodies. Not a clean look.\n\nPassing to D drops into the crowd of defenders and risks an immediate turnover in a dangerous area. B is deeper and going backward, killing the momentum.\n\nThe best value here is to move the ball away from the crush to a teammate with time and a better angle. C is the most open, in space on the opposite side, and can attack the box or shoot into a defence that's collapsed to one side.\n\nANSWER: C"
+}

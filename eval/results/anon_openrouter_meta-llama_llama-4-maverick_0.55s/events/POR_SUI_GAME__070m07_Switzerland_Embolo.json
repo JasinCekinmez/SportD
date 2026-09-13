@@ -1,0 +1,50 @@
+{
+  "uid": "POR_SUI_GAME__070m07_Switzerland_Embolo",
+  "game": "POR_SUI_GAME",
+  "stratum": "high_vaep",
+  "minute": "70:07",
+  "answer": "F",
+  "astar": "SHOOT",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 6,
+  "n_options": 8,
+  "V_model": 0.0005,
+  "V_optimal": 0.0374,
+  "V_chance": 0.0065,
+  "pct_of_optimal": 0.013,
+  "skill": -0.194,
+  "regret": 0.0369,
+  "human_regret": 0.0343,
+  "beat_player": false,
+  "margin": 0.0323,
+  "sd": 0.0112,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f03.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__070m07_Switzerland_Embolo_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__070m07_Switzerland_Embolo_anon_map.png"
+  },
+  "options": {
+    "G": -0.0005,
+    "F": 0.0005,
+    "E": 0.0005,
+    "D": 0.0033,
+    "C": 0.0051,
+    "B": 0.0017,
+    "A": 0.004,
+    "SHOOT": 0.0374
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 3 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball (gold star) is part of the team attacking from right to left. The team is denoted by blue circles (T), and their opponents are denoted by red circles (O).\n\n2. **Analyzing the Player Map**: The map shows the positions of all players at the moment the decision is made. The gold star is positioned near the edge of the penalty area, with several red circles (opponents) around them.\n\n3. **Identifying Potential Passing Options and Their Positions**:\n   - A is positioned closer to the gold star and slightly towards the goal line.\n   - B is further back and closer to the sideline.\n   - C is higher up the pitch than the gold star but is closely marked.\n   - D is in a relatively central position but is also closely marked.\n   - E is positioned more centrally and further back from the gold star.\n   - F is higher up and near the edge of the penalty area, relatively free.\n   - G is further back and more centrally positioned.\n\n4. **Assessing the Defence**: The opponents are densely packed around the penalty area, with several players between the gold star and the goal. The defensive line is not perfectly straight, indicating some level of disorganization, but there are still several defenders between the gold star and the goal.\n\n5. **Evaluating Options**:\n   - **SHOOT**: The gold star is under pressure, and there are multiple defenders between them and the goal. Shooting from this distance and angle may not be the most effective option due to the presence of defenders and the goalkeeper.\n   - **PASS**: The key is to identify a teammate who is in a better position to create a scoring opportunity or is relatively free.\n\n6. **Analyzing the RUN-UP Frames and FINAL FRAME**: The sequence of images shows the movement leading up to the moment the ball is played. It indicates that the team is building an attack, and the gold star has received the ball in a relatively advanced position. The final frame shows the gold star with the ball and the surrounding players.\n\n7. **Decision Making**: \n   - The gold star has the ball in a relatively tight space with several opponents nearby.\n   - Looking at the player map, **F** appears to be making a run into a relatively less crowded area near the edge of the penalty area and is closer to the goal than the gold star. \n   - Passing to **F** could be advantageous as it could potentially create a better scoring opportunity, assuming **F** can receive the ball effectively and has a clearer path to goal or can create a chance.\n\n8. **Comparing Options**: \n   - A pass to **F** seems promising as **F** is relatively free and in a position to potentially create a scoring chance or draw defenders.\n   - Other teammates like **A**, **B**, **C**, **D**, **E**, and **G** are either closely marked or not in as advantageous a position as **F** relative to the goal and the defensive setup.\n\n9. **Conclusion**: Given the positioning and the relative freedom of **F**, passing to **F** appears to be the most viable option to create a scoring opportunity without giving the ball away cheaply.\n\nANSWER: F"
+}

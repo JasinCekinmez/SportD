@@ -1,0 +1,52 @@
+{
+  "uid": "WAL_ENG_GAME__083m39_Wales_Wilson",
+  "game": "WAL_ENG_GAME",
+  "stratum": "high_vaep",
+  "minute": "83:39",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 7,
+  "V_model": 0.008,
+  "V_optimal": 0.068,
+  "V_chance": 0.016,
+  "pct_of_optimal": 0.118,
+  "skill": -0.154,
+  "regret": 0.06,
+  "human_regret": 0.0564,
+  "beat_player": false,
+  "margin": 0.0549,
+  "sd": 0.0202,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__083m39_Wales_Wilson/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_ENG_GAME__083m39_Wales_Wilson_masked.png",
+    "player_map": "eval/prepped/WAL_ENG_GAME__083m39_Wales_Wilson_anon_map.png"
+  },
+  "options": {
+    "A": 0.0026,
+    "B": 0.0035,
+    "C": 0.008,
+    "D": 0.0054,
+    "E": 0.013,
+    "F": 0.0116,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a crowded area near the penalty area, with the opposition's defensive line tightly packed. The key is to assess the available passing lanes and the immediate defensive pressure.\n\nLooking at the player map, the player on the ball (gold star) is surrounded by opponents (red circles) and has limited clear passing options. The most viable teammates are:\n\n- **C and D**: These players are positioned relatively close to the ball carrier, but they are also under immediate pressure from opponents (G and K, respectively). Passing to them would likely result in a turnover or a blocked pass.\n- **F**: This player is positioned in a more advanced position, but is also tightly marked by an opponent (M). Passing to F would require a risky, long pass through a congested area.\n- **A, B, E**: These players are positioned further back and are not in a position to receive a direct pass from the ball carrier. They are not in the immediate attacking zone and would not create a clear scoring opportunity.\n\nThe best option is to **PASS to C**. Although C is under pressure, they are the closest available teammate to the ball carrier and are positioned in a way that allows them to receive the ball and potentially create a scoring opportunity. The pass to C would be a short, controlled pass that would likely beat the immediate defensive pressure and allow C to either shoot or pass to a more advanced teammate.\n\nSHOOTing from this position would be extremely difficult, as the goalkeeper is positioned to block the shot, and the angle is too tight to get a clean shot on goal.\n\nTherefore, the best decision is to PASS to C.\n\nANSWER: C"
+}

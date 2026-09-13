@@ -1,0 +1,53 @@
+{
+  "uid": "ENG_FRA_GAME__076m23_France_Giroud",
+  "game": "ENG_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "76:23",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.019,
+  "V_optimal": 0.2512,
+  "V_chance": 0.0968,
+  "pct_of_optimal": 0.076,
+  "skill": -0.503,
+  "regret": 0.2322,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1399,
+  "sd": 0.0951,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__076m23_France_Giroud/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/ENG_FRA_GAME/low_vaep/labeled_image/076m23_France_Giroud.png",
+    "player_map": "annotation_videos/ENG_FRA_GAME/low_vaep/labeled_image/076m23_France_Giroud.png"
+  },
+  "options": {
+    "D": 0.019,
+    "C": 0.0582,
+    "B": 0.0441,
+    "A": 0.1113,
+    "SHOOT": 0.2512
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (I) is in a high-pressing, crowded area just outside the penalty box. The immediate defensive pressure is intense, with multiple defenders (E, F, G, H, J, K) surrounding him and closing in. His primary options are to pass or shoot.\n\nLet’s analyze the alternatives:\n\n1.  **SHOOT:** The shot is not viable. The goalkeeper (not labeled, but visible in yellow) is positioned well and ready. There are no clear gaps in the defensive wall. The angle is tight, and the player is not in a position to take a powerful, well-placed shot. A shot now would be easily saved or blocked.\n\n2.  **PASS to A, B, C, or D:**\n    -   **Pass to A:** A is positioned just inside the penalty box, but is tightly marked by defender F. He is not a clear, free option.\n    -   **Pass to B:** B is on the ground, likely off-balance or injured. He is not a viable receiving option.\n    -   **Pass to C:** C is positioned in a relatively open area, but he is not in a position to immediately threaten the goal. He is isolated from the action and would need to make a run, which is not immediately apparent.\n    -   **Pass to D:** D is the best option. He is positioned wide on the left flank, outside the box, and appears to be unmarked. He is the only teammate in a clear, open space. Passing to D would create an immediate scoring opportunity. D can receive the ball and either shoot from a wide angle or deliver a cross into the box, where the other players (like G or H) are positioned to attack. This pass exploits the space left by the defender who is focused on the central play.\n\nThe decision is clear: passing to D creates the most immediate and realistic scoring threat. It avoids the high risk of a shot and exploits the space left by the defense.\n\nANSWER: D"
+}

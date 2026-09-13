@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_CAN_GAME__093m28_Belgium_Bruyne",
+  "game": "BEL_CAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "93:28",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0399,
+  "V_optimal": 0.068,
+  "V_chance": 0.0357,
+  "pct_of_optimal": 0.587,
+  "skill": 0.131,
+  "regret": 0.0281,
+  "human_regret": 0.0453,
+  "beat_player": true,
+  "margin": 0.028,
+  "sd": 0.0169,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__093m28_Belgium_Bruyne_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__093m28_Belgium_Bruyne_anon_map.png"
+  },
+  "options": {
+    "A": 0.0182,
+    "B": 0.0219,
+    "C": 0.0304,
+    "D": 0.0399,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation carefully.\n\n**Reading the situation:**\nThe gold star player (red team's shirt - wait, on the map they're blue/on-ball team) is right at the edge of the penalty area, roughly at x=88, y=41, having just cut inside. The goalkeeper is far to the left. There's a cluster of defenders around the ball.\n\n**Assessing the options:**\n\n- **SHOOT:** The player is about 88m in (17m from goal at x=105), positioned centrally. However, there are multiple red defenders (E, H, K) immediately surrounding him and player G/K right on top. A shot from here would likely be blocked by the congestion directly in front. The angle isn't ideal with bodies in the way.\n\n- **Teammate D:** Located at x~92, y~43, slightly ahead and to the right of the ball carrier, near the top of the box. D is beyond the ball, in a pocket of space between defenders J, G, and L. This is a genuinely dangerous position - closer to goal and with a better shooting angle if received.\n\n- **Teammate C:** At x~88, y~32, right by defender K, tightly marked and in a congested area near the goal line. Risky.\n\n- **Teammate A:** At x~74, y~48, well behind the play - a safe backward/lateral option with no attacking value.\n\n- **Teammate B:** At x~83, y~54, wide left and behind, safe but low value.\n\n**Decision:**\nThe most penetrating, high-payoff option is the slipped ball to **D**, who is positioned in the seam ahead of the ball carrier, closer to goal, and momentarily free between the retreating defenders. This slides D into a shooting position inside the box. Shooting myself is too crowded (bodies blocking), and the backward options waste a dangerous advanced position.\n\nThe ball to D breaks the defensive line and creates a near-certain chance if the timing beats the recovering defenders.\n\nANSWER: D"
+}

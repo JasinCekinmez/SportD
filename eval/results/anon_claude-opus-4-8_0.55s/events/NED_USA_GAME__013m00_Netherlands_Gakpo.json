@@ -1,0 +1,50 @@
+{
+  "uid": "NED_USA_GAME__013m00_Netherlands_Gakpo",
+  "game": "NED_USA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "13:00",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 2,
+  "V_model": 0.0295,
+  "V_optimal": 0.0295,
+  "V_chance": 0.018,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0233,
+  "beat_player": true,
+  "margin": 0.0229,
+  "sd": 0.0109,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_USA_GAME__013m00_Netherlands_Gakpo/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_USA_GAME__013m00_Netherlands_Gakpo_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__013m00_Netherlands_Gakpo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0065,
+    "SHOOT": 0.0295
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=82, y=22, inside/near the box on the right side, with the ball at his feet on a fast counter-attack.\n\nReading the defence:\n- Defender C is right on top of him, closing hard from the goal side.\n- Defenders D and E are just ahead/central, covering the goal.\n- Defender B is behind/beside pressing.\n- The goalkeeper (F on the far right) is on his line.\n\nTeammate A is the only passing option, trailing behind at x=68, y=27 — that's a backward pass into midfield during a promising counter. That kills the momentum and doesn't create a scoring chance.\n\nThe player is being tightly hemmed in by C and D, with a narrow shooting angle from the wide right of the box, plus the keeper set. A shot from this angle with defenders in the lane is low percentage.\n\nBut look at the sequence: the ball carrier is driving at pace into the box, has beaten the recovery, and A is too far back to help immediately. Passing back to A relieves pressure but concedes the whole break. The real danger is carrying/shooting.\n\nGiven the tight coverage from C and D and the poor angle, the highest-value action that keeps the attack alive rather than surrendering it is to take on the shot while defenders are still recovering and cannot get a solid block — the keeper is exposed near-side, and delaying only lets D/E consolidate. A backward pass to A wastes a rare 1-v-keeper-type moment.\n\nShooting beats the only pass (backward to A) because A offers no forward threat and the counter's advantage evaporates if the ball goes back.\n\nANSWER: SHOOT"
+}

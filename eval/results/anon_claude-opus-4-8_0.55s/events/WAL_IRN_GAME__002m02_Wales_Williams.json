@@ -1,0 +1,52 @@
+{
+  "uid": "WAL_IRN_GAME__002m02_Wales_Williams",
+  "game": "WAL_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:02",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 7,
+  "V_model": 0.0198,
+  "V_optimal": 0.0393,
+  "V_chance": 0.0168,
+  "pct_of_optimal": 0.504,
+  "skill": 0.134,
+  "regret": 0.0195,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0195,
+  "sd": 0.0126,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__002m02_Wales_Williams/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__002m02_Wales_Williams/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__002m02_Wales_Williams/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__002m02_Wales_Williams/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__002m02_Wales_Williams/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__002m02_Wales_Williams/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__002m02_Wales_Williams_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__002m02_Wales_Williams_anon_map.png"
+  },
+  "options": {
+    "A": 0.0043,
+    "B": 0.0051,
+    "C": 0.0124,
+    "D": 0.0198,
+    "E": 0.0187,
+    "F": 0.0179,
+    "SHOOT": 0.0393
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is in a wide-right attacking position, around x=88, y=48, just inside the penalty area edge. Let me read the situation.\n\nThe on-ball player has red J and red I nearby - he's under pressure on the right flank. The defence (red) is packed around the penalty spot: J, K, I, L, M, N clustered centrally protecting the box, with O (keeper) on the goal line.\n\nLooking at the blue teammates:\n- A (x=80, y=44): behind play, deeper, not advancing the attack.\n- B (x=88, y=63): wide, high, but no immediate goal threat.\n- C (x=90, y=38): inside the box, near penalty spot, but surrounded by red I, L, E area - congested.\n- D (x=95, y=25): far post area, wide and low, but marked space is open around him.\n- E (x=93, y=32): central in box but heavily crowded by defenders.\n- F (x=95, y=31): near-central, also in the congested cluster.\n\nThe star is being closed down and the central options (C, E, F) are all swamped by defenders. A shot from x=88, y=48 is a tight angle with a wall of bodies (J, K) between him and the goal - low percentage.\n\nD is the most interesting: he's arriving at the far post (x=95, y=25), relatively free of tight marking, in a dangerous finishing zone. A cutback/pass across the face of goal to D beats the crowded central options and creates a clean shooting chance at the back post.\n\nGiven the congestion centrally and the tight shooting angle, playing D at the far post is the highest-value, lowest-risk goal-generating option.\n\nANSWER: D"
+}

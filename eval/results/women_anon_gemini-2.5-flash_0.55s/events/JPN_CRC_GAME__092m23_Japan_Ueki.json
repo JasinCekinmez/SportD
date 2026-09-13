@@ -1,0 +1,43 @@
+{
+  "uid": "JPN_CRC_GAME__092m23_Japan_Ueki",
+  "game": "JPN_CRC_GAME",
+  "stratum": "high_vaep",
+  "minute": "92:23",
+  "answer": null,
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0185,
+  "V_optimal": 0.1366,
+  "V_chance": 0.0655,
+  "pct_of_optimal": 0.135,
+  "skill": -0.662,
+  "regret": 0.1181,
+  "human_regret": 0.0416,
+  "beat_player": false,
+  "margin": 0.0416,
+  "sd": 0.0415,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/JPN_CRC_GAME__092m23_Japan_Ueki_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/JPN_CRC_GAME__092m23_Japan_Ueki_masked.png",
+    "player_map": "eval/prepped_women/JPN_CRC_GAME__092m23_Japan_Ueki_anon_map.png"
+  },
+  "options": {
+    "A": 0.0185,
+    "B": 0.0362,
+    "C": 0.1366,
+    "D": 0.0412,
+    "SHOOT": 0.0951
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, Player F) is in a very tight spot, deep inside the penalty area on the right side, with an extremely acute angle to the goal. Opponent players J and K are closing in immediately, putting Player F under immense pressure. The goalkeeper is also well-positioned to cover a shot to the near post.\n\nLet's analyze the options:\n\n1.  **SHOOT:** A shot from Player F's current position is a very low-percentage opportunity. The angle is incredibly tight, Player F is under immediate pressure from two defenders, and the goalkeeper has the near post well-covered. Attempting a shot here would likely result in the ball being blocked, saved, or going wide, thus giving possession away cheaply and not contributing to scoring soon.\n\n2.  **PASS to A:** Player A is positioned at the top of the penalty area, in a more central location. While Player A is marked by opponent player E, Player A's angle to goal is significantly better than Player F's. A quick, firm pull-back pass from Player F to Player A could give Player A a moment to take a first-time shot or control and then shoot from a more dangerous central area. Even if Player A is pressured by E, this option maintains possession in a threatening zone and creates a better quality scoring chance for a teammate, aligning with the goal of scoring soon without giving the ball away cheaply compared to a desperate shot from F.\n\n3.  **PASS to B:** Player B is positioned very wide on the right, almost at the byline. A pass to Player B would put the ball in an even less threatening position relative to the goal. Player B would have virtually no angle for a direct shot and would most likely need to cross the ball into a crowded box, diminishing the chance of scoring soon.\n\n4.  **PASS to C:** Player C is positioned deep, outside the penalty area. A pass to Player C would be a backward pass, effectively moving the ball away from the goal and resetting the attack. This would keep possession but would significantly reduce the chance of scoring *soon*.\n\n**Conclusion:**\nGiven the extreme pressure on Player F and the very acute shooting angle, a shot from Player F is a poor decision that is highly likely to result in a cheap turnover. While Player A is marked, the pass to Player A creates a better shooting angle for a teammate in a more central position. This option offers the best balance of potentially scoring soon and maintaining possession, compared to the other alternatives.\n\nThe final answer is $\\boxed{A}$"
+}

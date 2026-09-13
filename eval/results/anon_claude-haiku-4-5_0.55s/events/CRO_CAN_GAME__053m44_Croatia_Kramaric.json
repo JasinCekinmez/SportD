@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_CAN_GAME__053m44_Croatia_Kramarić",
+  "game": "CRO_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "53:44",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.1305,
+  "V_optimal": 0.1699,
+  "V_chance": 0.1,
+  "pct_of_optimal": 0.768,
+  "skill": 0.436,
+  "regret": 0.0394,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0394,
+  "sd": 0.0525,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__053m44_Croatia_Kramaric/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__053m44_Croatia_Kramaric_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__053m44_Croatia_Kramarić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0545,
+    "B": 0.1305,
+    "C": 0.1117,
+    "D": 0.0335,
+    "SHOOT": 0.1699
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the setup:**\n- The on-ball player (gold star) is positioned in the right side of the attacking third, roughly at the edge of the box\n- Team T is attacking left-to-right toward x=105\n- The defense (red) is compressed around the penalty area\n\n**Analyzing each option:**\n\n**Opponent structure:**\n- Red players E, B, G, J, I, H, F, K are tightly packed in and around the box\n- The defense has formed a relatively compact unit with multiple layers\n\n**Passing options:**\n\n- **A (top right, around x=90, y=47)**: Positioned high and wide, away from the immediate danger zone but also away from goal-scoring opportunities. A pass here would be lateral/backwards.\n\n- **B (x=93, y=33)**: Deep in the box, but heavily marked by opponent G. High risk of turnover.\n\n- **C (x=98, y=36)**: Positioned at the far post area, very deep in the box and tightly marked by opponent G and surrounded by defenders.\n\n- **D (x=98, y=17)**: Far from the immediate action, too deep and away from the scoring opportunity.\n\n**The shot:**\nFrom the final frame and map, the on-ball player appears to be at approximately x=92-93, y=31-33. Looking at the defensive setup, there are multiple defenders between the ball and goal (E, F, K are blocking central lanes). The goalkeeper is in position.\n\n**Decision:**\nThe on-ball player is in a relatively tight space with heavy defensive coverage. B and C are both surrounded. A is too far from goal to be immediately dangerous. D is completely out of play.\n\nHowever, looking at the final frame more carefully: the player has space to shoot and is at a reasonable attacking position. The defenders are packed but not perfectly blocking a shot attempt. \n\nThe best option is **B** - he has made a run into a dangerous central area (x=93, y=33) and while marked, a crisp pass into him creates an immediate shooting opportunity with the goal very close. The timing and urgency of the attack favors getting the ball to the most advanced, goal-side player.\n\nANSWER: B"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "CHN_ENG_GAME__085m15_England_Daly",
+  "game": "CHN_ENG_GAME",
+  "stratum": "medium_vaep",
+  "minute": "85:15",
+  "answer": "D",
+  "astar": "B",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 10,
+  "V_model": 0.025,
+  "V_optimal": 0.0329,
+  "V_chance": 0.0127,
+  "pct_of_optimal": 0.76,
+  "skill": 0.609,
+  "regret": 0.0079,
+  "human_regret": 0.0168,
+  "beat_player": true,
+  "margin": 0.0078,
+  "sd": 0.0101,
+  "coinflip": true,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_ENG_GAME__085m15_England_Daly/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__085m15_England_Daly/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__085m15_England_Daly/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__085m15_England_Daly/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_ENG_GAME__085m15_England_Daly_masked.png",
+    "player_map": "eval/prepped_women/CHN_ENG_GAME__085m15_England_Daly_anon_map.png"
+  },
+  "options": {
+    "I": 0.0069,
+    "H": -0.0003,
+    "G": 0.0053,
+    "F": 0.0041,
+    "E": 0.0229,
+    "D": 0.025,
+    "C": 0.0094,
+    "B": 0.0329,
+    "A": 0.0178,
+    "SHOOT": 0.0031
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G, H, I.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball, marked by a gold star, is part of the team attacking from right to left. The team is represented by blue circles (T), and their opponents are represented by red circles (O).\n\n2. **Analyzing the Player Map**: Looking at the player map, we see the positions of all players at the moment the decision is made. The gold star is positioned near the center circle, slightly towards the right half of the field, indicating they are about to cross the halfway line.\n\n3. **Identifying Potential Passing Options**: The potential teammates to pass to are labeled A, B, C, D, E, F, G, H, and I. We need to assess their positions relative to the player on the ball and the opponents.\n\n4. **Assessing the Positions**:\n   - The player on the ball (gold star) is relatively central and has several teammates around them.\n   - Teammate D is positioned slightly ahead and to the left of the player on the ball, relatively close.\n   - Other teammates are either too far away or not in significantly better positions relative to the opponents.\n\n5. **Reading the Defense**: The opponents are spread out across the field, with some closer to the player on the ball and others further away. The defense is not overly compressed, suggesting there is some space to maneuver.\n\n6. **Evaluating Options**:\n   - **PASS**: The closest and most viable option appears to be teammate D, who is in a relatively good position to receive the pass and continue the attack. Other teammates like E and F are also potential options but are either less open or further away.\n   - **SHOOT**: Shooting from this distance, near the halfway line, is not a viable option as it is too far from the goal and likely to be blocked or saved.\n\n7. **Choosing the Best Action**: Given the positions and the dynamics observed in the run-up frames, passing to D seems like the most sensible option. D is in a good position to receive the ball and has some space to maneuver or pass to other teammates further ahead.\n\n8. **Justification**: Passing to D beats the obvious alternatives because it is a relatively short pass into a teammate who is in a good position to continue the attack. It doesn't give the ball away cheaply and maintains possession.\n\nANSWER: D"
+}

@@ -1,0 +1,42 @@
+{
+  "uid": "ARG_RSA_GAME__032m09_Argentina_Bonsegundo",
+  "game": "ARG_RSA_GAME",
+  "stratum": "low_vaep",
+  "minute": "32:09",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0261,
+  "V_optimal": 0.1295,
+  "V_chance": 0.0502,
+  "pct_of_optimal": 0.202,
+  "skill": -0.304,
+  "regret": 0.1034,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1034,
+  "sd": 0.0518,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ARG_RSA_GAME__032m09_Argentina_Bonsegundo_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ARG_RSA_GAME__032m09_Argentina_Bonsegundo_masked.png",
+    "player_map": "eval/prepped_women/ARG_RSA_GAME__032m09_Argentina_Bonsegundo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0194,
+    "B": 0.0261,
+    "C": 0.0259,
+    "SHOOT": 0.1295
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a challenging position. They are very close to the goal, but the immediate shooting lane is heavily congested by two opponents (F and G) who are closing down rapidly. A shot from this position is highly likely to be blocked by F, resulting in a cheap turnover or, at best, a corner kick.\n\nLet's evaluate the passing options:\n\n*   **PASS to A:** Teammate A is positioned at x=90, y=31. This is approximately 15 meters from the goal line, making A further from goal than the gold star. More critically, the pass to A would have to go through or very close to opponent F and G, making it a high-risk pass with a strong chance of interception or being blocked. If A receives the ball, they would still be in a relatively crowded area and might face immediate pressure. This option doesn't significantly improve the scoring chance compared to the shot and carries a high risk of losing possession.\n\n*   **PASS to B:** Teammate B is positioned at x=92, y=25. This is approximately 13 meters from the goal line, still a good shooting distance, and B is in a more central position. Crucially, B is in significantly more space than the gold star or A. The passing lane to B is relatively clear, meaning a lower risk of interception. If B receives the ball, they would have time to take a touch, assess the situation, and then potentially take a shot from a central position without immediate defensive pressure from F or G. While this pass moves the ball slightly further from the goal line, it creates a much higher quality shooting opportunity due to the space and time afforded to B. It also significantly reduces the risk of giving the ball away cheaply.\n\n*   **SHOOT:** As discussed, the shot is highly likely to be blocked by F, who is directly in the path. This would be a low-percentage attempt and a likely cheap turnover.\n\nConsidering the objective to \"score soon without giving the ball away cheaply,\" passing to B is the best option. It creates a higher probability scoring chance (a shot from B in space) compared to the low-probability shot by the gold star or the risky pass to A, and it minimizes the chance of a cheap turnover.\n\nANSWER: B"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "JPN_CRC_GAME__002m18_Japan_Doan",
+  "game": "JPN_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:18",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 7,
+  "V_model": 0.0077,
+  "V_optimal": 0.0287,
+  "V_chance": 0.0083,
+  "pct_of_optimal": 0.268,
+  "skill": -0.032,
+  "regret": 0.021,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0167,
+  "sd": 0.0108,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/JPN_CRC_GAME__002m18_Japan_Doan_masked.png",
+    "player_map": "eval/prepped/JPN_CRC_GAME__002m18_Japan_Doan_anon_map.png"
+  },
+  "options": {
+    "A": 0.0011,
+    "B": 0.0031,
+    "C": 0.002,
+    "D": 0.0038,
+    "E": 0.0077,
+    "F": 0.012,
+    "SHOOT": 0.0287
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=80, y=22, closely surrounded by red defenders (F, L, M, N all around him). This is a very congested area near the top of the box.\n\nLet me assess the options:\n\n- **SHOOT**: The star is at ~80m, still ~25m from goal, with multiple defenders (L, M, N) directly in the shooting lane and the keeper set. A shot here would almost certainly be blocked. Not the choice.\n\n- **E**: A blue teammate at ~87, y=20, very close to goal on the right, but he's tightly marked by L and M nearby and the pass would have to thread through congestion. Risky, but he's in a dangerous position.\n\n- **B**: At ~72, y=27 — behind/lateral, safe but not progressive toward goal.\n\n- **A**: At ~68, y=13 — far back, safe recycle but negative.\n\n- **C**: At ~72, y=22 — lateral/backward, closely marked by G.\n\nLooking at the final frames: the ball is being played in a tight box situation. Teammate E is the most advanced attacker closest to goal, positioned near the penalty spot area. Despite tight coverage, a quick slipped pass to E gives an immediate goal-scoring opportunity, whereas everything else is lateral or backward.\n\nHowever, the congestion around E (L and M) makes that pass high-turnover risk. The star is swarmed and needs a clean out-ball. B is the free-est genuinely open teammate to keep possession and reset the attack without giving it away cheaply.\n\nGiven the brief prioritizes scoring soon without cheap giveaway, and E is the one player in a genuine goal-threatening position with a chance to receive and shoot, the aggressive-but-justified choice is the through ball to E.\n\nANSWER: E"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "SUI_CMR_GAME__069m51_Switzerland_Widmer",
+  "game": "SUI_CMR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "69:51",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0407,
+  "V_optimal": 0.0482,
+  "V_chance": 0.028,
+  "pct_of_optimal": 0.844,
+  "skill": 0.628,
+  "regret": 0.0075,
+  "human_regret": 0.0075,
+  "beat_player": false,
+  "margin": 0.0075,
+  "sd": 0.0133,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "annotation_videos/SUI_CMR_GAME/medium_vaep/labeled_image/069m51_Switzerland_Widmer.png",
+    "player_map": "annotation_videos/SUI_CMR_GAME/medium_vaep/labeled_image/069m51_Switzerland_Widmer.png"
+  },
+  "options": {
+    "A": 0.0181,
+    "B": 0.0156,
+    "C": 0.0176,
+    "D": 0.0407,
+    "SHOOT": 0.0482
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (marked with the gold dot) is in a very tight, high-pressure situation. He is surrounded by multiple defenders (E, G, H, N, and possibly B) who are closing in, and the space ahead is congested. The best available options are to pass to a teammate who is in a position to receive and continue the attack, or to shoot if there is a clear opening.\n\nLooking at the positions of the teammates:\n- Player A is running towards the goal but is not in a position to receive the ball cleanly yet; he is too far away and the angle is poor.\n- Player B is positioned centrally but is being actively marked by a defender (N) and is not a clear option.\n- Player C is positioned near the center circle, but is not in an advanced position to exploit the space.\n- Player D is running towards the goal but is also being marked and is not a clear option.\n\nThe best option is to pass to Player D. D is positioned in a way that allows him to receive the ball and immediately make a run towards the goal. He is not being actively marked by a defender, and his position allows him to exploit the space between the center and the goal. This pass would create a clear opportunity for D to continue the attack and potentially score.\n\nANSWER: D"
+}

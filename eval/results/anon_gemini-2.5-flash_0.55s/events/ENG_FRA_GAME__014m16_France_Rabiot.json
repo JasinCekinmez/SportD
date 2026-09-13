@@ -1,0 +1,41 @@
+{
+  "uid": "ENG_FRA_GAME__014m16_France_Rabiot",
+  "game": "ENG_FRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "14:16",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0259,
+  "V_optimal": 0.0694,
+  "V_chance": 0.0361,
+  "pct_of_optimal": 0.373,
+  "skill": -0.306,
+  "regret": 0.0435,
+  "human_regret": 0.0424,
+  "beat_player": false,
+  "margin": 0.0435,
+  "sd": 0.0213,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_FRA_GAME__014m16_France_Rabiot_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_FRA_GAME__014m16_France_Rabiot_masked.png",
+    "player_map": "eval/prepped/ENG_FRA_GAME__014m16_France_Rabiot_anon_map.png"
+  },
+  "options": {
+    "B": 0.013,
+    "A": 0.0259,
+    "SHOOT": 0.0694
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is under immediate pressure from opponent D, who is positioned to block a shot. Opponent E is also providing defensive cover towards the goal.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The player is under direct pressure from D, making a clean shot difficult and increasing the likelihood of it being blocked. The angle is not ideal for a high-percentage shot, and the goalkeeper is likely well-positioned. This option carries a high risk of losing possession cheaply without a good chance of scoring.\n\n2.  **PASS to B:** Teammate B is inside the penalty box, in a potentially dangerous area close to the goal. However, opponent H is marking B very tightly, almost shoulder-to-shoulder. A pass to B would be difficult to complete successfully, as H is in an excellent position to intercept or immediately challenge B upon reception. This pass would be very high risk and likely lead to a cheap turnover.\n\n3.  **PASS to A:** Teammate A is positioned wider on the left wing, near the edge of the penalty area. While opponent C is starting to move towards A, A currently has more space and time than B. A pass to A would relieve the immediate pressure on the player with the ball and allow A to receive the ball in a less congested area. From this position, A could look to deliver a cross into the box, drive towards the goal line, or link up with other teammates to reset the attack. This option prioritizes retaining possession and building a new attacking phase, creating a more sustainable route to a scoring opportunity.\n\nConsidering the immediate pressure on the player with the ball and the tight marking on B, passing to A is the most sensible choice. It's a lower-risk pass that maintains possession in the attacking third and allows the team to develop a potentially better scoring chance, rather than forcing a low-percentage shot or a risky pass into congestion.\n\nANSWER: A"
+}

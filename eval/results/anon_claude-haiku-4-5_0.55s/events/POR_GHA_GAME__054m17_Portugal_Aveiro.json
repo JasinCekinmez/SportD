@@ -1,0 +1,52 @@
+{
+  "uid": "POR_GHA_GAME__054m17_Portugal_Aveiro",
+  "game": "POR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "54:17",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0737,
+  "V_optimal": 0.0737,
+  "V_chance": 0.0423,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.014,
+  "beat_player": true,
+  "margin": 0.014,
+  "sd": 0.0238,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__054m17_Portugal_Aveiro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__054m17_Portugal_Aveiro_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__054m17_Portugal_Aveiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.0107,
+    "B": 0.0252,
+    "C": 0.0597,
+    "SHOOT": 0.0737
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Situation:**\n\nFrom the player map, the on-ball player (gold star) is in a central attacking position at approximately x=100, y=47. The team is attacking left-to-right toward x=105 (the goal line).\n\n**Defensive Shape:**\n- Red defenders (O) are positioned across the field: D at approximately (90, 52), E at (90, 38), F at (95, 40), G at (100, 47), H at (100, 35), I at (103, 35), J at (105, 38).\n- The defense is relatively compact and organized around the penalty area.\n\n**Attacking Options:**\n\n**Teammate A** (approximately 90, 52): Positioned high and wide to the left. He appears to be marked closely by defender D. The pass would require going backwards/sideways and isn't creating an immediate threat.\n\n**Teammate B** (approximately 88, 40): In a deeper midfield position, somewhat centralized. This is a backwards pass that loses momentum.\n\n**Teammate C** (approximately 85, 30): Far from the action in a deep defensive/midfield position. Passing here completely kills the attack.\n\n**Shooting Option:**\nFrom x≈100, y≈47, the on-ball player is at the edge of the penalty box with a relatively clear sightline to goal. While defenders G, F, and I are nearby, none appear to be directly blocking a shot at this range. The player has space to shoot.\n\n**Analysis:**\n- The ball is at an advanced, dangerous position near the goal\n- All three passing options involve moving the ball away from goal or to poorly-positioned teammates\n- Defender G is close but not blocking a shot attempt\n- This is a high-percentage shooting position with the goal within 5-10 meters\n- The compact defensive shape suggests limited passing lanes to create a better chance\n\nA shot from this position beats the passing alternatives because it's taken from an advanced position with a direct threat on goal, rather than recycling possession to less-threatening positions.\n\nANSWER: SHOOT"
+}

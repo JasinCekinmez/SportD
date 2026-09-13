@@ -1,0 +1,41 @@
+{
+  "uid": "ENG_IRN_GAME__045m17_England_Sterling",
+  "game": "ENG_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "45:17",
+  "answer": null,
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0165,
+  "V_optimal": 0.2176,
+  "V_chance": 0.0969,
+  "pct_of_optimal": 0.076,
+  "skill": -0.666,
+  "regret": 0.2011,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1611,
+  "sd": 0.0917,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_IRN_GAME__045m17_England_Sterling_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_IRN_GAME__045m17_England_Sterling_masked.png",
+    "player_map": "eval/prepped/ENG_IRN_GAME__045m17_England_Sterling_anon_map.png"
+  },
+  "options": {
+    "A": 0.0165,
+    "B": 0.0565,
+    "SHOOT": 0.2176
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous position just inside the penalty area, slightly right of center, around 10-12 meters from goal. He has just taken a touch and is facing the goal.\n\nLet's analyze the options:\n\n1.  **SHOOT**:\n    *   **Pros**: The player is in a strong shooting position, inside the box, with a good angle to the goal. While opponent D is nearby, they are slightly to the player's left and behind, meaning the player can aim for the right side of the goal relatively unhindered by D. The goalkeeper (G) is slightly off-center, opening up space towards the far post. A powerful and accurate shot from this range has a high probability of scoring or forcing a difficult save. The player on the ball has a momentary window to strike before D fully recovers.\n    *   **Cons**: The goalkeeper is on his line and may make a save.\n\n2.  **PASS to A**:\n    *   **Pros**: Teammate A is relatively free.\n    *   **Cons**: A is very deep and wide, almost outside the penalty area. Passing to A would move the ball away from the goal, slow down the attack, and negate the immediate goal-scoring opportunity the player on the ball has created. This would not help the team score soon.\n\n3.  **PASS to B**:\n    *   **Pros**: Teammate B is positioned very close to the goal, near the far post, which is a prime scoring area. If the pass gets through, B would have a tap-in or a very close-range shot.\n    *   **Cons**: Opponent I (red defender at x=98, y=33) is positioned between the player on the ball (x=95, y=30) and teammate B (x=97, y=38). This means the pass to B would have to go past defender I, making it a high-risk pass with a significant chance of interception. Looking at the final frame, I is closely marking B and is in a good position to block or intercept the pass. Giving the ball away cheaply here would be very detrimental.\n\n**Conclusion**:\nThe shot from the player's current position is the most direct and highest-percentage option for scoring without giving the ball away cheaply. While B is in a fantastic position, the passing lane is obstructed by defender I, making the pass risky. The player on the ball has a clearer path to shoot for goal, especially towards the right side (far post from his perspective), and should capitalize on the space he has created.\n\nThe final answer is $\\boxed{\\text{SHOOT}}$."
+}

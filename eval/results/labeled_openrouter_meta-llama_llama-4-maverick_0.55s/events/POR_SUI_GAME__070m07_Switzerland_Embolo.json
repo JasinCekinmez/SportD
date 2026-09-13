@@ -1,0 +1,50 @@
+{
+  "uid": "POR_SUI_GAME__070m07_Switzerland_Embolo",
+  "game": "POR_SUI_GAME",
+  "stratum": "high_vaep",
+  "minute": "70:07",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "F",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 8,
+  "V_model": 0.0374,
+  "V_optimal": 0.0374,
+  "V_chance": 0.0065,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0343,
+  "beat_player": true,
+  "margin": 0.0323,
+  "sd": 0.0112,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f03.jpg"
+    ],
+    "final_frame": "annotation_videos/POR_SUI_GAME/high_vaep/labeled_image/070m07_Switzerland_Embolo.png",
+    "player_map": "annotation_videos/POR_SUI_GAME/high_vaep/labeled_image/070m07_Switzerland_Embolo.png"
+  },
+  "options": {
+    "G": -0.0005,
+    "F": 0.0005,
+    "E": 0.0005,
+    "D": 0.0033,
+    "C": 0.0051,
+    "B": 0.0017,
+    "A": 0.004,
+    "SHOOT": 0.0374
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 3 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E, F, G. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best action for the player on the ball (marked with a gold dot, labeled as P), let's analyze the given information step by step.\n\n1. **Understanding the Position and Surroundings**: The player P is positioned relatively close to the opponent's goal, within the penalty area. The run-up frames (1, 2, and 3) show the movement of players leading up to the moment P receives or is about to receive the ball.\n\n2. **Analyzing the Run-up Frames**: \n   - Frame 1 shows the initial positioning of players. The player P is not yet on the ball but is in a relatively central position near the edge of the penalty area.\n   - Frame 2 indicates that P has moved slightly forward and is closer to receiving the ball. The defenders are adjusting their positions accordingly.\n   - Frame 3 shows P is about to receive the ball or is on the ball, with defenders closing in.\n\n3. **Examining the Labeled Frame**:\n   - P is on the ball, positioned near the center of the penalty area, slightly to the right of the goal.\n   - The nearest defenders are N and J, with N being closer and directly in front of P, potentially challenging for the ball.\n   - Other teammates are positioned around the penalty area, with some closer to the goal (like L and O) and others further away.\n\n4. **Assessing Options**:\n   - **PASS**: The available teammates to pass to are A, B, C, D, E, F, and G. \n     - A and B are relatively far from the goal and are being tracked by defenders.\n     - C is closer to the goal but is not in a more advantageous position than P.\n     - D is near the edge of the penalty area and has some space but is not as close to the goal as P.\n     - E and G are further away and not in better positions.\n     - F is moving towards the goal but is still being tracked.\n   - **SHOOT**: P is in a relatively good position to shoot, with a clear view of the goal, although there is a defender (N) closing in.\n\n5. **Decision Making**:\n   - The key factor is the positioning of P relative to the goal and the defenders. P is close enough to have a reasonable shooting opportunity.\n   - The defender N is closing in, which suggests that holding onto the ball might become challenging.\n   - The available passing options do not present a significantly better scoring opportunity than a shot from P's current position.\n\n6. **Conclusion**:\n   - Given P's position and the closing defender, the most direct and potentially effective action is to **SHOOT**. This decision capitalizes on P's proximity to the goal and the element of surprise before N can fully challenge for the ball.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__065m50_Switzerland_Vargas",
+  "game": "SUI_CMR_GAME",
+  "stratum": "low_vaep",
+  "minute": "65:50",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0467,
+  "V_optimal": 0.1671,
+  "V_chance": 0.0832,
+  "pct_of_optimal": 0.279,
+  "skill": -0.436,
+  "regret": 0.1204,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.082,
+  "sd": 0.0512,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__065m50_Switzerland_Vargas/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__065m50_Switzerland_Vargas_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__065m50_Switzerland_Vargas_anon_map.png"
+  },
+  "options": {
+    "A": 0.0467,
+    "B": 0.0704,
+    "C": 0.0852,
+    "D": 0.0468,
+    "SHOOT": 0.1671
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, player G) is in a high-pressing, narrow attacking position just outside the penalty area, with the goal to his right. The immediate defensive shape is tight: players H, I, and J are all positioned to cover the central and right-side channels, while K is in a high, wide position to cut off the angle to the far post. Player F is the only teammate in a relatively open position, but he is directly in front of the goal and has no clear space to receive a pass and turn.\n\nA shot from this position is highly unlikely to score. The goalkeeper is positioned centrally, and the defenders are compact and ready to block a shot. The angle is also very narrow, with defenders H and I closing in from the front and right, making a shot almost impossible to place.\n\nThe best option is to pass to a teammate who can create space and maintain the attack. Player A is the only viable option. He is positioned in the left channel, which is the only open space in the defensive line. By passing to A, the team can exploit the width of the field, forcing the defenders to split and creating a passing lane to the right flank or a central position. This pass would also allow the team to maintain possession and continue the attack without giving the ball away cheaply.\n\nPassing to B, C, or D would be ineffective. B is too far away and out of position. C is behind the goal line and not in a position to receive a pass. D is too far away and out of position.\n\nTherefore, the best decision is to pass to A.\n\nANSWER: A"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "NED_USA_GAME__047m55_Netherlands_Blind",
+  "game": "NED_USA_GAME",
+  "stratum": "high_vaep",
+  "minute": "47:55",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0379,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0728,
+  "pct_of_optimal": 0.244,
+  "skill": -0.423,
+  "regret": 0.1173,
+  "human_regret": 0.0942,
+  "beat_player": false,
+  "margin": 0.0942,
+  "sd": 0.0437,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_USA_GAME__047m55_Netherlands_Blind/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_USA_GAME__047m55_Netherlands_Blind_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__047m55_Netherlands_Blind_anon_map.png"
+  },
+  "options": {
+    "A": 0.0379,
+    "B": 0.0609,
+    "C": 0.0371,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is inside the box at a tight angle, surrounded by red defenders (D, E, F, G all close). The goalkeeper is off his line covering the near angle, and there are multiple defenders between the ball and goal, so a shot from this cramped position is low percentage.\n\nLooking at the teammates:\n- **A** is at roughly (88, 25), free on the edge of the box in space, behind the play with no red immediately closing him down.\n- **B** is congested among the red defenders (F, G right on top of him) near the six-yard area.\n- **C** is wide and deep on the right flank, well behind and not a scoring threat.\n\nThe final frames show the ball-carrier has driven to the byline area with defenders converging. A cutback to **A**, arriving unmarked at the top of the box, is the classic high-value, high-percentage option — it retains possession, pulls the ball away from the crowded near-post cluster, and presents a clean shooting or passing chance to an oncoming teammate. B is too surrounded to receive cleanly, and C offers no immediate threat.\n\nThe cutback to A is both safe and dangerous — the best combination here.\n\nANSWER: A"
+}

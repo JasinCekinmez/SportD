@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_CAN_GAME__014m28_Canada_Laryea",
+  "game": "CRO_CAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "14:28",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.036,
+  "V_optimal": 0.036,
+  "V_chance": 0.019,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0235,
+  "beat_player": true,
+  "margin": 0.0081,
+  "sd": 0.0106,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__014m28_Canada_Laryea_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__014m28_Canada_Laryea_anon_map.png"
+  },
+  "options": {
+    "D": 0.005,
+    "C": 0.0122,
+    "B": 0.0279,
+    "A": 0.0141,
+    "SHOOT": 0.036
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at a situation where the gold star (player 22) is in the penalty area, close to goal, having cut inside.\n\n**Reading the situation:**\n- The star is at roughly x=12, y=18, inside the box, being pressed tightly by defenders F, K (reds right next to him).\n- The goalkeeper (E) is on the near post, off his line.\n- Teammate B is central at x=15, y=33, surrounded by reds G, I, M — congested.\n- Teammate C is at x=17, y=21, just behind/beside the star, but marked closely.\n- Teammate A is deep at x=6, y=13, near the byline/corner of the box — a cutback option.\n- Teammate D is wider/higher at x=28, y=17.\n\n**The key opportunity:** The star has driven into the box. The keeper is committed near-post, and there's a cluster of bodies. Looking at the final frame, the star is right on the edge of the six-yard area angle with the goal partly open. However, defenders are tight and the angle is tight from that near-post zone.\n\nTeammate A is positioned deep near the byline — a cutback to A would be into traffic and low value. Teammate C is right alongside but marked. B is central but crowded by three defenders.\n\nGiven the star is inside the box with a shooting angle and the keeper committed, and defenders are converging (any pass risks being cut out in the congestion), the highest-value ambitious action is to **shoot** — the star is close to goal with the keeper off his line, and delaying invites the collapsing defenders to dispossess him.\n\nANSWER: SHOOT"
+}

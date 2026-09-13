@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__060m58_Switzerland_Shaqiri",
+  "game": "SUI_CMR_GAME",
+  "stratum": "high_vaep",
+  "minute": "60:58",
+  "answer": "C",
+  "astar": "E",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.037,
+  "V_optimal": 0.0793,
+  "V_chance": 0.0435,
+  "pct_of_optimal": 0.467,
+  "skill": -0.182,
+  "regret": 0.0423,
+  "human_regret": 0.0341,
+  "beat_player": false,
+  "margin": 0.0222,
+  "sd": 0.0191,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__060m58_Switzerland_Shaqiri/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__060m58_Switzerland_Shaqiri/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__060m58_Switzerland_Shaqiri/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__060m58_Switzerland_Shaqiri/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__060m58_Switzerland_Shaqiri/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__060m58_Switzerland_Shaqiri/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__060m58_Switzerland_Shaqiri/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__060m58_Switzerland_Shaqiri/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__060m58_Switzerland_Shaqiri_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__060m58_Switzerland_Shaqiri_anon_map.png"
+  },
+  "options": {
+    "A": 0.0164,
+    "B": 0.026,
+    "C": 0.037,
+    "D": 0.0453,
+    "E": 0.0793,
+    "SHOOT": 0.0571
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at this moment near the byline, close to goal.\n\n**The situation:** The gold star has the ball at roughly x=88, y=21 — inside the box, near the right edge of the six-yard area's line, at a tight angle to the goal. The goalkeeper (O at far post area) is off his line and there's a cluster of defenders between the ball and goal.\n\n**Reading the options:**\n\n- **SHOOT:** The angle is very tight and there are red defenders (J, and others) clogging the near-post space. A shot from here at this acute angle, with the keeper positioned, is low-value and likely blocked.\n\n- **A:** Deep and wide, back near the halfway/edge — a backward, non-penetrating option. No value.\n\n- **B:** Around x=85, y=36, near the D. A cutback here is possible but he's marked by F/G nearby and it's central-high, not the killer zone.\n\n- **C:** At roughly x=91, y=30 — this is the crucial one. C is arriving centrally in the heart of the box, right in front of goal, in the classic cutback zone. This is exactly where a pulled-back ball from the byline produces the highest-quality chance.\n\n- **D:** x=95, y=36 — deeper and wider on the far side, tightly surrounded by reds (N, O). Congested.\n\n- **E:** x=100, y=23 — beyond the goal line area, poorly placed and offside-risk/no angle.\n\n**The decision:** From the byline at a dead angle, the highest-value action is the cutback to a central runner. C is positioned in the prime central slot in front of goal, facing the goal, where a first-time finish beats the scrambling keeper. This is the textbook high-upside play and far more valuable than a blocked shot from an impossible angle.\n\nANSWER: C"
+}

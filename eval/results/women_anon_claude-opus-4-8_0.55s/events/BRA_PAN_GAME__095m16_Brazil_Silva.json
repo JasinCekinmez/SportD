@@ -1,0 +1,53 @@
+{
+  "uid": "BRA_PAN_GAME__095m16_Brazil_Silva",
+  "game": "BRA_PAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "95:16",
+  "answer": "F",
+  "astar": "F",
+  "human": "F",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 7,
+  "V_model": 0.1167,
+  "V_optimal": 0.1167,
+  "V_chance": 0.0249,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.077,
+  "beat_player": true,
+  "margin": 0.0991,
+  "sd": 0.0357,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/BRA_PAN_GAME__095m16_Brazil_Silva/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__095m16_Brazil_Silva/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__095m16_Brazil_Silva/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__095m16_Brazil_Silva/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__095m16_Brazil_Silva/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__095m16_Brazil_Silva/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__095m16_Brazil_Silva/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped_women/BRA_PAN_GAME__095m16_Brazil_Silva_masked.png",
+    "player_map": "eval/prepped_women/BRA_PAN_GAME__095m16_Brazil_Silva_anon_map.png"
+  },
+  "options": {
+    "A": 0.0044,
+    "B": 0.0114,
+    "C": 0.006,
+    "D": 0.0039,
+    "E": 0.0176,
+    "F": 0.1167,
+    "SHOOT": 0.0142
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is around x=78, y=47, in an advanced central-right position. Let me assess the options.\n\n**Situation read:**\n- The star is at ~78m, near defender L (red) closely marking, with M (red) behind and O (red) covering the box entrance.\n- Teammate F (blue) is the most advanced attacker at ~x=91, y=37 — inside the penalty area edge, ahead of the ball, near defender N and O.\n- Teammate B is deeper at x=72, y=34.\n- Teammates A, I are behind/level to the left.\n- D is far back at x=75, y=18.\n\n**Shooting:** From ~78m out (roughly 27m from goal) at a tight angle with defender L right on top and M/O nearby, a shot is low-percentage and gives possession away cheaply. Not the best.\n\n**Pass options:**\n- F is the killer option — he is furthest forward, in the box channel, attacking the space toward goal. However, N and O are near him, and there's a risk he's marginally level/offside with the defensive line. Looking at the map, O (x=90) and N (x=88) are around him, so F at x=91 may be onside relative to them and is the most penetrating forward pass. It threatens the goal directly.\n- B is a safe sideways/back option but doesn't advance the attack.\n\nF is ahead of the ball, in a shooting/attacking position inside the final third, and the pass slips between the defenders toward goal. This is far more dangerous than a shot from distance and more productive than the safe ball to B.\n\nThe forward pass to F best creates a scoring chance while the defenders are still recovering.\n\nANSWER: F"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "WAL_IRN_GAME__046m08_Iran_Gholizadeh",
+  "game": "WAL_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "46:08",
+  "answer": "C",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0076,
+  "V_optimal": 0.0712,
+  "V_chance": 0.0075,
+  "pct_of_optimal": 0.107,
+  "skill": 0.002,
+  "regret": 0.0636,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0584,
+  "sd": 0.0257,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__046m08_Iran_Gholizadeh_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__046m08_Iran_Gholizadeh_anon_map.png"
+  },
+  "options": {
+    "C": 0.0076,
+    "B": 0.0044,
+    "A": 0.0128,
+    "SHOOT": 0.0051
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this counterattacking situation.\n\n**The situation:**\nThe player on the ball (gold star) is at roughly x=42, y=48, driving forward on a counterattack, attacking right to left toward the goal at x=0.\n\n**Reading the defense:**\n- Red opponents G, E, D, I, H, F are between the ball and goal, in a fairly compact recovery.\n- The star has red G just behind, and E/D forming a wall near x=28-32.\n- Teammate A (blue) is at x=29, y=38 — advanced, but tightly marked by both D and E right beside him. A pass there is heavily contested and could be intercepted immediately.\n- Teammate B is at x=45, y=32 — central, but red H is right on top of him (x=45, y=31), and I is nearby. Very congested; risky lay-off into traffic.\n- Teammate C is at x=53, y=16 — wide and behind the play, in space with no red defender near him. This is the safe, retention option, but it's a backward/lateral ball that slows the counter.\n\n**Reasoning:**\nThis is a fast break with numbers still being sorted out. Passing to A looks tempting as the most advanced runner, but A is sandwiched by two defenders — a giveaway waiting to happen. B is in the center but immediately pressured by H. The star himself has momentum driving at the defense, but there's no immediate shot (too far, defenders blocking).\n\nThe most secure ball that keeps the attack alive is C — he's completely free in space on the flank, can receive facing forward, and lets the team keep possession and switch the point of attack without conceding the ball cheaply. Given A and B are both marked tightly, C is the reliable outlet.\n\nHowever, C is quite far back and wide, which somewhat wastes the break. But security matters more than ambition here — A and B are genuinely contested.\n\nANSWER: C"
+}

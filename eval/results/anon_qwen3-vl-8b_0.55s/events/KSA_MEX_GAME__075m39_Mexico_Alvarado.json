@@ -1,0 +1,52 @@
+{
+  "uid": "KSA_MEX_GAME__075m39_Mexico_Alvarado",
+  "game": "KSA_MEX_GAME",
+  "stratum": "low_vaep",
+  "minute": "75:39",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0429,
+  "V_optimal": 0.0885,
+  "V_chance": 0.0622,
+  "pct_of_optimal": 0.485,
+  "skill": -0.737,
+  "regret": 0.0456,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0294,
+  "sd": 0.0181,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__075m39_Mexico_Alvarado/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KSA_MEX_GAME__075m39_Mexico_Alvarado_masked.png",
+    "player_map": "eval/prepped/KSA_MEX_GAME__075m39_Mexico_Alvarado_anon_map.png"
+  },
+  "options": {
+    "C": 0.0591,
+    "B": 0.0429,
+    "A": 0.0585,
+    "SHOOT": 0.0885
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a crowded, high-pressure area just outside the penalty box. The immediate defensive shape is tight: multiple red circles (opponents) are positioned to cut off passing lanes and cover the goal area. The most obvious passing options, A, B, and C, are all either tightly marked or in positions that would require a risky, long pass to get them into space. Player B is directly in front of the goal, but is being closely watched by a defender. Player C is slightly behind and to the side, but still under pressure. Player A is the furthest away and appears to be the only one with some space, but even that space is limited and likely to be closed off immediately.\n\nA shot from this position is not a viable option. The goalkeeper is positioned well, and the angle to the goal is narrow and obstructed by the defenders. The shot would be blocked or saved easily, and it would give the opposition a chance to counterattack.\n\nThe best option is to pass to teammate E. Looking at the player map, E is positioned in the middle of the penalty box, just inside the 18-yard line, and is the only teammate who is not immediately covered by a defender. He is in a position to receive a pass and have a clear shot on goal. The pass to E is a short, direct one that will likely be completed quickly. This pass creates a clear scoring opportunity for E, who is in a much better position to score than the player on the ball.\n\nANSWER: E"
+}

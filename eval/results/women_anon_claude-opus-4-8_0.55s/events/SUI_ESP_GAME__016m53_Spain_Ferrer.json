@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_ESP_GAME__016m53_Spain_Ferrer",
+  "game": "SUI_ESP_GAME",
+  "stratum": "low_vaep",
+  "minute": "16:53",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1333,
+  "V_optimal": 0.1333,
+  "V_chance": 0.056,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0739,
+  "sd": 0.0472,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_ESP_GAME__016m53_Spain_Ferrer/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__016m53_Spain_Ferrer/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__016m53_Spain_Ferrer/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__016m53_Spain_Ferrer/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__016m53_Spain_Ferrer/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__016m53_Spain_Ferrer/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__016m53_Spain_Ferrer/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__016m53_Spain_Ferrer/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__016m53_Spain_Ferrer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__016m53_Spain_Ferrer_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__016m53_Spain_Ferrer_anon_map.png"
+  },
+  "options": {
+    "D": 0.0182,
+    "C": 0.0274,
+    "B": 0.0419,
+    "A": 0.0594,
+    "SHOOT": 0.1333
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation near the opponent's goal.\n\n**Reading the situation:**\n\nThe gold star (on-ball player F) is positioned at roughly x=6, y=38, very close to the opponent's goal (their goal is at x=0). This is inside/near the penalty box area. The attacking direction is right to left.\n\n**Looking at the defensive shape:**\n- The star is surrounded by red defenders (E, G, J, H are all clustered nearby)\n- The goalkeeper is off to the right in the final frame images\n- There's heavy congestion in the box\n\n**Evaluating my passing options:**\n- **B** (x≈9, y≈25): Behind and to the side, surrounded by red defenders G, H, I - heavily marked\n- **D** (x≈16, y≈23): Further back, marked by K and I nearby - not immediately dangerous\n- **A, C**: Not clearly visible on the map\n\n**Evaluating the shot:**\nLooking at the final broadcast frames, the ball appears to be in a crossing/shooting position near the goal. The star is very close to goal (x=6), in a central-ish position. However, the star is tightly surrounded by defenders E, G, J immediately adjacent.\n\n**Reasoning:**\nThe star is extremely close to goal - only about 6 meters out and centered around y=38 (goal center is y=34). Despite defenders being close, the proximity to goal is decisive. A shot from this range, with the keeper appearing to be positioned wide/near post in the frames, offers a genuine chance. \n\nThe passing options (B, D) are all heavily marked and would pass backward or sideways into congestion, losing the excellent goal-side position. Passing back to D loses the threat entirely.\n\nGiven the star is essentially on the doorstep of the goal with a live shooting angle, taking the shot beats recycling into traffic.\n\nANSWER: SHOOT"
+}

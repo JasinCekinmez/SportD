@@ -1,0 +1,53 @@
+{
+  "uid": "ENG_FRA_GAME__003m17_England_Foden",
+  "game": "ENG_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "3:17",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0684,
+  "V_optimal": 0.1,
+  "V_chance": 0.0336,
+  "pct_of_optimal": 0.684,
+  "skill": 0.524,
+  "regret": 0.0316,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0316,
+  "sd": 0.046,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/ENG_FRA_GAME/low_vaep/labeled_image/003m17_England_Foden.png",
+    "player_map": "annotation_videos/ENG_FRA_GAME/low_vaep/labeled_image/003m17_England_Foden.png"
+  },
+  "options": {
+    "A": -0.0,
+    "B": -0.0001,
+    "C": -0.0001,
+    "D": 0.0684,
+    "SHOOT": 0.1
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (marked with the gold dot, who is player J) is in a wide position on the right flank, just outside the penalty area. He is facing a French defense that is relatively compact and organized. The English goalkeeper is positioned centrally, but the main threat comes from the French defenders who are marking him tightly and closing down the space.\n\nLooking at the labeled frame and the run-up, the key is to identify the most dangerous passing option. The French defense is not in a position to immediately close down a pass to the center. Player I is the only teammate in the central channel, but he is being marked by a French defender. Player A is also in the central area, but he is not in a clear position to receive a pass and advance. Player B is positioned deeper and is not a viable option for a direct pass.\n\nThe best option is to pass to player D. Player D is positioned wide on the right side of the penalty area, and he is the only teammate who is not being marked by a French defender. He is in a position to receive the ball and immediately take a shot on goal. This is a better option than passing to I or A, as they are both being marked and would not be able to advance the ball. It is also a better option than shooting, as the goalkeeper is positioned centrally and would be able to save a shot from this position.\n\nANSWER: D"
+}

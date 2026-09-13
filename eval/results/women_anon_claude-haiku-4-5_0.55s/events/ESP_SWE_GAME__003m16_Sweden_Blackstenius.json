@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_SWE_GAME__003m16_Sweden_Blackstenius",
+  "game": "ESP_SWE_GAME",
+  "stratum": "high_vaep",
+  "minute": "3:16",
+  "answer": "B",
+  "astar": "B",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0719,
+  "V_optimal": 0.0719,
+  "V_chance": 0.0411,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0366,
+  "beat_player": true,
+  "margin": 0.0241,
+  "sd": 0.0203,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__003m16_Sweden_Blackstenius_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__003m16_Sweden_Blackstenius_anon_map.png"
+  },
+  "options": {
+    "C": 0.0094,
+    "B": 0.0719,
+    "A": 0.0353,
+    "SHOOT": 0.0478
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n## Reading the Situation\n\n**On-ball player (gold star):** Located around x=35, y=35, with the ball in a central attacking position, roughly 35m from goal.\n\n**Attacking direction:** RIGHT to LEFT (toward x=0, the opponent's goal on the left side)\n\n**Defensive shape:**\n- Red D is deep left, around x=5, y=38\n- Red E is central-left around x=15, y=35\n- Red F is higher up around x=15, y=45\n- Red H is central around x=20, y=30\n- Red J is right of center around x=30, y=38\n- Red K is further right around x=32, y=30\n- Red C is right-forward around x=35, y=23\n\n**Attacking options (blue teammates):**\n- **A** (top left): x≈18, y≈48 - highest positioned, but seems to be ahead/wide\n- **B** (central-upper): x≈22, y≈42 - moderately advanced\n- **C** (right): x≈35, y≈23 - deepest, to the right side\n\n## Analysis\n\n**Shooting:** From x=35, y=35, this is ~35-40m from goal at a poor angle. The goalkeeper position and distance make this low-percentage. The shot would need to curve significantly to the left and down—not a high-quality option.\n\n**Pass to A:** A is well-positioned higher up the pitch (y=48), which could create attacking opportunities. However, looking at the defensive positioning, A appears to be quite isolated and may be running into congestion near the opponent's box area.\n\n**Pass to B:** B is in a central advanced position (x≈22, y≈42), moving forward into space. This is a short, safe pass into an attacking midfielder who has room to operate and can continue the progression toward goal with options.\n\n**Pass to C:** C is deeper (y=23) and to the right. This would be a sideways/backward pass into less advanced territory, moving away from the immediate attacking threat.\n\n## Decision\n\n**B is the best option.** He's positioned in the advanced central area with space around him, close enough for a reliable pass (avoiding turnover), and positioned to receive the ball while moving forward toward goal. This maintains attacking momentum while keeping possession secure and opening passing lanes for the next phase of play.\n\nA is too isolated/higher up in congested space, and C is a retreat.\n\nANSWER: B"
+}

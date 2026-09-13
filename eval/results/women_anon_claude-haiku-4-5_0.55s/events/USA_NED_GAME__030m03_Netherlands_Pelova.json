@@ -1,0 +1,53 @@
+{
+  "uid": "USA_NED_GAME__030m03_Netherlands_Pelova",
+  "game": "USA_NED_GAME",
+  "stratum": "medium_vaep",
+  "minute": "30:03",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 6,
+  "V_model": 0.0058,
+  "V_optimal": 0.0505,
+  "V_chance": 0.0192,
+  "pct_of_optimal": 0.115,
+  "skill": -0.43,
+  "regret": 0.0447,
+  "human_regret": 0.0251,
+  "beat_player": false,
+  "margin": 0.0251,
+  "sd": 0.0149,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__030m03_Netherlands_Pelova/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__030m03_Netherlands_Pelova/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__030m03_Netherlands_Pelova/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__030m03_Netherlands_Pelova/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__030m03_Netherlands_Pelova/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__030m03_Netherlands_Pelova/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__030m03_Netherlands_Pelova/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__030m03_Netherlands_Pelova/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__030m03_Netherlands_Pelova_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__030m03_Netherlands_Pelova_anon_map.png"
+  },
+  "options": {
+    "E": 0.0058,
+    "D": 0.0064,
+    "C": 0.0069,
+    "B": 0.0204,
+    "A": 0.0255,
+    "SHOOT": 0.0505
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation step by step.\n\n**Reading the Defense and Space:**\n\nLooking at the player map, the blue team (attacking left, toward x=0) has the ball with player H in possession near the left touchline around (15, 50). Let me identify the defensive shape:\n\n- Red defenders are clustered heavily on the left side (F, G, I, J, L, M, K around x=5-20)\n- The red defense is compact and well-organized defensively in the left third\n- Red defenders O and N are in the center-left area (around x=20-25)\n- Red defender E is isolated on the right side around (25, 15)\n\n**Identifying Available Passing Options:**\n\nLooking at the blue teammates:\n- **A**: Far left, appears to be in or near an offside position, surrounded by red defenders\n- **B**: Central area around (20, 35), but has red defender I nearby\n- **C**: Deep right side around (25, 10), in a very advanced position\n- **D**: Center area around (22, 23), relatively free of immediate pressure\n- **E**: Right side around (25, 17), isolated from other defenders\n\n**Key Observations:**\n\n1. The red defense is stacked heavily on the left side where H currently has the ball\n2. There is significant space on the right side of the field - defenders are spread thin there\n3. **E** is in an advanced position on the right flank with minimal defensive coverage\n4. **D** is in a central position with reasonable space to receive and turn\n\n**Analysis of Options:**\n\n- **SHOOT**: H is too far from goal (x=15, needing to get to x=0), the angle is poor, and there are defenders in the way. Not viable.\n- **Pass to A**: Offside risk, heavily marked, poor option\n- **Pass to B**: Close to defender I, limited space to operate\n- **Pass to D**: Center position with some space, but not the most dangerous\n- **Pass to E**: This is the key - E is isolated on the right side with clear space ahead. A pass here breaks the defensive shape and creates a 1v1 or better opportunity on the flank with space to advance toward goal\n\n**Conclusion:**\n\nThe defense is completely weighted to the left. E is free on the right side with space to run into. This pass breaks the defense's shape and creates the most dangerous attacking opportunity - an isolated attacker in space with room to advance toward goal or create chances.\n\nANSWER: E"
+}

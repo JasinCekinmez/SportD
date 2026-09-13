@@ -1,0 +1,52 @@
+{
+  "uid": "AUS_DEN_GAME__008m45_Australia_Gorry",
+  "game": "AUS_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "8:45",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 7,
+  "V_model": 0.0385,
+  "V_optimal": 0.0404,
+  "V_chance": 0.0252,
+  "pct_of_optimal": 0.953,
+  "skill": 0.875,
+  "regret": 0.0019,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.002,
+  "sd": 0.0105,
+  "coinflip": true,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_DEN_GAME__008m45_Australia_Gorry/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__008m45_Australia_Gorry/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__008m45_Australia_Gorry/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__008m45_Australia_Gorry/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__008m45_Australia_Gorry/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__008m45_Australia_Gorry/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__008m45_Australia_Gorry_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__008m45_Australia_Gorry_anon_map.png"
+  },
+  "options": {
+    "A": 0.0131,
+    "B": 0.0192,
+    "C": 0.0162,
+    "D": 0.0385,
+    "E": 0.0233,
+    "F": 0.0257,
+    "SHOOT": 0.0404
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, we need to analyze the given information from the three provided sources: the RUN-UP sequence, the FINAL FRAME, and the PLAYER MAP.\n\n1. **RUN-UP Sequence**: The sequence of six still frames leading up to the moment the ball is played shows the movement and positioning of the players. Observing these frames, we see that the player on the ball (in yellow) is receiving the ball and has several teammates and opponents around them. The opponents are generally closer to their goal, indicating a defensive setup.\n\n2. **FINAL FRAME**: This frame captures the exact instant the decision is made. It shows the player on the ball surrounded by several opponents and some teammates. The proximity of the opponents suggests a potentially congested area.\n\n3. **PLAYER MAP**: The top-down view at the decision point labels each player with a letter. The on-ball team is in blue (T), opponents in red (O), and the player on the ball is marked with a gold star. The map indicates the player on the ball is near the opponent's goal, with several opponents (red circles) between them and the goal.\n\n**Analysis**:\n- The player on the ball (gold star) is positioned near the edge of the penalty area, slightly to the right of center.\n- There are several opponents between the player on the ball and the goal, but the exact positioning and movement of these opponents in the RUN-UP sequence suggest some are committing to intercepting potential passes or shots.\n- Teammate **D** is relatively free and closer to the goal than the player on the ball, positioned near the center of the goalmouth.\n- Teammate **E** is further back and appears to be in a less advantageous scoring position compared to **D**.\n\n**Decision Making**:\nGiven the positioning, the best option is to pass to **D**, who is in a more central and potentially scoring-threatening position. The player on the ball is under pressure and not directly facing the goal, making a pass to **D** a more viable option to create a scoring chance. Shooting from this position might be challenging due to the angle and the presence of defenders.\n\n**Alternatives Considered**:\n- **SHOOT**: While a shot is always an option, the angle and defensive presence make it less likely to succeed compared to a well-placed pass.\n- Passing to other teammates like **A** or **E** would either result in losing momentum or not creating a significant scoring opportunity as they are further from the goal.\n\n**Conclusion**:\nThe most effective action for the player on the ball is to pass to teammate **D**, who is in a better position to score.\n\nANSWER: D"
+}

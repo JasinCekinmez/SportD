@@ -1,0 +1,52 @@
+{
+  "uid": "NED_ECU_GAME__026m56_Ecuador_Martínez",
+  "game": "NED_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "26:56",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1773,
+  "V_optimal": 0.1773,
+  "V_chance": 0.0643,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1331,
+  "sd": 0.0748,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ECU_GAME__026m56_Ecuador_Martinez_masked.png",
+    "player_map": "eval/prepped/NED_ECU_GAME__026m56_Ecuador_Martínez_anon_map.png"
+  },
+  "options": {
+    "C": 0.0056,
+    "B": 0.0441,
+    "A": 0.0302,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the information provided by the still frames, the final frame, and the player map.\n\n1. **Sequence Analysis**: The sequence of still frames (Images 1-9) shows the development of the play. Initially, the player on the ball (gold star, 'I') is seen receiving the ball in a relatively open area (Image 1). As the play progresses, the on-ball team advances towards the opponent's goal, with the player on the ball maintaining possession and moving towards the left (Images 2-9). The opponents are seen trying to close down the space and apply pressure.\n\n2. **Final Frame and Player Map Analysis**: The final frame (Image 9) and the player map show the exact moment when the decision needs to be made. The player on the ball ('I', gold star) is positioned near the edge of the penalty area, with several opponents around. The map indicates that the on-ball team is attacking from right to left.\n\n   - The player on the ball ('I') has a few teammates nearby, notably 'H' and 'F', who are closer to the goal than 'I'. 'H' is in a relatively central position, slightly ahead of 'I', while 'F' is more towards the left flank.\n   - The opponents are densely packed in front of their goal, with several players between 'I' and the goal.\n\n3. **Decision Making**:\n   - **PASS to 'A'**: 'A' is far from the goal and not in an advantageous position to create an immediate scoring opportunity.\n   - **PASS to 'B'**: 'B' is not visible on the map near the action; hence, this option is not relevant.\n   - **PASS to 'C'**: 'C' is far behind and not in a position to receive a pass that would lead to a scoring opportunity soon.\n   - **PASS to 'H' or 'F'**: Although not directly labeled on the map as potential pass recipients, 'H' and 'F' are in more advanced positions. 'H' is making a run into a potentially dangerous area, and passing to 'H' could be a high-upside option if 'H' is free or can create space.\n   - **SHOOT**: The player on the ball has a reasonable distance from the goal and is under pressure. Shooting could be an option if there's a clear path or a significant gap in the defense.\n\nGiven the information and focusing on the ambition to break the game open, the best option seems to be passing to a teammate who is making a run into a dangerous area. 'H' appears to be in a good position to receive such a pass, potentially creating a scoring chance. Although 'H' is not listed as a pass option (A, B, C), based on the visual information, passing to 'H' seems like the most promising action.\n\nHowever, since 'H' is not among the listed options (A, B, C), we must choose from the available teammates or consider shooting. Among the given choices, none directly correspond to the most promising visible options like 'H'. Given the constraint of the available options:\n\nANSWER: SHOOT"
+}

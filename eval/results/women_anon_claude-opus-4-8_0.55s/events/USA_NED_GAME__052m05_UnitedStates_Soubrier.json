@@ -1,0 +1,50 @@
+{
+  "uid": "USA_NED_GAME__052m05_UnitedStates_Soubrier",
+  "game": "USA_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "52:05",
+  "answer": "C",
+  "astar": "E",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 6,
+  "V_model": 0.0418,
+  "V_optimal": 0.0482,
+  "V_chance": 0.0272,
+  "pct_of_optimal": 0.867,
+  "skill": 0.695,
+  "regret": 0.0064,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0043,
+  "sd": 0.0179,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__052m05_UnitedStates_Soubrier/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__052m05_UnitedStates_Soubrier/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__052m05_UnitedStates_Soubrier/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__052m05_UnitedStates_Soubrier/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__052m05_UnitedStates_Soubrier/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__052m05_UnitedStates_Soubrier_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__052m05_UnitedStates_Soubrier_anon_map.png"
+  },
+  "options": {
+    "A": 0.0439,
+    "B": 0.0118,
+    "C": 0.0418,
+    "D": 0.0114,
+    "E": 0.0482,
+    "SHOOT": 0.0061
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this situation carefully.\n\nThe gold star player is at approximately x=68, y=59, deep in attacking territory (their goal is at x=105). The player is under pressure from red defenders I and H who are right next to them.\n\nLet me assess the available teammates:\n- **A** (x=75, y=48): Surrounded by red defenders G, K, and near H - heavily marked\n- **B** (x=80, y=34): Marked by red J, but slightly more open in central area\n- **C** (x=84, y=62): Far advanced, but has red L nearby. Higher up the pitch\n- **E** (x=83, y=39): Near red N, in a dangerous central area close to goal\n- **P** (x=85, y=31): Near the box, but red M is close\n\nThe star player is being closed down by two defenders (I and H). This is immediate pressure - a quick decision is needed.\n\nLooking at the options:\n- Passing to A means playing into a crowd of three red defenders - risky ball loss.\n- C is advanced and offers width/progression, but L is nearby.\n- B is central and forward-progressing, marked but the pass would advance the ball toward goal.\n- E is closest to goal in a central threatening position but marked by N.\n\nGiven the pressure, the player needs a reliable progressive option. C is the most advanced teammate and offers a passing lane that advances the attack toward the box on the right flank. The pass to C would move the ball into the attacking third with space to run into, away from the congestion in the center where A, B, and E are tightly marked.\n\nC is highest up the pitch with room to receive on the outside, breaking through the defensive line pressure.\n\nANSWER: C"
+}

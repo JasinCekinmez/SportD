@@ -1,0 +1,50 @@
+{
+  "uid": "QAT_ECU_GAME__049m51_Qatar_Abdulla",
+  "game": "QAT_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "49:51",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.035,
+  "V_optimal": 0.1491,
+  "V_chance": 0.0843,
+  "pct_of_optimal": 0.235,
+  "skill": -0.76,
+  "regret": 0.1141,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0804,
+  "sd": 0.0501,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__049m51_Qatar_Abdulla/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__049m51_Qatar_Abdulla/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__049m51_Qatar_Abdulla/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__049m51_Qatar_Abdulla/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__049m51_Qatar_Abdulla/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__049m51_Qatar_Abdulla/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__049m51_Qatar_Abdulla/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__049m51_Qatar_Abdulla/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__049m51_Qatar_Abdulla_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__049m51_Qatar_Abdulla_anon_map.png"
+  },
+  "options": {
+    "A": 0.035,
+    "B": 0.0687,
+    "SHOOT": 0.1491
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=100, y=31 — inside the penalty area, very close to goal but heavily surrounded. Let me read the situation.\n\n**The defence:** The star is boxed in by red defenders I, E, J (right on top of him), K to his goal side, and F just behind. This is an extremely congested position. A shot from here would be smothered — there are multiple bodies (I, K) directly between the ball and the goal, and the keeper is set. Trying to force a shot through that cluster is low-percentage and likely blocked/turned over.\n\n**Teammate A:** Positioned at roughly x=91, y=25 — behind the ball and to the left, in a pocket of space near the top of the box on the left side. From the run-up frames, this player is arriving into space and has a cleaner angle. Laying the ball back to A opens a shooting/crossing lane away from the crowd of defenders swarming the star.\n\n**Teammate B:** Positioned at x=93, y=48 — wide and higher up on the far side, but somewhat isolated and further from goal-danger, with defender F between.\n\n**Reasoning:** The star cannot realistically shoot through the wall of I, K, E, J. A pass to B is across the box and slower to develop. The best option is the pull-back to A, who is in space just behind the congestion, giving him a moment to shoot or pick a pass into the six-yard box while the defence is drawn toward the ball. This retains possession in a dangerous area and creates a cleaner strike than the crowded star currently has.\n\nANSWER: A"
+}

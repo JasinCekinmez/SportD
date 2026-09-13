@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_CRC_GAME__092m57_Spain_Sánchez",
+  "game": "ESP_CRC_GAME",
+  "stratum": "medium_vaep",
+  "minute": "92:57",
+  "answer": "C",
+  "astar": "D",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0392,
+  "V_optimal": 0.046,
+  "V_chance": 0.027,
+  "pct_of_optimal": 0.852,
+  "skill": 0.641,
+  "regret": 0.0068,
+  "human_regret": 0.0068,
+  "beat_player": false,
+  "margin": 0.0068,
+  "sd": 0.0132,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_CRC_GAME__092m57_Spain_Sanchez/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__092m57_Spain_Sanchez/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__092m57_Spain_Sanchez/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__092m57_Spain_Sanchez/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__092m57_Spain_Sanchez/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__092m57_Spain_Sanchez/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__092m57_Spain_Sanchez/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_CRC_GAME__092m57_Spain_Sanchez_masked.png",
+    "player_map": "eval/prepped_women/ESP_CRC_GAME__092m57_Spain_Sánchez_anon_map.png"
+  },
+  "options": {
+    "A": 0.0154,
+    "B": 0.015,
+    "C": 0.0392,
+    "D": 0.046,
+    "E": 0.035,
+    "SHOOT": 0.0116
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the situation:**\n\nFrom the player map, the attacking team (blue) has the ball at approximately x=75, y=33 (marked with gold star). They're attacking left-to-right toward x=105.\n\n**Defensive shape:**\nThe opposition (red) has several defenders:\n- H, I, J, K clustered in the middle/right area around x=80-90, y=20-45\n- L further right around x=90, y=46\n- G deeper at x=75, y=20\n\n**Teammates' positions:**\n- A: x=65, y=42 (deeper, left-center)\n- B: x=65, y=22 (deeper, left)\n- C: x=85, y=56 (highest/furthest right and upfield)\n- D: appears off-camera or very far left\n- E: appears off-camera or very far left\n\n**Key observations:**\n\n1. **C's position**: C is at x=85, y=56 - this is significantly ahead and to the right. C appears to be in an advanced, dangerous position near the far post area.\n\n2. **Defensive pressure**: The cluster of red defenders (H, I, J, K) is tightly packed around the current ball position and between the ball and goal. They form a wall that would make a shot risky.\n\n3. **Space analysis**: C is in space, isolated from immediate defensive pressure. The run-up frames show movement toward the right side of the field, suggesting C may have made a run into that advanced position.\n\n4. **Shot quality vs. pass quality**: A shot from x=75 with defenders clustered at x=80-90 would likely be blocked. However, a pass to C at x=85, y=56 puts the ball to a teammate in a more advanced, dangerous position with fewer defenders immediately around them.\n\n**Why not other passes:**\n- A and B are deeper and more withdrawn\n- Passing backward loses attacking momentum\n- C is the most advanced and isolated\n\n**Why not shoot:**\n- The defensive cluster blocks the direct shot\n- C has a better scoring position if given the ball\n\nC is in an excellent attacking position, isolated from the defense, and ahead of the ball. This is a clear case for a forward pass to an advanced teammate in space.\n\nANSWER: C"
+}

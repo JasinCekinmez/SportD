@@ -1,0 +1,42 @@
+{
+  "uid": "HAI_DEN_GAME__091m36_Denmark_Jensen",
+  "game": "HAI_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "91:36",
+  "answer": null,
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0062,
+  "V_optimal": 0.126,
+  "V_chance": 0.0428,
+  "pct_of_optimal": 0.049,
+  "skill": -0.44,
+  "regret": 0.1198,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1026,
+  "sd": 0.0546,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/HAI_DEN_GAME__091m36_Denmark_Jensen_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__091m36_Denmark_Jensen_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__091m36_Denmark_Jensen_anon_map.png"
+  },
+  "options": {
+    "C": 0.0062,
+    "B": 0.0234,
+    "A": 0.0157,
+    "SHOOT": 0.126
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star D) is in a very challenging position, deep in the penalty area on the left side, close to the goal line. The angle to the goal is extremely acute.\n\nLet's analyze the options:\n\n1.  **SHOOT:** Player D's angle to the goal is almost non-existent. Defender G is directly between D and the goal, effectively blocking the near post. The goalkeeper is also well-positioned to cover any shot from such a tight angle. A shot from this position has an extremely low probability of scoring and is highly likely to be blocked, saved, or go wide, resulting in a cheap loss of possession (e.g., a goal kick).\n\n2.  **PASS to C:** Player C is very wide and high up the pitch, almost on the edge of the penalty box. A pass to C would take the ball away from the dangerous area near the goal, resetting the attack and losing all immediate scoring momentum. This would be a cheap way to give up the current scoring opportunity.\n\n3.  **PASS to B:** Player B is in a central area but is also quite deep in the box, and while perhaps slightly less marked than A, a pass to B would still require precision. B's position is less threatening than A's, and the pass still carries a risk of interception without offering the best possible subsequent shot angle.\n\n4.  **PASS to A:** Player A is centrally located inside the penalty area, in a prime position to shoot if they receive the ball cleanly. However, A is tightly marked by red player E, and H is also nearby. A pass to A would need to be a precise cut-back, threaded past defender G (who is primarily focused on D and the goal) and into A's path. Despite the tight marking, if D can deliver the pass accurately, A would be in a significantly better shooting position than D, with a much more open angle to the goal. While risky due to E's proximity, this option offers the highest potential reward in terms of creating a higher quality scoring chance, as A's potential shot would have a higher expected goal value than D's impossible-angle shot.\n\n**Conclusion:**\nGiven the extremely acute angle for Player D, a shot is a very low-percentage play and almost certainly a cheap giveaway. Passing to C or B takes the ball away from the most dangerous area or sets up a less optimal follow-up shot. While passing to A is risky due to tight marking, it represents the best chance to quickly reposition the ball to a teammate who would have a much better scoring opportunity *if* the pass is successful. In professional football, from such an angle, a cut-back to a central player is often the preferred, albeit difficult, option.\n\nThe final answer is $\\boxed{A}$"
+}

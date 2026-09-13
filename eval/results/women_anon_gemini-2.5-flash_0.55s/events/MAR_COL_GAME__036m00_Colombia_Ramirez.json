@@ -1,0 +1,43 @@
+{
+  "uid": "MAR_COL_GAME__036m00_Colombia_Ramírez",
+  "game": "MAR_COL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "36:00",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0552,
+  "V_optimal": 0.0552,
+  "V_chance": 0.0292,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0293,
+  "beat_player": true,
+  "margin": 0.0212,
+  "sd": 0.0136,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/MAR_COL_GAME__036m00_Colombia_Ramirez_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__036m00_Colombia_Ramirez_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__036m00_Colombia_Ramírez_anon_map.png"
+  },
+  "options": {
+    "D": 0.0187,
+    "C": 0.0122,
+    "B": 0.034,
+    "A": 0.0259,
+    "SHOOT": 0.0552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (H, gold star) is positioned just inside the penalty area, to the left of the center. The attacking team (blue) is moving from right to left.\n\nLet's analyze the options:\n\n1.  **SHOOT**: Player H is inside the box, roughly 15-18 yards from goal. While a red defender (G) is in the vicinity and could potentially block, H has a decent angle for a shot towards the far post (the keeper's left). Shooting is the most direct way to score \"soon\". Given the tight marking on other central options, a shot from this position is a viable option for a direct attempt on goal.\n\n2.  **PASS to A**: Teammate A is deep in the box, near the far post. However, A is very tightly marked by red defender I, and E is also close. A pass here would be very high risk and likely result in a turnover or A being immediately dispossessed.\n\n3.  **PASS to B**: Teammate B is to the left of H, just outside the six-yard box. However, red defender K is positioned between H and B, making a pass to B difficult and risky. B would also have a tight angle to shoot directly.\n\n4.  **PASS to C**: Teammate C is wide on the left wing, significantly further up the pitch than H. C is in a lot of space, apparently unmarked. A pass to C would be relatively safe and C could then cross the ball into the box. While this would create a subsequent scoring opportunity, it's not a direct shot on goal by the player on the ball and relies on another phase of play (a cross) to generate the \"score soon\" objective.\n\n5.  **PASS to D**: Teammate D is central, deeper than H, but tightly marked by red defender J. A pass to D would be difficult and risky.\n\n**Conclusion:**\nConsidering the objective to \"score soon without giving the ball away cheaply,\" a shot from player H's position is the most direct attempt. Teammates A, B, and D are all tightly marked, making passes to them high risk for little reward. While C is open, a pass to C would lead to a cross, which is a less immediate scoring action compared to a direct shot. Player H has a reasonable shooting angle and space to get a shot off, making it the best option for a direct attempt to score.\n\nANSWER: SHOOT"
+}

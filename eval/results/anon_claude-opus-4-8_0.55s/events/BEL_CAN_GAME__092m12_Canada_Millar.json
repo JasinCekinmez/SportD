@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_CAN_GAME__092m12_Canada_Millar",
+  "game": "BEL_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "92:12",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0141,
+  "V_optimal": 0.0478,
+  "V_chance": 0.0246,
+  "pct_of_optimal": 0.295,
+  "skill": -0.451,
+  "regret": 0.0337,
+  "human_regret": 0.0277,
+  "beat_player": false,
+  "margin": 0.0193,
+  "sd": 0.0119,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__092m12_Canada_Millar_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__092m12_Canada_Millar_anon_map.png"
+  },
+  "options": {
+    "D": 0.0141,
+    "C": 0.0126,
+    "B": 0.02,
+    "A": 0.0284,
+    "SHOOT": 0.0478
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at a moment deep in the attacking third, with the ball on the left side just outside the six-yard box area, but heavily congested.\n\n**Reading the map:**\n- The gold star is at roughly x=12, y=17, very close to goal (their goal is at x=0).\n- Immediately surrounding him: J (teammate) right next to him, plus multiple red defenders (F, L, K, I) clustered tightly.\n- Teammate C is at ~x=16, y=19 — just behind/beside, marked closely by L.\n- Teammate A is at ~x=12, y=34 — central, but ringed by reds H, G, E. Congested.\n- Teammate B is at ~x=11, y=27 — also in traffic with I and K nearby.\n- Teammate D is at ~x=19, y=45 — wide and higher, relatively open with no red immediately on him.\n\n**The situation:**\nThis is a very crowded goalmouth. A shot from the gold star's position is blocked — there's a wall of red bodies (F, L, K, I) directly between him and the goal, plus the keeper is set (seen yellow in the frames on the right post). Shooting into that mass is low percentage and likely blocked/cleared.\n\nThe congested passes (A, B, C) are all tightly marked and in the danger zone where a turnover leads to a quick counter, but they're right in front of goal.\n\n**D** is the free man — top of the box, no defender close, with time to pick a shot or a cutback into the swarm. But D is far from goal and the angle isn't better.\n\nGiven the chaos right in front of goal and the fact that the keeper and defenders are collapsed near the star, the highest-value option that doesn't get swallowed is a lay-off to an open teammate who can strike cleanly. C is closest and roughly in a shooting lane but is marked by L. B is central and slightly better positioned than the fully surrounded A.\n\nHonestly, the cleanest look here is **shooting** — the star is inches from goal, and even a scuffed effort in this scramble is dangerous, deflections included. But with that many bodies directly in the lane, a controlled pass to the unmarked D for a cleaner strike beats forcing it into legs.\n\nWeighing it: the blocked lane makes a shot too likely to be charged down. D is genuinely free.\n\nANSWER: D"
+}

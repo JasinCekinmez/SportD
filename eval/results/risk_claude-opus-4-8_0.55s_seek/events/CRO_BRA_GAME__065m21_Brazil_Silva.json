@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_BRA_GAME__065m21_Brazil_Silva",
+  "game": "CRO_BRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "65:21",
+  "answer": "D",
+  "astar": "C",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0143,
+  "V_optimal": 0.0419,
+  "V_chance": 0.0215,
+  "pct_of_optimal": 0.341,
+  "skill": -0.351,
+  "regret": 0.0276,
+  "human_regret": 0.0289,
+  "beat_player": true,
+  "margin": 0.0044,
+  "sd": 0.0136,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__065m21_Brazil_Silva_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__065m21_Brazil_Silva_anon_map.png"
+  },
+  "options": {
+    "E": 0.0072,
+    "D": 0.0143,
+    "C": 0.0419,
+    "B": 0.0375,
+    "A": 0.0239,
+    "SHOOT": 0.004
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me read the situation.\n\nThe gold star is on the ball around x=40, y=13, attacking right-to-left toward x=0. There's a cluster of red defenders (G, F, H) around the ball, plus I just behind/level and B, C are teammates near the congested left-central area.\n\n**Assessing options:**\n\n- **A** (x=23, y=0): Deep on the left touchline, ahead of the ball. Defenders F, G, H sit between star and A, so a direct pass risks interception. Wide and safe but low upside.\n- **B** (x=27, y=18): Central but heavily marked, with G and I nearby. Tight, high turnover risk.\n- **C** (x=28, y=23): Similar issue, congested zone.\n- **D** (x=29, y=0): On the touchline near the goal-line side, past the defensive line but the passing lane runs through/near H and F. Advanced position down the flank.\n- **E** (x=48, y=28): Behind the ball (deeper toward own half), a safe recycle — no penetration.\n\nThe defence is compressed centrally right around the star. Firing into B or C plays into the congestion. E is a backward pass — no upside.\n\n**A vs D** are the penetrating options into the space behind the defensive block, down the left channel. D is more advanced (nearer the byline) and there's more open grass in front of him after the pass — a runner attacking the left flank into space with defenders facing the wrong way. A is slightly more open lane-wise but less advanced.\n\nGiven the goal is to break lines, D offers the more penetrating ball into space behind the compressed defenders, opening up the left flank to attack. The lane past H is the risk, but A is similarly screened and less dangerous. I favour the more ambitious forward ball down the wing.\n\nANSWER: D"
+}

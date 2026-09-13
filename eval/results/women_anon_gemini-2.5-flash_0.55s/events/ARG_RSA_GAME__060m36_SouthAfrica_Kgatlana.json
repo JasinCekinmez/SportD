@@ -1,0 +1,42 @@
+{
+  "uid": "ARG_RSA_GAME__060m36_SouthAfrica_Kgatlana",
+  "game": "ARG_RSA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "60:36",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0462,
+  "V_optimal": 0.0817,
+  "V_chance": 0.0369,
+  "pct_of_optimal": 0.565,
+  "skill": 0.208,
+  "regret": 0.0355,
+  "human_regret": 0.0222,
+  "beat_player": false,
+  "margin": 0.0355,
+  "sd": 0.0281,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ARG_RSA_GAME__060m36_SouthAfrica_Kgatlana_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ARG_RSA_GAME__060m36_SouthAfrica_Kgatlana_masked.png",
+    "player_map": "eval/prepped_women/ARG_RSA_GAME__060m36_SouthAfrica_Kgatlana_anon_map.png"
+  },
+  "options": {
+    "C": 0.0105,
+    "B": 0.0092,
+    "A": 0.0462,
+    "SHOOT": 0.0817
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold Star / F) is in a very dangerous position, just inside the penalty area, about 10-12 meters from goal. However, two opponents (H and G) are immediately in front of them, blocking a direct shot on goal. Opponent E is also very close, likely having just been involved in the play.\n\nLooking at the available options:\n\n1.  **SHOOT:** While F is close to goal, the immediate presence of defenders H and G makes a shot very difficult to execute successfully. It's highly probable the shot would be blocked, potentially leading to the ball being given away cheaply. The goalkeeper (visible in the video, though not lettered on the map) also appears to be covering the near post area where F is located.\n\n2.  **PASS to B or C:** Both players B and C are much further from the goal, outside the penalty area. Passing to them would move the ball away from the immediate scoring threat and give the opposition time to regroup defensively. This would significantly reduce the chances of scoring \"soon.\"\n\n3.  **PASS to A:** Teammate A is in an extremely advantageous position, completely unmarked near the far post, inside the six-yard box. If the ball reaches A, it would likely be a simple tap-in or a very close-range shot into a relatively open net. The pass from F to A would be short, about 3-4 meters, and would need to be threaded through or around the immediate defenders (H and G). While the passing lane is tight, a quick and precise pass has a very high probability of leading to a goal, making it the highest value option.\n\nConsidering the goal of scoring soon without giving the ball away cheaply, a shot from F is likely to be blocked. Passing to B or C moves the ball away from the goal. The pass to A, despite being through a congested area, leads to a much higher percentage scoring opportunity if successful, surpassing the risk involved.\n\nANSWER: A"
+}

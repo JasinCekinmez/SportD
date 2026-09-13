@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_GER_GAME__064m26_Spain_Willemsen",
+  "game": "ESP_GER_GAME",
+  "stratum": "low_vaep",
+  "minute": "64:26",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1011,
+  "V_optimal": 0.1011,
+  "V_chance": 0.0437,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0558,
+  "sd": 0.0347,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__064m26_Spain_Willemsen/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ESP_GER_GAME__064m26_Spain_Willemsen_masked.png",
+    "player_map": "eval/prepped/ESP_GER_GAME__064m26_Spain_Willemsen_anon_map.png"
+  },
+  "options": {
+    "A": 0.0286,
+    "B": 0.0204,
+    "C": 0.0452,
+    "D": 0.023,
+    "SHOOT": 0.1011
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball is in a fantastic position - just outside/inside the box, central, with the goal directly ahead. Let me read the situation.\n\n**Position:** Gold star is at roughly x=88, y=29, just at the edge of the penalty area, central, attacking toward the goal on the right (x=105).\n\n**The defence:** There's a cluster of red defenders (E, G, F, I) between the star and the goal, plus H right in front. The goalkeeper is on his line. This is a congested area.\n\n**Teammates:**\n- A is wide/deep at x=83, y=34 - behind play, safe outlet.\n- B is high and wide at x=88, y=48 - a runner but marked by nearby traffic.\n- C is at x=92, y=35 - central, slightly ahead and to the right, but tightly surrounded by defenders (F, I, H nearby).\n- D is at x=97, y=42 - advanced, near the goal, but with defenders around.\n\n**Assessment:** The shooting lane is heavily congested with H directly in front and multiple red bodies blocking. A shot from here has bodies to get through - low percentage and could be blocked.\n\nC is central and slightly ahead but is smothered by defenders. D is nearest to goal but marked. Given the crowd of red shirts directly between the star and goal, a shot is likely blocked.\n\nHowever, looking at the final frame, the ball carrier has arrived at the top of the box with space to strike, and the defenders are scrambling/retreating rather than set. The greatest upside here is to shoot before the defence fully collapses - a first-time strike toward the far corner. But the traffic (H directly ahead) is a real block risk.\n\nThe best penetrating option: D is the most advanced teammate near the goal, but he's covered. C is available for a quick lay-off to open a cleaner shooting angle. Given the danger and that a shot is heavily blocked, but the instruction favours ambition and the payoff of a shot from the edge of the box in a World Cup goal chance is enormous - yet the block risk is very high with a body right in front.\n\nWeighing it: the star has a strike opportunity with the goal open beyond the scramble. Shooting from here, first-time, is the high-payoff ambitious action that breaks the game open.\n\nANSWER: SHOOT"
+}

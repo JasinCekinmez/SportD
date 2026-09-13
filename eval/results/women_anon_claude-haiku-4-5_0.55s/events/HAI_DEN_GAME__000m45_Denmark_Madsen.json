@@ -1,0 +1,53 @@
+{
+  "uid": "HAI_DEN_GAME__000m45_Denmark_Madsen",
+  "game": "HAI_DEN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "0:45",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": -0.0083,
+  "V_optimal": 0.0051,
+  "V_chance": -0.0136,
+  "pct_of_optimal": -1.627,
+  "skill": 0.283,
+  "regret": 0.0134,
+  "human_regret": 0.0134,
+  "beat_player": false,
+  "margin": 0.0134,
+  "sd": 0.0108,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__000m45_Denmark_Madsen/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__000m45_Denmark_Madsen/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__000m45_Denmark_Madsen/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__000m45_Denmark_Madsen/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__000m45_Denmark_Madsen/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__000m45_Denmark_Madsen/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__000m45_Denmark_Madsen/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__000m45_Denmark_Madsen/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__000m45_Denmark_Madsen_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__000m45_Denmark_Madsen_anon_map.png"
+  },
+  "options": {
+    "E": -0.0083,
+    "D": -0.0157,
+    "C": -0.0211,
+    "B": -0.0095,
+    "A": -0.032,
+    "SHOOT": 0.0051
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation systematically.\n\n**Reading the Defense and Space:**\n\nLooking at the player map, the blue team (attacking left, toward x=0) is organized with:\n- Player on ball (gold star) at approximately (40, 8)\n- Defenders are scattered across the midfield\n- The opposing team has a fairly compact defensive shape\n\n**Analyzing Each Passing Option:**\n\n**A (G on map)**: Located at approximately (30, 28). This is a deep midfield position, relatively central. The player would be moving somewhat backwards/laterally - not ideal progression.\n\n**B**: Located at approximately (25, 21). Similar issue - this is sideways/backwards movement, doesn't advance the attack effectively.\n\n**C**: Located at approximately (33, 53). This is an advanced position high up the field, well-positioned in attack. However, checking the sight lines and defensive cover, C appears relatively open but quite far from the ball.\n\n**D**: Located at approximately (45, 35). Positioned centrally and deeper. Not ideal for immediate penetration.\n\n**E**: Located at approximately (50, 10). This player is very close to the ball carrier and positioned slightly ahead. The space ahead of E toward goal (left side) appears relatively clear with manageable defensive pressure.\n\n**Shot Assessment:**\nFrom position (40, 8), this is quite far from goal (goal line at x=0). The angle is also poor - shooting from near the sideline with opponents between the ball and goal. This is a low-percentage attempt.\n\n**The Best Option:**\n\nE is the most dangerous option because:\n1. E is nearest to the ball and closest to goal\n2. E has space to receive and run forward immediately\n3. The defensive pressure in that corridor appears lighter than elsewhere\n4. This maintains momentum and poses an immediate threat\n5. E receiving here could drive forward toward goal rather than requiring another pass\n\nThe pass to C looks tempting (advanced position) but it's longer, slower to execute, and defenders like K and N are positioned to potentially intercept.\n\n**ANSWER: E**"
+}

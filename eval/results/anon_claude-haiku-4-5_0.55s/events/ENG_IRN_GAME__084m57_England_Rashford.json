@@ -1,0 +1,53 @@
+{
+  "uid": "ENG_IRN_GAME__084m57_England_Rashford",
+  "game": "ENG_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "84:57",
+  "answer": "C",
+  "astar": "D",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0281,
+  "V_optimal": 0.044,
+  "V_chance": 0.0293,
+  "pct_of_optimal": 0.639,
+  "skill": -0.083,
+  "regret": 0.0159,
+  "human_regret": 0.0159,
+  "beat_player": false,
+  "margin": 0.0107,
+  "sd": 0.0105,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_IRN_GAME__084m57_England_Rashford/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__084m57_England_Rashford/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__084m57_England_Rashford/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__084m57_England_Rashford/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__084m57_England_Rashford/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__084m57_England_Rashford/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__084m57_England_Rashford/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__084m57_England_Rashford/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__084m57_England_Rashford/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_IRN_GAME__084m57_England_Rashford_masked.png",
+    "player_map": "eval/prepped/ENG_IRN_GAME__084m57_England_Rashford_anon_map.png"
+  },
+  "options": {
+    "A": 0.0088,
+    "B": 0.0324,
+    "C": 0.0281,
+    "D": 0.044,
+    "SHOOT": 0.0333
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Defensive Shape & Positioning\n\nReading the map from my attacking position:\n- **I am the gold star** with the ball at approximately x=87, y=20 (right wing area, near the opponent's box)\n- **Opponent (Red) positioning:**\n  - I (opponent) at x=88, y=45 — highest up, marking space ahead\n  - E at x=88, y=35 — second line of defense\n  - F at x=82, y=22 — very close to me, tight marking\n  - Four other reds spread across the pitch providing coverage\n  \n- **My team (Blue) positioning:**\n  - **A** at x=65, y=49 — deep in midfield, far from goal\n  - **B** at x=92, y=33 — moving into the box, relatively advanced\n  - **C** at x=88, y=17 — making a run into the penalty area (lowest position, closest to goal line)\n  - **D** at x=95, y=35 — on the right side, but slightly deeper than B\n\n## Space & Opportunity Analysis\n\n**The key observation:** \n- C is making a dangerous run toward the penalty area (x=88, y=17). This is a classic far-post or cutback opportunity.\n- B is also advancing (x=92, y=33), providing another option in the box.\n- F is marking me tightly, but my positioning near the byline gives me a clear passing lane.\n\n**Shot consideration:**\n- Shooting from x=87, y=20 (near the corner of the box) with F immediately pressing would be low-percentage. The angle is tight, and my first touch would be critical with a defender so close.\n\n**Pass analysis:**\n- **C** is the standout option: furthest advanced, making a dangerous run into the box, and likely to have a clearer shooting opportunity than me.\n- **B** is secondary but viable.\n- **A** is too deep to be immediately threatening.\n- **D** offers no advantage over shooting.\n\n## Decision\n\nWith C making a penetrating run into the penalty area and F pressing me tightly, a pass to C either as a cutback or through-ball creates a higher-probability chance. C's position (y=17, deeper into the box) is more dangerous than my current shooting angle, and with the defender committed to me, the pass lane is clear.\n\nANSWER: C"
+}

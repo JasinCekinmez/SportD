@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_CAN_GAME__014m28_Canada_Laryea",
+  "game": "CRO_CAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "14:28",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0279,
+  "V_optimal": 0.036,
+  "V_chance": 0.019,
+  "pct_of_optimal": 0.775,
+  "skill": 0.522,
+  "regret": 0.0081,
+  "human_regret": 0.0235,
+  "beat_player": true,
+  "margin": 0.0081,
+  "sd": 0.0106,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__014m28_Canada_Laryea/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__014m28_Canada_Laryea_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__014m28_Canada_Laryea_anon_map.png"
+  },
+  "options": {
+    "D": 0.005,
+    "C": 0.0122,
+    "B": 0.0279,
+    "A": 0.0141,
+    "SHOOT": 0.036
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Situation Read\n\nThe on-ball player (gold star) is deep in the left side of the attacking half, roughly 15m from goal, with possession near the touchline. The team is attacking right-to-left toward the goal at x=0.\n\n## Defensive Shape\n\n- **Opponent I** is tight on the ball carrier, directly marking\n- **Opponent G, F, K** form a defensive cluster in the left-side box area (around 10-20m)\n- **Opponent M** is in the middle of the field at roughly 30m depth\n- The goalkeeper is visible in frame\n\n## Available Teammates\n\n- **A** (bottom left, ~12m): Well back, deep, not in advanced position\n- **B** (center-left, ~17m): Positioned centrally but appears to have defender coverage nearby\n- **C** (left-center, ~20m): In the box area but surrounded by defensive traffic (opponents F, K visible)\n- **D** (center-right, ~17m): Deeper, more central, less immediately threatening\n- **L** (marked on map): Appears to be in shooting/crossing distance but also marked\n\n## Key Observations\n\n1. **The box is congested** - defenders F, K, and others are packed tightly in the danger zone\n2. **Shooting option**: The ball carrier is ~15-18m out, at a tight angle on the left touchline. While a shot is geometrically possible, it's a poor-quality attempt with limited sight of goal and defenders between ball and target.\n3. **Pass quality**: \n   - **C** has the most advanced position but is tightly marked\n   - **B** offers a more central option with potential to create space or take a shot\n   - **A** is too deep\n   - **D** is in midfield depth, not dangerous\n\n## Decision\n\nFrom this congested left-side position, a shot is low-percentage—poor angle, tight space, defenders in the way. However, **B** offers the best passing option: he's centrally positioned in the attacking third where he can receive and either shoot or create. This maintains possession in the advanced zone with better shooting geometry than the current position.\n\nAlternatively, **C** is most advanced but faces immediate defensive pressure. **B** is the balance of advancement and safety.\n\nANSWER: B"
+}

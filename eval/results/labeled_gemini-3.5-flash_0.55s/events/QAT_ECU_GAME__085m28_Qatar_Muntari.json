@@ -1,0 +1,40 @@
+{
+  "uid": "QAT_ECU_GAME__085m28_Qatar_Muntari",
+  "game": "QAT_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "85:28",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 2,
+  "V_model": 0.0418,
+  "V_optimal": 0.0418,
+  "V_chance": 0.0229,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0378,
+  "sd": 0.0178,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/QAT_ECU_GAME__085m28_Qatar_Muntari_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/QAT_ECU_GAME/low_vaep/labeled_image/085m28_Qatar_Muntari.png",
+    "player_map": "annotation_videos/QAT_ECU_GAME/low_vaep/labeled_image/085m28_Qatar_Muntari.png"
+  },
+  "options": {
+    "A": 0.004,
+    "SHOOT": 0.0418
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To make the best decision in this situation:\n\n1. **Analyze the Space and Teammates:** Teammate **A** is running in support on the far right, but he is still outside the penalty area and shadowed by defender **B**. Trying to play a pass across the face of the goal to **A** from this angle is highly risky, as the oncoming goalkeeper **E** and defender **B** are well-positioned to cut it off.\n2. **Analyze the Defensive Pressure:** Defender **C** is chasing hard from behind and is about to make a tackle, while goalkeeper **E** is rushing out to narrow the angle. \n3. **The Best Option:** The attacker (gold dot) is inside the penalty box with a direct line of sight to the goal. A direct, quick **SHOOT** is the best option to catch the rushing goalkeeper off guard before defender **C** can intervene or block the attempt.\n\nANSWER: SHOOT"
+}

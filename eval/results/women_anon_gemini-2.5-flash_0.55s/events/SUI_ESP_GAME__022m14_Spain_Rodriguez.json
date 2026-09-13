@@ -1,0 +1,43 @@
+{
+  "uid": "SUI_ESP_GAME__022m14_Spain_Rodríguez",
+  "game": "SUI_ESP_GAME",
+  "stratum": "low_vaep",
+  "minute": "22:14",
+  "answer": "C",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0294,
+  "V_optimal": 0.0644,
+  "V_chance": 0.0385,
+  "pct_of_optimal": 0.457,
+  "skill": -0.351,
+  "regret": 0.035,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0066,
+  "sd": 0.0162,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/SUI_ESP_GAME__022m14_Spain_Rodriguez_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__022m14_Spain_Rodriguez_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__022m14_Spain_Rodríguez_anon_map.png"
+  },
+  "options": {
+    "D": 0.0168,
+    "C": 0.0294,
+    "B": 0.0414,
+    "A": 0.0578,
+    "SHOOT": 0.0471
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a congested area just outside the 18-yard box, slightly to the right of center. The team is attacking from right to left.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The path to goal is blocked by at least two red defenders (I and F) who are well-positioned. The distance to goal is moderate, and a shot from this position has a low probability of success and a high probability of being blocked, leading to a cheap turnover. This does not meet the criteria of \"scoring soon without giving the ball away cheaply.\"\n\n2.  **PASS to A:** Teammate A (blue circle) is tightly marked by opponent H (red circle). A pass to A would be into a very confined space, with immediate pressure from H. It's a high-risk pass with a strong chance of being intercepted or A being dispossessed immediately. This option is too risky for \"without giving the ball away cheaply.\"\n\n3.  **PASS to B:** Teammate B (blue circle) is inside the 18-yard box but is heavily marked by two opponents, F and I (red circles). There is almost no space for B to receive the ball and control it without being dispossessed. This pass is extremely high-risk and would almost certainly result in a cheap turnover.\n\n4.  **PASS to C:** Teammate C (blue circle) is positioned further back and to the right, outside the immediate congested area. While C is marked by opponent G (red circle), there is more space around C compared to A or B. A pass to C would effectively be a backward pass, pulling the ball out of the immediate danger zone. This pass is the safest option in terms of retaining possession and avoids a cheap turnover. While it doesn't create an immediate scoring opportunity, it allows the team to recycle possession, regroup, and potentially switch the point of attack to find a better opening. In a situation with a compact defense and no clear immediate scoring chance, maintaining possession is crucial for \"scoring soon\" in the long run, as it prevents losing the ball and having to defend. This option best balances the objective of \"scoring soon\" (by keeping the attack alive) and \"without giving the ball away cheaply.\"\n\nConsidering the tight marking and congestion in front of goal, the most responsible decision to maintain possession and build towards a scoring opportunity is to pass to C.\n\nANSWER: C"
+}

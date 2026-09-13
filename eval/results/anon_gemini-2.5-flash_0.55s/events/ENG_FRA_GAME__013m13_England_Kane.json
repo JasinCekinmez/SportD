@@ -1,0 +1,41 @@
+{
+  "uid": "ENG_FRA_GAME__013m13_England_Kane",
+  "game": "ENG_FRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "13:13",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0237,
+  "V_optimal": 0.0578,
+  "V_chance": 0.0328,
+  "pct_of_optimal": 0.41,
+  "skill": -0.364,
+  "regret": 0.0341,
+  "human_regret": 0.0277,
+  "beat_player": false,
+  "margin": 0.0341,
+  "sd": 0.0156,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_FRA_GAME__013m13_England_Kane_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_FRA_GAME__013m13_England_Kane_masked.png",
+    "player_map": "eval/prepped/ENG_FRA_GAME__013m13_England_Kane_anon_map.png"
+  },
+  "options": {
+    "A": 0.0237,
+    "B": 0.0169,
+    "SHOOT": 0.0578
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (H) is under immediate and intense pressure from defender G, who is sliding in. This makes a clean shot from H's position highly unlikely, as it would likely be blocked by G or saved by the goalkeeper I from a less-than-ideal angle.\n\nLet's evaluate the passing options:\n\n*   **Pass to B:** B is positioned extremely wide, almost on the byline, and is tightly marked by defender F. A pass to B would put him in an area with a virtually impossible shooting angle and no space to maneuver. This is a very low-percentage option.\n\n*   **Pass to A:** A is in a more central position within the penalty area, slightly behind H. Although A is marked by defender D, a quick, well-executed lay-off or back-pass from H could take defender G (who is pressing H) out of the play. If the pass is accurate and sharp, A could receive the ball with a better angle to the goal than H currently has, and potentially with a fraction more time before D fully closes him down. This could create a higher-percentage shooting opportunity for A or allow A to take a touch and set up another play. The central location of A makes this the most strategic option to generate a more threatening attack.\n\nGiven the immediate pressure on H making a shot difficult, and the poor position of B, the most effective action to create a scoring opportunity without cheaply giving the ball away is to pass to A.\n\nANSWER: A"
+}

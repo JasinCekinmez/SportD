@@ -1,0 +1,52 @@
+{
+  "uid": "URU_KOR_GAME__076m51_SouthKorea_Cho",
+  "game": "URU_KOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "76:51",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0031,
+  "V_optimal": 0.0422,
+  "V_chance": 0.0163,
+  "pct_of_optimal": 0.073,
+  "skill": -0.51,
+  "regret": 0.0391,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0244,
+  "sd": 0.0179,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/URU_KOR_GAME__076m51_SouthKorea_Cho/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__076m51_SouthKorea_Cho/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__076m51_SouthKorea_Cho/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__076m51_SouthKorea_Cho/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__076m51_SouthKorea_Cho/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__076m51_SouthKorea_Cho/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__076m51_SouthKorea_Cho/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__076m51_SouthKorea_Cho/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__076m51_SouthKorea_Cho/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/URU_KOR_GAME__076m51_SouthKorea_Cho_masked.png",
+    "player_map": "eval/prepped/URU_KOR_GAME__076m51_SouthKorea_Cho_anon_map.png"
+  },
+  "options": {
+    "C": 0.002,
+    "B": 0.0031,
+    "A": 0.0179,
+    "SHOOT": 0.0422
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the defensive shape:**\n\nFrom the player map, the blue team (on ball) is attacking left (toward x=0). The player on the ball (G) is in the left attacking third around x=35, y=35.\n\n**Opponent positioning:**\n- Red defenders are scattered across the left side\n- E, D, F are clustered near the ball carrier\n- H, I are deeper but still in left half\n- J, C are in the center/right area\n- Critically, there's no goalkeeper visible on this tactical view, but based on the broadcast frames, we're looking at an active attacking situation\n\n**Teammate positioning:**\n- **A** (x≈15, y≈20): Deep, withdrawn position - not in an advanced attacking role\n- **B** (x≈30, y≈43): High and wide on the left flank - relatively free of immediate pressure\n- **C** (x≈40, y≈15): Central, but deep and appears to be in a withdrawn/defensive position\n\n**Key observations from the run-up frames:**\nThe sequence shows the blue team has built an attack down the left side. The ball carrier (G) has space around him but is surrounded by red defenders (E, D, F are all within close proximity).\n\n**Space analysis:**\n- **Shooting**: From x=35, y=35, roughly 50+ meters from goal with defenders between the shooter and goal. Not a high-quality shot opportunity.\n- **Pass to A**: Backward pass to a deep position - loses attacking momentum\n- **Pass to B**: B is high and relatively unmarked on the left flank (around x=30, y=43). This is a forward/lateral pass that maintains width and attacking intent\n- **Pass to C**: C is deep and central - not an attacking pass\n\n**Decision:**\nB is clearly the most advanced free player, in a wide attacking position that preserves the team's attacking momentum and width. This gives the best chance to continue the attack with a player in a dangerous area.\n\nANSWER: B"
+}

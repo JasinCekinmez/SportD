@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_ENG_GAME__007m38_Spain_Dueñas",
+  "game": "ESP_ENG_GAME",
+  "stratum": "high_vaep",
+  "minute": "7:38",
+  "answer": "D",
+  "astar": "F",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 7,
+  "V_model": 0.0206,
+  "V_optimal": 0.1312,
+  "V_chance": 0.0321,
+  "pct_of_optimal": 0.157,
+  "skill": -0.116,
+  "regret": 0.1106,
+  "human_regret": 0.1147,
+  "beat_player": true,
+  "margin": 0.1091,
+  "sd": 0.0385,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_ENG_GAME__007m38_Spain_Duenas/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__007m38_Spain_Duenas/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__007m38_Spain_Duenas/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__007m38_Spain_Duenas/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__007m38_Spain_Duenas/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__007m38_Spain_Duenas/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_ENG_GAME__007m38_Spain_Duenas_masked.png",
+    "player_map": "eval/prepped_women/ESP_ENG_GAME__007m38_Spain_Dueñas_anon_map.png"
+  },
+  "options": {
+    "A": 0.017,
+    "B": 0.0159,
+    "C": 0.0221,
+    "D": 0.0206,
+    "E": 0.0137,
+    "F": 0.1312,
+    "SHOOT": 0.0043
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Looking at this situation, I need to assess the positioning, defensive shape, and passing options available.\n\n**READING THE SHAPE:**\n\nThe gold star player (G) is positioned centrally around x=60, y=42 with the ball. Red opponents H, I, C are tightly clustered around this area creating immediate pressure. The opponent's defense is well-organized and compressed in the central-attacking zone.\n\n**ANALYZING EACH PASSING OPTION:**\n\n- **A** (x=52, y=20): Deep and withdrawn - not useful for immediate attacking thrust\n- **B** (x=66, y=54): Making a run higher up, showing good movement intent but positioned at y=54, which is quite high\n- **C** (x=75, y=45): Closely marked by opponent I - too covered\n- **D** (x=72, y=31): This is the key option - unmarked in dangerous attacking space\n- **E** (x=70, y=62): Very high up, potentially vulnerable to being caught in an advanced position\n- **F** (x=90, y=36): Far from the ball, would require a longer pass\n\n**SHOOTING ASSESSMENT:**\n\nFrom x=60 with the ball, a shot would need to travel ~45 meters to reach the goal at x=105. The congested central area with tight marking creates a low probability of an effective shot. Any shot would likely be blocked or easily saved from this distance.\n\n**THE CLEAR CHOICE:**\n\n**D** is unmarked and positioned in the attacking half at approximately x=72, y=31 - perfectly placed in dangerous space between the opponent's defense and their goal. This is a natural progression of the attack that:\n1. Advances the team closer to goal (x goes from 60 to 72)\n2. Moves to an unmarked player\n3. Maintains possession with a higher probability pass\n4. Sets up immediate threat on goal\n\nThis is significantly better than attempting a speculative 45-meter shot or playing to covered/withdrawn alternatives.\n\nANSWER: D"
+}

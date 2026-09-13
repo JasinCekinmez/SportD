@@ -1,0 +1,52 @@
+{
+  "uid": "SUI_CMR_GAME__088m02_Switzerland_Xhaka",
+  "game": "SUI_CMR_GAME",
+  "stratum": "high_vaep",
+  "minute": "88:02",
+  "answer": "SHOOT",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0545,
+  "V_optimal": 0.0884,
+  "V_chance": 0.0521,
+  "pct_of_optimal": 0.617,
+  "skill": 0.067,
+  "regret": 0.0339,
+  "human_regret": 0.0339,
+  "beat_player": false,
+  "margin": 0.0339,
+  "sd": 0.0179,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__088m02_Switzerland_Xhaka_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__088m02_Switzerland_Xhaka_anon_map.png"
+  },
+  "options": {
+    "A": 0.037,
+    "B": 0.0463,
+    "C": 0.0342,
+    "D": 0.0884,
+    "SHOOT": 0.0545
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze the situation at the decision point.\n\n**The situation:**\n- The gold star player is in a central attacking position, around x=83, y=35, just outside/entering the penalty area.\n- He's attacking left to right toward the goal at x=105.\n- The goalkeeper (M) is off his line at around x=103.\n\n**Reading the defense:**\n- The star player is surrounded by red defenders: I is right next to him, L is just ahead-right, D (teammate) is behind-right and marked by L/K area.\n- H and B are behind (B is a teammate marked by H).\n- K, F, G, J form a cluster to the right and lower.\n- The defense is compact and collapsing on the ball carrier.\n\n**Teammate options:**\n- **A** (x=83, y=13) - wide left/lower, deep and isolated, far from goal with no immediate threat.\n- **B** (x=82, y=44) - tightly marked by H, behind the play.\n- **C** - not clearly visible/available.\n- **D** (x=89, y=33) - just ahead and to the right, closer to goal, but surrounded by defenders (L, I, K nearby). Very congested.\n\n**Shooting consideration:**\nThe star is around 20+ meters from goal, but immediately pressured by defender I right beside him and L ahead. A shot would likely be blocked or rushed. However, the goalkeeper is well off his line (x=103), and the star has a central position with a running lane opening in front of him (from the run-up frames, he's driving into space in the box).\n\nLooking at the final broadcast frame, the ball carrier has actually broken into space in the penalty area with the ball ahead of him and a relatively open path toward goal. The defenders are trailing/recovering rather than set. The keeper is advanced and exposed.\n\nGiven he's carried into a dangerous central position, the keeper is off his line, and passing options are all either marked (B, D) or negative/wide (A), taking the shot on while he has the lane and the keeper is exposed is the highest-value action before the collapsing defenders close him down.\n\nANSWER: SHOOT"
+}

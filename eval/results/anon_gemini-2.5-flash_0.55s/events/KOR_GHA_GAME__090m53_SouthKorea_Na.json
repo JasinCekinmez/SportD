@@ -1,0 +1,42 @@
+{
+  "uid": "KOR_GHA_GAME__090m53_SouthKorea_Na",
+  "game": "KOR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "90:53",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1119,
+  "V_optimal": 0.1119,
+  "V_chance": 0.0798,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0237,
+  "sd": 0.0256,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/KOR_GHA_GAME__090m53_SouthKorea_Na_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__090m53_SouthKorea_Na_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__090m53_SouthKorea_Na_anon_map.png"
+  },
+  "options": {
+    "A": 0.0432,
+    "B": 0.0882,
+    "C": 0.076,
+    "SHOOT": 0.1119
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is positioned centrally, just inside the penalty area, around the top of the D. This is a high-value shooting zone in football.\n\n**Analysis of SHOOT:**\n*   **Pros:** The player is in a direct line with the goal. A quick shot could exploit the momentary disorganization of the defense after the previous play (a deflection or block). Despite the many red players (F, G, H, I, J, K) between the gold star and the goal, a low shot, a shot aiming for a corner, or even a shot hoping for a deflection, offers the most immediate threat to score. The goalkeeper might be partially screened by the cluster of players.\n*   **Cons:** The area is extremely congested with defenders. The chance of the shot being blocked is high.\n\n**Analysis of PASS to A:**\n*   **Pros:** Teammate A is in a wider, less congested area on the left flank, slightly outside the box. A pass to A might retain possession and allow for a build-up from a different angle.\n*   **Cons:** Passing to A would move the ball away from the most dangerous central area. A is not in an immediate goal-scoring position and would likely need to dribble, cross, or make another pass, delaying the attack and giving the defense more time to regroup. The pass itself would need to navigate through some defensive players. This option reduces the immediate goal threat significantly.\n\n**Conclusion:**\nWhile the shot path is congested, the gold star player is in a prime goal-scoring position (centrally in the box). Taking a shot, even a low-percentage one, is the most direct and immediate way to score from this location. Passing to A would sacrifice the immediate goal threat for a less dangerous wide position, giving the opposition time to recover and consolidate their defense. Given the objective to \"score soon without giving the ball away cheaply,\" a quick shot is the best option to capitalize on the ball falling in such a dangerous central area.\n\nANSWER: SHOOT"
+}

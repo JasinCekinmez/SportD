@@ -1,0 +1,43 @@
+{
+  "uid": "USA_VIE_GAME__065m42_UnitedStates_Fox",
+  "game": "USA_VIE_GAME",
+  "stratum": "high_vaep",
+  "minute": "65:42",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.2101,
+  "V_optimal": 0.3964,
+  "V_chance": 0.317,
+  "pct_of_optimal": 0.53,
+  "skill": -1.347,
+  "regret": 0.1863,
+  "human_regret": 0.1863,
+  "beat_player": false,
+  "margin": 0.0119,
+  "sd": 0.0884,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-3.1-pro-preview",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/USA_VIE_GAME__065m42_UnitedStates_Fox_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/USA_VIE_GAME__065m42_UnitedStates_Fox_masked.png",
+    "player_map": "eval/prepped_women/USA_VIE_GAME__065m42_UnitedStates_Fox_anon_map.png"
+  },
+  "options": {
+    "A": 0.3846,
+    "B": 0.3964,
+    "C": 0.3816,
+    "D": 0.2124,
+    "SHOOT": 0.2101
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball is in a prime scoring position inside the penalty area, while the goalkeeper is caught out of position and scrambling back toward the net. This leaves a significant portion of the goal exposed. A direct shot is the most dangerous and optimal choice. Passing to A risks an interception due to the cluster of defenders nearby, and B or C are located further from the goal in less threatening areas. Taking the shot immediately exploits the disorganized defense and the out-of-position keeper.\n\nANSWER: SHOOT"
+}

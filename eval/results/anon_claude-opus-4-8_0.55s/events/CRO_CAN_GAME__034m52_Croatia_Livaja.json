@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_CAN_GAME__034m52_Croatia_Livaja",
+  "game": "CRO_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "34:52",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0412,
+  "V_optimal": 0.1458,
+  "V_chance": 0.0472,
+  "pct_of_optimal": 0.283,
+  "skill": -0.06,
+  "regret": 0.1046,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1045,
+  "sd": 0.0589,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__034m52_Croatia_Livaja_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__034m52_Croatia_Livaja_anon_map.png"
+  },
+  "options": {
+    "A": 0.0138,
+    "B": 0.0238,
+    "C": 0.0112,
+    "D": 0.0412,
+    "SHOOT": 0.1458
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation carefully.\n\n**Reading the situation:**\n\nThe gold star (on-ball player) is in a very advanced position, around x=95-98, y=25, near the edge of the penalty area on the right side. Looking at the final frame, this is a Croatia player carrying the ball into a dangerous zone with the goalkeeper visible.\n\n**Defensive shape:**\n- Red defenders G, F are close by (around x=90-93), plus H right next to the ball carrier and J deeper toward the goal (x=103, y=31).\n- The on-ball player is surrounded/pressured by H, and F/G are goal-side.\n\n**Available teammates:**\n- **A** (x=83, y=27) - trailing behind, deep, marked closely by E. Backward option.\n- **B** (x=89, y=14) - wide left/below, at the edge of the box but behind play.\n- **C** (x=89, y=45) - higher up but far to the other side, marked area.\n- **D** (x=89, y=37) - central, near penalty spot area, with F/G nearby.\n\n**Shot assessment:**\nFrom the final frame, the ball carrier is at a tight angle near the byline area, with defenders (H, and the covering red players) between him and goal. The goalkeeper is set on the near post. A shot from this tight angle with a defender right on him is low percentage.\n\n**Best decision:**\nLooking at the run-up frames, the ball carrier is driving toward goal but is being funneled to a tight angle. Teammate **D** is positioned centrally around the penalty spot - a cutback/pull-back to D would find space in a much higher-value shooting position, though F and G are near.\n\nHowever, the ball carrier is being closed by H and running into congestion. The cleanest, highest-value option is the pull-back to a central runner arriving in the \"danger zone.\" D is the most central and best-placed to receive a cutback and shoot.\n\nA shot from this acute angle with pressure is worse than laying it back to D arriving centrally.\n\nANSWER: D"
+}

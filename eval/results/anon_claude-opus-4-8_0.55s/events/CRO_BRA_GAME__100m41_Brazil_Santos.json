@@ -1,0 +1,51 @@
+{
+  "uid": "CRO_BRA_GAME__100m41_Brazil_Santos",
+  "game": "CRO_BRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "100:41",
+  "answer": "A",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1711,
+  "V_optimal": 0.1711,
+  "V_chance": 0.1186,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0061,
+  "beat_player": true,
+  "margin": 0.0061,
+  "sd": 0.0639,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__100m41_Brazil_Santos/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__100m41_Brazil_Santos/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__100m41_Brazil_Santos/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__100m41_Brazil_Santos/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__100m41_Brazil_Santos/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__100m41_Brazil_Santos/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__100m41_Brazil_Santos/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__100m41_Brazil_Santos/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__100m41_Brazil_Santos/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__100m41_Brazil_Santos_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__100m41_Brazil_Santos_anon_map.png"
+  },
+  "options": {
+    "B": 0.0196,
+    "A": 0.1711,
+    "SHOOT": 0.165
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment carefully.\n\n**Reading the situation:**\n- The gold star (ball carrier) is near the edge of the box, roughly at x=10, y=32, attacking right-to-left toward the goal at x=0.\n- The ball carrier is heavily surrounded by red opponents: C, D, E are all extremely close (within a few meters), with H, I, J also nearby. This is a very congested area.\n- Teammate A is at roughly (7, 38) - slightly ahead and to the side, but with opponent E and C nearby.\n- Teammate B is at roughly (14, 43) - right next to opponent H (they're essentially on top of each other).\n\n**Evaluating options:**\n\n*SHOOT:* The ball carrier is close to goal (x=10), but he's surrounded by defenders D, C, E immediately. A shot would almost certainly be blocked - there's no clear lane and no goalkeeper visible position that's exploitable. Too crowded.\n\n*PASS to B:* B is marked tightly by opponent H (they overlap on the map). Playing into B invites an immediate interception or a contested reception in traffic. Risky give-away.\n\n*PASS to A:* A is at (7, 38), closer to goal and to the left. A has opponents nearby (C, E) but is positioned in a slightly better pocket toward the byline/goal. A pass to A advances the ball into a more dangerous area and A is the least-covered of the two teammates given B is directly next to H.\n\n**Decision:**\nShooting from this crowded position gets blocked. B is tightly marked. A offers the best chance to keep possession and get closer to goal in a threatening position. It's the safest progressive option that keeps the attack alive without a cheap turnover.\n\nANSWER: A"
+}

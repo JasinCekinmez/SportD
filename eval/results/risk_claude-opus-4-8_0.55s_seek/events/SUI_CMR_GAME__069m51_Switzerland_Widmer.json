@@ -1,0 +1,52 @@
+{
+  "uid": "SUI_CMR_GAME__069m51_Switzerland_Widmer",
+  "game": "SUI_CMR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "69:51",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0176,
+  "V_optimal": 0.0482,
+  "V_chance": 0.028,
+  "pct_of_optimal": 0.365,
+  "skill": -0.518,
+  "regret": 0.0306,
+  "human_regret": 0.0075,
+  "beat_player": false,
+  "margin": 0.0075,
+  "sd": 0.0133,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__069m51_Switzerland_Widmer/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__069m51_Switzerland_Widmer_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__069m51_Switzerland_Widmer_anon_map.png"
+  },
+  "options": {
+    "A": 0.0181,
+    "B": 0.0156,
+    "C": 0.0176,
+    "D": 0.0407,
+    "SHOOT": 0.0482
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at the gold star player positioned near the byline at the right edge of the penalty area, having driven into a dangerous crossing position.\n\n**Reading the situation:**\n- The star is at roughly x=104, y=15 — deep in the box near the byline, on the right side.\n- The goalkeeper (visible in the broadcast) is at the near post area, having come off his line.\n- Teammate **C** is at x≈100, y≈36 — arriving at the far post, relatively open with only defenders trailing.\n- Teammate **D** is at x≈103, y≈26 — central in the box, but tightly surrounded by red defenders (L, M, J).\n- Teammate **B** is deeper at x≈93, y≈17 — behind play, no immediate threat.\n- Teammate **A** is at x≈90, y≈32 — top of the box, more of a recycling option.\n\n**The decision:**\nThe star is in a low crossing/cutback position. Shooting from this tight angle near the byline is very low percentage with the keeper covering the near post.\n\nThe greatest upside is a cutback or cross into the danger zone. Teammate **D** is central but heavily marked. Teammate **C** at the far post is the runner arriving into space — a ball across the face of goal to the far post pulls the ball away from the keeper and into a finishing position where C is arriving with defenders facing the wrong way.\n\nThe pull-back to the penalty spot area toward **A** is safer but lower value. The high-payoff ball here is the cross to the far-post runner, C, who can attack a ball the keeper cannot reach.\n\nGiven C's arriving run into space at the back post, that's the ambitious, high-value ball.\n\nANSWER: C"
+}

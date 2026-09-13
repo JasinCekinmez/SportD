@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_CRC_GAME__046m46_Spain_Fuentes",
+  "game": "ESP_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "46:46",
+  "answer": "E",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0178,
+  "V_optimal": 0.0495,
+  "V_chance": 0.0208,
+  "pct_of_optimal": 0.36,
+  "skill": -0.105,
+  "regret": 0.0317,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0155,
+  "sd": 0.0124,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_CRC_GAME__046m46_Spain_Fuentes/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__046m46_Spain_Fuentes/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__046m46_Spain_Fuentes/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__046m46_Spain_Fuentes/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__046m46_Spain_Fuentes/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__046m46_Spain_Fuentes/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__046m46_Spain_Fuentes/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__046m46_Spain_Fuentes/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_CRC_GAME__046m46_Spain_Fuentes_masked.png",
+    "player_map": "eval/prepped_women/ESP_CRC_GAME__046m46_Spain_Fuentes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0114,
+    "B": 0.0223,
+    "C": 0.034,
+    "D": 0.0128,
+    "E": 0.0178,
+    "SHOOT": 0.0266
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation carefully.\n\n**Reading the situation:**\nThe gold star player is on the ball at roughly (78, 47), driving forward on a counter-attack. This is clearly a fast break - the run-up frames show players sprinting toward the opponent's goal (right side).\n\n**The defensive shape:**\n- Red opponents (O) are clustered in a defensive block around x=85-92, defending their goal at x=105\n- The star has red F and H nearby, with a whole cluster ahead\n\n**Teammate options:**\n- **A** (68, 33): behind the play, a trailing/support option - safe but backward\n- **B** (87, 30): deep in traffic, surrounded by reds (J, M, E, L nearby) - crowded\n- **C** (82, 48): advanced, near red K and N - fairly close ahead but tightly marked\n- **D** (88, 11): wide right, deep, isolated but far from action\n- **E** (88, 22): advanced on the right flank, in the defensive cluster\n\n**Analysis:**\nThe star is driving into the final third with pace. A shot from (78, 47) is far too early - roughly 27+ meters out and at a poor angle with multiple defenders between me and goal. Not viable.\n\nLooking at the passing options, most teammates (B, E) are congested in the red block. C is advanced but marked by K/N. \n\n**D** at (88, 11) is interesting - wide and free on the right, but very deep and a long diagonal that could be cut out.\n\nThe best combination of advancement and space: The star is carrying with momentum, defenders are backpedaling. Teammate **C** is the most advanced central option, running into the box area. However, C is bracketed by K and N.\n\nGiven the star has space to keep driving and the pass to the crowded areas risks turnover, the sharpest through-ball goes to a runner attacking space. **E** on the right flank is advancing into the box channel with room down the right side, less central congestion.\n\nWeighing it: E is making a run into space on the right, offering a genuine goal threat behind the defensive line.\n\nANSWER: E"
+}

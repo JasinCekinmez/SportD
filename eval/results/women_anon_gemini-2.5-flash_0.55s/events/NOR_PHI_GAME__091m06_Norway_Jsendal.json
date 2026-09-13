@@ -1,0 +1,42 @@
+{
+  "uid": "NOR_PHI_GAME__091m06_Norway_Jøsendal",
+  "game": "NOR_PHI_GAME",
+  "stratum": "high_vaep",
+  "minute": "91:06",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0566,
+  "V_optimal": 0.0566,
+  "V_chance": 0.0336,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0365,
+  "beat_player": true,
+  "margin": 0.0181,
+  "sd": 0.0147,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/NOR_PHI_GAME__091m06_Norway_Jsendal_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/NOR_PHI_GAME__091m06_Norway_Jsendal_masked.png",
+    "player_map": "eval/prepped_women/NOR_PHI_GAME__091m06_Norway_Jøsendal_anon_map.png"
+  },
+  "options": {
+    "A": 0.0384,
+    "B": 0.0194,
+    "C": 0.02,
+    "SHOOT": 0.0566
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball, E, is in a promising position just inside the penalty area, slightly to the right of the goal. She has taken a touch and is facing the goal, preparing for her next action.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** E is centrally located enough to have a good angle on goal. While there are red defenders (F and I) closing her down, they are not yet directly blocking a shot, especially if she gets it off quickly. Getting a powerful, well-placed shot away could lead to a goal or a rebound opportunity. This is a high-reward, moderate-risk option given her proximity to goal.\n\n2.  **PASS to A:** Teammate A is positioned slightly ahead and to E's left, closer to the goal. However, A is tightly marked by J (red), who is goal-side, and D (red) is also in the vicinity. A pass to A would be difficult to execute without being intercepted and would put A under immediate pressure, likely preventing a clear shot or effective pass from A. This seems like a low-percentage pass that could easily be given away.\n\n3.  **PASS to B:** Teammate B is wider to the left, further up the pitch. This would require a longer, diagonal pass across the crowded penalty area. While B appears slightly less immediately marked than A or C, G (red) and J (red) are still positioned to close down. If B receives the ball, she would be at a wider angle to the goal, making a direct shot less ideal than E's current position. The longer pass also increases the chance of interception.\n\n4.  **PASS to C:** Teammate C is in a similar position to A but is even more tightly marked by G (red), who is practically on top of her. A pass to C would almost certainly lead to a turnover.\n\n**Conclusion:**\nE is in the best position to take a shot herself. The pass options to A or C are too risky due to tight marking, and passing to B moves the ball to a less threatening, wider position after a potentially difficult pass. A quick shot from E, despite the presence of defenders, offers the most direct and highest probability route to scoring at this moment.\n\nANSWER: SHOOT"
+}

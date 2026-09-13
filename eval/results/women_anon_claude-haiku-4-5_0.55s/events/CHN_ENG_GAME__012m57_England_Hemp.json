@@ -1,0 +1,50 @@
+{
+  "uid": "CHN_ENG_GAME__012m57_England_Hemp",
+  "game": "CHN_ENG_GAME",
+  "stratum": "low_vaep",
+  "minute": "12:57",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0789,
+  "V_optimal": 0.1717,
+  "V_chance": 0.0917,
+  "pct_of_optimal": 0.46,
+  "skill": -0.16,
+  "regret": 0.0928,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0928,
+  "sd": 0.063,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_ENG_GAME__012m57_England_Hemp/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__012m57_England_Hemp/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__012m57_England_Hemp/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__012m57_England_Hemp/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__012m57_England_Hemp/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__012m57_England_Hemp/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__012m57_England_Hemp/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__012m57_England_Hemp/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_ENG_GAME__012m57_England_Hemp_masked.png",
+    "player_map": "eval/prepped_women/CHN_ENG_GAME__012m57_England_Hemp_anon_map.png"
+  },
+  "options": {
+    "B": 0.0244,
+    "A": 0.0789,
+    "SHOOT": 0.1717
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Situation:**\n\nFrom the map, the on-ball player (gold star) is positioned on the left wing, approximately at x=16, y=35. The team is attacking right-to-left (toward x=0).\n\n**Opponent Shape:**\nThe red defenders (O) are clustered around the left side of the field in a compact defensive block:\n- E, C are relatively close to the ball\n- H, I, G, J form a tight group in the central/left area\n- F is slightly higher\n- The defense is well-organized and compressed\n\n**Available Teammates:**\n- **A** (x≈14, y≈44): Higher up the pitch, relatively unmarked, in a good advanced position\n- **B** (x≈16, y≈16): Lower on the pitch, appears to have some space but deeper\n\n**Space Analysis:**\n- A is in a dangerous attacking position, higher and slightly deeper than the current ball position\n- A appears to have a yard or two of space and is moving into an attacking area\n- B is deeper and further from goal\n- There is no clear shooting lane from the current position—the defense is tightly packed between the ball and goal\n\n**Quality Assessment:**\n\nA **pass to A** would:\n- Move the ball to a teammate in a more advanced, attacking position\n- Exploit the space A has relative to nearby defenders\n- Create a better shooting opportunity from a more dangerous area\n- Maintain attacking momentum with a higher-quality chance\n\nA **pass to B** would:\n- Move backward and laterally\n- Waste the current attacking opportunity\n- Not improve the attacking position significantly\n\nA **shot** from the current position would:\n- Face a congested defense with no clear sight line to goal\n- Be low-probability given the compact defensive shape\n- Waste possession when a better opportunity exists nearby\n\n**Conclusion:**\n\nThe most dangerous option is **A**. He's in an advanced, relatively unmarked position that offers a superior platform for either a shot or further creative play. The pass to A progresses the attack into a higher-value area with better shooting angles.\n\nANSWER: A"
+}

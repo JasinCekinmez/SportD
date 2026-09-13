@@ -1,0 +1,51 @@
+{
+  "uid": "ENG_IRN_GAME__089m01_England_Grealish",
+  "game": "ENG_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "89:01",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0576,
+  "V_optimal": 0.2777,
+  "V_chance": 0.1533,
+  "pct_of_optimal": 0.207,
+  "skill": -0.769,
+  "regret": 0.2201,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1531,
+  "sd": 0.0963,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_IRN_GAME__089m01_England_Grealish/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__089m01_England_Grealish/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__089m01_England_Grealish/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__089m01_England_Grealish/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__089m01_England_Grealish/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__089m01_England_Grealish/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__089m01_England_Grealish/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__089m01_England_Grealish/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__089m01_England_Grealish/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_IRN_GAME__089m01_England_Grealish_masked.png",
+    "player_map": "eval/prepped/ENG_IRN_GAME__089m01_England_Grealish_anon_map.png"
+  },
+  "options": {
+    "A": 0.1246,
+    "B": 0.0576,
+    "SHOOT": 0.2777
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Defense and Field Position:**\n\nFrom the player map, I can see:\n- The ball carrier (gold star) is at approximately x=90, y=35\n- This is the right wing area, relatively close to the opponent's goal (x=105)\n- The on-ball team is attacking left-to-right toward x=105\n\n**Identifying Available Teammates:**\n- **Player A**: positioned at approximately x=100, y=37 - very close to goal, high and slightly forward\n- **Player B**: positioned at approximately x=102, y=25 - also near the goal line, deeper/lower position\n\n**Analyzing Opponent Defense:**\n- **Opponent C**: x=88, y=43 - above the ball carrier\n- **Opponent I**: x=92, y=28 - between the ball carrier and player B\n- **Opponent D**: x=94, y=24 - near player B\n- **Opponent E**: x=98, y=35 - directly in line with player A, likely marking\n\n**Key Observations from the Run-Up Frames:**\nThe sequence shows the ball carrier moving into the right wing area with space ahead. The defenders are somewhat disorganized in this zone.\n\n**Evaluating Options:**\n\n1. **SHOOT**: From x=90, y=35, this is an awkward angle on the right wing. The shot would be from the side with limited goal mouth target. This is a low-percentage attempt.\n\n2. **PASS to A**: Player A is very close to goal (x=100, y=37), nearly level with the ball carrier and very close to the goal line. However, opponent E appears to be marking this space closely. The pass would be risky with E nearby.\n\n3. **PASS to B**: Player B is deeper (x=102, y=25) but appears to have some separation from opponents I and D. This player is in a better goalside position with more space to receive and finish.\n\n**Decision:**\nPlayer B offers the best balance - he's close enough to goal to create an immediate threat, appears to have more separation from immediate defensive pressure than A, and is in a position to either shoot or continue the attack with better geometry than a wing shot at this moment.\n\nANSWER: B"
+}

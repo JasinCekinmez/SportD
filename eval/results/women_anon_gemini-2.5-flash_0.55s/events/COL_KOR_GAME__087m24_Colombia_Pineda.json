@@ -1,0 +1,40 @@
+{
+  "uid": "COL_KOR_GAME__087m24_Colombia_Pineda",
+  "game": "COL_KOR_GAME",
+  "stratum": "high_vaep",
+  "minute": "87:24",
+  "answer": "SHOOT",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 2,
+  "V_model": 0.0271,
+  "V_optimal": 0.0935,
+  "V_chance": 0.0603,
+  "pct_of_optimal": 0.29,
+  "skill": -1.0,
+  "regret": 0.0664,
+  "human_regret": 0.0664,
+  "beat_player": false,
+  "margin": 0.0664,
+  "sd": 0.0313,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/COL_KOR_GAME__087m24_Colombia_Pineda_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/COL_KOR_GAME__087m24_Colombia_Pineda_masked.png",
+    "player_map": "eval/prepped_women/COL_KOR_GAME__087m24_Colombia_Pineda_anon_map.png"
+  },
+  "options": {
+    "A": 0.0935,
+    "SHOOT": 0.0271
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is positioned just outside the penalty area, slightly to the right of the center.\n\nLet's evaluate the options:\n\n**1. PASS to Teammate A:**\n*   **Teammate A's position:** A is very close to the goal, inside the 6-yard box, in a highly dangerous central position.\n*   **Defensive coverage on A:** However, Teammate A is extremely tightly marked by multiple opponents. Opponent C is directly between the player on the ball and A, effectively cutting off the passing lane. Opponents B and G are also very close to A.\n*   **Feasibility:** A pass to A would be incredibly difficult to thread through the defenders and has a very high chance of being intercepted. Even if it reached A, A would have very little time or space to get a shot off due to the immediate pressure from C, B, and G.\n\n**2. SHOOT:**\n*   **Player's position:** The player on the ball is in a decent shooting position, approximately 15-20 meters from the goal.\n*   **Defensive coverage:** Opponent D is close and could potentially block the shot. Opponent C is also nearby. However, the player on the ball still has some space to get the shot away, more so than A has to receive a pass and shoot.\n*   **Angle to goal:** The angle is reasonable, not perfectly central but definitely an on-target opportunity.\n*   **Opportunity:** Given the congestion around A, a direct shot offers a chance to score, force a save, or create a rebound.\n\n**Decision:**\nThe pass to Teammate A is extremely low-percentage due to the dense marking and an opponent directly in the passing lane. Forcing this pass would likely lead to a turnover. The shot, while facing potential blockers, has a more direct route and a higher probability of reaching the goal or at least testing the goalkeeper. It is the better option for attempting to score without giving the ball away cheaply.\n\nANSWER: SHOOT"
+}

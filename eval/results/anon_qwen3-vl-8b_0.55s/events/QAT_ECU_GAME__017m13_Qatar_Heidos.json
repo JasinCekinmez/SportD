@@ -1,0 +1,50 @@
+{
+  "uid": "QAT_ECU_GAME__017m13_Qatar_Heidos",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "17:13",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0053,
+  "V_optimal": 0.0318,
+  "V_chance": 0.0147,
+  "pct_of_optimal": 0.167,
+  "skill": -0.55,
+  "regret": 0.0265,
+  "human_regret": 0.0243,
+  "beat_player": false,
+  "margin": 0.0248,
+  "sd": 0.011,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__017m13_Qatar_Heidos/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__017m13_Qatar_Heidos/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__017m13_Qatar_Heidos/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__017m13_Qatar_Heidos/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__017m13_Qatar_Heidos/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__017m13_Qatar_Heidos/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__017m13_Qatar_Heidos/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__017m13_Qatar_Heidos/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__017m13_Qatar_Heidos_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__017m13_Qatar_Heidos_anon_map.png"
+  },
+  "options": {
+    "A": 0.007,
+    "B": 0.0053,
+    "SHOOT": 0.0318
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, labeled 'A') is in a very tight, high-pressure situation. He is in the final third, near the penalty area, with the goalkeeper and multiple defenders closing in. His immediate options are to shoot or pass to a teammate.\n\nLet's analyze the defensive shape. The opposition has a compact, organized block. The goalkeeper is positioned to cover the near post, and defenders are closing the angles. The space is extremely limited. A shot from this position is highly unlikely to beat the keeper, especially with defenders in close proximity. The shot is a high-risk, low-reward option that would likely result in a save or a clearance.\n\nNow, let's look at the passing options. The player can pass to teammate 'B', who is positioned wide on the left flank, and teammate 'A', who is centrally located just inside the penalty box. Both are in relatively good positions to receive the ball.\n\nPassing to 'B' (the wide player) is the best option. 'B' is in a wide, open area, away from the immediate pressure of the central defenders. He has the space to turn and deliver a cross into the box. This is a high-percentage chance to create a scoring opportunity, as it forces the defense to commit to a wide area, opening up space in the center for other teammates or for a potential run from 'A' himself.\n\nPassing to 'A' (the central teammate) is also viable, but less optimal. While 'A' is in a good position, he is still surrounded by defenders and is not in a clear shooting lane. A pass to 'A' might be intercepted or result in a turnover, as he is not in a position to immediately threaten the goal.\n\nTherefore, the best decision is to pass to 'B', who is in a more advantageous position to create a scoring opportunity.\n\nANSWER: B"
+}

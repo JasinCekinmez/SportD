@@ -1,0 +1,42 @@
+{
+  "uid": "POL_KSA_GAME__040m16_Poland_Lewandowski",
+  "game": "POL_KSA_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:16",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.018,
+  "V_optimal": 0.0493,
+  "V_chance": 0.0341,
+  "pct_of_optimal": 0.365,
+  "skill": -1.063,
+  "regret": 0.0313,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0128,
+  "sd": 0.0117,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POL_KSA_GAME__040m16_Poland_Lewandowski_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POL_KSA_GAME__040m16_Poland_Lewandowski_masked.png",
+    "player_map": "eval/prepped/POL_KSA_GAME__040m16_Poland_Lewandowski_anon_map.png"
+  },
+  "options": {
+    "A": 0.0327,
+    "B": 0.0365,
+    "C": 0.018,
+    "SHOOT": 0.0493
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Based on the positioning of the defenders and the goalkeeper rushing out to close down the angle on the ball-carrier, the player on the ball (Lewandowski) has a tight angle to shoot. A teammate (Zielinski, represented by **C**) is making a run into the center of the penalty box and is in a much better position to score with an open net if the ball is cut back to him. \n\nPassing to **C** is the highest-value option and represents the most decisive play to score.\n\nANSWER: C"
+}

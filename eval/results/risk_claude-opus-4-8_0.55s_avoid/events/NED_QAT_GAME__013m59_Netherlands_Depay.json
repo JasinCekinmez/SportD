@@ -1,0 +1,53 @@
+{
+  "uid": "NED_QAT_GAME__013m59_Netherlands_Depay",
+  "game": "NED_QAT_GAME",
+  "stratum": "low_vaep",
+  "minute": "13:59",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1392,
+  "V_optimal": 0.1392,
+  "V_chance": 0.0619,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0618,
+  "sd": 0.0497,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_QAT_GAME__013m59_Netherlands_Depay_masked.png",
+    "player_map": "eval/prepped/NED_QAT_GAME__013m59_Netherlands_Depay_anon_map.png"
+  },
+  "options": {
+    "A": 0.0095,
+    "B": 0.048,
+    "C": 0.0773,
+    "D": 0.0356,
+    "SHOOT": 0.1392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation in the box.\n\n**Reading the situation:**\n- The gold star player is in the penalty area, roughly 12-14 meters from goal, at a slight angle.\n- The final frame shows a corner/set-piece scenario where the ball is dropping/floated into a crowded box.\n- Looking at the player map, the star (on the ball) is surrounded by red opponents: H above, C right next to him, G/F/E to his left, J below-right.\n- The defense is densely packed around the ball.\n\n**Evaluating the options:**\n- **SHOOT:** The star is central and close to goal, but heavily surrounded. Looking at the final frames, the ball appears to be a header/volley situation in the box during a corner. There's a defender (C) right on him and the goalkeeper (L is the red near-goal) is positioned. A shot from here in traffic is contested but this is a golden position.\n- **PASS to A:** A isn't clearly visible on the map among the labeled options - risky.\n- **PASS to B:** B is deep, back near the top of the box (x~95, y~20), safe but backward and away from goal - kills the attack momentum.\n- **PASS to C:** C is a teammate right beside him but tightly marked area.\n- **PASS to D:** D is to the lower-right, also in the box near goal (x~97, y~30), a potential lay-off.\n\n**Decision:** This is clearly an attacking corner/cross moment inside the six-yard/penalty area. The star is centrally placed in a prime scoring position, roughly 12m out with the goal ahead. Despite defenders around, this is the moment where a first-time shot/header on a loose ball in the box is the highest-value action — these chances rarely come and passing sideways lets the defense reset. The upside of a shot from central box position justifies taking it.\n\nANSWER: SHOOT"
+}

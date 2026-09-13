@@ -1,0 +1,49 @@
+{
+  "uid": "WAL_IRN_GAME__069m15_Iran_Taremi",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "69:15",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0078,
+  "V_optimal": 0.0388,
+  "V_chance": 0.0171,
+  "pct_of_optimal": 0.201,
+  "skill": -0.431,
+  "regret": 0.031,
+  "human_regret": 0.0201,
+  "beat_player": false,
+  "margin": 0.0201,
+  "sd": 0.0107,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__069m15_Iran_Taremi/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__069m15_Iran_Taremi/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__069m15_Iran_Taremi/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__069m15_Iran_Taremi/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__069m15_Iran_Taremi/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__069m15_Iran_Taremi_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__069m15_Iran_Taremi_anon_map.png"
+  },
+  "options": {
+    "D": 0.0066,
+    "C": 0.0078,
+    "B": 0.0138,
+    "A": 0.0187,
+    "SHOOT": 0.0388
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Defensive Shape\nThe opponents have set a compact defensive block around the ball. Reading the map:\n- **E, F, H, I, J** form a tight cluster around the ball (x ≈ 15–20m, y ≈ 25–35m)\n- **K, D** are positioned deeper, covering the midfield\n- **C** is isolated on the right flank at around x ≈ 30m, y ≈ 20m\n\n## Available Passing Options\n\n**Player A:** Located around x ≈ 18m, y ≈ 30m – directly adjacent to the ball-carrier and tightly marked by multiple defenders (E, F, H). A pass here risks immediate turnover.\n\n**Player B:** Around x ≈ 23m, y ≈ 54m – unmarked in advanced space, but positioned very high and wide on the left flank, well away from the goal-scoring action.\n\n**Player C:** Around x ≈ 30m, y ≈ 21m – on the right flank, relatively isolated with only **K** nearby as a defender. This player has time and space to receive.\n\n**Player D:** Around x ≈ 35m, y ≈ 39m – in the midfield, covered by **K** and lacks clear progression toward goal.\n\n## Shot Assessment\nFrom x ≈ 18–20m and y ≈ 30–32m (near the left edge of the penalty area), a shot would be:\n- At a very tight angle to goal\n- Into a crowded box with multiple defenders blocking\n- Low-probability finish\n\n## Decision\n**Pass to C** is the optimal choice. C is:\n1. **Free of pressure** – enough space from **K** to receive safely\n2. **Moving up the pitch** – can progress toward goal on the right flank\n3. **In a dangerous attacking position** – creates a clearer passing lane into the box from the wing\n4. Creates a **higher-probability scoring opportunity** than either a blocked shot or a risky pass to A\n\nB is technically free but too far from play to contribute meaningfully to an immediate attack.\n\nANSWER: C"
+}

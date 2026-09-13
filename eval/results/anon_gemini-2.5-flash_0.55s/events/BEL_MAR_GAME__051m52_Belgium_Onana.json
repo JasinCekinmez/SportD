@@ -1,0 +1,43 @@
+{
+  "uid": "BEL_MAR_GAME__051m52_Belgium_Onana",
+  "game": "BEL_MAR_GAME",
+  "stratum": "low_vaep",
+  "minute": "51:52",
+  "answer": null,
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0178,
+  "V_optimal": 0.1394,
+  "V_chance": 0.0571,
+  "pct_of_optimal": 0.128,
+  "skill": -0.478,
+  "regret": 0.1216,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0788,
+  "sd": 0.0508,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_MAR_GAME__051m52_Belgium_Onana_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__051m52_Belgium_Onana_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__051m52_Belgium_Onana_anon_map.png"
+  },
+  "options": {
+    "A": 0.0607,
+    "B": 0.0193,
+    "D": 0.0483,
+    "G": 0.0178,
+    "SHOOT": 0.1394
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, D, G.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very congested area just inside the penalty box, roughly 10-12 meters from the goal. Several opposing defenders (J, O, N, M, K, P, Q, R) are tightly packed in front of him, forming a defensive wall. The video shows him receiving the ball after a header down, and he is immediately under pressure with little space to maneuver or get a clean shot away.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** A shot from this position is highly likely to be blocked by the numerous defenders directly in front of him. Given the immediate pressure and lack of clear space, it would be difficult to generate enough power and accuracy to beat the wall and the goalkeeper. A blocked shot would likely result in a turnover, a goal kick, or perhaps a corner if it deflects out, which constitutes giving the ball away cheaply. While it's an attempt to score soon, the probability is very low, and the risk of cheap possession loss is high.\n\n2.  **PASS to A:** Teammate A is positioned further out on the left side of the penalty area, around (85, 40). He appears to be relatively unmarked and has more space than the player on the ball. A pass to A would move the ball out of the immediate congestion. From this position, A could assess the situation, potentially deliver a cross into the box (where many teammates and opponents are still present), or look for another passing option to reset the attack from a wider angle. This option retains possession, avoids a cheap giveaway, and allows the team to continue building pressure, potentially creating a better scoring opportunity in the same attacking phase.\n\n3.  **PASS to B:** Teammate B is very close to the player on the ball and is marked by opponent I. Passing to B would keep the ball in a highly congested area and carries a significant risk of being intercepted or dispossessed.\n\n4.  **PASS to D or G:** Both D and G are positioned very far back and wide. A pass to either of them would be a complete reset of the attack, moving the ball away from any immediate scoring threat. This would not help the team score \"soon.\"\n\nConsidering the balance between scoring soon and not giving the ball away cheaply, a shot into a crowded defense is a low-percentage option that is likely to result in a cheap giveaway. Passing to A, however, retains possession, moves the ball to a teammate with more space, and allows the attacking phase to continue with a higher chance of creating a better scoring opportunity or at least maintaining pressure. This is the most responsible and constructive option.\n\nThe final answer is $\\boxed{A}$"
+}

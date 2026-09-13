@@ -1,0 +1,52 @@
+{
+  "uid": "SUI_CMR_GAME__014m38_Switzerland_Embolo",
+  "game": "SUI_CMR_GAME",
+  "stratum": "high_vaep",
+  "minute": "14:38",
+  "answer": "C",
+  "astar": "B",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0156,
+  "V_optimal": 0.0529,
+  "V_chance": 0.0284,
+  "pct_of_optimal": 0.295,
+  "skill": -0.521,
+  "regret": 0.0373,
+  "human_regret": 0.0337,
+  "beat_player": false,
+  "margin": 0.0137,
+  "sd": 0.0154,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__014m38_Switzerland_Embolo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__014m38_Switzerland_Embolo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__014m38_Switzerland_Embolo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__014m38_Switzerland_Embolo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__014m38_Switzerland_Embolo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__014m38_Switzerland_Embolo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__014m38_Switzerland_Embolo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__014m38_Switzerland_Embolo/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__014m38_Switzerland_Embolo_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__014m38_Switzerland_Embolo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0067,
+    "B": 0.0529,
+    "C": 0.0156,
+    "D": 0.0275,
+    "SHOOT": 0.0392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**READING THE SITUATION:**\n\nFrom the run-up frames, I can see:\n- The on-ball player (gold star, player M) is moving right with the ball in the right half of the pitch\n- The attacking team (blue) is spreading possession across the field\n- Defensive shape (red) is somewhat compact but not perfectly organized around the ball\n\n**FINAL FRAME ANALYSIS:**\n\nLooking at the player map:\n- **M (on ball)**: positioned at approximately (90, 20) - right side, relatively deep\n- **Defensive shape**: Multiple red opponents (I, H, G, E, K, L) are scattered across the right side and central areas\n- **Available teammates**:\n  - **A**: Central, around (60, 37) - midfielder position, relatively open\n  - **B**: Right side, around (85, 37) - closest to M, but in a deeper position\n  - **C**: Far advanced, around (90, 60) - highest up the pitch, very dangerous position\n  - **D**: Right side, around (90, 25) - extremely close to M, essentially marked\n\n**SHAPE ASSESSMENT:**\n\nThe opposing defense has:\n- K at (90, 42) - covering the right flank high up\n- L at (85, 32) - between M and the goal\n- I at (80, 25) - central-right presence\n- H and G in the center\n\n**EVALUATING THE OPTIONS:**\n\n1. **SHOOT**: From M's position (around 90, 20), shooting across the goal is risky - M is too wide and deep (about 15m from goal) with limited angle. The defensive density nearby makes a quality strike unlikely.\n\n2. **PASS to D**: D is nearby but appears to be in a similar wide, deep position. This is lateral and doesn't advance the attack effectively.\n\n3. **PASS to B**: B is also on the right side but only slightly more advanced. Limited progress.\n\n4. **PASS to A**: A is centrally positioned at around (60, 37) - but this is backward, losing territorial advantage.\n\n5. **PASS to C**: C is the most advanced player, approximately (90, 60), well up the pitch. This is a diagonal forward pass into dangerous territory where C has space ahead with fewer defenders in close proximity.\n\n**THE DECISION:**\n\nC is significantly higher up the pitch in a more advanced attacking position. A pass to C maintains momentum, provides the ball to a player in a dangerous attacking zone, and bypasses the immediate defensive pressure around M. C's positioning at (90, 60) suggests they have space to receive and create a scoring opportunity.\n\nANSWER: C"
+}

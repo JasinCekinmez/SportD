@@ -1,0 +1,53 @@
+{
+  "uid": "SEN_NED_GAME__064m40_Senegal_Dia",
+  "game": "SEN_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "64:40",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0304,
+  "V_optimal": 0.0546,
+  "V_chance": 0.0293,
+  "pct_of_optimal": 0.557,
+  "skill": 0.043,
+  "regret": 0.0242,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0242,
+  "sd": 0.0173,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/SEN_NED_GAME__064m40_Senegal_Dia_masked.png",
+    "player_map": "eval/prepped/SEN_NED_GAME__064m40_Senegal_Dia_anon_map.png"
+  },
+  "options": {
+    "A": 0.0158,
+    "B": 0.0165,
+    "C": 0.0304,
+    "SHOOT": 0.0546
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation carefully.\n\n**Reading the situation:**\nThe gold star player is on the ball deep inside the penalty box, very close to goal (around x=95, y=20). This is clearly an attacking move that's reached a dangerous position near the byline/edge of the six-yard area.\n\n**The defensive shape:**\n- Red defenders D, E, G are clustered centrally, marking the space in front of goal\n- Red I is deep near the goal line\n- The goalkeeper would be positioned near his goal (right side)\n\n**The attacking options:**\n- **A** is out wide/left at (83, 27), behind the play and outside the box - a safe recycling option, low value\n- **B** is deep at (89, 8) near the byline on the near side - a cutback option but far from the star\n- **C** is at (90, 41) at the top of the box, in space - a pullback/cutback candidate\n\n**Assessment:**\nThe star is in a very tight position surrounded by defenders (E and the cluster right beside him). Shooting from this tight angle deep in the box with defenders and keeper covering is low-percentage.\n\nLooking at the final frames, the ball carrier is near the edge of the six-yard box with the goal to his right. Player C is arriving centrally at the top of the box in space - a classic cutback situation. The cutback to C would give a shooting chance from the penalty spot area with defenders facing the wrong way. This is the highest-value ambitious option: it pulls the ball back into the danger zone for an incoming attacker with a clear sight of goal.\n\nThe cutback to C beats the safe ball to A and creates the best scoring chance.\n\nANSWER: C"
+}

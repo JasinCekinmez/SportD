@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_MAR_GAME_2__070m24_Croatia_Vlašić",
+  "game": "CRO_MAR_GAME_2",
+  "stratum": "low_vaep",
+  "minute": "70:24",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0065,
+  "V_optimal": 0.0352,
+  "V_chance": 0.0117,
+  "pct_of_optimal": 0.185,
+  "skill": -0.219,
+  "regret": 0.0287,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0258,
+  "sd": 0.014,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_MAR_GAME_2__070m24_Croatia_Vlasic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__070m24_Croatia_Vlasic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__070m24_Croatia_Vlasic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__070m24_Croatia_Vlasic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__070m24_Croatia_Vlasic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__070m24_Croatia_Vlasic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__070m24_Croatia_Vlasic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__070m24_Croatia_Vlasic/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_MAR_GAME_2__070m24_Croatia_Vlasic_masked.png",
+    "player_map": "eval/prepped/CRO_MAR_GAME_2__070m24_Croatia_Vlašić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0016,
+    "B": 0.0056,
+    "C": 0.0065,
+    "D": 0.0094,
+    "SHOOT": 0.0352
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**READING THE DEFENSE:**\n- The opponent (red) has a compact defensive shape in the box area\n- Player H (on the ball) is currently at approximately x=85, y=36, having received the ball in a relatively advanced position\n- The red defenders are clustered around the near-post area, with K and G particularly close to H\n\n**ASSESSING MY TEAMMATES:**\n- **A** (x≈68, y≈50): Positioned high and wide on the left, currently behind the play and not in an immediately dangerous position\n- **B** (x≈78, y≈46): Central, moderate distance back from the ball carrier\n- **C** (x≈88, y≈56): Very high and wide on the right, excellent attacking position but slightly ahead/level with the ball\n- **D** (x≈82, y≈44): Central, closer than B, in a supporting position\n- **J** (x≈80, y≈48): Also positioned high and central\n\n**ANALYZING SPACE:**\n- H is tightly marked by defenders K and G at close range\n- The box is congested with red defenders (E, G, K clustered)\n- **C** is in an extremely advanced position on the right wing, isolated from defenders, with space to operate\n- A shooting opportunity from H's current position is blocked by the congestion and close marking\n\n**THE CHOICE:**\nH is under pressure from immediate red defenders and lacks a clear shooting lane. The ball is on the right side of the field, and **C** is perfectly positioned in space high up the right wing—essentially free and in an attacking position that could create a better shooting opportunity or dangerous cross into the box.\n\n**Why not the alternatives:**\n- **SHOOT**: Too congested, H is tightly marked, low-probability chance\n- **A**: Too far back, not in dangerous attacking space\n- **B/D**: Backwards passes that slow momentum when a forward option exists\n\n**C** is the clear pass—he's free, advanced, and in space to create the next danger.\n\nANSWER: C"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "CRO_BRA_GAME__075m47_Brazil_Junior",
+  "game": "CRO_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "75:47",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0582,
+  "V_optimal": 0.1068,
+  "V_chance": 0.063,
+  "pct_of_optimal": 0.545,
+  "skill": -0.11,
+  "regret": 0.0486,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0486,
+  "sd": 0.035,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__075m47_Brazil_Junior_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__075m47_Brazil_Junior_anon_map.png"
+  },
+  "options": {
+    "B": 0.0241,
+    "A": 0.0582,
+    "SHOOT": 0.1068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment carefully.\n\n**Reading the situation:**\n\nThe gold star player is deep in the attacking third, very close to the opponent's goal (x ≈ 5, y ≈ 24), attacking right-to-left toward the goal at x=0. This is clearly the buildup to the famous Neymar goal vs Croatia.\n\n**The defensive shape:**\n- The player is surrounded by red opponents: C is right next to him, E is above, G and H are adjacent, and I, J are nearby. This is an extremely congested area.\n- The star player is essentially inside a swarm of defenders.\n\n**Available teammates:**\n- A (blue) is at roughly (11, 31) - just behind/beside the star, but surrounded by reds (E, F, B nearby).\n- B (blue) is at roughly (10, 36) - also in a crowded zone with F and E close.\n\n**Assessing the options:**\n\nFrom the final frame, the goalkeeper (green) is out and the goal is visible. The star player is very close to goal but tightly hemmed in by C and other defenders - a shot from this angle with bodies around would likely be blocked or is a very tight angle (he's near the byline area).\n\nLooking at the run-up sequence, this is a give-and-go situation. The star has just received/is dribbling into the box after combining. The classic play here is the quick one-two: playing it to a teammate who returns it, or slipping it to a supporting runner.\n\nA is the more central option, positioned to continue the move toward goal. B is wider and higher. Given the star is being closed by C immediately, a quick lay-off to A (who is central and can shoot/continue) keeps the move alive and works the ball into a better shooting position than the tight angle the star currently has.\n\nA shot right now from this cramped angle with defender C on him is too risky - likely blocked.\n\nBetween A and B: A is more centrally placed to receive and drive at goal, whereas B is deeper toward the touchline.\n\n**Decision:** The one-two/combination through A gives the best chance to unlock this packed box and create a cleaner finish.\n\nANSWER: A"
+}

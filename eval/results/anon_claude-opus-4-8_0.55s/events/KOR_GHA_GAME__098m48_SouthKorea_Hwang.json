@@ -1,0 +1,52 @@
+{
+  "uid": "KOR_GHA_GAME__098m48_SouthKorea_Hwang",
+  "game": "KOR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "98:48",
+  "answer": "A",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0126,
+  "V_optimal": 0.0616,
+  "V_chance": 0.0217,
+  "pct_of_optimal": 0.205,
+  "skill": -0.23,
+  "regret": 0.049,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.016,
+  "sd": 0.0206,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__098m48_SouthKorea_Hwang/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__098m48_SouthKorea_Hwang_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__098m48_SouthKorea_Hwang_anon_map.png"
+  },
+  "options": {
+    "A": 0.0126,
+    "B": 0.0456,
+    "C": 0.0207,
+    "SHOOT": 0.0081
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this situation carefully.\n\n**Reading the situation:**\n\nThe gold star player is on the right flank, deep in attacking territory (around x=82, y=5), near the byline area. He's being pressed hard - there are two red defenders (E and F) right on top of him, and defender D is cutting in from central.\n\n**Reading the run-up frames:**\n\nThis is a fast break. Player 15 (Korea) has driven down the right wing being chased by Ghana defenders. He's now reaching the edge of the box area near the byline, with defenders closing in tightly.\n\n**The teammates:**\n\n- **A** (x=80, y=32) - central, at the top of the box, in space\n- **B** (x=88, y=32) - closer to goal, right side of the box, but appears more advanced and possibly marked/covered\n- **C** - not clearly visible on the map\n\n**The defensive shape:**\n\nThe star is crowded by E and F immediately, with D covering the inside lane at y=21. The passing lane to B would have to travel across/through the area where D sits. B is more advanced and closer to the danger zone (x=88).\n\nA is free centrally at the top of the box with no red defender close to him - he's in a clean pocket of space. A pass to A gives a teammate time and space to shoot or pick a final pass.\n\n**Shooting?** From x=82, y=5, the angle to goal is extremely tight (near the byline), and the star is surrounded by two defenders. A shot here is very low percentage.\n\n**Decision:** The star is trapped by E and F. He needs to get out of pressure. B is dangerously close to goal but the lane is contested by D. A is the safest and most productive option - free in a central shooting/creating position.\n\nCutting the ball back to A is the classic high-value play from this byline position.\n\nANSWER: A"
+}

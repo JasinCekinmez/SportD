@@ -1,0 +1,43 @@
+{
+  "uid": "BEL_CAN_GAME__093m28_Belgium_Bruyne",
+  "game": "BEL_CAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "93:28",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0399,
+  "V_optimal": 0.068,
+  "V_chance": 0.0357,
+  "pct_of_optimal": 0.587,
+  "skill": 0.131,
+  "regret": 0.0281,
+  "human_regret": 0.0453,
+  "beat_player": true,
+  "margin": 0.028,
+  "sd": 0.0169,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_CAN_GAME__093m28_Belgium_Bruyne_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__093m28_Belgium_Bruyne_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__093m28_Belgium_Bruyne_anon_map.png"
+  },
+  "options": {
+    "A": 0.0182,
+    "B": 0.0219,
+    "C": 0.0304,
+    "D": 0.0399,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold Star / E) is under immediate pressure from opponent G, who is closing in rapidly. Opponent J is also nearby to E's left, and opponent K is positioned deeper, partially blocking the shooting lane to the goal.\n\nLet's analyze the options:\n\n1.  **SHOOT:** E is in a congested area and under intense pressure. A shot would be rushed and is highly likely to be blocked by G or K. The angle to goal is not ideal, and the probability of scoring is low. This would likely result in giving the ball away cheaply.\n\n2.  **PASS to A or B:** Both A and B are wide on the left and largely unmarked. However, a pass to either would be a long, diagonal pass, taking the ball away from the immediate goal threat and requiring the team to restart the attack from a wider, deeper position. While safer in terms of possession, it does not help the team \"score soon.\"\n\n3.  **PASS to C:** C is on the right side, outside the penalty box, and relatively open. This is a safer, shorter pass than to A or B, and it relieves immediate pressure on E. However, C is not in a direct scoring position, and the team would still need to progress the ball into a more dangerous area. It defers the scoring opportunity.\n\n4.  **PASS to D:** D is inside the penalty box, to the right of the goal, and in a very dangerous position. D is slightly ahead of opponent L, who is trying to cover. If D receives the ball cleanly, they will be very close to goal with a good angle to shoot, creating a high-quality scoring chance. The pass from E to D is a short, threaded pass that must go between opponent G (who is pressing E) and opponent K (who is deeper). This pass is risky and requires excellent precision and timing to avoid interception. However, if successful, it offers the highest immediate reward.\n\n**Decision Rationale:**\nGiven the objective \"score soon without giving the ball away cheaply,\" the pass to D presents the best balance of risk and reward for an immediate scoring opportunity.\n\n*   A shot from E is a low-percentage play and almost certainly leads to a turnover (giving the ball away cheaply).\n*   Passes to A, B, or C are safer for possession but significantly reduce the chance of scoring *soon* as they move the ball away from the critical area.\n*   The pass to D is high-risk due to the defensive density around E and the tight passing lane. However, if successfully executed, it puts a teammate in a prime position to score immediately. An elite player would attempt this pass, understanding that a blocked shot from their current position is also a \"cheap\" turnover with almost no upside, whereas the difficult pass to D has immense upside. The expected goal value of D receiving the ball in that position is far superior to E taking a contested shot.\n\nTherefore, despite the difficulty, the pass to D is the optimal choice to maximize the chance of scoring soon.\n\nANSWER: D"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "BRA_SRB_GAME__092m05_Brazil_Jesus",
+  "game": "BRA_SRB_GAME",
+  "stratum": "medium_vaep",
+  "minute": "92:05",
+  "answer": "C",
+  "astar": "B",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0338,
+  "V_optimal": 0.037,
+  "V_chance": 0.022,
+  "pct_of_optimal": 0.914,
+  "skill": 0.787,
+  "regret": 0.0032,
+  "human_regret": 0.0013,
+  "beat_player": false,
+  "margin": 0.0032,
+  "sd": 0.0132,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__092m05_Brazil_Jesus/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BRA_SRB_GAME__092m05_Brazil_Jesus_masked.png",
+    "player_map": "eval/prepped/BRA_SRB_GAME__092m05_Brazil_Jesus_anon_map.png"
+  },
+  "options": {
+    "A": 0.0078,
+    "B": 0.037,
+    "C": 0.0338,
+    "SHOOT": 0.0093
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the Defense & Space:**\n\nLooking at the player map:\n- The on-ball player (gold star, labeled \"G\") is positioned at approximately x=80, y=50\n- He's attacking left-to-right toward the goal at x=105\n- The opponent's goalkeeper is visible on the left side of the pitch\n\n**Analyzing Available Passing Options:**\n\n**Player A** (x≈70, y≈20): Deep and wide on the left flank. Far from goal, not in an advanced attacking position. A pass here moves backward/sideways.\n\n**Player B** (x≈80, y≈35): Central, slightly deeper than the ball carrier. In a moderate position but not particularly advanced or in space to create immediate danger.\n\n**Player C** (x≈90, y≈57): This is the key option. He's positioned ahead and to the right, very close to the opponent's goal area (near x=105). He appears to be free of immediate defensive pressure and is in an advanced, dangerous position near the goal line.\n\n**Defensive Shape:**\n\nThe red defenders (opponents) are:\n- Clustered around the central/right area (E, F, H, I, J, D, B positions)\n- Several defenders are already committed to marking or blocking\n- Player C appears to have space in front of him in the attacking third\n\n**The Decision:**\n\nFrom this moment, **Player C** is in the most advanced, dangerous position nearest to goal. A pass to C would put him in a scoring position with space to operate. \n\nA shot from G's current position (x=80, y=50) at this distance and angle is unlikely to be more effective than putting the ball to a teammate in a better attacking position closer to goal.\n\n**ANSWER: C**"
+}

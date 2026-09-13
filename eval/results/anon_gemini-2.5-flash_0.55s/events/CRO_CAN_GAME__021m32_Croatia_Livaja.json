@@ -1,0 +1,43 @@
+{
+  "uid": "CRO_CAN_GAME__021m32_Croatia_Livaja",
+  "game": "CRO_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "21:32",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1773,
+  "V_optimal": 0.1773,
+  "V_chance": 0.0617,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1374,
+  "sd": 0.0684,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_CAN_GAME__021m32_Croatia_Livaja_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__021m32_Croatia_Livaja_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__021m32_Croatia_Livaja_anon_map.png"
+  },
+  "options": {
+    "A": 0.0398,
+    "B": 0.0329,
+    "C": 0.0382,
+    "D": 0.0205,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (H) is in an incredibly dangerous position, practically on the goal line inside the six-yard box. While there are two defenders (F and G) close by, H has the ball under control and is facing the goal.\n\nLet's evaluate the options:\n\n*   **SHOOT:** From this range and angle, a quick shot is the most direct and highest-percentage option. The goalkeeper has little time to react to a shot from such close proximity. Even with defenders rushing, a well-placed, powerful, or quick flick can beat them and the keeper. H is literally within a few yards of the goal.\n*   **PASS to A or B:** Both A and B are well outside the penalty area and wide. Passing to them would mean moving the ball away from a prime scoring position and would require a completely new attack, drastically reducing the chance of scoring *soon*.\n*   **PASS to C:** C is slightly behind and more central than H, but also under pressure from F and G, who are closing down. A pass to C would not put C in a significantly better position than H, and might even be harder for C to convert, as H is already facing the goal.\n*   **PASS to D:** D is at the far post, but very wide and also marked by at least one defender (E or L). The angle for D to score would be extremely tight, and the pass across the goalmouth risks interception or going out of bounds. H's current position offers a better angle and closer proximity than D's.\n\nConsidering the immediate goal threat, H's current position is superior to any passing option. The best choice is to capitalize on being so close to the goal.\n\nANSWER: SHOOT"
+}

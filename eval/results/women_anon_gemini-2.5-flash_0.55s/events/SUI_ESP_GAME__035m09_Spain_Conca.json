@@ -1,0 +1,43 @@
+{
+  "uid": "SUI_ESP_GAME__035m09_Spain_Conca",
+  "game": "SUI_ESP_GAME",
+  "stratum": "medium_vaep",
+  "minute": "35:09",
+  "answer": null,
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0675,
+  "V_optimal": 0.1944,
+  "V_chance": 0.1457,
+  "pct_of_optimal": 0.347,
+  "skill": -1.607,
+  "regret": 0.1269,
+  "human_regret": 0.0056,
+  "beat_player": false,
+  "margin": 0.0056,
+  "sd": 0.0521,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/SUI_ESP_GAME__035m09_Spain_Conca_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__035m09_Spain_Conca_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__035m09_Spain_Conca_anon_map.png"
+  },
+  "options": {
+    "D": 0.0926,
+    "C": 0.1853,
+    "B": 0.1944,
+    "A": 0.0675,
+    "SHOOT": 0.1888
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is currently in a crowded area, surrounded by four opponents (F, G, I, K) who are closing down rapidly. A direct shot from this position is highly likely to be blocked by one of these defenders, risking a cheap turnover.\n\nLet's consider the passing options:\n*   **Pass to A:** Player A is far wide on the left wing, behind the current play. A pass here would take the momentum out of the attack and does not lead to a scoring opportunity soon.\n*   **Pass to B:** Player B is inside the box but is marked by opponent J. The passing lane to B is also heavily congested by several red players, making an accurate and safe pass difficult and prone to interception.\n*   **Pass to C:** Player C is also inside the box, marked by opponents J and K, and potentially H. Similar to B, the passing lane is blocked by multiple defenders, making it a high-risk pass with a low chance of leading to a goal.\n\nNow, consider **Pass to D:**\nPlayer D is positioned outside the penalty area on the right side. Crucially, D is completely unmarked and has significant space around them. A pass to D would move the ball out of the immediate congestion and allow the team to retain possession safely. From this position, D can either drive towards the goal, attempt a cross into the box (where other teammates might run into space), or look for a pull-back pass to a more central attacker. While D is not in an immediate shooting position, this pass is the best option for maintaining possession and creating a more favorable, higher-percentage scoring opportunity soon, rather than forcing a low-percentage shot or a pass into traffic. This decision prioritizes safe possession and intelligent build-up over a desperate attempt.\n\n**Why SHOOT is not the best option:**\nThe player on the ball is too tightly marked by four defenders (F, G, I, K). Any shot would likely be blocked, leading to a turnover and negating the attacking momentum.\n\nTherefore, the best option is to pass to the unmarked player D, who has space to create a new attacking phase.\n\nThe final answer is $\\boxed{D}$"
+}

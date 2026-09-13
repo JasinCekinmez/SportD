@@ -1,0 +1,52 @@
+{
+  "uid": "POL_KSA_GAME__086m25_SaudiArabia_Al-Obood",
+  "game": "POL_KSA_GAME",
+  "stratum": "low_vaep",
+  "minute": "86:25",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0381,
+  "V_optimal": 0.0869,
+  "V_chance": 0.0545,
+  "pct_of_optimal": 0.438,
+  "skill": -0.508,
+  "regret": 0.0488,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0483,
+  "sd": 0.0243,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood_masked.png",
+    "player_map": "eval/prepped/POL_KSA_GAME__086m25_SaudiArabia_Al-Obood_anon_map.png"
+  },
+  "options": {
+    "B": 0.0381,
+    "A": 0.0386,
+    "SHOOT": 0.0869
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the moment:**\n\nFrom the map, the blue team (attacking left, toward x=0) has the ball with the gold star player. The relevant teammates are:\n- **A**: Deep, relatively close to the ball carrier, around (10, 28)\n- **B**: Much deeper and higher up the field, around (15, 51)\n\nThe red defenders are clustered around positions (10-15, 30-43) in tight formation.\n\n**Defensive shape analysis:**\n\nThe opponents have a compact defensive block in the left third of the field. Multiple red defenders (G, S, E, H, A, F based on the map labels) are tightly grouped around the ball carrier's immediate area, creating a pressing trap.\n\n**Space assessment:**\n\n1. **Immediate space**: Heavily congested. The ball carrier is surrounded by defenders in a tight cluster.\n\n2. **Pass to A**: A is very close but also appears to be in the same congested zone with defenders immediately around. This would be a short pass into a crowded area—high risk of interception.\n\n3. **Pass to B**: B is significantly deeper (about 20 meters back toward their own goal) and higher up the field. The pass would be long and backward/sideways, moving away from the goal. B would then need to turn and advance, losing momentum and initiative. Additionally, B appears to have some space but the pass itself is risky over that distance with defenders pressing.\n\n4. **Shoot**: The ball carrier appears to be 40+ meters from goal in a congested area with multiple defenders nearby. A shot from this distance with defenders closing in would be wild and low-probability.\n\n**Decision:**\n\nThis is a difficult situation—the team is being pressed high and in tight space. However, **Pass to B** is the best option because:\n- B has the most separation from the immediate defensive press\n- B can receive the ball with time to assess options or create space\n- It breaks the pressing trap by moving the ball away from the congestion\n- While backward, it maintains possession and resets the attack from a less congested area\n\nA shot is too speculative. Pass to A risks losing the ball in the congestion immediately.\n\nANSWER: B"
+}

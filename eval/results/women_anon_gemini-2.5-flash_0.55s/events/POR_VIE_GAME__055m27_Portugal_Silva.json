@@ -1,0 +1,43 @@
+{
+  "uid": "POR_VIE_GAME__055m27_Portugal_Silva",
+  "game": "POR_VIE_GAME",
+  "stratum": "high_vaep",
+  "minute": "55:27",
+  "answer": "A",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0736,
+  "V_optimal": 0.1046,
+  "V_chance": 0.0536,
+  "pct_of_optimal": 0.704,
+  "skill": 0.393,
+  "regret": 0.031,
+  "human_regret": 0.0682,
+  "beat_player": true,
+  "margin": 0.031,
+  "sd": 0.0289,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/POR_VIE_GAME__055m27_Portugal_Silva_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/POR_VIE_GAME__055m27_Portugal_Silva_masked.png",
+    "player_map": "eval/prepped_women/POR_VIE_GAME__055m27_Portugal_Silva_anon_map.png"
+  },
+  "options": {
+    "A": 0.0736,
+    "B": 0.028,
+    "C": 0.0252,
+    "D": 0.1046,
+    "SHOOT": 0.0364
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (H) is in a central position just outside the penalty box, but he has an opponent (K) directly in front of him, making a shot on goal highly likely to be blocked.\n\nLet's evaluate the passing options:\n\n*   **Pass to A:** Teammate A is also in a central position, slightly to the left and behind H. Crucially, defender J is behind A, meaning A could receive the ball with a bit of space, potentially turn, and get a clearer shot on goal than H, or look for further combination play. This is a relatively short and safe pass.\n*   **Pass to C:** Teammate C is deep inside the box on the left, but he is very tightly marked by opponent I. A pass to C would be long, through traffic, and highly risky, with a strong chance of interception. Even if it reaches C, his options would be limited due to the close marking. This is likely to give the ball away cheaply.\n*   **Pass to D:** Teammate D is wide on the right, outside the box. While D has some space to operate, and a pass would open up the pitch, it moves the ball away from the central danger zone. D would then need to dribble into the box or deliver a cross, which might take more time and is not guaranteed to lead to a goal *soon*. Defender G is also tracking D.\n*   **Shoot:** A shot from H's current position is likely to be blocked by K, who is positioned directly in the shooting lane. This would be a low-percentage shot.\n\nConsidering the options, the pass to **A** appears to be the best choice. A is in a dangerous central area, has a defender behind him rather than directly in front, and could quickly turn and shoot or advance the play without high risk of losing possession. This pass maintains the central threat and creates a better immediate scoring opportunity than H shooting or passing to the tightly marked C or the wider D.\n\nANSWER: A"
+}

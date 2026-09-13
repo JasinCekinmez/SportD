@@ -1,0 +1,53 @@
+{
+  "uid": "POR_USA_GAME__026m28_UnitedStates_Biyendolo",
+  "game": "POR_USA_GAME",
+  "stratum": "low_vaep",
+  "minute": "26:28",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 6,
+  "V_model": 0.403,
+  "V_optimal": 0.403,
+  "V_chance": 0.1115,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.2841,
+  "sd": 0.1618,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_USA_GAME__026m28_UnitedStates_Biyendolo/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__026m28_UnitedStates_Biyendolo/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__026m28_UnitedStates_Biyendolo/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__026m28_UnitedStates_Biyendolo/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__026m28_UnitedStates_Biyendolo/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__026m28_UnitedStates_Biyendolo/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__026m28_UnitedStates_Biyendolo/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__026m28_UnitedStates_Biyendolo/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__026m28_UnitedStates_Biyendolo_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__026m28_UnitedStates_Biyendolo_anon_map.png"
+  },
+  "options": {
+    "E": 0.0057,
+    "D": 0.0195,
+    "C": 0.0439,
+    "B": 0.1189,
+    "A": 0.0778,
+    "SHOOT": 0.403
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation in the opponent's penalty area.\n\n**Reading the situation:**\nThe gold star player is in the six-yard box area, extremely close to goal (around x=4, y=31). This is a chaotic goalmouth scramble following what appears to be a cross or cutback. The final frames show the ball in the six-yard box with multiple bodies clustered around the goal.\n\n**The defensive shape:**\n- The star is surrounded by defenders (F, G, H are red opponents right on top of the star)\n- The goalkeeper is in the frame\n- Red defenders J, L are also very close\n- Teammate A is at the goal line (x≈0, y≈29) - essentially on top of the goal but tightly marked\n- B is behind/beside (x≈6, y≈35)\n- C is trailing (x≈9, y≈22)\n- D is at the edge (x≈16, y≈25)\n- E is deep and wide (x≈28, y≈13)\n\n**Evaluating options:**\nThe star is right in front of goal, roughly 4-5 meters out. In a goalmouth scramble this close to goal with the ball at your feet, hesitation is fatal - defenders (F, G, H) are converging immediately and will block any pass or clear the ball.\n\n- Passing to A (on the line but marked) risks interception and A has a terrible angle.\n- B, C, D, E are all further from goal and passing backwards/sideways wastes a golden position.\n- Any pass in this congested six-yard box is likely to be blocked by the surrounding red defenders.\n\nFrom point-blank range with the goalkeeper committed and a swarm of defenders about to smother the ball, the highest-value action is to get a shot away immediately before the defenders close down. This is exactly the moment a striker should force the ball toward goal.\n\n**Conclusion:** With the ball at his feet inside the six-yard box and defenders closing in, shooting immediately beats any pass - there's no better opportunity than a point-blank strike.\n\nANSWER: SHOOT"
+}

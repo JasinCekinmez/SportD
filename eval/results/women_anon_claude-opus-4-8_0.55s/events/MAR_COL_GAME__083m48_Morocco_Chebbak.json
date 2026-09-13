@@ -1,0 +1,52 @@
+{
+  "uid": "MAR_COL_GAME__083m48_Morocco_Chebbak",
+  "game": "MAR_COL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "83:48",
+  "answer": "C",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0599,
+  "V_optimal": 0.0599,
+  "V_chance": 0.0442,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.016,
+  "beat_player": true,
+  "margin": 0.0063,
+  "sd": 0.0145,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/MAR_COL_GAME__083m48_Morocco_Chebbak/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__083m48_Morocco_Chebbak/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__083m48_Morocco_Chebbak/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__083m48_Morocco_Chebbak/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__083m48_Morocco_Chebbak/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__083m48_Morocco_Chebbak/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__083m48_Morocco_Chebbak/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__083m48_Morocco_Chebbak/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__083m48_Morocco_Chebbak_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__083m48_Morocco_Chebbak_anon_map.png"
+  },
+  "options": {
+    "A": 0.0142,
+    "B": 0.0493,
+    "C": 0.0599,
+    "D": 0.0536,
+    "SHOOT": 0.0439
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this moment carefully.\n\n**Reading the situation:**\nThe gold star player (T) is on the ball around x=83, y=38, having driven forward down the left-central channel. They're attacking left to right toward the goal at x=105.\n\n**Reading the defense:**\n- The opponents (red) have a crowd of players around the box: FG (right next to the ball at ~88,40), H (86,35), I (89,54), E (86,46), J (95,38).\n- The star is being pressed closely by FG, and the defensive block is dense between the ball and goal.\n\n**Reading teammates:**\n- A: far back at (79,61), out on the flank, not an attacking option.\n- B: at (76,29), slightly behind and to the right, in a decent pocket but marked loosely.\n- C: at (90,30), this is the key runner - advanced, near the box edge, closer to goal and on the right side where there appears to be space behind J/H.\n- D: at (89,45), advanced but flanked by red I and E - fairly congested.\n\n**Evaluating:**\n- SHOOT: The star is ~22m from goal with FG immediately closing and a wall of defenders between. Low-percentage, likely blocked.\n- Pass to D: crowded by two defenders (I and E), risky.\n- Pass to A: backward, kills momentum.\n- Pass to B: safe but backward/lateral, doesn't advance.\n- Pass to C: C is the most advanced teammate at (90,30), positioned near the box on the right. From the run-up frames, C is making a forward run into space wide of the congested central block. A pass to C slides into the more open right channel and gets a teammate closer to goal in a shooting/cutback position.\n\nThe central area is too congested to shoot or force play through D. C offers a penetrating option into space on the right with a runner facing goal.\n\nANSWER: C"
+}

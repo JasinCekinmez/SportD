@@ -1,0 +1,52 @@
+{
+  "uid": "SUI_CMR_GAME__088m02_Switzerland_Xhaka",
+  "game": "SUI_CMR_GAME",
+  "stratum": "high_vaep",
+  "minute": "88:02",
+  "answer": "D",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0884,
+  "V_optimal": 0.0884,
+  "V_chance": 0.0521,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0339,
+  "beat_player": true,
+  "margin": 0.0339,
+  "sd": 0.0179,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__088m02_Switzerland_Xhaka_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__088m02_Switzerland_Xhaka_anon_map.png"
+  },
+  "options": {
+    "A": 0.037,
+    "B": 0.0463,
+    "C": 0.0342,
+    "D": 0.0884,
+    "SHOOT": 0.0545
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation carefully.\n\n**Reading the situation:**\n- The gold star player is on the ball at roughly x=83, y=35, just outside the penalty area, attacking left to right toward goal.\n- He's surrounded by red opponents: I (right on him), L (just ahead), and others clustered nearby (H, E, K).\n- The goalkeeper (M) is at x=105, y=36.\n\n**Teammates available:**\n- A: deep at x=83, y=13 (wide, no immediate danger)\n- B: at x=82, y=44 (behind/level, covered by H)\n- C: not clearly visible/available\n- D: at x=88, y=33 — this is the key one. D is ahead of the ball carrier, closer to goal, positioned inside the box between defenders.\n\n**Analysis:**\nThe ball carrier is heavily pressured with I right beside him and L in front. Shooting from here with defenders directly blocking the lane is low-percentage — bodies in the way.\n\nTeammate D is the most advanced option, sitting at x=88 inside the penalty area, ahead of the ball and closer to the goal. Although red defenders K and L are nearby, D is positioned in a genuine goalscoring zone. A quick slipped pass to D breaks the defensive line and puts a player in a shooting position inside the box.\n\nPassing back to B or A is safe but kills the momentum — B is level and marked by H, A is wide and deep with no penetration.\n\nThe penetrating, high-upside option is the ball forward into the box to D, who is closest to goal and can attack the space toward the keeper.\n\nANSWER: D"
+}

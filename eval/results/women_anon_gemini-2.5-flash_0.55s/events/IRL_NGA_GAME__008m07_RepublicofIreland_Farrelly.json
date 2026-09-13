@@ -1,0 +1,42 @@
+{
+  "uid": "IRL_NGA_GAME__008m07_RepublicofIreland_Farrelly",
+  "game": "IRL_NGA_GAME",
+  "stratum": "high_vaep",
+  "minute": "8:07",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0147,
+  "V_optimal": 0.0527,
+  "V_chance": 0.024,
+  "pct_of_optimal": 0.279,
+  "skill": -0.325,
+  "regret": 0.038,
+  "human_regret": 0.0307,
+  "beat_player": false,
+  "margin": 0.0307,
+  "sd": 0.0156,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/IRL_NGA_GAME__008m07_RepublicofIreland_Farrelly_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/IRL_NGA_GAME__008m07_RepublicofIreland_Farrelly_masked.png",
+    "player_map": "eval/prepped_women/IRL_NGA_GAME__008m07_RepublicofIreland_Farrelly_anon_map.png"
+  },
+  "options": {
+    "A": 0.0067,
+    "B": 0.0147,
+    "C": 0.022,
+    "SHOOT": 0.0527
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (J) is in a very tight position near the byline, just inside the penalty area. Defender K (red) is closing down rapidly, making a shot from this acute angle extremely difficult and low percentage. The goalkeeper will almost certainly have the near post covered, and a shot would likely be blocked by K, saved, or go wide, resulting in a cheap turnover (goal kick or clearance).\n\nLet's evaluate the passing options:\n\n*   **PASS to A:** Teammate A is very deep and wide, outside the box. A pass to A would pull the attack away from the danger zone and restart the build-up, failing the \"score soon\" criteria.\n*   **PASS to C:** Teammate C is in a good central position, but the passing lane is severely obstructed by defender I (red) and potentially H (red). This pass carries a very high risk of interception.\n*   **PASS to B:** Teammate B is positioned more centrally in the penalty area, offering a much better shooting angle than J. While defender G (red) is marking B, B is facing the goal and could potentially get a shot off first-time or with a quick touch. The main challenge is the passing lane from J to B, which is partially obstructed by defender I (red). However, compared to a shot from J's position or the even more congested lane to C, a quick, sharp pass to B presents the best opportunity to create a high-quality scoring chance. If J can thread the ball between K and I, B would be in a prime position. The potential reward of getting the ball to B, who is in a significantly better scoring location, outweighs the extremely low probability of J scoring from his current acute angle. While there's a risk of interception, the expected value of a goal is higher with a successful pass to B than with a shot from J's current position.\n\nTherefore, the best option is to attempt a pass to B to create a much higher quality scoring chance.\n\nANSWER: B"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "URU_KOR_GAME__018m45_Uruguay_Dipetta",
+  "game": "URU_KOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "18:45",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0417,
+  "V_optimal": 0.1263,
+  "V_chance": 0.0424,
+  "pct_of_optimal": 0.33,
+  "skill": -0.008,
+  "regret": 0.0846,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0846,
+  "sd": 0.0508,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/URU_KOR_GAME__018m45_Uruguay_Dipetta/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__018m45_Uruguay_Dipetta/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__018m45_Uruguay_Dipetta/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__018m45_Uruguay_Dipetta/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__018m45_Uruguay_Dipetta/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__018m45_Uruguay_Dipetta/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__018m45_Uruguay_Dipetta/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__018m45_Uruguay_Dipetta/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__018m45_Uruguay_Dipetta/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/URU_KOR_GAME__018m45_Uruguay_Dipetta_masked.png",
+    "player_map": "eval/prepped/URU_KOR_GAME__018m45_Uruguay_Dipetta_anon_map.png"
+  },
+  "options": {
+    "A": 0.0018,
+    "B": 0.0237,
+    "C": 0.0183,
+    "D": 0.0417,
+    "SHOOT": 0.1263
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to read this situation carefully.\n\n**Situation analysis:**\n- The gold star player is at roughly x=90, y=37, deep in the attacking penalty area, surrounded by red defenders (H, C, J, I, K all nearby).\n- Blue teammates: A (x=68, y=60, wide up top), B (x=82, y=36, central just behind), C (x=90, y=45 - wait, C is blue at x=90, y=45), D (x=90, y=18, penalty area right side).\n\nWait, let me re-check colors. C is blue at (90, 45). D is blue at (90, 18). B is blue at (82, 36). A is blue at (68, 60).\n\n**The threat/opportunity:**\nThe gold star is heavily crowded by defenders (H, C-red, J, I, K, L). Actually the star is being pressured on all sides. A shot from here (x=90, still ~15m from goal at x=105, and at a tight angle y=37) with multiple defenders (I, J, K) immediately blocking is low percentage and likely to be blocked.\n\n**Passing options:**\n- **D** (x=90, y=18): He's in the penalty box, lower side, appears to have more space around him - no red defenders immediately near him. This is a teammate cutting into the box on the far side. A pass to D would open a shooting/crossing chance from inside the box with space.\n- **B** (x=82, y=36): Behind the ball, surrounded, would slow the attack.\n- **C** (blue, x=90, y=45): Marked by H (red at 45) right next to him.\n- **A**: too far back and wide.\n\nD looks free in the box with space around him, in a dangerous position to receive and shoot. The defenders are all clustered around the ball carrier and the C/H area, leaving D relatively unmarked on the weak side.\n\nA shot is heavily contested by I, J, K. A pass to D gives a cleaner look at goal from inside the box.\n\nANSWER: D"
+}

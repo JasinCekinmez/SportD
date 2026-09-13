@@ -1,0 +1,53 @@
+{
+  "uid": "AUS_DEN_GAME__064m02_Australia_Egmond",
+  "game": "AUS_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "64:02",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0439,
+  "V_optimal": 0.417,
+  "V_chance": 0.1222,
+  "pct_of_optimal": 0.105,
+  "skill": -0.266,
+  "regret": 0.3731,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.3344,
+  "sd": 0.1748,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_DEN_GAME__064m02_Australia_Egmond/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__064m02_Australia_Egmond/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__064m02_Australia_Egmond/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__064m02_Australia_Egmond/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__064m02_Australia_Egmond/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__064m02_Australia_Egmond/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__064m02_Australia_Egmond/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__064m02_Australia_Egmond/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__064m02_Australia_Egmond/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__064m02_Australia_Egmond_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__064m02_Australia_Egmond_anon_map.png"
+  },
+  "options": {
+    "A": 0.0157,
+    "B": 0.0519,
+    "C": 0.0825,
+    "D": 0.0439,
+    "SHOOT": 0.417
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Looking at this moment, I need to assess the defensive shape and available options.\n\n**Reading the field:**\n\nFrom the map, the attacking team (blue) has the ball on the right flank around x=100, with the opponent's goal at x=105. I can see:\n\n- **Player A** is in a withdrawn position, isolated and well behind the ball\n- **Player B** is nearby in close proximity to the ball-carrier, but marked tightly by red defenders\n- **Player C** is below B, also closely marked\n- **Player D** is above B and C, positioned higher up the field\n- The **goalkeeper (H)** and multiple red defenders (E, F, G) are clustered around the penalty area\n\n**Analyzing the options:**\n\nThe run-up frames show the attacking team has worked the ball to the right side near the goal line, with defenders compressed around the box. This is a dangerous, advanced position.\n\n- **Pass to A:** A is too far away and disconnected from the action. This would waste the advanced positioning.\n- **Pass to B or C:** Both are tightly marked by the congested defense. High risk of interception.\n- **Pass to D:** D appears to have the most space relative to the defensive cluster.\n- **Shoot:** From x=100 at the goal line with multiple defenders blocking, and at a very tight angle, a shot has poor probability of success. The distance and angle are unfavorable.\n\nThe key issue is that this is a **congested penalty area** – the defense is dense and most players are closely marked. A pass to D (who has more separation) opens passing lanes, while maintaining possession from this advanced position is crucial.\n\nA low-risk pass to the better-positioned teammate preserves the attacking momentum better than a low-probability shot or a risky pass into traffic.\n\nANSWER: D"
+}

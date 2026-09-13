@@ -1,0 +1,46 @@
+{
+  "uid": "HAI_DEN_GAME__088m41_Denmark_Harder",
+  "game": "HAI_DEN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "88:41",
+  "answer": "C",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0336,
+  "V_optimal": 0.0536,
+  "V_chance": 0.0255,
+  "pct_of_optimal": 0.627,
+  "skill": 0.288,
+  "regret": 0.02,
+  "human_regret": 0.0181,
+  "beat_player": false,
+  "margin": 0.02,
+  "sd": 0.0149,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__088m41_Denmark_Harder/0.55s_masked/f01.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__088m41_Denmark_Harder_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__088m41_Denmark_Harder_anon_map.png"
+  },
+  "options": {
+    "E": 0.0056,
+    "D": 0.0115,
+    "C": 0.0336,
+    "B": 0.0215,
+    "A": 0.0536,
+    "SHOOT": 0.0272
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 1 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, player I) is in a crowded, high-pressure area just outside the penalty box, surrounded by multiple defenders (red circles). The on-ball team (blue) is attacking from right to left, meaning the goal is to the left of the frame. The immediate defensive pressure is intense, with players J, K, L, M, N, and O forming a compact wall. Player J is directly in front of I, and player K is positioned to cut off the direct passing lane to the left.\n\nLooking at the available passing options:\n- Passing to A (left side) is blocked by defender J and the wall of defenders. It's a high-risk pass with no clear space.\n- Passing to B (center) is also heavily contested. Defender K is in a good position to intercept, and the space is tight.\n- Passing to C (bottom right) is a viable option. It's a diagonal pass that moves the ball away from the immediate pressure. Player C is positioned in a relatively open area, behind the defensive line, and is not being actively marked by a defender. This pass would create a clear opportunity for C to either shoot or continue the attack.\n- Passing to D (top right) is a long pass into a potentially dangerous area, but it's risky as it would be under heavy pressure from defenders N and O, and the angle is not ideal.\n- Passing to E (center-right) is a direct pass, but it's immediately cut off by defender J and the defensive line.\n\nThe best option is to pass to C. This pass is the most effective because it:\n1. Moves the ball into a relatively open area, away from the immediate pressure.\n2. Creates a clear opportunity for C to either shoot or continue the attack.\n3. Is less risky than a shot, which would be easily saved given the defensive pressure.\n\nSHOOT is not a viable option at this moment. The shot would be taken under heavy pressure from multiple defenders, and the angle is not ideal. The shot would likely be blocked or saved.\n\nTherefore, the best decision is to pass to C.\n\nANSWER: C"
+}

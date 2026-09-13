@@ -1,0 +1,53 @@
+{
+  "uid": "FRA_POL_GAME__054m04_France_Dembélé",
+  "game": "FRA_POL_GAME",
+  "stratum": "low_vaep",
+  "minute": "54:04",
+  "answer": "SHOOT",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0034,
+  "V_optimal": 0.1303,
+  "V_chance": 0.0129,
+  "pct_of_optimal": 0.026,
+  "skill": -0.081,
+  "regret": 0.1269,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.108,
+  "sd": 0.0474,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/FRA_POL_GAME__054m04_France_Dembele_masked.png",
+    "player_map": "eval/prepped/FRA_POL_GAME__054m04_France_Dembélé_anon_map.png"
+  },
+  "options": {
+    "A": 0.0093,
+    "B": 0.0167,
+    "C": 0.0224,
+    "SHOOT": 0.0034
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a deep midfield position, surrounded by a compact and well-organized defensive line. The opponents (red circles) are tightly packed, with players covering the central channels and the immediate passing lanes. The key observation is that the only viable passing options, A, B, and C, are all in very tight spaces, either being tracked by defenders or positioned in areas where a pass would be easily intercepted.\n\nPassing to A is risky because A is positioned directly in front of a defender (H) who is closing in, and there is no clear space for a safe pass. Passing to B is even more dangerous; B is isolated and surrounded by two opponents (H and I), making it nearly impossible to deliver the ball without a turnover. Passing to C is the least risky option among the three, as C is slightly more advanced and has a bit more space to the side, but even this pass would require a precise, quick delivery under pressure.\n\nHowever, the most critical factor is the shape of the defence. The opponents are not just in a line; they are forming a compact wall that is difficult to penetrate with a pass. The only way to break this defensive line is to shoot. The player on the ball is in a position where a shot, while not guaranteed to score, is the only option that has a chance to beat the defence. The defenders are not anticipating a shot from this position, and the player has enough space to take a shot without being immediately tackled.\n\nTherefore, the best decision is to shoot. This is the only option that has a chance to score, and it is the only option that is not a guaranteed turnover. The other options are all risky and likely to result in a turnover.\n\nANSWER: SHOOT"
+}

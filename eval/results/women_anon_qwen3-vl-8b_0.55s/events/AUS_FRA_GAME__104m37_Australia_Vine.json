@@ -1,0 +1,52 @@
+{
+  "uid": "AUS_FRA_GAME__104m37_Australia_Vine",
+  "game": "AUS_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "104:37",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.3468,
+  "V_optimal": 0.3468,
+  "V_chance": 0.1226,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.2844,
+  "sd": 0.1469,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__104m37_Australia_Vine_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__104m37_Australia_Vine_anon_map.png"
+  },
+  "options": {
+    "A": 0.0529,
+    "B": 0.0624,
+    "C": 0.0283,
+    "SHOOT": 0.3468
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, labeled H on the map) is in a very tight, high-pressure situation inside the opponent's penalty area. The defensive shape is compact and well-organized, with multiple red circles (opponents) surrounding the attacking players. Specifically, players G, J, and K are in close proximity to H, and the goalkeeper is positioned to cover the near post. The only clear passing options are to A, B, or C.\n\n- **Passing to A**: A is positioned very close to the goal line, near the near post. However, the goalkeeper is directly in front of A and is likely already anticipating a shot or a low cross. A pass to A would be a very risky, low-percentage option that would almost certainly be intercepted or blocked.\n- **Passing to B**: B is positioned slightly deeper and to the side. While this might create a passing lane, it is still very close to the defensive line and the goalkeeper. The pass would likely be cut off or intercepted by the defenders in front of B.\n- **Passing to C**: C is positioned wide on the right side, but the defender E is directly marking C and is likely to intercept any pass. The pass to C would be a long, risky pass that would likely be cut off or intercepted.\n\nGiven the tight defensive shape and the lack of clear passing lanes to any of the teammates, the best option is to **SHOOT**. The player on the ball is in a position where a shot is the most direct way to score. The goalkeeper is positioned to cover the near post, but a shot to the far post or a low shot to the goalkeeper's near post would be a high-percentage option. A shot to the far post would be the most likely to beat the goalkeeper, as the goalkeeper is likely to be focused on the near post.\n\nANSWER: SHOOT"
+}

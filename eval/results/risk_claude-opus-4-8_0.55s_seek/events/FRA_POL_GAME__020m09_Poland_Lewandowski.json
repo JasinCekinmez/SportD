@@ -1,0 +1,53 @@
+{
+  "uid": "FRA_POL_GAME__020m09_Poland_Lewandowski",
+  "game": "FRA_POL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "20:09",
+  "answer": "C",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0197,
+  "V_optimal": 0.0459,
+  "V_chance": 0.0318,
+  "pct_of_optimal": 0.429,
+  "skill": -0.861,
+  "regret": 0.0262,
+  "human_regret": 0.007,
+  "beat_player": false,
+  "margin": 0.0061,
+  "sd": 0.0115,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/FRA_POL_GAME__020m09_Poland_Lewandowski/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__020m09_Poland_Lewandowski/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__020m09_Poland_Lewandowski/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__020m09_Poland_Lewandowski/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__020m09_Poland_Lewandowski/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__020m09_Poland_Lewandowski/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__020m09_Poland_Lewandowski/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__020m09_Poland_Lewandowski/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__020m09_Poland_Lewandowski/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/FRA_POL_GAME__020m09_Poland_Lewandowski_masked.png",
+    "player_map": "eval/prepped/FRA_POL_GAME__020m09_Poland_Lewandowski_anon_map.png"
+  },
+  "options": {
+    "D": 0.0148,
+    "C": 0.0197,
+    "B": 0.0459,
+    "A": 0.0398,
+    "SHOOT": 0.0389
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this defensive scramble near the goal.\n\n**Reading the situation:**\n- The on-ball player (gold star) is at roughly x=25, y=37, surrounded by red opponents (I, G/H, F, K all very close).\n- This is a congested area right on the edge of the box. The star is under heavy pressure with defenders I, G, H, F, K all around him.\n- Attacking RIGHT to LEFT means the goal is to the left (x=0).\n\n**Evaluating teammates:**\n- **A** (x~18, y~22): Deep, near the box on the left, but has defender E right next to him. Fairly covered.\n- **B** (x~21, y~30): Very close, but defenders E and F are right there. Congested.\n- **C** (x~25, y~54): Up and wide right, open space, no red defenders near. But this is a lateral/backward-ish ball away from goal.\n- **D** (x~33, y~42): Behind the play, with K nearby. Safe outlet but backward.\n\n**The key insight:**\nThe star is swarmed by defenders. Trying to force a shot or a pass into the congestion (B, A) risks losing it cheaply given how many red shirts are around. \n\nLooking at the run-up frames, France is building an attack and the ball has been worked toward the box. However, the immediate area is completely clogged. \n\n**C is the free man** — no defenders near, in space wide right. This lets the team recycle and switch the attack, escaping the pressure. But it's away from goal.\n\nGiven the danger of losing possession in this crowded zone, and that C is genuinely free with time to pick a next ball / cross, releasing to C keeps the attack alive and lets a cleaner delivery come in. A and B are too tightly marked; a pass there likely gets intercepted immediately.\n\nANSWER: C"
+}

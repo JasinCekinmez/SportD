@@ -1,0 +1,43 @@
+{
+  "uid": "ARG_RSA_GAME__039m31_Argentina_Larroquette",
+  "game": "ARG_RSA_GAME",
+  "stratum": "high_vaep",
+  "minute": "39:31",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0952,
+  "V_optimal": 0.0952,
+  "V_chance": 0.0308,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0697,
+  "beat_player": true,
+  "margin": 0.0697,
+  "sd": 0.0303,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ARG_RSA_GAME__039m31_Argentina_Larroquette_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ARG_RSA_GAME__039m31_Argentina_Larroquette_masked.png",
+    "player_map": "eval/prepped_women/ARG_RSA_GAME__039m31_Argentina_Larroquette_anon_map.png"
+  },
+  "options": {
+    "A": 0.0054,
+    "B": 0.0066,
+    "C": 0.0213,
+    "D": 0.0254,
+    "SHOOT": 0.0952
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in an extremely advanced position, practically on the goal line, just inside the penalty area on the left side of the goal (coordinates 89, 29). The goal's vertical range is y=28 to y=36, so the player is within the goal's horizontal plane, albeit at a very acute angle.\n\n**Analysis of Options:**\n\n1.  **PASS to A or B:** These teammates are very far from the attacking play, wide on the left wing, and outside the penalty box. Passing to them would take the ball away from a dangerous area and significantly reduce the immediate scoring threat. These are not viable options for scoring soon.\n\n2.  **PASS to D:** Teammate D is located at (88, 25).\n    *   **Position:** D is slightly behind the player on the ball (x=88 vs x=89) and further to the left (y=25 vs y=29). This means D is further from the goal line and, critically, outside the goal's vertical range (y=25 < y=28), meaning D is to the left of the left goalpost.\n    *   **Angle to Goal:** D's angle to goal is *worse* than the player on the ball's angle. D would have to shoot across the goal from an even tighter angle or attempt a cross.\n    *   **Marking:** D is marked by opponent K, who is slightly behind D but still in a position to contest.\n    *   **Passing Lane:** Opponent L is directly in front of the player on the ball, aggressively blocking any direct path to the goal. This also significantly obstructs a short, slightly backward pass to D, making it a high-risk pass likely to be intercepted.\n    *   **Conclusion for D:** A pass to D would be difficult to execute, and if successful, would place D in a less favorable position to score directly. It risks a cheap turnover.\n\n3.  **SHOOT:**\n    *   **Position:** The player on the ball is extremely close to the goal. While the angle is very acute (almost on the goal line), the proximity to goal means *any* shot that gets through is a massive threat.\n    *   **Defender Pressure:** Opponent L is immediately in front, lunging to block a shot. This makes a direct shot very difficult.\n    *   **Risk vs. Reward:**\n        *   **Reward:** If the player can somehow get the shot off (e.g., a quick snap shot, a clever flick, or a powerful strike that deflects or gets through L), it has a high probability of going in from such close range.\n        *   **Risk:** The shot is highly likely to be blocked by L.\n    *   **Consequence of Blocked Shot:** A blocked shot, especially from this range, often leads to a corner kick or the ball going out of bounds, which allows the attacking team to reset and maintain offensive pressure, rather than a \"cheap giveaway\" (a direct turnover in open play to the opposition).\n\n**Decision:**\n\nGiven the options, the player on the ball is in a difficult situation. A shot from such a tight angle with a defender directly in front is challenging. However, passing to D is also very difficult due to L's presence, and D would be in an even less advantageous position to score.\n\nThe most direct and highest-upside option to \"score soon\" is for the player on the ball to attempt a shot. Despite the defender and the tight angle, the player's extreme proximity to the goal means that if *any* shot gets through, it has a very high chance of scoring. A blocked shot, while not ideal, is less likely to be a \"cheap giveaway\" (resulting in a clear opposition counter-attack) compared to an intercepted pass in the box. In this critical area, forcing the issue with a shot is often the best approach to maintain goal threat.\n\nANSWER: SHOOT"
+}

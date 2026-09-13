@@ -1,0 +1,42 @@
+{
+  "uid": "NGA_CAN_GAME__011m05_Canada_Sinclair",
+  "game": "NGA_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "11:05",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0042,
+  "V_optimal": 0.0316,
+  "V_chance": 0.0132,
+  "pct_of_optimal": 0.133,
+  "skill": -0.485,
+  "regret": 0.0274,
+  "human_regret": 0.0258,
+  "beat_player": false,
+  "margin": 0.0206,
+  "sd": 0.0102,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/NGA_CAN_GAME__011m05_Canada_Sinclair_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/NGA_CAN_GAME__011m05_Canada_Sinclair_masked.png",
+    "player_map": "eval/prepped_women/NGA_CAN_GAME__011m05_Canada_Sinclair_anon_map.png"
+  },
+  "options": {
+    "C": 0.0042,
+    "B": 0.0058,
+    "A": 0.011,
+    "SHOOT": 0.0316
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very tight spot on the left side of the penalty area, almost on the byline. Two opponents (E and F) are closing in rapidly, and another (H) is between the gold star and the goal, effectively blocking a direct path or a clear shot. The angle for a shot from this position is extremely narrow, making it a very low-percentage attempt, likely to be blocked or easily saved by the well-positioned goalkeeper.\n\nLet's analyze the passing options:\n*   **Pass to A:** Teammate A is ahead of the gold star, closer to the goal, but is tightly marked by opponent H. A pass to A would be into a highly congested area and is very likely to be intercepted or lead to A immediately losing possession. A would also be at a very tight angle, similar to the gold star.\n*   **Pass to B:** Teammate B is deeper on the left wing, behind the gold star. While B is relatively free, a pass back to B would take the ball away from the opponent's goal, sacrificing the current attacking momentum and position. This would not help the team score \"soon.\"\n*   **Pass to C:** Teammate C is positioned more centrally in the penalty area, around the penalty spot. C is not tightly marked by a specific defender. While opponent J is in a general covering position between the gold star and C, C has some space. A precise, firm pass, threaded past J, would put C in a significantly better shooting position—more central, with a better angle on goal, and potentially more time than the gold star currently has. This pass is challenging but offers the best chance to create a high-quality scoring opportunity.\n\nConsidering the immediate pressure, the poor shooting angle for the gold star, and the tight marking on teammate A, the most impactful option for helping the team score soon without giving the ball away cheaply is to attempt the pass to C. While risky, a successful pass to C would unlock the defense and create a much clearer goal-scoring chance.\n\nANSWER: C"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "NED_QAT_GAME__028m31_Qatar_Mohammad",
+  "game": "NED_QAT_GAME",
+  "stratum": "low_vaep",
+  "minute": "28:31",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0141,
+  "V_optimal": 0.0461,
+  "V_chance": 0.0217,
+  "pct_of_optimal": 0.306,
+  "skill": -0.313,
+  "regret": 0.032,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0249,
+  "sd": 0.0166,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__028m31_Qatar_Mohammad/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_QAT_GAME__028m31_Qatar_Mohammad_masked.png",
+    "player_map": "eval/prepped/NED_QAT_GAME__028m31_Qatar_Mohammad_anon_map.png"
+  },
+  "options": {
+    "C": 0.0056,
+    "B": 0.0141,
+    "A": 0.0211,
+    "SHOOT": 0.0461
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is surrounded by red defenders — E, F, G, I, J are all clustered tightly around him near the edge of the box. This is a heavily congested area and holding possession here is dangerous.\n\nLooking at the options:\n- **A** is a teammate but is surrounded by defenders (E and I nearby), not a safe pass and doesn't advance the attack cleanly.\n- **B** is a blue teammate positioned in open space at roughly (25, 17), below and slightly ahead of the ball carrier, with no red defenders immediately near him. He has room to receive and drive forward toward the left (attacking) side.\n- **C** is further back at (36, 16), deeper and less advanced — a safe recycle but doesn't threaten.\n\nThe best choice is **B**. He is in acres of space on the flank, unmarked, and receiving the ball there breaks the defensive cluster and gives a clear path toward goal on the left channel. The pass escapes the pressure trap (D, E, F, G, I, J all packed centrally) and lets the team attack into open space. A shot is not on — the goal is to the far left and multiple defenders block any angle. Passing to A risks turnover in traffic; C is too passive.\n\nB keeps possession safely AND progresses into dangerous space.\n\nANSWER: B"
+}

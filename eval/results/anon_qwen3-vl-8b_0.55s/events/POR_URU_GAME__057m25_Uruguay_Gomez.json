@@ -1,0 +1,51 @@
+{
+  "uid": "POR_URU_GAME__057m25_Uruguay_Gómez",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "57:25",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0201,
+  "V_optimal": 0.1263,
+  "V_chance": 0.0532,
+  "pct_of_optimal": 0.159,
+  "skill": -0.452,
+  "regret": 0.1062,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1061,
+  "sd": 0.0549,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__057m25_Uruguay_Gomez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__057m25_Uruguay_Gomez_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__057m25_Uruguay_Gómez_anon_map.png"
+  },
+  "options": {
+    "B": 0.0201,
+    "A": 0.0131,
+    "SHOOT": 0.1263
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball, marked as the gold star, is in a central position near the edge of the penalty area, with the on-ball team (blue) attacking from right to left. The immediate defensive pressure is significant. The opponent directly in front of him (point D) is in a good position to intercept, and another opponent (point F) is closing in from the side. The space to shoot is minimal and tightly marked.\n\nThe best option is to pass to a teammate who can immediately exploit the space. Looking at the map, teammate B is the most viable option. B is positioned wide on the left flank, which is the direction of attack. This area is relatively unoccupied by opponents, with only a single defender (point H) nearby. Passing to B would allow for a quick switch of play to the left, creating a dangerous over-the-top or cross into the box. B is not only free but also positioned to receive the ball and immediately threaten the goal.\n\nPassing to A is also an option, but A is much closer to the center and is under more direct pressure from defenders (points F and D). A pass to A would likely result in a turnover or a weaker chance, as A is not in a position to immediately create a scoring opportunity.\n\nSHOOTING is not advisable. The shot would be taken from a tight angle, with multiple defenders (D and F) and the goalkeeper likely anticipating a shot. The space is too compressed for an effective shot, and the risk of giving the ball away is high.\n\nTherefore, the best immediate action is to pass to B, who is in a better position to create a scoring chance and avoid the defensive pressure.\n\nANSWER: B"
+}

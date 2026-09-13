@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_CRC_GAME__092m57_Spain_Sánchez",
+  "game": "ESP_CRC_GAME",
+  "stratum": "medium_vaep",
+  "minute": "92:57",
+  "answer": "C",
+  "astar": "D",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0392,
+  "V_optimal": 0.046,
+  "V_chance": 0.027,
+  "pct_of_optimal": 0.852,
+  "skill": 0.641,
+  "regret": 0.0068,
+  "human_regret": 0.0068,
+  "beat_player": false,
+  "margin": 0.0068,
+  "sd": 0.0132,
+  "coinflip": true,
+  "errored": false,
+  "model": "gpt-5.6-sol",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_CRC_GAME__092m57_Spain_Sanchez/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__092m57_Spain_Sanchez/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__092m57_Spain_Sanchez/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__092m57_Spain_Sanchez/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__092m57_Spain_Sanchez/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__092m57_Spain_Sanchez/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__092m57_Spain_Sanchez/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_CRC_GAME__092m57_Spain_Sanchez_masked.png",
+    "player_map": "eval/prepped_women/ESP_CRC_GAME__092m57_Spain_Sánchez_anon_map.png"
+  },
+  "options": {
+    "A": 0.0154,
+    "B": 0.015,
+    "C": 0.0392,
+    "D": 0.046,
+    "E": 0.035,
+    "SHOOT": 0.0116
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Pass to **C**. C is the only advanced teammate with substantial separation and is still onside, offering a diagonal switch into the weak-side space before the defence can shift.\n\nD is tightly tracked by I, while E is marked by L and appears beyond the second-last defender, making that pass vulnerable to offside. A and B are safe but retreat from the attack, and shooting from this distance under pressure is low percentage. A firm or slightly lifted diagonal to C best preserves possession while advancing toward goal.\n\nANSWER: C"
+}

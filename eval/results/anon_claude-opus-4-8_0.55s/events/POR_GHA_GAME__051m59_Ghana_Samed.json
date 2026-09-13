@@ -1,0 +1,53 @@
+{
+  "uid": "POR_GHA_GAME__051m59_Ghana_Samed",
+  "game": "POR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "51:59",
+  "answer": "B",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0448,
+  "V_optimal": 0.0448,
+  "V_chance": 0.0081,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0313,
+  "sd": 0.0141,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__051m59_Ghana_Samed/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__051m59_Ghana_Samed/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__051m59_Ghana_Samed/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__051m59_Ghana_Samed/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__051m59_Ghana_Samed/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__051m59_Ghana_Samed/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__051m59_Ghana_Samed/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__051m59_Ghana_Samed/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__051m59_Ghana_Samed/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__051m59_Ghana_Samed_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__051m59_Ghana_Samed_anon_map.png"
+  },
+  "options": {
+    "D": 0.0043,
+    "C": 0.0051,
+    "B": 0.0135,
+    "A": 0.012,
+    "SHOOT": 0.0056
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this counter-attacking situation for the on-ball player (gold star, ~x=38, y=17).\n\n**Reading the situation:**\n- This is a fast break attacking right to left. The star player has just carried the ball into space around midfield.\n- Defenders (red): H is right next to the star, G is nearby at (32,15), E/F are further left near (28,26)/(29,22). Several reds are converging.\n- Teammates (blue):\n  - **B** at (33,6) - trailing wide left, deeper than the ball, in space with no red immediately near\n  - **C** at (41,29) - level with the ball but marked tightly by I (40,32) and J (43,26)\n  - **D** at (46,35) - furthest forward but ringed by K (45,38), well covered and higher/wider right\n  - **A** overlaps with E position, tightly covered\n\n**Assessment:**\n- A shot is impossible - the star is around the halfway line, ~90m from goal.\n- C is surrounded by two red defenders (I and J), a risky pass into traffic.\n- D is covered by K and is on the far side, a longer diagonal that reds could intercept.\n- B is the cleanest option: he's in acres of space on the left flank, no defender near him, and receiving the ball there lets the attack continue down the open left channel toward goal. Though he's slightly behind the ball, this keeps possession safe and switches play into the biggest open space, letting the break develop without giving it away cheaply.\n\nThe counter is still building - the priority is retaining the ball while progressing. B is the free man in space.\n\nANSWER: B"
+}

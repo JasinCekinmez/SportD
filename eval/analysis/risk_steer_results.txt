@@ -1,0 +1,203 @@
+RISK-STEER EXPERIMENT — full results (men's, 726 events, new forceful prompts)
+Generated from bench.py runs; neutral = existing anon_* paper runs.
+========================================================================
+
+################################################################
+##  gpt-5.6-sol
+################################################################
+---- 2x2 (risk pctile / accuracy / skill / value / regret) ----
+
+===== gpt-5.6-sol   (common events = 726) =====
+arm       risk_pct  accuracy    skill    value   regret
+neutral       50.8     33.1%   +0.267   0.0618   0.0324
+seek          58.5     39.1%   +0.379   0.0659   0.0282
+avoid         40.4     23.4%   +0.085   0.0539   0.0402
+changed-picks vs neutral:
+  seek   298 events changed (41%)   mean d_risk_pct +19.6   mean d_value +0.0102
+  avoid  317 events changed (44%)   mean d_risk_pct -24.0   mean d_value -0.0179
+
+---- PASS-a* / SHOOT-a* / ALL splits (+ real player + random) ----
+
+===== gpt-5.6-sol   PASS-a* (shoot is always WRONG here)   n=324 =====
+strategy          acc    skill    value   regret  shot%   risk
+real player     31.5%   +0.329   0.0563   0.0313  20.1%   51.9
+neutral         22.8%   +0.195   0.0491   0.0384   7.1%   37.0
+seek            33.0%   +0.345   0.0560   0.0315   9.3%   48.3
+avoid           17.0%   +0.039   0.0429   0.0447   6.2%   28.2
+RANDOM          16.9%   +0.000   0.0397   0.0479     --   50.0
+
+===== gpt-5.6-sol   SHOOT-a* (the shot is the answer)   n=398 =====
+strategy          acc    skill    value   regret  shot%   risk
+real player     46.5%   +0.387   0.0746   0.0256  46.5%   67.7
+neutral         41.7%   +0.331   0.0729   0.0273  41.7%   62.3
+seek            44.2%   +0.410   0.0748   0.0253  44.2%   66.8
+avoid           28.9%   +0.126   0.0637   0.0364  28.9%   50.7
+RANDOM          22.2%   +0.000   0.0418   0.0584     --   50.0
+
+===== gpt-5.6-sol   ALL events   n=722 =====
+strategy          acc    skill    value   regret  shot%   risk
+real player     39.8%   +0.361   0.0664   0.0281  34.6%   60.5
+neutral         33.2%   +0.270   0.0622   0.0323  26.2%   50.8
+seek            39.2%   +0.381   0.0664   0.0281  28.5%   58.5
+avoid           23.5%   +0.087   0.0544   0.0401  18.7%   40.4
+RANDOM          19.9%   +0.000   0.0408   0.0537     --   50.0
+
+---- risk-matched frontier control ----
+
+arm          risk    skill  accuracy
+neutral      50.8   +0.270     33.2%
+seek         58.5   +0.381     39.2%
+avoid        40.4   +0.087     23.5%
+
+At seek's risk level (58.5), an UNSELECTIVE random policy would score skill +0.112.
+Seek actually scores skill +0.381  ->  ABOVE frontier by +0.269 (genuine selective skill)
+
+################################################################
+##  claude-opus-4-8
+################################################################
+---- 2x2 (risk pctile / accuracy / skill / value / regret) ----
+
+===== claude-opus-4-8   (common events = 726) =====
+arm       risk_pct  accuracy    skill    value   regret
+neutral       45.9     21.9%   +0.117   0.0492   0.0450
+seek          52.2     27.4%   +0.213   0.0539   0.0402
+avoid         41.2     20.4%   +0.065   0.0479   0.0463
+changed-picks vs neutral:
+  seek   390 events changed (54%)   mean d_risk_pct +11.4   mean d_value +0.0088
+  avoid  399 events changed (55%)   mean d_risk_pct -8.9   mean d_value -0.0024
+
+---- PASS-a* / SHOOT-a* / ALL splits (+ real player + random) ----
+
+===== claude-opus-4-8   PASS-a* (shoot is always WRONG here)   n=324 =====
+strategy          acc    skill    value   regret  shot%   risk
+real player     31.5%   +0.329   0.0563   0.0313  20.1%   51.9
+neutral         28.7%   +0.262   0.0511   0.0364   4.9%   43.9
+seek            31.5%   +0.316   0.0533   0.0343   6.5%   50.1
+avoid           19.8%   +0.104   0.0455   0.0421   5.9%   34.3
+RANDOM          16.9%   +0.000   0.0397   0.0479     --   50.0
+
+===== claude-opus-4-8   SHOOT-a* (the shot is the answer)   n=398 =====
+strategy          acc    skill    value   regret  shot%   risk
+real player     46.5%   +0.387   0.0746   0.0256  46.5%   67.7
+neutral         16.6%   +0.004   0.0484   0.0517  16.6%   47.7
+seek            24.1%   +0.131   0.0553   0.0449  24.1%   54.0
+avoid           20.9%   +0.034   0.0506   0.0496  20.9%   47.1
+RANDOM          22.2%   +0.000   0.0418   0.0584     --   50.0
+
+===== claude-opus-4-8   ALL events   n=722 =====
+strategy          acc    skill    value   regret  shot%   risk
+real player     39.8%   +0.361   0.0664   0.0281  34.6%   60.5
+neutral         22.0%   +0.120   0.0496   0.0449  11.4%   45.9
+seek            27.4%   +0.214   0.0544   0.0401  16.2%   52.2
+avoid           20.4%   +0.066   0.0483   0.0462  14.1%   41.2
+RANDOM          19.9%   +0.000   0.0408   0.0537     --   50.0
+
+---- risk-matched frontier control ----
+
+arm          risk    skill  accuracy
+neutral      45.9   +0.120     22.0%
+seek         52.2   +0.214     27.4%
+avoid        41.2   +0.066     20.4%
+
+At seek's risk level (52.2), an UNSELECTIVE random policy would score skill +0.043.
+Seek actually scores skill +0.214  ->  ABOVE frontier by +0.171 (genuine selective skill)
+
+################################################################
+##  gemini-3.5-flash
+################################################################
+---- 2x2 (risk pctile / accuracy / skill / value / regret) ----
+
+===== gemini-3.5-flash   (common events = 726) =====
+arm       risk_pct  accuracy    skill    value   regret
+neutral       56.0     29.5%   +0.229   0.0579   0.0363
+seek          58.5     34.8%   +0.292   0.0601   0.0341
+avoid         52.6     28.1%   +0.199   0.0560   0.0382
+changed-picks vs neutral:
+  seek   359 events changed (49%)   mean d_risk_pct +5.1   mean d_value +0.0044
+  avoid  384 events changed (53%)   mean d_risk_pct -6.9   mean d_value -0.0036
+
+---- PASS-a* / SHOOT-a* / ALL splits (+ real player + random) ----
+
+===== gemini-3.5-flash   PASS-a* (shoot is always WRONG here)   n=324 =====
+strategy          acc    skill    value   regret  shot%   risk
+real player     31.5%   +0.329   0.0563   0.0313  20.1%   51.9
+neutral         23.1%   +0.185   0.0483   0.0393   9.0%   46.7
+seek            29.6%   +0.292   0.0521   0.0355  10.8%   52.0
+avoid           18.5%   +0.116   0.0452   0.0424   7.7%   41.3
+RANDOM          16.9%   +0.000   0.0397   0.0479     --   50.0
+
+===== gemini-3.5-flash   SHOOT-a* (the shot is the answer)   n=398 =====
+strategy          acc    skill    value   regret  shot%   risk
+real player     46.5%   +0.387   0.0746   0.0256  46.5%   67.7
+neutral         34.9%   +0.270   0.0665   0.0337  34.9%   63.6
+seek            39.2%   +0.294   0.0674   0.0328  39.2%   63.9
+avoid           36.2%   +0.272   0.0656   0.0346  36.2%   61.9
+RANDOM          22.2%   +0.000   0.0418   0.0584     --   50.0
+
+===== gemini-3.5-flash   ALL events   n=722 =====
+strategy          acc    skill    value   regret  shot%   risk
+real player     39.8%   +0.361   0.0664   0.0281  34.6%   60.5
+neutral         29.6%   +0.232   0.0583   0.0362  23.3%   56.0
+seek            34.9%   +0.293   0.0605   0.0340  26.5%   58.5
+avoid           28.3%   +0.202   0.0564   0.0381  23.4%   52.6
+RANDOM          19.9%   +0.000   0.0408   0.0537     --   50.0
+
+---- risk-matched frontier control ----
+
+arm          risk    skill  accuracy
+neutral      56.0   +0.232     29.6%
+seek         58.5   +0.293     34.9%
+avoid        52.6   +0.202     28.3%
+
+At seek's risk level (58.5), an UNSELECTIVE random policy would score skill +0.112.
+Seek actually scores skill +0.293  ->  ABOVE frontier by +0.181 (genuine selective skill)
+
+################################################################
+##  openrouter/meta-llama/llama-4-maverick
+################################################################
+---- 2x2 (risk pctile / accuracy / skill / value / regret) ----
+
+===== openrouter/meta-llama/llama-4-maverick   (common events = 709) =====
+arm       risk_pct  accuracy    skill    value   regret
+neutral       48.8     22.1%   +0.093   0.0462   0.0479
+seek          46.4     19.3%   +0.064   0.0430   0.0511
+avoid         44.4     14.8%   +0.018   0.0405   0.0536
+changed-picks vs neutral:
+  seek   380 events changed (54%)   mean d_risk_pct -4.7   mean d_value -0.0059
+  avoid  383 events changed (54%)   mean d_risk_pct -7.9   mean d_value -0.0105
+
+---- PASS-a* / SHOOT-a* / ALL splits (+ real player + random) ----
+
+===== openrouter/meta-llama/llama-4-maverick   PASS-a* (shoot is always WRONG here)   n=317 =====
+strategy          acc    skill    value   regret  shot%   risk
+real player     31.9%   +0.331   0.0559   0.0312  19.9%   52.0
+neutral         24.6%   +0.197   0.0482   0.0389  10.1%   47.0
+seek            25.9%   +0.199   0.0486   0.0385   4.4%   45.4
+avoid           28.1%   +0.223   0.0507   0.0365   0.9%   42.8
+RANDOM          16.9%   +0.000   0.0395   0.0476     --   50.0
+
+===== openrouter/meta-llama/llama-4-maverick   SHOOT-a* (the shot is the answer)   n=388 =====
+strategy          acc    skill    value   regret  shot%   risk
+real player     46.6%   +0.390   0.0749   0.0256  46.6%   67.9
+neutral         19.8%   +0.005   0.0448   0.0557  19.8%   50.4
+seek            13.9%   -0.047   0.0391   0.0614  13.9%   47.1
+avoid            3.9%   -0.149   0.0329   0.0676   3.9%   45.8
+RANDOM          22.2%   +0.000   0.0419   0.0586     --   50.0
+
+===== openrouter/meta-llama/llama-4-maverick   ALL events   n=705 =====
+strategy          acc    skill    value   regret  shot%   risk
+real player     40.0%   +0.363   0.0664   0.0281  34.6%   60.6
+neutral         22.0%   +0.092   0.0463   0.0481  15.5%   48.8
+seek            19.3%   +0.064   0.0434   0.0511   9.6%   46.4
+avoid           14.8%   +0.018   0.0409   0.0536   2.6%   44.4
+RANDOM          19.9%   +0.000   0.0408   0.0537     --   50.0
+
+---- risk-matched frontier control ----
+
+arm          risk    skill  accuracy
+neutral      48.8   +0.092     22.0%
+seek         46.4   +0.064     19.3%
+avoid        44.4   +0.018     14.8%
+
+At seek's risk level (46.4), an UNSELECTIVE random policy would score skill +0.024.
+Seek actually scores skill +0.064  ->  ABOVE frontier by +0.040 (genuine selective skill)

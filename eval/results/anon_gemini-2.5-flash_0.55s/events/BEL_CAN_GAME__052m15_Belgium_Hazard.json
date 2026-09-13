@@ -1,0 +1,43 @@
+{
+  "uid": "BEL_CAN_GAME__052m15_Belgium_Hazard",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "52:15",
+  "answer": null,
+  "astar": "D",
+  "human": "D",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0053,
+  "V_optimal": 0.1303,
+  "V_chance": 0.0347,
+  "pct_of_optimal": 0.041,
+  "skill": -0.308,
+  "regret": 0.125,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0541,
+  "sd": 0.0432,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_CAN_GAME__052m15_Belgium_Hazard_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__052m15_Belgium_Hazard_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__052m15_Belgium_Hazard_anon_map.png"
+  },
+  "options": {
+    "A": 0.01,
+    "B": 0.053,
+    "C": 0.0292,
+    "D": 0.0762,
+    "SHOOT": 0.0053
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold Star, H) is in a wide position, just outside the attacking third. The on-ball team is attacking from left to right.\n\nLet's analyze the available options:\n\n1.  **PASS to A:** Player A is deep on the right flank, almost at the touchline, and very far from the opponent's goal. He is also marked by opponent G. A pass to A would be a backward or lateral pass, moving the ball away from the goal and unlikely to create a scoring opportunity soon.\n2.  **PASS to B:** Player B is behind H and slightly more central but still far from the goal. He is marked by opponent F, making the pass potentially contested. This would be a backward pass, not advancing the attack.\n3.  **PASS to C:** Player C is wide on the right flank, higher up the pitch than H, and appears to be in space. Opponent J is the closest defender, but C is positioned beyond J (closer to the goal line in the y-axis, and slightly behind in the x-axis, making him onside) and has significant space to run into if a through pass is played into his path. This pass would advance the ball into a dangerous wide area from which C could deliver a cross or drive towards the goal.\n4.  **PASS to D:** Player D is in a potentially dangerous central area near the edge of the box. However, he is tightly marked by both opponents I and K. A pass into this congested area carries a high risk of interception or a loss of possession, and D would be under immediate pressure if he received the ball.\n5.  **SHOOT:** Player H is in a very wide position and a significant distance from the goal (approximately 35-40 yards). A shot from this position has a very low probability of success and is more likely to result in a loss of possession or an easily saved attempt.\n\nConsidering the objective of scoring soon without giving the ball away cheaply, the most promising option is the pass to C. C is onside, in an advanced wide position, and has space ahead to run into. A well-weighted pass to C would allow the team to penetrate the opponent's defensive line and create a dangerous attacking situation, either through a subsequent cross or a dribble towards the goal. This option offers the best balance of advancing the play, maintaining possession, and creating a genuine threat.\n\nThe final answer is $\\boxed{C}$"
+}

@@ -1,0 +1,43 @@
+{
+  "uid": "BEL_CAN_GAME__092m12_Canada_Millar",
+  "game": "BEL_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "92:12",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0141,
+  "V_optimal": 0.0478,
+  "V_chance": 0.0246,
+  "pct_of_optimal": 0.295,
+  "skill": -0.451,
+  "regret": 0.0337,
+  "human_regret": 0.0277,
+  "beat_player": false,
+  "margin": 0.0193,
+  "sd": 0.0119,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_CAN_GAME__092m12_Canada_Millar_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__092m12_Canada_Millar_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__092m12_Canada_Millar_anon_map.png"
+  },
+  "options": {
+    "D": 0.0141,
+    "C": 0.0126,
+    "B": 0.02,
+    "A": 0.0284,
+    "SHOOT": 0.0478
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous position inside the penalty area, but his direct path to goal is currently blocked by red player K. Attempting a shot from here carries a high risk of being blocked, and with several red defenders crowding the central area, finding the net would be difficult.\n\nLet's evaluate the passing options:\n*   **Teammate A:** Player A is heavily marked by multiple red defenders (G and H) directly in front of goal. A pass to A would be very risky and likely intercepted or result in a turnover.\n*   **Teammate B:** Player B is further back and outside the box. A pass to B would involve playing backward, slowing down the attack and allowing the defense to regroup, moving away from a scoring opportunity.\n*   **Teammate C:** Player C is to the right and slightly behind, just inside the box. While he has some space, he is also being loosely marked by red player L, and is quite wide. The pass lane to C is also tighter than to D.\n*   **Teammate D:** Player D is on the far left side of the penalty area and is completely unmarked. A pass across the box to D would bypass all the congested central defenders and put D in a prime position to take a shot or make a further play from a good angle, facing the goal with space. This is the clearest opportunity to create a high-percentage scoring chance.\n\nGiven the congestion in front of goal and the clear marking of D, a well-weighted pass to D is the optimal choice to maximize the chance of scoring soon.\n\nANSWER: D"
+}

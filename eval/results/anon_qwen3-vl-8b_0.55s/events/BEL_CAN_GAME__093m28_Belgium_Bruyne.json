@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_CAN_GAME__093m28_Belgium_Bruyne",
+  "game": "BEL_CAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "93:28",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0219,
+  "V_optimal": 0.068,
+  "V_chance": 0.0357,
+  "pct_of_optimal": 0.322,
+  "skill": -0.426,
+  "regret": 0.0461,
+  "human_regret": 0.0453,
+  "beat_player": false,
+  "margin": 0.028,
+  "sd": 0.0169,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__093m28_Belgium_Bruyne_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__093m28_Belgium_Bruyne_anon_map.png"
+  },
+  "options": {
+    "A": 0.0182,
+    "B": 0.0219,
+    "C": 0.0304,
+    "D": 0.0399,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous, but not ideal, position. He is surrounded by multiple defenders (red circles) and has very few passing options that create a clear scoring opportunity. The key is to evaluate the available space and the defensive shape.\n\nLooking at the player map, the player on the ball is near the edge of the penalty area, with defenders J, L, and M tightly marking him and his immediate surroundings. The only viable passing options are to A, B, C, or D. However, all of these are either:\n\n- Covered by opponents (e.g., D is being marked by a red player, and C is in a position where a defender is closing in).\n- In areas where the pass would be intercepted or result in a turnover (e.g., A is too far back and out of position to receive and immediately attack).\n\nThe most viable passing option is to B. B is positioned in the center of the penalty box, near the goal line, and appears to be the only player who is not immediately marked by a defender and has space to receive the ball and potentially score. The pass to B would be a high-risk, high-reward option, but it is the only one that creates a clear scoring opportunity.\n\nA shot from this position is not advisable. The goalkeeper is positioned well, and there are multiple defenders in the penalty area who would likely block or intercept a shot. The shot would be too risky and would likely result in a turnover.\n\nTherefore, the best decision is to pass to B. This pass would create a clear scoring opportunity and would be the most likely to result in a goal.\n\nANSWER: B"
+}

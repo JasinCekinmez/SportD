@@ -1,0 +1,49 @@
+{
+  "uid": "GER_JPN_GAME__048m35_Germany_Gnabry",
+  "game": "GER_JPN_GAME",
+  "stratum": "high_vaep",
+  "minute": "48:35",
+  "answer": "B",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.214,
+  "V_optimal": 0.214,
+  "V_chance": 0.1677,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.067,
+  "beat_player": true,
+  "margin": 0.033,
+  "sd": 0.0304,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/GER_JPN_GAME__048m35_Germany_Gnabry/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/GER_JPN_GAME__048m35_Germany_Gnabry/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/GER_JPN_GAME__048m35_Germany_Gnabry/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/GER_JPN_GAME__048m35_Germany_Gnabry/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/GER_JPN_GAME__048m35_Germany_Gnabry/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/GER_JPN_GAME__048m35_Germany_Gnabry/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped/GER_JPN_GAME__048m35_Germany_Gnabry_masked.png",
+    "player_map": "eval/prepped/GER_JPN_GAME__048m35_Germany_Gnabry_anon_map.png"
+  },
+  "options": {
+    "A": 0.1286,
+    "B": 0.214,
+    "C": 0.181,
+    "SHOOT": 0.147
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the information provided by the still frames, the final frame, and the player map.\n\n1. **RUN-UP**: The sequence of still frames shows the build-up to the moment the decision is made. It indicates that the player on the ball receives the ball in a relatively open area and has time to control it before making a decision. The frames show the movement of both the on-ball team and the opponents, highlighting the positioning and potential passing options.\n\n2. **FINAL FRAME**: The final frame captures the exact moment the player on the ball is about to make a decision. It shows the player has control of the ball and is surrounded by opponents.\n\n3. **PLAYER MAP**: The player map provides a clear top-down view of the players' positions at the decision point. The gold star represents the player on the ball (T), and the blue circles represent their teammates (A, B, C). The red circles represent the opponents (D, E, F, G, H, I, J, K).\n\nFrom the player map, we can observe:\n- The player on the ball (gold star) is positioned near the edge of the penalty area, close to the goal.\n- The opponents are densely packed around the goal, with several players (D, F, G, H, I, J, K) between the player on the ball and the goal.\n- Teammate A is relatively close to the player on the ball but is also closely marked by an opponent.\n- Teammate B is positioned slightly behind the player on the ball but is in a relatively open area and closer to the goal than A.\n- Teammate C is further away from the player on the ball and is positioned near the edge of the penalty area on the right side.\n\nGiven this information, the decision hinges on whether to pass to a teammate or shoot. \n\n- **Passing to A**: A is closely marked, making this pass risky as it could be intercepted.\n- **Passing to B**: B is in a relatively better position than A, being closer to the goal and having some space. This could be a viable option if B can receive the pass without being intercepted and has a clear shooting opportunity.\n- **Passing to C**: C is further away and might not be in a better position to score immediately, given their distance from the goal.\n\n- **Shooting**: The player on the ball is in a good position to shoot, with a relatively clear path to the goal, although there are opponents around. The goalkeeper is slightly off their line, which could make a shot more viable.\n\nConsidering the positions and the defensive setup, the best option appears to be passing to **B**, as they are in a relatively advantageous position closer to the goal and potentially have a clearer opportunity to score after receiving the pass.\n\nANSWER: B"
+}

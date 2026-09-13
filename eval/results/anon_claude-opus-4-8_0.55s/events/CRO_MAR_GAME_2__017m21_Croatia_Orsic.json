@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_MAR_GAME_2__017m21_Croatia_Oršić",
+  "game": "CRO_MAR_GAME_2",
+  "stratum": "low_vaep",
+  "minute": "17:21",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0438,
+  "V_optimal": 0.1407,
+  "V_chance": 0.0743,
+  "pct_of_optimal": 0.311,
+  "skill": -0.458,
+  "regret": 0.0969,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0507,
+  "sd": 0.0434,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_MAR_GAME_2__017m21_Croatia_Orsic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__017m21_Croatia_Orsic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__017m21_Croatia_Orsic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__017m21_Croatia_Orsic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__017m21_Croatia_Orsic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__017m21_Croatia_Orsic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__017m21_Croatia_Orsic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__017m21_Croatia_Orsic/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_MAR_GAME_2__017m21_Croatia_Orsic_masked.png",
+    "player_map": "eval/prepped/CRO_MAR_GAME_2__017m21_Croatia_Oršić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0298,
+    "B": 0.0669,
+    "C": 0.0438,
+    "D": 0.0901,
+    "SHOOT": 0.1407
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star player is on the ball at the edge of the penalty area, roughly at x=90, y=35, with the goalkeeper (I) positioned near the right post. Let me read the situation.\n\nThe star is being tightly pressed by two red defenders (F and H) right beside/behind him, plus D and G are congested in front. This is a crowded central zone with multiple opponents.\n\nLooking at teammates:\n- **A** is deep at x=85, y=16, trailing the play - a safe reset but doesn't threaten goal.\n- **B** is at x=88, y=30, close to the star but also surrounded by the red cluster (E is right below, defenders around).\n- **C** is at x=93, y=21, advanced and toward the right side, positioned inside the box with more space around him - E is the nearest red but not tight.\n- **D** is a red-adjacent blue but heavily surrounded.\n\nA shot from the star's position is difficult: defenders F and H are essentially on top of him, and the keeper is set. Any shot would likely be blocked by the wall of red bodies immediately in front.\n\nC is the most promising option. He's advanced into the box, on the right-center, with relatively more space and a better shooting angle. The keeper is drawn toward the near post/central zone, so sliding the ball to C opens a cleaner look at goal. The pass lane down to C (slightly back and right) avoids the heavy central congestion.\n\nPassing to B keeps it in the crowd; A is a backward reset that kills the momentum of a promising attacking position.\n\nC offers the best combination of advancing the ball into a dangerous, less-crowded shooting position.\n\nANSWER: C"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "POR_USA_GAME__037m01_Portugal_Gomes",
+  "game": "POR_USA_GAME",
+  "stratum": "high_vaep",
+  "minute": "37:01",
+  "answer": "E",
+  "astar": "E",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0874,
+  "V_optimal": 0.0874,
+  "V_chance": 0.0558,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.059,
+  "beat_player": true,
+  "margin": 0.0053,
+  "sd": 0.0266,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_USA_GAME__037m01_Portugal_Gomes/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__037m01_Portugal_Gomes/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__037m01_Portugal_Gomes/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__037m01_Portugal_Gomes/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__037m01_Portugal_Gomes/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__037m01_Portugal_Gomes/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__037m01_Portugal_Gomes/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__037m01_Portugal_Gomes/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__037m01_Portugal_Gomes_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__037m01_Portugal_Gomes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0182,
+    "B": 0.0334,
+    "C": 0.0581,
+    "E": 0.0874,
+    "SHOOT": 0.0821
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation systematically.\n\n**READING THE DEFENSE:**\n\nLooking at the player map, the on-ball team (Blue) is attacking left-to-right toward x=105. The ball carrier (gold star) is positioned around x=90, y=32.\n\n**POSITIONING ANALYSIS:**\n\nThe opposing defense (Red circles) is somewhat scattered but clustered around the penalty area:\n- Goalkeeper (K) is deep at the goal line\n- Defenders are positioned around x=85-95 in a loose formation\n- Several red players are in the box area\n\n**AVAILABLE PASSING OPTIONS:**\n\n- **A** (far left, x≈5): Completely out of play, far behind the ball. Not viable.\n- **B** (upper right, x≈90, y≈46): Positioned higher up the field, slightly ahead and to the right. In space but not in an immediately dangerous position.\n- **C** (right of the ball, x≈88, y≈35): Close to the ball carrier, appears to be marked by at least one defender.\n- **E** (far right, x≈102, y≈31): Very advanced position near the goal line, appears to be in a dangerous attacking position.\n\n**SHOT ASSESSMENT:**\n\nThe ball carrier is approximately 15-16 meters from goal at x≈90. There are multiple defenders (red circles M, H, J, I, O) between the ball and the goal line, creating congestion in the penalty area. A shot from this distance with defenders in the way is unlikely to be clean.\n\n**KEY OBSERVATION:**\n\n**E** is the most advanced player, positioned very close to the goal line (x≈102) in what appears to be a crossing/finishing position. This is the classic attacking setup—E is in the most dangerous zone to receive the ball and create an immediate scoring opportunity.\n\nThe pass to E would be a through ball or cut-back that puts a teammate in the optimal finishing position near the goal. This is better than:\n- Shooting through congestion\n- Passing backward or sideways to less advanced players\n- Passing to C who appears marked\n\nANSWER: E"
+}

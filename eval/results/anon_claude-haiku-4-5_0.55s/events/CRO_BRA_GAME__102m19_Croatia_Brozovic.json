@@ -1,0 +1,50 @@
+{
+  "uid": "CRO_BRA_GAME__102m19_Croatia_Brozović",
+  "game": "CRO_BRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "102:19",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.1168,
+  "V_optimal": 0.1177,
+  "V_chance": 0.1034,
+  "pct_of_optimal": 0.992,
+  "skill": 0.937,
+  "regret": 0.0009,
+  "human_regret": 0.0009,
+  "beat_player": false,
+  "margin": 0.0009,
+  "sd": 0.0179,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__102m19_Croatia_Brozovic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m19_Croatia_Brozovic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m19_Croatia_Brozovic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m19_Croatia_Brozovic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m19_Croatia_Brozovic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m19_Croatia_Brozovic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m19_Croatia_Brozovic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__102m19_Croatia_Brozovic/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__102m19_Croatia_Brozovic_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__102m19_Croatia_Brozović_anon_map.png"
+  },
+  "options": {
+    "A": 0.0756,
+    "B": 0.1177,
+    "SHOOT": 0.1168
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense and Space:**\n\nFrom the player map, the on-ball player (F) is in the penalty area at approximately (25, 27) in pitch coordinates. The opposing team has:\n- Defender D at (90, 45) - deep\n- Defender G at (95, 35) - on the right side\n- Defender H at (100, 33) - right side\n- Defender C at (88, 30) - marking closely near F\n\nThe on-ball team has:\n- Player A at (88, 38) - left and slightly back\n- Player B at (92, 40) - right and back\n- Player C at (88, 30) - right near F\n- Player E at (93, 28) - far right, deeper\n\n**Analyzing the Shot Option:**\n\nFrom the final frames, F has the ball approximately 8-10 yards from goal with defenders C, G, and H all in close proximity. The goalkeeper is visible in frame 10. A shot from this angle with multiple defenders pressing would be:\n- Low accuracy due to tight marking from defender C\n- High likelihood of being blocked\n- Risky with limited clear sight lines to goal\n\n**Analyzing the Pass Options:**\n\n- **Pass to A**: Located at (88, 38), this is a backwards/lateral pass. A is not in a better scoring position and this passes the ball to someone further from goal.\n\n- **Pass to B**: Located at (92, 40), also deeper and to the right. B appears to have more space (less immediately marked) and is in a supporting position, but is also further from the immediate goal threat.\n\n**The Critical Issue:**\n\nLooking at the run-up frames, the movement shows F has advanced into a congested area with defenders converging. However, neither available pass option (A or B) positions a teammate in a higher-quality chance than F currently has. F is already the most advanced and closest to goal.\n\nGiven that F is in the box with the ball and the closest to the goal line, and considering the defenders are around him rather than perfectly positioned to block a direct attempt, **SHOOT** is the correct decision. F should take this chance while in the dangerous area, rather than risk losing possession or passing to a less-threatening position.\n\nANSWER: SHOOT"
+}

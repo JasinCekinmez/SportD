@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_CAN_GAME__066m41_Belgium_Tunga",
+  "game": "BEL_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "66:41",
+  "answer": "B",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0556,
+  "V_optimal": 0.146,
+  "V_chance": 0.1074,
+  "pct_of_optimal": 0.381,
+  "skill": -1.345,
+  "regret": 0.0904,
+  "human_regret": 0.0136,
+  "beat_player": false,
+  "margin": 0.0136,
+  "sd": 0.033,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__066m41_Belgium_Tunga_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__066m41_Belgium_Tunga_anon_map.png"
+  },
+  "options": {
+    "A": 0.0958,
+    "B": 0.0556,
+    "C": 0.146,
+    "SHOOT": 0.1324
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation carefully.\n\n**Reading the scene:**\nThe gold star (on-ball player) is at roughly x=90, y=32, just inside the penalty area with the goalkeeper visible to the left in the run-up frames. Wait — the map shows attack going LEFT to RIGHT (goal at x=105), but the broadcast shows the goal on the LEFT. This means I should trust the map's orientation: the attacking goal is at x=105 (to the right).\n\n**Position analysis on the map:**\n- Star (ball) at ~(90, 32), surrounded closely by red defenders C? No, C is blue.\n- Red defenders: F (100, 33), H (103, 33), G (100, 25), D (87, 25) — all clustered between the ball and the goal at x=105.\n- Teammate A (blue) at (95, 43) — advanced, wide right, fairly open.\n- Teammate B (blue) at (98, 17) — advanced, wide, but deep in the box on the far side.\n- Teammate C (blue) at (98, 37) — close, central, between defenders.\n\n**The final frame:** This looks like the classic Belgium vs Canada / cutback situation near goal. The ball carrier has beaten defenders and is close to goal with the keeper committed.\n\n**Evaluating options:**\n- SHOOT: The star is heavily surrounded by F, H, G directly between him and the goal. A shot from a tight angle with multiple bodies blocking is low percentage.\n- PASS to C: C is at (98, 37), central and closer to goal, but F and H are right there covering.\n- PASS to A: A is at (95, 43), wide and higher, but somewhat away from goal.\n- PASS to B: B is at (98, 17) — on the far post/side. Looking at the broadcast frames, there's a runner arriving unmarked. A cutback across the face of goal to a player arriving at the back post is the highest-value play here — the defenders and keeper are ball-side, leaving the far side open.\n\nB is positioned to receive a cutback into space with the keeper committed near-side. This is the penetrating, high-payoff ball that breaks the defense open for a tap-in.\n\nANSWER: B"
+}

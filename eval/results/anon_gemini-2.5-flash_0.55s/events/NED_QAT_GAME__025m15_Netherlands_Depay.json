@@ -1,0 +1,41 @@
+{
+  "uid": "NED_QAT_GAME__025m15_Netherlands_Depay",
+  "game": "NED_QAT_GAME",
+  "stratum": "low_vaep",
+  "minute": "25:15",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1611,
+  "V_optimal": 0.1611,
+  "V_chance": 0.0974,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0511,
+  "sd": 0.0572,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/NED_QAT_GAME__025m15_Netherlands_Depay_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/NED_QAT_GAME__025m15_Netherlands_Depay_masked.png",
+    "player_map": "eval/prepped/NED_QAT_GAME__025m15_Netherlands_Depay_anon_map.png"
+  },
+  "options": {
+    "A": 0.0211,
+    "B": 0.11,
+    "SHOOT": 0.1611
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a highly congested area inside the penalty box, to the right of the penalty spot. He is under immediate and intense pressure from at least two opponents (F and D are very close).\n\nLet's evaluate the options:\n\n1.  **PASS to A:** Teammate A is positioned wide and deep, outside the penalty box. A pass to A would move the ball backward and away from the immediate goal threat, allowing the defense to regroup and losing the dangerous position the player on the ball currently occupies. This is not the best option for scoring soon.\n\n2.  **PASS to B:** Teammate B is very close to the player on the ball, slightly ahead and to the left, also inside the box. However, opponent D is directly between the player on the ball and B, perfectly positioned to intercept any pass. Furthermore, B is also tightly marked by opponent F. Attempting a pass to B would be extremely risky and likely lead to an interception or the ball being lost.\n\n3.  **SHOOT:** The player on the ball is in a central area of the penalty box, a prime location for a shot. While he is surrounded by defenders, the immediate pressure and lack of open passing lanes means he has very little time to make a decision. Given the close proximity to goal, a quick shot, even if it's a half-chance, is the most direct way to threaten the goal. The defenders are closing in, but a rapid turn and shot could potentially surprise the goalkeeper or lead to a deflection or rebound, which are often sources of goals in crowded box situations. The pass options are too high-risk or move the play away from goal.\n\nConsidering the immediate pressure, the proximity to goal, and the lack of a safe and advantageous passing option, taking a quick shot is the best choice to create a scoring opportunity in this scenario.\n\nANSWER: SHOOT"
+}

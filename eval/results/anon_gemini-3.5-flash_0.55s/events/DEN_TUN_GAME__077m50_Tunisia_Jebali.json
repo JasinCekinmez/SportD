@@ -1,0 +1,42 @@
+{
+  "uid": "DEN_TUN_GAME__077m50_Tunisia_Jebali",
+  "game": "DEN_TUN_GAME",
+  "stratum": "high_vaep",
+  "minute": "77:50",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0895,
+  "V_optimal": 0.0895,
+  "V_chance": 0.0369,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0659,
+  "beat_player": true,
+  "margin": 0.0593,
+  "sd": 0.0286,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/DEN_TUN_GAME__077m50_Tunisia_Jebali_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/DEN_TUN_GAME__077m50_Tunisia_Jebali_masked.png",
+    "player_map": "eval/prepped/DEN_TUN_GAME__077m50_Tunisia_Jebali_anon_map.png"
+  },
+  "options": {
+    "C": 0.007,
+    "B": 0.021,
+    "A": 0.0302,
+    "SHOOT": 0.0895
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) has progressed deep into the penalty box (around 14.5 meters from the goal line) and is in a central position. \n\n- **Teammates B and C** are positioned far outside the penalty box (around 26 meters out) and do not offer an immediate threat.\n- **Teammate A** is behind the ball and closely marked.\n- The goalkeeper (D) is advancing to close down the angle, leaving a prime opportunity for a direct attempt on goal. \n\nAs the attacker is one-on-one with the goalkeeper inside the box, the best decision is to attempt a shot (such as a chip or a placed finish).\n\nANSWER: SHOOT"
+}

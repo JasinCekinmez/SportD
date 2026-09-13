@@ -1,0 +1,43 @@
+{
+  "uid": "ENG_SEN_GAME__056m43_England_Saka",
+  "game": "ENG_SEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "56:43",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.017,
+  "V_optimal": 0.1773,
+  "V_chance": 0.0499,
+  "pct_of_optimal": 0.096,
+  "skill": -0.258,
+  "regret": 0.1603,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.149,
+  "sd": 0.0753,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_SEN_GAME__056m43_England_Saka_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_SEN_GAME__056m43_England_Saka_masked.png",
+    "player_map": "eval/prepped/ENG_SEN_GAME__056m43_England_Saka_anon_map.png"
+  },
+  "options": {
+    "A": 0.0083,
+    "B": 0.0186,
+    "C": 0.0283,
+    "D": 0.017,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a good attacking position, inside the penalty box, but is also under immediate pressure from two opponents (red H and K). There are multiple defenders clustered in front of the goal, potentially blocking a shot.\n\nLet's evaluate the options:\n\n*   **SHOOT:** While the player is inside the box, the shot would be taken under pressure and likely from a slightly impeded angle due to the closing defenders. The likelihood of the shot being blocked or saved by the goalkeeper is relatively high.\n\n*   **PASS to A:** Teammate A is very wide on the left, far from the goal. A pass to A would move the ball away from the immediate scoring zone and would not lead to a scoring opportunity soon.\n\n*   **PASS to B:** Teammate B is to the left and slightly behind the player on the ball, inside the box. However, opponent G is directly marking B, making a pass to B very risky and likely to result in B being dispossessed or the pass being intercepted.\n\n*   **PASS to D:** Teammate D is making a run towards the far post, very close to the goal line. Crucially, D is completely unmarked by any opponent. A pass across the face of the goal to D would create a very high-percentage scoring opportunity, likely a tap-in or a shot from extremely close range into an open net, as the goalkeeper would likely be covering the near post or the central part of the goal. This pass offers the clearest and highest probability chance to score soon.\n\nGiven the pressure on the player with the ball and the completely unmarked teammate D in a prime scoring position, a pass to D is the optimal choice.\n\nANSWER: D"
+}

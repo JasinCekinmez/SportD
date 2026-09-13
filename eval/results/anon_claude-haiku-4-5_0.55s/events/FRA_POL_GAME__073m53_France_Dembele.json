@@ -1,0 +1,52 @@
+{
+  "uid": "FRA_POL_GAME__073m53_France_Dembélé",
+  "game": "FRA_POL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "73:53",
+  "answer": "A",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1057,
+  "V_optimal": 0.1057,
+  "V_chance": 0.0678,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0026,
+  "beat_player": true,
+  "margin": 0.0302,
+  "sd": 0.0335,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/FRA_POL_GAME__073m53_France_Dembele/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__073m53_France_Dembele/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__073m53_France_Dembele/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__073m53_France_Dembele/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__073m53_France_Dembele/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__073m53_France_Dembele/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__073m53_France_Dembele/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__073m53_France_Dembele/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__073m53_France_Dembele/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__073m53_France_Dembele/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/FRA_POL_GAME__073m53_France_Dembele_masked.png",
+    "player_map": "eval/prepped/FRA_POL_GAME__073m53_France_Dembélé_anon_map.png"
+  },
+  "options": {
+    "A": 0.1057,
+    "B": 0.0755,
+    "SHOOT": 0.0223
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Shape & Defense:**\n\nLooking at the player map:\n- The on-ball player (gold star, labeled E) is at approximately x=78, y=18 in the attacking third\n- The attacking team is moving LEFT to RIGHT toward x=105 (opponent goal)\n- Opponent defenders are: C (x=75, y=36), F (x=82, y=28), D (x=80, y=24), H (x=95, y=28)\n\n**Assessing Available Options:**\n\n**Pass to B (x=85, y=25):**\n- B is very close to the on-ball player\n- B appears to be between defenders D and F\n- B is in a congested area with multiple opponents nearby\n- This pass would be short and lateral, not advancing play significantly\n- High risk of interception given defender density\n\n**Pass to A (x=90, y=40):**\n- A is further up the field and to the right\n- A appears to be in a more open space away from the immediate defensive cluster\n- A is higher up the pitch (y=40 vs current y=18), closer to the goal line\n- Less immediately marked by defenders\n- A has more room to receive and operate\n\n**Shoot:**\n- Current position is x=78, roughly 27 meters from goal (x=105)\n- Heavily pressured by defenders F, D, and H nearby\n- Not a clear shooting angle\n- Multiple defenders between the ball and goal\n- The shot would likely be blocked or weak\n\n**Decision Reasoning:**\n\nThe immediate area around the on-ball player is congested with three defenders (D, F, H) within striking distance. Passing to B would be a lateral safety pass in a crowded zone with minimal progress toward goal.\n\n**A is the key option** - he's positioned ahead and to the right with clear daylight around him. He's in a more dangerous attacking position (closer to the byline and goal), with fewer immediate defensive pressures. This advances the attack vertically and gives A space to create or shoot.\n\nA shot right now is premature and low-probability given the defensive pressure and distance.\n\nANSWER: A"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "NED_QAT_GAME__013m59_Netherlands_Depay",
+  "game": "NED_QAT_GAME",
+  "stratum": "low_vaep",
+  "minute": "13:59",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0356,
+  "V_optimal": 0.1392,
+  "V_chance": 0.0619,
+  "pct_of_optimal": 0.256,
+  "skill": -0.341,
+  "regret": 0.1036,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0618,
+  "sd": 0.0497,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__013m59_Netherlands_Depay/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_QAT_GAME__013m59_Netherlands_Depay_masked.png",
+    "player_map": "eval/prepped/NED_QAT_GAME__013m59_Netherlands_Depay_anon_map.png"
+  },
+  "options": {
+    "A": 0.0095,
+    "B": 0.048,
+    "C": 0.0773,
+    "D": 0.0356,
+    "SHOOT": 0.1392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation carefully.\n\n**Reading the situation:**\n- The gold star (on-ball player) is just inside the box, around x=94, y=40, in a very congested area surrounded by red defenders (H, F, G, J, and I marked nearby).\n- The ball has been played in from the left/corner area, and we're seeing a crowded penalty box scenario.\n- The goalkeeper (L, red) is at x=104, y=35, guarding the near post area.\n\n**Assessing the options:**\n- **SHOOT:** From x=94, the star is roughly 11m out but the angle is tight and there's a dense wall of defenders (F, G, J) directly between the ball and goal. A shot would almost certainly be blocked. Poor option.\n- **PASS to C:** C is essentially right next to the star (x=96, y=40), also heavily marked and in the same congested cluster. This doesn't relieve pressure.\n- **PASS to B:** B is deep at x=90, y=20, well behind and to the side, in space near the top of the box on the far side. This is a safe recycle but doesn't create immediate danger.\n- **PASS to D:** D is at x=97, y=30, closer to goal, in a slightly more open pocket between defenders, with a better shooting angle toward the far post. D is marked by K but has separation.\n\n**Decision:**\nIn the final frames, the ball is being worked across the top of the box. D is positioned in the more dangerous central-right zone with a cleaner line to goal and less congestion than the star's own position. A short pass to D slips the ball into the pocket where a shot on the far post opens up, whereas shooting myself or passing to C keeps the ball trapped in the crowd. B is too safe/backward given the scoring chance available.\n\nThe pass to D breaks the defensive line into a better shooting lane.\n\nANSWER: D"
+}

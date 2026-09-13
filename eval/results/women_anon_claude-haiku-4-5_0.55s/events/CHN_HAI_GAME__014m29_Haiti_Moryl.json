@@ -1,0 +1,53 @@
+{
+  "uid": "CHN_HAI_GAME__014m29_Haiti_Moryl",
+  "game": "CHN_HAI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "14:29",
+  "answer": "A",
+  "astar": "B",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 7,
+  "V_model": 0.0159,
+  "V_optimal": 0.0434,
+  "V_chance": 0.0238,
+  "pct_of_optimal": 0.366,
+  "skill": -0.404,
+  "regret": 0.0275,
+  "human_regret": 0.014,
+  "beat_player": false,
+  "margin": 0.0047,
+  "sd": 0.0116,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_HAI_GAME__014m29_Haiti_Moryl_masked.png",
+    "player_map": "eval/prepped_women/CHN_HAI_GAME__014m29_Haiti_Moryl_anon_map.png"
+  },
+  "options": {
+    "F": 0.0133,
+    "E": 0.0135,
+    "D": 0.0387,
+    "C": 0.0294,
+    "B": 0.0434,
+    "A": 0.0159,
+    "SHOOT": 0.0125
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Moment\n\nLet me trace the ball carrier's situation:\n\n**Current Position:** The ball carrier (gold star) is at approximately x=35m, y=37m—quite advanced on the right flank, roughly 10-15 meters from the opponent's goal line.\n\n**Defensive Shape:** The red team has condensed toward their goal. I can see defenders clustered centrally and on the near side, but critically:\n- The left side (x=0-20m region) has significant open space\n- Multiple blue teammates are positioned ahead and to the left\n- The defense has a narrow, centralized shape—vulnerable to width\n\n## Player Assessment\n\n**Available Teammates:**\n- **A** (x≈12, y≈43): Far left, high up the pitch—deep in attacking third, excellent advanced position\n- **B** (x≈18, y≈27): Left-center, slightly deeper—good outlet\n- **C** (x≈20, y≈32): Central-left, actively positioned\n- **D** (x≈18, y≈34): Central, close support\n- **E** (x≈40, y≈20): Right side, deeper—not well positioned for immediate threat\n- **F** (x≈45, y≈33): Far right, ahead—but ball carrier is already on right flank\n\n**Key Observation:** A is the most advanced blue player, positioned at the left edge of the box in excellent finishing range. The passing lane to A appears clear—the clustered red defense is central and right-sided, leaving A relatively unmarked.\n\n## Shot vs. Pass Decision\n\n**Shot Assessment:** From 35m at a wide angle on the flank, a direct shot is low-probability and easily defended given the goalkeeper can see it clearly.\n\n**Pass to A Assessment:** A sharp left-flank cross or diagonal pass to A (who is essentially in the box, y≈43) gives your most dangerous teammate a point-blank scoring opportunity against a defense that's compressed centrally. This is the highest-probability route to goal.\n\nThe ball carrier should use the width of the pitch that the opponent has abandoned and connect with the most advanced, unmarked teammate in optimal finishing position.\n\nANSWER: A"
+}

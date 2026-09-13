@@ -1,0 +1,43 @@
+{
+  "uid": "DEN_TUN_GAME__026m53_Denmark_Olsen",
+  "game": "DEN_TUN_GAME",
+  "stratum": "high_vaep",
+  "minute": "26:53",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0117,
+  "V_optimal": 0.0848,
+  "V_chance": 0.0415,
+  "pct_of_optimal": 0.138,
+  "skill": -0.688,
+  "regret": 0.0731,
+  "human_regret": 0.0392,
+  "beat_player": false,
+  "margin": 0.0392,
+  "sd": 0.023,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/DEN_TUN_GAME__026m53_Denmark_Olsen_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/DEN_TUN_GAME__026m53_Denmark_Olsen_masked.png",
+    "player_map": "eval/prepped/DEN_TUN_GAME__026m53_Denmark_Olsen_anon_map.png"
+  },
+  "options": {
+    "A": 0.0117,
+    "B": 0.0223,
+    "C": 0.0456,
+    "D": 0.0431,
+    "SHOOT": 0.0848
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold Star, L) is in a challenging position, deep in the attacking third, very close to the goal line and under immediate pressure from opponents I and K. The decision requires balancing the desire to \"score soon\" with the need to avoid \"giving the ball away cheaply.\"\n\nLet's analyze the available options:\n\n1.  **SHOOT:** The angle for a shot from L's position is extremely acute, almost on the goal line. Opponents I and K are closing in to block, and the goalkeeper (O) is well-positioned to cover the near post. A shot from here has a very low probability of success and is highly likely to be blocked, saved for a goal kick, or go wide. While it's an attempt to \"score soon,\" resulting in a goal kick is often considered \"giving the ball away cheaply\" as it concedes possession without creating a quality opportunity.\n\n2.  **PASS to B:** Teammate B is inside the box but is tightly marked by opponents F and H. A pass to B would be very risky and has a high probability of being intercepted or leading to B losing possession immediately under pressure. This would be \"giving the ball away cheaply.\"\n\n3.  **PASS to C:** Teammate C is in a more central position but is also very tightly marked by opponent G. A pass to C carries a high risk of interception or immediate loss of possession. This would also be \"giving the ball away cheaply.\"\n\n4.  **PASS to A:** Teammate A is positioned deeper and wider than L, near the touchline. A is relatively free from immediate pressure, with opponent E being in the general area but not tightly marking. A pass to A would move the ball backward, seemingly away from the goal, which might not directly fit \"score soon.\" However, if A receives the ball, he would have time and space to deliver a cross into the box from a better angle than L currently has. This could create a higher quality scoring opportunity, making it a better pathway to \"score soon\" than a desperate shot from L's impossible angle. While the pass to A isn't without risk (E is nearby), it's the safest option for retaining possession and setting up a more controlled attack, avoiding \"giving the ball away cheaply\" compared to a low-percentage shot or a high-risk pass to a marked player.\n\nConsidering the extreme difficulty of L's shooting angle and the tight marking on B and C, a shot is a desperate measure likely to result in a goal kick. Passing to B or C is too risky and likely leads to a cheap turnover. The pass to A, despite being backward, is the option that best balances maintaining possession, creating a *higher quality* subsequent scoring opportunity, and avoiding a cheap turnover. It allows the team to reset and potentially deliver a more dangerous cross.\n\nTherefore, the best action is to pass to A.\n\nANSWER: A"
+}

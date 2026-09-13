@@ -1,0 +1,51 @@
+{
+  "uid": "DEN_TUN_GAME__028m56_Denmark_Delaney",
+  "game": "DEN_TUN_GAME",
+  "stratum": "high_vaep",
+  "minute": "28:56",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0205,
+  "V_optimal": 0.0818,
+  "V_chance": 0.0406,
+  "pct_of_optimal": 0.251,
+  "skill": -0.49,
+  "regret": 0.0613,
+  "human_regret": 0.0533,
+  "beat_player": false,
+  "margin": 0.0501,
+  "sd": 0.0221,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/DEN_TUN_GAME__028m56_Denmark_Delaney/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__028m56_Denmark_Delaney/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__028m56_Denmark_Delaney/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__028m56_Denmark_Delaney/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__028m56_Denmark_Delaney/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__028m56_Denmark_Delaney/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__028m56_Denmark_Delaney/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__028m56_Denmark_Delaney/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/DEN_TUN_GAME__028m56_Denmark_Delaney_masked.png",
+    "player_map": "eval/prepped/DEN_TUN_GAME__028m56_Denmark_Delaney_anon_map.png"
+  },
+  "options": {
+    "A": 0.0205,
+    "B": 0.0285,
+    "C": 0.0318,
+    "SHOOT": 0.0818
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is on the ball just inside the box, right side, on the edge of the six-yard area area with a defender (red) tight on his shoulder and the keeper (K) off his line to the far side.\n\nLet me read the options:\n\n- **SHOOT**: The star is at a tight angle on the right side, with a red defender pressuring closely and the keeper positioned. From this angle with a defender on him, it's a low-percentage shot.\n- **C**: Teammate C is deep behind the defensive line near the top of the box (high, around y=45), marked closely by H. That's a difficult, backward-ish square pass into congestion.\n- **B**: Teammate B is right beside the star, but also swarmed by reds (E, G, and the defender on the ball). Passing there just recycles into pressure.\n- **A**: Teammate A is trailing at the top of the box, more open (only D/F nearby), arriving into space. But it's a backward pass.\n\nLooking at the final frame and run-up: the star has burst in behind the line with only the covering defender and keeper. The keeper is committed/off his line. Rather than force a bad-angle shot or pass square into three defenders (B), the best value is the cutback/square to a supporting runner. However, A is furthest from goal and backward.\n\nGiven the star has beaten the line and the keeper is off his line, the cleanest high-danger option is actually to square across the face — but B is covered. C is the runner attacking the far post/space centrally, marked but in a dangerous scoring position if it arrives. Still, C is well covered by H.\n\nWeighing it: the shot at this angle with a defender draped on him is poor. The best chance to keep possession AND create danger is the lay-off to **A**, who is arriving unmarked into the D with time to shoot or pick a pass, whereas B and C are both tightly marked.\n\nANSWER: A"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "USA_WAL_GAME__022m14_UnitedStates_Robinson",
+  "game": "USA_WAL_GAME",
+  "stratum": "high_vaep",
+  "minute": "22:14",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0247,
+  "V_optimal": 0.0601,
+  "V_chance": 0.0233,
+  "pct_of_optimal": 0.411,
+  "skill": 0.039,
+  "regret": 0.0354,
+  "human_regret": 0.0354,
+  "beat_player": false,
+  "margin": 0.0354,
+  "sd": 0.0176,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/USA_WAL_GAME__022m14_UnitedStates_Robinson_masked.png",
+    "player_map": "eval/prepped/USA_WAL_GAME__022m14_UnitedStates_Robinson_anon_map.png"
+  },
+  "options": {
+    "A": 0.0094,
+    "B": 0.0087,
+    "C": 0.0135,
+    "D": 0.0247,
+    "SHOOT": 0.0601
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is right at the edge of the six-yard box area, about x=98, y=47, having just carried the ball into a dangerous position on the right side of the penalty area.\n\nLet me read the situation:\n\n- The star is surrounded by red defenders (H, C, I, M, K) - it's very congested right around him.\n- A shot from this tight angle with multiple bodies (H, I, C directly around) would likely be blocked. The goalkeeper is at the far post, but the angle is tight and there's a wall of red between the ball and goal.\n- Teammate D is positioned centrally around x=90, y=40 - inside the box, but he has red defenders K and G near him.\n- Teammate C is deeper at x=88, y=27 - outside the immediate danger, well-covered space but a long ball back.\n- Teammate B is behind/level at x=87, y=48 - marked by F.\n- Teammate A is further back at x=80, y=40 - too far from goal to be an immediate threat.\n\nLooking at the final frame, the star is being crowded by defenders in the box. D is the teammate positioned centrally in a scoring zone. A cutback/lay-off to D in the center of the penalty area is the classic high-value play here - it pulls the ball back to a central area where a shooter faces the goal squarely, away from the packed near-post cluster.\n\nA shot from the star's position is too congested - defenders H and I are right in front, likely to block. The cutback to D gives a cleaner shooting chance from a central position with the keeper caught at the near post.\n\nANSWER: D"
+}

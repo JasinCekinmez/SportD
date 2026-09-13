@@ -1,0 +1,53 @@
+{
+  "uid": "COL_KOR_GAME__040m09_Colombia_Quiróz",
+  "game": "COL_KOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:09",
+  "answer": "C",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0282,
+  "V_optimal": 0.0383,
+  "V_chance": 0.0251,
+  "pct_of_optimal": 0.736,
+  "skill": 0.233,
+  "regret": 0.0101,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0001,
+  "sd": 0.0129,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__040m09_Colombia_Quiroz/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/COL_KOR_GAME__040m09_Colombia_Quiroz_masked.png",
+    "player_map": "eval/prepped_women/COL_KOR_GAME__040m09_Colombia_Quiróz_anon_map.png"
+  },
+  "options": {
+    "A": 0.0165,
+    "B": 0.0382,
+    "C": 0.0282,
+    "D": 0.0383,
+    "SHOOT": 0.0045
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (F) is deep in an attacking position at roughly x=71, near the byline area, driving forward on the counter.\n\nLet me read the situation:\n\n- **F** (star) is at ~(71, 3), attacking right toward goal at x=105.\n- **D** is at ~(83, 8), advanced ahead of F, with defenders I (85,5) and G (77,12) nearby but D is slightly ahead of I.\n- **C** is at ~(82, 23), central, with defender H (79, 29) and C in space.\n- **B** is at ~(78, 42), wide/high on the far side, fairly isolated with no defender close.\n- **A** is at ~(64, 22), trailing behind, marked closely by E (60, 23).\n\nDefenders J and K are stacked at the far post area (~90, 15-16). The defense is scrambling back on a fast break.\n\nD is the most advanced runner but is tightly boxed by I and G — a pass there risks being cut out or immediately pressured with defenders around. C is more open, central, and running into the box with only H trailing behind — a pass to C springs a central runner into a dangerous shooting position. B is free but very wide and higher, less immediately threatening.\n\nA shot from F at (71, 3) is a poor angle from the byline area, far out — not a real chance.\n\nThe best option is C: he's central, in space at ~(82, 23), attacking the box ahead of his marker, and a pass releases him into a prime shooting zone before J/K can recover.\n\nANSWER: C"
+}

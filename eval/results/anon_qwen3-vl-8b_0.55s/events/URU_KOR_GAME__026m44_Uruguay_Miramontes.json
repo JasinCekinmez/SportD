@@ -1,0 +1,53 @@
+{
+  "uid": "URU_KOR_GAME__026m44_Uruguay_Miramontes",
+  "game": "URU_KOR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "26:44",
+  "answer": "H",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0147,
+  "V_optimal": 0.0553,
+  "V_chance": 0.0302,
+  "pct_of_optimal": 0.266,
+  "skill": -0.616,
+  "regret": 0.0406,
+  "human_regret": 0.0134,
+  "beat_player": false,
+  "margin": 0.0134,
+  "sd": 0.015,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/URU_KOR_GAME__026m44_Uruguay_Miramontes/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/URU_KOR_GAME__026m44_Uruguay_Miramontes_masked.png",
+    "player_map": "eval/prepped/URU_KOR_GAME__026m44_Uruguay_Miramontes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0147,
+    "B": 0.0192,
+    "C": 0.0419,
+    "D": 0.0198,
+    "SHOOT": 0.0553
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a tight, congested area near the opponent's penalty area. The defensive line is compact, with multiple red players (E, G, H, I, J) forming a wall. The space is minimal, and any shot from this position would be extremely difficult to place, likely resulting in a save or a clearance. The best option is to pass to a teammate who is in a better position to exploit the space.\n\nLooking at the map, the most viable passing options are:\n\n- **A and B**: These players are positioned deep in their own half, far from the action and not in a position to receive the ball effectively.\n- **C**: This player is in the defensive third, too far away to be a threat.\n- **D**: This player is positioned just outside the penalty area, in a good central position. However, they are being closely marked by red player J, and the space around them is limited.\n\nThe best option is to pass to **H**. H is positioned just outside the penalty area, in a good central position, and is not being marked as closely as D. H is also in a position to receive the ball and have a clear shot at goal.\n\nTherefore, the best decision is to pass to H.\n\nANSWER: H"
+}

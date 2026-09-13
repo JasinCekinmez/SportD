@@ -1,0 +1,43 @@
+{
+  "uid": "POR_USA_GAME__083m54_UnitedStates_Carrasco",
+  "game": "POR_USA_GAME",
+  "stratum": "high_vaep",
+  "minute": "83:54",
+  "answer": "C",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0548,
+  "V_optimal": 0.1938,
+  "V_chance": 0.1312,
+  "pct_of_optimal": 0.283,
+  "skill": -1.219,
+  "regret": 0.139,
+  "human_regret": 0.1204,
+  "beat_player": false,
+  "margin": 0.0166,
+  "sd": 0.0557,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/POR_USA_GAME__083m54_UnitedStates_Carrasco_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__083m54_UnitedStates_Carrasco_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__083m54_UnitedStates_Carrasco_anon_map.png"
+  },
+  "options": {
+    "D": 0.1938,
+    "C": 0.0548,
+    "B": 0.1772,
+    "A": 0.1566,
+    "SHOOT": 0.0734
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very difficult position. They are just outside the penalty box, surrounded by four red defenders (G, H, I, J) who are closing in rapidly.\n\nLet's analyze the options:\n\n1.  **SHOOT:** The video clip clearly shows that the player attempts a shot from this position and it is blocked by a defender (Red #8, corresponding to G or H on the map). This indicates a high likelihood of the shot being blocked, leading to a cheap turnover without scoring. Therefore, shooting is not a good option.\n\n2.  **PASS to A:** Teammate A is inside the box but is very tightly marked by two red defenders (E and F), effectively sandwiching him. A pass here would be a high-risk attempt, highly likely to be intercepted or result in A losing possession immediately. This would be \"giving the ball away cheaply.\"\n\n3.  **PASS to B:** Teammate B is also inside the box and in a congested area, marked by red defenders (E and F are nearby). Similar to A, a pass to B is very high risk and likely to be intercepted, constituting a \"cheap giveaway.\"\n\n4.  **PASS to D:** Teammate D is inside the box to the right, but is also marked by a red player (unlettered, but visible on the map). The pass would need to travel further and through a congested area, making it a high-risk pass and likely a \"cheap giveaway.\"\n\n5.  **PASS to C:** Teammate C is positioned wide left, deeper down the field. Critically, C is *unmarked* and has significant space around him. A pass to C would be a safe option, ensuring possession is retained.\n\n**Conclusion:**\nThe player on the ball is under extreme pressure, and all direct attacking options (shooting, passing to A, B, or D) carry a very high risk of immediately losing possession (giving the ball away cheaply) due to the dense and well-organized defense. While a pass to C would take the ball away from the immediate danger zone and not directly lead to \"scoring soon\" in the next few seconds, it is the *only* option that guarantees possession is retained \"without giving the ball away cheaply.\" In a situation where direct attacking plays are virtually guaranteed to fail and result in a turnover, maintaining possession and resetting the attack is the most responsible and ultimately beneficial choice for the team. It allows the team to build another attack and preserves the chance to score later in the same possession, rather than surrendering the ball entirely.\n\nANSWER: C"
+}

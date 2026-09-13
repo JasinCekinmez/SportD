@@ -1,0 +1,52 @@
+{
+  "uid": "QAT_ECU_GAME__014m14_Ecuador_Martínez",
+  "game": "QAT_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "14:14",
+  "answer": "C",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.013,
+  "V_optimal": 0.1694,
+  "V_chance": 0.0091,
+  "pct_of_optimal": 0.077,
+  "skill": 0.024,
+  "regret": 0.1564,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1564,
+  "sd": 0.0642,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__014m14_Ecuador_Martinez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__014m14_Ecuador_Martinez_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__014m14_Ecuador_Martínez_anon_map.png"
+  },
+  "options": {
+    "C": 0.013,
+    "B": 0.0055,
+    "A": 0.0106,
+    "SHOOT": 0.0073
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information and images.\n\n1. **Understanding the Situation**: The player on the ball is part of the team in yellow (T), and they are attacking from right to left. The opponent team is in red (O).\n\n2. **Analyzing the Images**: The sequence of images (RUN-UP) shows the movement leading up to the moment of decision. The FINAL FRAME gives us the exact moment, and the PLAYER MAP provides a top-down view with labeled players.\n\n3. **Identifying Key Players and Positions**: From the PLAYER MAP, we see the player on the ball is marked with a gold star. The teammates are labeled A, B, and C. The opponents are labeled D, E, F, G, H, I, and J.\n\n4. **Assessing the Defence**: Looking at the FINAL FRAME and the PLAYER MAP, we observe that the defense is somewhat compact around the center. The player on the ball (gold star) is being closely marked by an opponent (H).\n\n5. **Evaluating Passing Options**:\n   - **A**: Not visible in the final frame but based on the map, A is positioned relatively close to the player on the ball. However, there's an opponent (G) nearby, which could potentially intercept the pass.\n   - **B**: B is further away and seems to be in a relatively safer position, but the distance and the presence of opponents between B and the player on the ball make this pass less straightforward.\n   - **C**: C is closer to the player on the ball and appears to have some space. The opponent (F) is near but not directly on C.\n\n6. **Considering Shooting**: The player on the ball is relatively close to the goal, but there's a goalkeeper and other defenders in the way. The angle and distance suggest a challenging shot.\n\n7. **Making the Decision**: The player on the ball is closely marked, making a pass a more viable option than shooting. Among the teammates, **C** appears to be the most accessible and potentially in a good position to receive the pass and continue the attack. The pass to C seems to be the most feasible option as it allows for maintaining possession and potentially creating a scoring opportunity.\n\n8. **Conclusion**: Given the defensive setup and the positions of the teammates, passing to **C** is the most appropriate action. It allows the team to retain possession and potentially exploit the defensive positioning further down the line.\n\nANSWER: C"
+}

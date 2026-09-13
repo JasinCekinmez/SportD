@@ -1,0 +1,52 @@
+{
+  "uid": "USA_VIE_GAME__049m41_UnitedStates_Heaps",
+  "game": "USA_VIE_GAME",
+  "stratum": "high_vaep",
+  "minute": "49:41",
+  "answer": "D",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.1679,
+  "V_optimal": 0.2456,
+  "V_chance": 0.18,
+  "pct_of_optimal": 0.684,
+  "skill": -0.185,
+  "regret": 0.0777,
+  "human_regret": 0.0811,
+  "beat_player": true,
+  "margin": 0.0708,
+  "sd": 0.0316,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_VIE_GAME__049m41_UnitedStates_Heaps/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__049m41_UnitedStates_Heaps/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__049m41_UnitedStates_Heaps/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__049m41_UnitedStates_Heaps/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__049m41_UnitedStates_Heaps/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__049m41_UnitedStates_Heaps/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__049m41_UnitedStates_Heaps/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__049m41_UnitedStates_Heaps/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_VIE_GAME__049m41_UnitedStates_Heaps_masked.png",
+    "player_map": "eval/prepped_women/USA_VIE_GAME__049m41_UnitedStates_Heaps_anon_map.png"
+  },
+  "options": {
+    "A": 0.2456,
+    "B": 0.1748,
+    "C": 0.1474,
+    "D": 0.1679,
+    "SHOOT": 0.1645
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation step by step.\n\n**Reading the field position and defensive shape:**\n\nFrom the player map, the on-ball player (H with gold star) is positioned around x=90, y=35 on the right side of the pitch, roughly in the attacking third. The team is attacking left-to-right toward x=105 (the goal line).\n\n**Analyzing available options:**\n\n1. **SHOOT**: H is at approximately 90m from goal line, positioned slightly wide on the right flank. This is too far and at too acute an angle for a high-probability shot. The goalkeeper (D) is positioned at x=105, y=12, and would have time to react.\n\n2. **PASS to A**: A is positioned centrally around x=85, y=32 - roughly level with H or slightly deeper. This is a backward or lateral pass with no clear scoring advantage.\n\n3. **PASS to B**: B is at approximately x=82, y=28 - also lateral/backward, doesn't progress the attack toward goal effectively.\n\n4. **PASS to C**: C is at x=88, y=30 - very close to H, tightly marked by opponent K. Not a good option.\n\n5. **PASS to D**: D is at x=102, y=12 - This is the key option. D is positioned very wide right, deep in the box, extremely close to the goal line. Looking at the red defenders (E, G, J, K, L, M), D appears to have space in the box. The ball can be played into D for a tap-in opportunity.\n\n**The decisive factor:**\n\nD is in an advanced, dangerous position near the penalty area with clear space ahead. H has a direct passing lane to D who is only ~15m away and positioned for a close-range shot or tap-in. The opponent's defensive line is compressed toward the center/left side of their box, leaving D in space on the right flank.\n\nA pass to D progresses the ball closer to goal with a player in a high-danger area, while maintaining possession and creating an immediate scoring chance.\n\nANSWER: D"
+}

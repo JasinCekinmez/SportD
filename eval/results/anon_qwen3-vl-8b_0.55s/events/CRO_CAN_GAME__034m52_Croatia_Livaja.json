@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_CAN_GAME__034m52_Croatia_Livaja",
+  "game": "CRO_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "34:52",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1458,
+  "V_optimal": 0.1458,
+  "V_chance": 0.0472,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1045,
+  "sd": 0.0589,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__034m52_Croatia_Livaja_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__034m52_Croatia_Livaja_anon_map.png"
+  },
+  "options": {
+    "A": 0.0138,
+    "B": 0.0238,
+    "C": 0.0112,
+    "D": 0.0412,
+    "SHOOT": 0.1458
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a tight, high-pressure situation inside the penalty area, surrounded by multiple opponents (red circles G, H, J, and others). The defensive line is compact and well-organized, with players covering the key passing lanes and the goalmouth. The on-ball player is not in a position to shoot with any degree of safety; the goalkeeper is positioned to react, and there are defenders close enough to block a shot or intercept a poorly timed pass.\n\nLooking at the available passing options (blue circles A, B, C, D):\n\n- **Pass to A**: A is positioned near the left post, but is tightly marked by defender G. The space is minimal, and the pass would likely be intercepted.\n- **Pass to B**: B is at the far left corner of the penalty box, but is heavily marked by defender J. This is not a viable option.\n- **Pass to C**: C is positioned centrally in the penalty area, but is being closely watched by defender D. The pass would be risky and likely intercepted.\n- **Pass to D**: D is positioned centrally, but is being covered by defender F. This is also not a viable option.\n\nNone of the available passing options present a clear, safe, or immediate goal-scoring opportunity. The defensive shape is too compact and the players are too close to the ball carrier to allow for a safe pass.\n\nThe only viable option is to **SHOOT**. The player is in a position where a shot is the only way to create a scoring opportunity. While the shot is not guaranteed, it is the best option available given the defensive pressure and the lack of safe passing lanes. The goalkeeper is positioned to react, but the shot may be too fast or too well-placed to be saved.\n\nANSWER: SHOOT"
+}

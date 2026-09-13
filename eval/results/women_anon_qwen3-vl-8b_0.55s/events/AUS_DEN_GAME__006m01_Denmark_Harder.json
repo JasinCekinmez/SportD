@@ -1,0 +1,52 @@
+{
+  "uid": "AUS_DEN_GAME__006m01_Denmark_Harder",
+  "game": "AUS_DEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "6:01",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0107,
+  "V_optimal": 0.0453,
+  "V_chance": 0.0191,
+  "pct_of_optimal": 0.236,
+  "skill": -0.321,
+  "regret": 0.0346,
+  "human_regret": 0.0346,
+  "beat_player": false,
+  "margin": 0.0323,
+  "sd": 0.0141,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__006m01_Denmark_Harder_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__006m01_Denmark_Harder_anon_map.png"
+  },
+  "options": {
+    "C": 0.0107,
+    "B": 0.0073,
+    "A": 0.0131,
+    "SHOOT": 0.0453
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a tight, congested area near the penalty area, with multiple opponents (red circles) surrounding him. The key to this decision is not just who is nearby, but who is *free* and where the space is.\n\nLooking at the player map, the player on the ball (gold star) is at position E. The closest teammates are A, B, and C. \n- Player A is very close, but is being tightly marked by an opponent (red circle) and is not a clear passing option.\n- Player B is further back and is also under pressure from an opponent.\n- Player C is the only teammate who appears to have space. He is positioned wide on the left, outside the immediate defensive cluster. The opponents are focused on the central area and the player on the ball, leaving C relatively unmarked.\n\nThe obvious alternative is to shoot. However, from position E, the shot is blocked by at least two defenders. The angle is tight, and the goalkeeper is likely in a good position to save. A shot from here would be a speculative attempt with a very low probability of success.\n\nPassing to A or B is risky. Both are under heavy pressure. Passing to A might be intercepted or blocked. Passing to B might lead to a turnover if the pass is not perfectly weighted.\n\nPassing to C is the best option. C is the only free man in the immediate vicinity. The pass to C would be a simple, short pass that would immediately create space for C to run into. C is positioned to receive the ball in a wide area, where he can either shoot or cross into the box. This pass would exploit the defensive gap and create a clear scoring opportunity.\n\nTherefore, the player on the ball should pass to C.\n\nANSWER: C"
+}

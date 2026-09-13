@@ -1,0 +1,50 @@
+{
+  "uid": "BEL_CAN_GAME__032m31_Belgium_Tunga",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "32:31",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 2,
+  "V_model": 0.0509,
+  "V_optimal": 0.1278,
+  "V_chance": 0.0893,
+  "pct_of_optimal": 0.398,
+  "skill": -1.0,
+  "regret": 0.0769,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0769,
+  "sd": 0.0363,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__032m31_Belgium_Tunga/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__032m31_Belgium_Tunga/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__032m31_Belgium_Tunga/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__032m31_Belgium_Tunga/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__032m31_Belgium_Tunga/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__032m31_Belgium_Tunga/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__032m31_Belgium_Tunga/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__032m31_Belgium_Tunga/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__032m31_Belgium_Tunga/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__032m31_Belgium_Tunga_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__032m31_Belgium_Tunga_anon_map.png"
+  },
+  "options": {
+    "A": 0.0509,
+    "SHOOT": 0.1278
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me read this situation systematically.\n\n## Offensive Shape (Blue/On-Ball Team)\nLooking at the player map:\n- The ball carrier (E, marked with gold star) is in the right side of the penalty area, approximately at (95, 24)\n- Teammate A is nearby at roughly (88, 26) - very close, slightly deeper and to the left\n- Other teammates (C, G, H) are positioned further away in less threatening areas\n\n## Defensive Shape (Red/Opponents)\nThe opposition has:\n- Player B at approximately (90, 38) - above the ball\n- Player C at (88, 48) - high and wide\n- Player D at (90, 32) - close to the play\n- Player F at (95, 41) - high and wide\n- Player H at (98, 32) - very close to the ball carrier\n- Player G at (93, 26) - immediately adjacent to the ball carrier\n\n## Space Analysis\nThe ball carrier is extremely congested:\n- H is directly beside him (one yard away)\n- G is also tightly marking at (93, 26)\n- The penalty area is crowded with defenders\n- Player A is free but at a very tight angle and only marginally closer to goal\n\n## Shooting vs. Passing\n\n**SHOOT option:** \n- From position (95, 24), this is extremely close to goal (only 10 yards out)\n- However, the congestion is severe - H and G are right there\n- A shot is likely to be blocked given the defensive proximity\n- The angle is not ideal - nearly on the goal line\n\n**PASS to A:**\n- A is free/unmarked at (88, 26)\n- This shifts the angle and opens up the possibility of a clearer shot\n- A has space to receive and immediately shoot\n- The pass is simple and short, low-risk\n\n## Conclusion\n\nWhile the ball carrier is very close to goal, the heavy defensive congestion (H and G immediately adjacent) makes a direct shot highly likely to be blocked. Player A is unmarked and positioned to receive the ball and shoot from a clearer angle. The pass to A removes the immediate pressure, gives a cleaner shooting opportunity, and maintains the attacking momentum with minimal risk.\n\nANSWER: A"
+}

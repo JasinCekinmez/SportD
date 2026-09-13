@@ -1,0 +1,53 @@
+{
+  "uid": "USA_WAL_GAME__044m29_Wales_Davies",
+  "game": "USA_WAL_GAME",
+  "stratum": "low_vaep",
+  "minute": "44:29",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0112,
+  "V_optimal": 0.2417,
+  "V_chance": 0.0771,
+  "pct_of_optimal": 0.046,
+  "skill": -0.4,
+  "regret": 0.2305,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1825,
+  "sd": 0.0981,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/USA_WAL_GAME__044m29_Wales_Davies/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__044m29_Wales_Davies/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__044m29_Wales_Davies/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__044m29_Wales_Davies/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__044m29_Wales_Davies/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__044m29_Wales_Davies/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__044m29_Wales_Davies/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__044m29_Wales_Davies/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__044m29_Wales_Davies/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/USA_WAL_GAME__044m29_Wales_Davies_masked.png",
+    "player_map": "eval/prepped/USA_WAL_GAME__044m29_Wales_Davies_anon_map.png"
+  },
+  "options": {
+    "F": 0.0294,
+    "D": 0.0592,
+    "B": 0.044,
+    "A": 0.0112,
+    "SHOOT": 0.2417
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, D, F.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the information provided by the run-up sequence, the final frame, and the player map.\n\n1. **Run-up Sequence Analysis**: The sequence shows the player on the ball receiving the ball and then looking around. The images suggest that the player is under pressure and is assessing the situation quickly.\n\n2. **Final Frame Analysis**: The final frame gives a snapshot of the exact moment the decision is made. It shows the player on the ball looking towards the left side of the pitch, indicating they are assessing options in that direction.\n\n3. **Player Map Analysis**: The player map provides a clear top-down view of the positions of all players at the decision point. The on-ball team is attacking from right to left. The player on the ball (gold star) is positioned near the left edge of the opponent's penalty area, with several teammates (blue circles) and opponents (red circles) nearby.\n\nLooking at the player map:\n- The player on the ball is near the edge of the box, with several opponents between them and the goal.\n- Teammate A is positioned higher up the pitch and towards the center, potentially in a better position to score if they receive the ball.\n- Teammates B, D, and F are closer to the player on the ball but are either marked or not in as advantageous a scoring position as A.\n\nGiven these observations, the key is to identify the most reliable and effective option that maintains possession and potentially leads to a scoring opportunity.\n\n**Decision Making**:\n- **PASS to A**: This is a potentially high-reward pass as A is in a more advanced position and could potentially create a scoring chance. The distance and the presence of opponents between the player on the ball and A need to be considered, but if executed correctly, it's a viable option.\n- **PASS to B, D, or F**: These teammates are closer but may be more tightly marked or not in as good a position to create an immediate scoring chance.\n- **SHOOT**: The player is under pressure, and shooting might not be the best option given the presence of opponents and the potential for a better pass.\n\nThe most promising action is to pass to **A**, as it could create a significant scoring opportunity if executed correctly. This pass has a reasonable chance of success given the relative positions and could potentially lead to a goal.\n\nANSWER: A"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "BRA_SRB_GAME__079m46_Brazil_Belloli",
+  "game": "BRA_SRB_GAME",
+  "stratum": "low_vaep",
+  "minute": "79:46",
+  "answer": "B",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0292,
+  "V_optimal": 0.0637,
+  "V_chance": 0.0242,
+  "pct_of_optimal": 0.458,
+  "skill": 0.126,
+  "regret": 0.0345,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.033,
+  "sd": 0.0151,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__079m46_Brazil_Belloli/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/BRA_SRB_GAME__079m46_Brazil_Belloli_masked.png",
+    "player_map": "eval/prepped/BRA_SRB_GAME__079m46_Brazil_Belloli_anon_map.png"
+  },
+  "options": {
+    "A": 0.0126,
+    "B": 0.0292,
+    "C": 0.0308,
+    "D": 0.0282,
+    "E": 0.0182,
+    "SHOOT": 0.0263
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=87, y=13, near the byline/edge of the box on the right flank, having beaten his marker down the wing.\n\nLet me read the situation:\n\n- The ball carrier is deep, close to the byline, at a tight angle to goal (goal is at x=105). A shot from this narrow angle with defenders (J at ~90,15 and H at ~89,21) close by would be very difficult and likely blocked or hit the side netting. Not the best option.\n\n- Teammate D is at ~(91,32), right in the heart of the box near the penalty spot, but he is tightly surrounded by defenders K and I. Congested.\n\n- Teammate C is at ~(91,6) - deeper toward the byline, marked/isolated, poor angle himself.\n\n- Teammate E is at ~(90,46) - far post area but surrounded by defenders G and L. Covered.\n\n- Teammate A is at ~(80,32) - trailing, further from goal, with defender F nearby.\n\n- Teammate B is at ~(83,24) - arriving centrally, in space at the top of the box. B appears relatively free compared to the crowded penalty-area players.\n\nThe dangerous ball here is a cutback. From near the byline, a low cutback pass to the top of the box is the classic high-value option. B is arriving centrally with space around him, in a shooting position on the edge of the box facing goal. D is too crowded; a cutback to B who is freer and can strike first-time is the higher-percentage goal chance.\n\nA shot from the star's position is low percentage due to the acute angle. The cutback to the arriving runner in space is the textbook, high-value play.\n\nANSWER: B"
+}

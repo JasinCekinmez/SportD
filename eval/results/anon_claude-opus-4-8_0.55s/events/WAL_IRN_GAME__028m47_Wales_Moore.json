@@ -1,0 +1,49 @@
+{
+  "uid": "WAL_IRN_GAME__028m47_Wales_Moore",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "28:47",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0088,
+  "V_optimal": 0.0392,
+  "V_chance": 0.0117,
+  "pct_of_optimal": 0.224,
+  "skill": -0.104,
+  "regret": 0.0304,
+  "human_regret": 0.0133,
+  "beat_player": false,
+  "margin": 0.0304,
+  "sd": 0.0139,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__028m47_Wales_Moore/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__028m47_Wales_Moore_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__028m47_Wales_Moore_anon_map.png"
+  },
+  "options": {
+    "A": 0.0021,
+    "B": 0.0066,
+    "C": 0.0016,
+    "D": 0.0088,
+    "SHOOT": 0.0392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The star is at roughly x=83, y=42, wide right, being pressured by defenders K and the nearby red opponent. Let me assess.\n\n**Shape read:** The star is advanced, near the box entry on the right, but has red defenders (K plus the covering opponent) immediately on him. A shot from x=83, y=42 is a very wide, tight angle with the keeper's goal at x=105 — not a good scoring look, and defenders are closing.\n\n**Teammates:**\n- **A** (x=66, y=39) — deep, near halfway, behind the play. Safe but backward, kills momentum.\n- **B** (x=61, y=57) — even deeper and wide, backward pass.\n- **C** (x=64, y=15) — far side, deep, marked by I nearby.\n- **D** (x=71, y=30) — central, roughly 12m behind and inside the star, in a pocket between the red midfielders (F, H, J). He's in the middle of the pitch with space to turn and drive at the retreating defense.\n\n**Decision:** The shot is low-percentage from this wide, congested angle. D is the best option: he's central, has time to receive facing goal, and is positioned to attack the space in front of the retreating red back line. A and B are purely backward and B/C don't progress. D keeps the ball, relieves the immediate pressure from K, and lets the team attack through the middle where numbers are more even.\n\nANSWER: D"
+}

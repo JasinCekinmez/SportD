@@ -1,0 +1,42 @@
+{
+  "uid": "CRO_BRA_GAME__052m56_Croatia_Perišić",
+  "game": "CRO_BRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "52:56",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0597,
+  "V_optimal": 0.0597,
+  "V_chance": 0.0339,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0327,
+  "beat_player": true,
+  "margin": 0.0327,
+  "sd": 0.0136,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_BRA_GAME__052m56_Croatia_Perisic_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__052m56_Croatia_Perisic_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__052m56_Croatia_Perišić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0233,
+    "B": 0.0257,
+    "C": 0.0269,
+    "SHOOT": 0.0597
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball, Luka Modric, is in a central attacking position just outside the penalty box. He is under immediate pressure from opponents F and G. The direct path to goal is heavily congested by three defenders (D, E, H) who are positioned in a line to block any shot. The goalkeeper is also well-positioned.\n\nLooking at the available teammates:\n*   Teammate A is behind and to the left of the player on the ball, deeper in the field. A pass to A would be a backward pass, forcing the team to reset their attack from a less threatening position and losing momentum.\n*   Teammate B is even deeper and wider than A. A pass to B would also be a backward pass, moving away from the goal.\n*   Teammate C is similar to A and B, behind the player on the ball and not in a position to directly threaten the goal.\n\nGiven that all available passing options are backward and would alleviate the pressure on the opposition's defense, and that the player on the ball is in an advanced, albeit congested, position near the D of the box, the most impactful action is to attempt a shot. While the shooting lane is crowded, Modric possesses the quality to find a gap or hit a powerful shot that could challenge the goalkeeper or lead to a rebound. This choice, despite the low probability of success, is the only one that maintains immediate attacking pressure and a direct threat on goal, as opposed to retreating and restarting the attack.\n\nANSWER: SHOOT"
+}

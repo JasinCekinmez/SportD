@@ -1,0 +1,52 @@
+{
+  "uid": "NED_ARG_GAME__090m37_Netherlands_Jong",
+  "game": "NED_ARG_GAME",
+  "stratum": "medium_vaep",
+  "minute": "90:37",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0106,
+  "V_optimal": 0.0348,
+  "V_chance": 0.0142,
+  "pct_of_optimal": 0.305,
+  "skill": -0.178,
+  "regret": 0.0242,
+  "human_regret": 0.018,
+  "beat_player": false,
+  "margin": 0.0242,
+  "sd": 0.0109,
+  "coinflip": false,
+  "errored": false,
+  "model": "gpt-5.6-sol",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ARG_GAME__090m37_Netherlands_Jong_masked.png",
+    "player_map": "eval/prepped/NED_ARG_GAME__090m37_Netherlands_Jong_anon_map.png"
+  },
+  "options": {
+    "A": 0.0032,
+    "B": 0.0106,
+    "C": 0.0084,
+    "SHOOT": 0.0348
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The ball carrier is under immediate pressure, with J directly blocking the central shooting lane. A shot from roughly 25 metres is therefore likely to be charged down.\n\nC is onside but tightly covered by I, while the route to A is screened by F. B is the best outlet: close, available behind the pressure, and able to receive facing forward so the attack can be recycled without forcing a low-percentage action.\n\nANSWER: B"
+}

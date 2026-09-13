@@ -1,0 +1,53 @@
+{
+  "uid": "POR_VIE_GAME__011m59_Portugal_Alves",
+  "game": "POR_VIE_GAME",
+  "stratum": "low_vaep",
+  "minute": "11:59",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1424,
+  "V_optimal": 0.1424,
+  "V_chance": 0.048,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1176,
+  "sd": 0.0619,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f09.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_VIE_GAME__011m59_Portugal_Alves_masked.png",
+    "player_map": "eval/prepped_women/POR_VIE_GAME__011m59_Portugal_Alves_anon_map.png"
+  },
+  "options": {
+    "A": 0.0164,
+    "B": 0.0248,
+    "C": 0.0084,
+    "SHOOT": 0.1424
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous, high-pressure situation inside the opponent's penalty area. The immediate defensive shape is tight: multiple red circles (opponents) are clustered around the goal, with at least three defenders (H, J, and another near G) in a compact formation. The space is extremely limited, and the goalkeeper is positioned to cover the near post.\n\nPassing to any of the blue teammates (A, B, C) is a high-risk, low-reward option. \n- Passing to A (low on the left) would be a long, risky pass into a crowded area with no clear space behind the defense. The defender H is directly in front of A, and the goalkeeper is already positioned to cover the angle.\n- Passing to B (center) is even more dangerous. B is surrounded by defenders H and J, and the goalkeeper is well-positioned to intercept or block a shot on goal from B.\n- Passing to C (top right) is a potential option, but C is already under pressure from defender J, and the space behind C is occupied by the goalkeeper. The pass would likely be intercepted or result in a turnover.\n\nThe best option is to SHOOT. The player on the ball has a clear, direct shot on goal. The goalkeeper is positioned to cover the near post, but the shot is aimed at the far post, where the goalkeeper is less likely to reach. The shot is a high-percentage chance of scoring, and it is the only option that offers a realistic chance of scoring without giving the ball away cheaply.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_BRA_GAME__022m36_Brazil_Andrade",
+  "game": "CRO_BRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "22:36",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0172,
+  "V_optimal": 0.0687,
+  "V_chance": 0.039,
+  "pct_of_optimal": 0.25,
+  "skill": -0.734,
+  "regret": 0.0515,
+  "human_regret": 0.0356,
+  "beat_player": false,
+  "margin": 0.0181,
+  "sd": 0.0171,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__022m36_Brazil_Andrade_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__022m36_Brazil_Andrade_anon_map.png"
+  },
+  "options": {
+    "D": 0.0343,
+    "C": 0.0172,
+    "B": 0.0506,
+    "A": 0.0242,
+    "SHOOT": 0.0687
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a crowded, high-pressure area just outside the penalty box, with the on-ball team (T) attacking from right to left. The immediate defensive pressure is intense, with multiple red circles (opponents) surrounding the space. The key to this decision is identifying the *only* viable passing option that creates a clear, immediate scoring opportunity without being intercepted.\n\nLet's analyze the options:\n\n1.  **SHOOT:** Shooting from this position is a high-risk, low-reward option. The goalkeeper is positioned centrally, and the angle is tight. More importantly, there is no clear space to shoot into. The defenders are in a compact formation, and a shot would likely be blocked or saved. It's a poor choice given the defensive structure.\n\n2.  **PASS to A, B, C, or D:**\n    - **A:** Positioned very close to the goal line, but is heavily marked by two defenders (G and F). Passing to A would be intercepted immediately.\n    - **B:** Positioned just outside the penalty area, but is also under immediate pressure from defenders (F and G). He is not a safe option.\n    - **C:** Positioned deep and wide, but is far from the goal and not in a position to create a scoring chance. This is a poor target.\n    - **D:** Positioned centrally in the penalty area, but is also surrounded by defenders (F and G). He is not a safe option.\n\nNone of the options A, B, C, or D appear to be safe or effective. However, looking at the map, there is a critical detail: **Player E (blue circle)** is positioned in a dangerous area just outside the penalty box, near the goal line, and appears to be unmarked or at least less pressured than the other blue players. While not explicitly marked as \"free\" on the map, his position relative to the defenders suggests he is the *only* player who could potentially receive a pass and create a scoring opportunity. The defenders are focused on the central area, leaving E's position relatively open.\n\nThe best decision is to **pass to E**. This is a high-risk, high-reward pass, but it is the only viable option that creates a clear scoring chance. Passing to E would likely result in a shot on goal, as he is positioned to receive the ball and take a shot. This is the only option that beats the alternatives of shooting (which is unlikely to succeed) or passing to the other blue players (who are all under pressure).\n\nANSWER: E"
+}

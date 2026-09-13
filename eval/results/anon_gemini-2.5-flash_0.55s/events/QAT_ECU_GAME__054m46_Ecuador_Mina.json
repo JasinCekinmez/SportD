@@ -1,0 +1,41 @@
+{
+  "uid": "QAT_ECU_GAME__054m46_Ecuador_Mina",
+  "game": "QAT_ECU_GAME",
+  "stratum": "high_vaep",
+  "minute": "54:46",
+  "answer": "SHOOT",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0888,
+  "V_optimal": 0.1252,
+  "V_chance": 0.0902,
+  "pct_of_optimal": 0.709,
+  "skill": -0.039,
+  "regret": 0.0364,
+  "human_regret": 0.0364,
+  "beat_player": false,
+  "margin": 0.0364,
+  "sd": 0.0243,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/QAT_ECU_GAME__054m46_Ecuador_Mina_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__054m46_Ecuador_Mina_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__054m46_Ecuador_Mina_anon_map.png"
+  },
+  "options": {
+    "B": 0.0565,
+    "A": 0.1252,
+    "SHOOT": 0.0888
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous position inside the penalty area, to the left of the goal, about 15-18 meters out. He has just received the ball and is facing towards the goal.\n\nLet's analyze the options:\n\n1.  **Pass to A:** Teammate A is positioned more centrally but is very tightly marked by opponent F, who is right on his back. A pass to A would be high risk, as F is in a perfect position to intercept or immediately challenge A, likely preventing a clean shot or even a good first touch. This option is unlikely to lead to a goal and has a high chance of turning the ball over cheaply.\n\n2.  **Pass to B:** Teammate B is further up the field and wider, closer to the edge of the penalty area. A pass to B would move the ball away from the most threatening central zone and would require B to create a new opportunity from a less advantageous position, potentially against opponent H. This is not a direct path to scoring soon.\n\n3.  **Shoot:** The gold star is in a position where a shot is viable. Opponent D is behind him, and opponent E is to his right but not directly blocking a shot across the goal towards the far post. Opponent C is further left and also not directly in the shooting lane. The goalkeeper is in position, but the proximity to goal and the quickness of the shot can create an immediate scoring chance. Given the lack of a clearly superior passing option that would guarantee an even better scoring opportunity, shooting from this position is the most direct and potent threat to score. The window for a shot is open, especially for a well-placed shot across the keeper.\n\nConsidering the goal of scoring soon without giving the ball away cheaply, a shot from this position is the best choice. Passing to A carries a high risk of turnover due to tight marking, and passing to B moves the ball to a less dangerous area.\n\nANSWER: SHOOT"
+}

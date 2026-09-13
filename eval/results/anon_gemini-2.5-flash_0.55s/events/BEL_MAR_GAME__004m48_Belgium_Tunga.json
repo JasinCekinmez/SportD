@@ -1,0 +1,42 @@
+{
+  "uid": "BEL_MAR_GAME__004m48_Belgium_Tunga",
+  "game": "BEL_MAR_GAME",
+  "stratum": "low_vaep",
+  "minute": "4:48",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1393,
+  "V_optimal": 0.1393,
+  "V_chance": 0.0414,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1281,
+  "sd": 0.064,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_MAR_GAME__004m48_Belgium_Tunga_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__004m48_Belgium_Tunga_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__004m48_Belgium_Tunga_anon_map.png"
+  },
+  "options": {
+    "A": 0.0082,
+    "B": 0.0068,
+    "C": 0.0113,
+    "SHOOT": 0.1393
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (J) is in an excellent goal-scoring position, very close to the goal line and slightly to the right of the center. Crucially, the goalkeeper (I) is on the ground, indicating they have either just made a save or challenged for the ball and are out of position. This leaves a significant portion of the goal open.\n\nLet's consider the alternatives:\n*   **PASS to A:** Teammate A is very far from the goal, outside the penalty box, and on the right flank. A pass to A would be a long, low-percentage pass that takes the ball away from a prime scoring opportunity and allows the defense to regroup. It does not best help the team score soon.\n*   **PASS to B:** Teammate B is near the byline, but he is tightly marked by opponent F, who is right on him. Furthermore, the angle for B to shoot would be very acute. Passing to B would put him under immediate pressure with limited options.\n*   **PASS to C:** Teammate C is behind player J and is covered by opponents E and G. Passing back to a covered player behind the current excellent shooting position would reduce the immediate threat and likely allow the defense more time to recover.\n\nGiven player J's immediate proximity to the goal and the goalkeeper's compromised position, taking a shot is the highest probability option to score. While there are defenders nearby (D, E, G), player J is so close that a quick, well-placed shot can still find the net before they can fully block. The direct nature of a shot from this position, with the goal partially open, makes it a superior choice to passing to less advantageous or covered teammates.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_CRC_GAME__052m46_Spain_Conca",
+  "game": "ESP_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "52:46",
+  "answer": "B",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.2632,
+  "V_optimal": 0.2632,
+  "V_chance": 0.0569,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1397,
+  "sd": 0.0828,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_CRC_GAME__052m46_Spain_Conca/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__052m46_Spain_Conca/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__052m46_Spain_Conca/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__052m46_Spain_Conca/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__052m46_Spain_Conca/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__052m46_Spain_Conca/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__052m46_Spain_Conca/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__052m46_Spain_Conca/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_CRC_GAME__052m46_Spain_Conca_masked.png",
+    "player_map": "eval/prepped_women/ESP_CRC_GAME__052m46_Spain_Conca_anon_map.png"
+  },
+  "options": {
+    "A": 0.0369,
+    "B": 0.1236,
+    "C": 0.0401,
+    "D": 0.0476,
+    "SHOOT": 0.0363
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star (red-shirted attacker, Spain #6 area) is on the ball just outside the box on a counter-attack, attacking left to right toward the goal on the far right.\n\nLet me read the situation:\n\n- The player on the ball is surrounded by red opponents (E, G, H, J, K all nearby) - the defence has collapsed around her centrally.\n- Teammate D is right beside her (x≈85, y≈31) but heavily marked by J, K, H - passing there just feeds it into traffic.\n- Teammate B is trailing behind and wide (x≈83, y≈22) - a lateral/back option, safe but not incisive.\n- Teammate A is behind and to the left (x≈82, y≈44) - going backwards.\n- Teammate C is furthest back (x≈83, y≈50) - also a backward/lateral option.\n- Teammate L (red) is deep near goal, the keeper is far right.\n\nLooking at the final frame and run-up: the ball carrier is driving toward the box with space opening ahead on the right side. The defenders are goal-side but she has momentum. However, she's still ~20m out with bodies collapsing.\n\nThe most dangerous immediate option: teammate D is right at the edge of the box, and although marked, D is the closest to goal and central. But that pass is congested.\n\nGiven the swarm of red around the star and D, and that A, C are backward, the cleanest progressive option that keeps possession while the runner (D) is right in the danger zone... Actually the star has a lane to keep driving, but among PASS options, B is the only relatively free teammate (trailing, unmarked) to recycle and switch. Yet that's not incisive.\n\nD, despite being marked, is the player closest to goal in the scoring zone and the carrier can slip her in. But the risk of a turnover is high there.\n\nThe safest ball that keeps the attack alive without a cheap giveaway is B - unmarked trailing support to keep possession and continue the overload.\n\nANSWER: B"
+}

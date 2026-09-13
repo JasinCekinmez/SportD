@@ -1,0 +1,43 @@
+{
+  "uid": "NED_QAT_GAME__013m59_Netherlands_Depay",
+  "game": "NED_QAT_GAME",
+  "stratum": "low_vaep",
+  "minute": "13:59",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0356,
+  "V_optimal": 0.1392,
+  "V_chance": 0.0619,
+  "pct_of_optimal": 0.256,
+  "skill": -0.341,
+  "regret": 0.1036,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0618,
+  "sd": 0.0497,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/NED_QAT_GAME__013m59_Netherlands_Depay_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/NED_QAT_GAME__013m59_Netherlands_Depay_masked.png",
+    "player_map": "eval/prepped/NED_QAT_GAME__013m59_Netherlands_Depay_anon_map.png"
+  },
+  "options": {
+    "A": 0.0095,
+    "B": 0.048,
+    "C": 0.0773,
+    "D": 0.0356,
+    "SHOOT": 0.1392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central position just inside the penalty area, but he is directly facing a wall of three defenders (Red F, G, H) who are blocking his immediate path to goal. A shot from this position would be difficult to get past this defensive screen and the goalkeeper, who is well-positioned.\n\nLet's evaluate the passing options:\n*   **Pass to B:** B is wide on the left, outside the penalty area. A pass to B would take the ball away from a dangerous central area and require B to then create a new opportunity, possibly through a cross, which is a less direct route to goal.\n*   **Pass to C:** C is very tightly marked by two defenders (Red F and G). A pass to C would be risky and unlikely to result in a clear chance.\n*   **Pass to D:** D is positioned slightly behind and to the right of the player on the ball, inside the penalty area. Crucially, D is completely unmarked. There are no red players directly covering D. A quick, incisive pass to D would put him in an excellent position, closer to goal than the player on the ball, with a more open shooting lane, allowing him to take a touch and shoot, or even shoot first time if the pass is perfect. This exploits the space created by the defense focusing on the player on the ball and the area directly in front of him.\n\nConsidering the defensive congestion for a shot and the tight marking on C, combined with the clear space and dangerous position of D, passing to D offers the best chance to score.\n\nANSWER: D"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "ENG_SEN_GAME__047m24_England_Saka",
+  "game": "ENG_SEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "47:24",
+  "answer": "SHOOT",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0352,
+  "V_optimal": 0.0602,
+  "V_chance": 0.0216,
+  "pct_of_optimal": 0.585,
+  "skill": 0.353,
+  "regret": 0.025,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.025,
+  "sd": 0.019,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_SEN_GAME__047m24_England_Saka/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__047m24_England_Saka/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__047m24_England_Saka/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__047m24_England_Saka/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__047m24_England_Saka/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__047m24_England_Saka/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__047m24_England_Saka/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__047m24_England_Saka/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__047m24_England_Saka/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_SEN_GAME__047m24_England_Saka_masked.png",
+    "player_map": "eval/prepped/ENG_SEN_GAME__047m24_England_Saka_anon_map.png"
+  },
+  "options": {
+    "A": 0.0107,
+    "B": 0.0077,
+    "C": 0.0327,
+    "SHOOT": 0.0352
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous, high-pressure situation. He is surrounded by multiple opponents (red circles) in a compact defensive block, with no clear passing lanes to his teammates. The defensive line is well-organized, and the space is minimal.\n\nLet's analyze the options:\n\n1.  **Pass to A:** A is positioned deep and wide, but is heavily marked by two opponents (D and E). The pass would be long and risky, requiring the ball to be played over a significant distance. It would likely be intercepted before it reaches A, or A would be forced to turn quickly under pressure, making the pass ineffective.\n\n2.  **Pass to B:** B is the closest teammate, but is also tightly marked by two opponents (E and F). The space between B and the defenders is extremely tight. A pass to B would be a short, high-risk shot. The defenders are in a position to block the pass or intercept it immediately. The risk of losing possession is very high.\n\n3.  **Pass to C:** C is positioned deeper and slightly wider than B, but is also under intense pressure from two opponents (F and G). The space around C is even more compressed. A pass to C would be a long, risky shot, and the defenders are positioned to intercept or block the pass.\n\n4.  **Shoot:** The player is in a position where a shot is possible, but the angle is poor and the space is limited. The goalkeeper is positioned to cover the goal, and the defenders are close enough to block the shot. The shot would likely be blocked or saved.\n\n**Conclusion:**\n\nNone of the passing options (A, B, or C) are viable. The space for a safe pass is non-existent, and the risk of interception is extremely high. The best option is to **SHOOT**. Although the shot is not guaranteed to score, it is the only option that gives the team a chance to score. The player should take the shot and try to score.\n\nANSWER: SHOOT"
+}

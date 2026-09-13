@@ -1,0 +1,51 @@
+{
+  "uid": "NOR_PHI_GAME__076m53_Philippines_Guillou",
+  "game": "NOR_PHI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "76:53",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0009,
+  "V_optimal": 0.0308,
+  "V_chance": 0.0112,
+  "pct_of_optimal": 0.029,
+  "skill": -0.526,
+  "regret": 0.0299,
+  "human_regret": 0.0289,
+  "beat_player": false,
+  "margin": 0.0289,
+  "sd": 0.0127,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__076m53_Philippines_Guillou/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/NOR_PHI_GAME__076m53_Philippines_Guillou_masked.png",
+    "player_map": "eval/prepped_women/NOR_PHI_GAME__076m53_Philippines_Guillou_anon_map.png"
+  },
+  "options": {
+    "B": 0.0009,
+    "A": 0.0019,
+    "SHOOT": 0.0308
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball is heavily surrounded. Looking at the map, the gold star is at roughly x=27, y=26, with red opponents D, F, G, H, and I all clustered tightly nearby. This is a congested central area near the halfway line.\n\nLet me assess the two passing options:\n\n**Teammate A** is right next to the star at about (x=32, y=32), but is tightly marked by defender F right on top of him. A pass there would be immediately pressured and likely lost in that crowded pocket.\n\n**Teammate B** is slightly deeper into the attacking half at about (x=38, y=34), between defenders G and I but with a bit more breathing room. However, B is also fairly boxed in by red circles.\n\n**Shooting** is out of the question - the star is around 80+ meters from goal (goal is at x=0, star is at x=27... actually attacking toward x=0, so ~27m out but facing a wall of defenders with no sight of goal and it's near the center circle). Not viable.\n\nGiven the tight press with D right behind and F/G closing in, the star needs to release quickly before being dispossessed. A to A's foot is too tightly marked. Teammate B, while marked, is oriented further into open space toward the left (attacking direction) and offers a forward progression away from the immediate cluster of D, F, G collapsing on the ball.\n\nThe run-up frames show the play breaking into transition with space opening on the left flank. Playing B keeps the move going forward into that developing space rather than back into the trap around A.\n\nANSWER: B"
+}

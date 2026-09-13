@@ -1,0 +1,43 @@
+{
+  "uid": "URU_KOR_GAME__018m45_Uruguay_Dipetta",
+  "game": "URU_KOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "18:45",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0183,
+  "V_optimal": 0.1263,
+  "V_chance": 0.0424,
+  "pct_of_optimal": 0.145,
+  "skill": -0.287,
+  "regret": 0.108,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0846,
+  "sd": 0.0508,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/URU_KOR_GAME__018m45_Uruguay_Dipetta_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/URU_KOR_GAME__018m45_Uruguay_Dipetta_masked.png",
+    "player_map": "eval/prepped/URU_KOR_GAME__018m45_Uruguay_Dipetta_anon_map.png"
+  },
+  "options": {
+    "A": 0.0018,
+    "B": 0.0237,
+    "C": 0.0183,
+    "D": 0.0417,
+    "SHOOT": 0.1263
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold star, Teammate I) is in a dangerous central position, just inside the penalty box. However, he is under immediate pressure from opponent K, who is positioned to block a direct shot on goal. Opponent L is also between Teammate I and the goal.\n\nLet's evaluate the options:\n\n*   **SHOOT:** While in a good area, the shot path is likely to be blocked by opponent K, who is directly in front of the ball-carrier. This risks losing possession cheaply.\n*   **PASS to A or D:** These teammates are very wide and further from the goal. A pass to them would require a long, difficult cross-field pass, and would take the ball away from the immediate danger zone, allowing the defense to regroup. This is not the best option for scoring soon.\n*   **PASS to B:** Teammate B is further back, towards the top of the box. A pass to B would be backwards, reducing the immediate goal threat and giving the defense more time to close down.\n*   **PASS to C:** Teammate C is in an even more central and dangerous position, closer to the goal than Teammate I. Although opponent L is marking C, the pass from I to C is short and direct. A quick, firm pass could bypass opponent K (who is focused on I) and give C a momentary advantage over opponent L, allowing him a clearer, closer shot at goal. This pass offers the highest reward for creating an immediate, high-percentage scoring chance.\n\nGiven the pressure on Teammate I and the defensive block by opponent K, a shot is likely to be stifled. A quick, incisive pass to Teammate C, who is closer to goal and could potentially receive the ball in a better shooting angle, presents the best opportunity to score.\n\nANSWER: C"
+}

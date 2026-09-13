@@ -1,0 +1,52 @@
+{
+  "uid": "NED_USA_GAME__017m02_Netherlands_Gakpo",
+  "game": "NED_USA_GAME",
+  "stratum": "low_vaep",
+  "minute": "17:02",
+  "answer": "B",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": -0.0,
+  "V_optimal": 0.1443,
+  "V_chance": 0.0338,
+  "pct_of_optimal": -0.0,
+  "skill": -0.305,
+  "regret": 0.1443,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0631,
+  "sd": 0.0542,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_USA_GAME__017m02_Netherlands_Gakpo/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_USA_GAME__017m02_Netherlands_Gakpo_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__017m02_Netherlands_Gakpo_anon_map.png"
+  },
+  "options": {
+    "A": -0.0,
+    "B": -0.0,
+    "C": 0.0812,
+    "SHOOT": 0.0538
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The star player is right at the edge of the box, around x=87, y=33, having just carried the ball into a dangerous central position. Let me read the defensive shape.\n\nDefenders: I (89,40), H (89,35), G (89,31) form a wall right in front of and beside the star, with J (103,35) as the keeper near his line. E (81,28) and D (76,18) are trailing behind.\n\nTeammates:\n- **A** (76,27) - trailing behind the play, back near the ball carrier's side but marked closely by E. A backward pass kills the momentum.\n- **B** (83,48) - wide right, higher up, and appears relatively free but out near the touchline at a tight angle.\n- **C** (86,37) - very close to the star but essentially sandwiched among the red defenders (I, H right there). Passing to C invites an immediate turnover in a crowded zone.\n\nNow the shot: The star is central, roughly 18 yards out, but there's a wall of three defenders (I, H, G) directly between him and goal. That's a heavily blocked look - the shot would likely be charged down.\n\nC is too tightly surrounded. A is backward. B is the outlet: he's on the right, higher, with space in front of him toward the byline and the far post area is open. However, B is at a wide angle and the pass has to travel across.\n\nGiven the star is bottled up centrally with three bodies in front, and A/C are both congested, B offers the cleanest continuation - a pass wide to a free runner who can then cut back or cross into the space the collapsing defenders leave behind. The defense has shifted narrow and central, leaving the right channel open for B.\n\nANSWER: B"
+}

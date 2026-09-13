@@ -1,0 +1,52 @@
+{
+  "uid": "AUS_FRA_GAME__104m37_Australia_Vine",
+  "game": "AUS_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "104:37",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.3468,
+  "V_optimal": 0.3468,
+  "V_chance": 0.1226,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.2844,
+  "sd": 0.1469,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__104m37_Australia_Vine/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__104m37_Australia_Vine_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__104m37_Australia_Vine_anon_map.png"
+  },
+  "options": {
+    "A": 0.0529,
+    "B": 0.0624,
+    "C": 0.0283,
+    "SHOOT": 0.3468
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Setup:**\n- Blue team (T) attacking left to right, goal at x=105\n- Player on ball (gold star) is player I, positioned at approximately (100, 37)\n- This is deep in the attacking third, very close to the opponent's goal\n\n**Defensive Shape:**\n- Red opponents E, G, H, D are clustered tightly around the ball carrier\n- The goalkeeper is in position at the goal line\n- Defenders are compact and organized around the penalty area\n\n**Available Passing Options:**\n- **A** (blue circle at ~(90, 28)): Deeper, away from goal, would be backpass or lateral\n- **B** (blue circle at ~(95, 38)): Very close to I, likely marked or in similar tight space\n- **C** (blue circle at ~(100, 55)): Upper right, fairly high up the field but further from goal\n\n**Space Analysis:**\n- I is at the edge of the penalty box with the ball\n- The defenders (E, G, H, D) are tightly packed, suggesting congestion\n- The goal is immediately ahead (only ~5m away)\n- No clear lane to either A, B, or C without the ball being intercepted through traffic\n\n**Shot Assessment:**\n- From this position (~100, 37), I is in prime shooting range\n- This is a clear sight of goal from close range\n- With defenders clustered, a quick shot bypasses the congestion\n- The goalkeeper is visible but the proximity gives I a high-probability chance\n- Passing through traffic risks interception; the tight cluster of defenders makes any pass risky\n\n**Why This Beats Alternatives:**\n- **vs. Pass to A**: Backwards/lateral, loses attacking momentum and is lower percentage\n- **vs. Pass to B**: Both players are in congested space; pass likely intercepted\n- **vs. Pass to C**: Longer distance pass through crowded midfield area; more time for defense to set\n- **vs. SHOOT**: Direct shot from this range and angle is the highest-percentage chance available\n\nThe player is in the classic \"shoot\" position: close to goal, defender congestion prevents easy passing lanes, and a quick shot is the most direct path to goal.\n\nANSWER: SHOOT"
+}

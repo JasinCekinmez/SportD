@@ -1,0 +1,43 @@
+{
+  "uid": "ZAM_JPN_GAME__001m45_Japan_Hasegawa",
+  "game": "ZAM_JPN_GAME",
+  "stratum": "high_vaep",
+  "minute": "1:45",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0555,
+  "V_optimal": 0.0555,
+  "V_chance": 0.0277,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0378,
+  "beat_player": true,
+  "margin": 0.0311,
+  "sd": 0.0135,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ZAM_JPN_GAME__001m45_Japan_Hasegawa_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ZAM_JPN_GAME__001m45_Japan_Hasegawa_masked.png",
+    "player_map": "eval/prepped_women/ZAM_JPN_GAME__001m45_Japan_Hasegawa_anon_map.png"
+  },
+  "options": {
+    "D": 0.0176,
+    "C": 0.0244,
+    "B": 0.0178,
+    "A": 0.0231,
+    "SHOOT": 0.0555
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (J) is in a central position just inside the penalty area, facing the goal. He is surrounded by three opposing defenders (K, L, D) who are very close, making a clean shot difficult and likely to be blocked.\n\nLet's evaluate the available options:\n\n1.  **SHOOT:** J is in a shooting zone, but K and L are directly in front and closing in, making it very difficult to get a clean shot on target without it being blocked. However, a blocked shot often results in a corner or the ball going out of play, which is generally not considered \"giving the ball away cheaply\" compared to a central interception. There's a small chance of a deflection or a powerful shot getting through.\n\n2.  **PASS to A:** Teammate A is in a prime scoring position near the 6-yard box. However, opponent E is directly between J and A, heavily blocking the passing lane. An attempt to pass to A is extremely likely to be intercepted by E, leading to a cheap turnover in a dangerous central area.\n\n3.  **PASS to B:** Teammate B is wide left and outside the box. While the passing lane might be open, B is too far from goal and has opponent M close by. Passing to B would sacrifice the immediate goal-scoring opportunity and delay the attack significantly, not helping to \"score soon.\"\n\n4.  **PASS to C:** Teammate C is inside the box, slightly behind J, but opponent L is directly in the passing lane and tightly marking C. This pass is highly likely to be intercepted.\n\n5.  **PASS to D:** Teammate D is near the byline on the right, but opponent K is directly in the passing lane and tightly marking D. This pass is highly likely to be intercepted.\n\n**Conclusion:**\nAll passing options (A, C, D) carry an extremely high risk of interception due to opponents being directly in the passing lanes and tightly marking the teammates. An interception in this central area would constitute \"giving the ball away cheaply\" and could lead to a dangerous counter-attack. Passing to B is safe but moves the ball away from an immediate scoring threat.\n\nWhile J's shot is difficult due to the immediate pressure from K and L, it is the only option that directly threatens the goal without a near-certain interception. A blocked shot or a save often leads to a corner or the ball going out of play, which is a better outcome than an intercepted pass in a dangerous central area. Therefore, attempting a shot, even a difficult one, is the best choice to maintain attacking pressure and maximize the chance of scoring soon, while minimizing the risk of a cheap turnover that could lead to a counter-attack.\n\nANSWER: SHOOT"
+}

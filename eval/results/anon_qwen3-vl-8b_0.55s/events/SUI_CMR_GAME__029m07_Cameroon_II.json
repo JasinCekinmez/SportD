@@ -1,0 +1,51 @@
+{
+  "uid": "SUI_CMR_GAME__029m07_Cameroon_II",
+  "game": "SUI_CMR_GAME",
+  "stratum": "low_vaep",
+  "minute": "29:07",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0178,
+  "V_optimal": 0.0768,
+  "V_chance": 0.0313,
+  "pct_of_optimal": 0.232,
+  "skill": -0.296,
+  "regret": 0.059,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0586,
+  "sd": 0.0298,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__029m07_Cameroon_II/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__029m07_Cameroon_II/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__029m07_Cameroon_II/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__029m07_Cameroon_II/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__029m07_Cameroon_II/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__029m07_Cameroon_II/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__029m07_Cameroon_II/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__029m07_Cameroon_II/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__029m07_Cameroon_II_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__029m07_Cameroon_II_anon_map.png"
+  },
+  "options": {
+    "C": 0.0178,
+    "B": 0.0183,
+    "A": 0.0122,
+    "SHOOT": 0.0768
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a high-pressing, crowded midfield area. His immediate options are to pass to A, B, or C. Let's evaluate the spatial dynamics.\n\n- **Passing to A:** A is positioned very close to the ball carrier, but is also tightly marked by the red player H. This is a high-risk, low-reward option. The pass would likely be intercepted immediately by H, who is in a good position to win the ball.\n\n- **Passing to B:** B is positioned further up the field, near the opponent's defensive line. However, B is also under significant pressure from the red player G. While B has more space than A, the pass would still be a long, risky one that requires precise execution to avoid interception by G or another defender.\n\n- **Passing to C:** C is the most viable option. C is positioned wide on the right flank, which is the direction of the attack (RIGHT to LEFT). C is not under immediate pressure from a defender and has a clear path to the touchline. This pass would create a dangerous wide-area attack, forcing the defense to cover more ground and potentially leaving a central or deeper space open for a follow-up pass or shot.\n\n- **SHOOT:** Shooting from this position is highly unlikely to be successful. The player is in the midfield, surrounded by defenders, and the angle to the goal is poor. The shot would be easily blocked or saved.\n\nThe best decision is to pass to C. This creates an immediate attacking threat by exploiting the wide space and forcing the defense to reposition. It also sets up a potential cross or a quick one-two play to create a scoring opportunity.\n\nANSWER: C"
+}

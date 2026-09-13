@@ -1,0 +1,51 @@
+{
+  "uid": "QAT_ECU_GAME__040m48_Qatar_Abdullah",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "40:48",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0068,
+  "V_optimal": 0.0437,
+  "V_chance": 0.0184,
+  "pct_of_optimal": 0.156,
+  "skill": -0.457,
+  "regret": 0.0369,
+  "human_regret": 0.0324,
+  "beat_player": false,
+  "margin": 0.032,
+  "sd": 0.0135,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__040m48_Qatar_Abdullah_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__040m48_Qatar_Abdullah_anon_map.png"
+  },
+  "options": {
+    "A": 0.0068,
+    "B": 0.0113,
+    "C": 0.0117,
+    "SHOOT": 0.0437
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the Defense & Space:**\n\nFrom the player map, I can see:\n- The on-ball player (gold star, labeled I) is positioned around x=90, y=45 on the right side of the field\n- The team is attacking left-to-right toward x=105 (the opponent's goal line)\n- Opponent defenders (red circles) are: E, F, G, K, D positioned around the box and midfield\n\n**Assessing Available Options:**\n\n**Player C (x≈75, y≈28):** \n- Deep in midfield/slightly advanced\n- Not in an immediate goalscoring position\n- Would require another pass to get closer to goal\n- Not the most direct route\n\n**Player B (x≈90, y≈43):**\n- Very close to the on-ball player I\n- Appears to be at similar depth/slightly closer to goal\n- Marked or tightly covered by nearby defenders\n- Limited attacking advantage\n\n**Player A (x≈85, y≈50):**\n- Positioned higher up the pitch\n- In advance of the ball carrier\n- However, appears to be in close proximity to defenders E and F\n\n**Shooting Consideration:**\n- The player I is at approximately x=90, y=45\n- This is outside the penalty box (which extends to roughly x=84)\n- At 90 meters from goal (15m out), with defenders clustering around the box, a shot from here would be difficult and low-probability\n- The angle is also not ideal for a direct shot\n\n**The Key Insight:**\nLooking at the run-up frames, the team appears to be building a coordinated attacking movement down the right flank. The ball carrier has advanced well but is still outside optimal shooting range. The most dangerous option is a pass to **Player A**, who is positioned higher and more advanced—this could create an immediate shot opportunity or a closer-range chance.\n\nHowever, examining the defensive shape more carefully, Player A also appears covered. The safest progressive pass that maintains attacking intent would be to **Player C**, who can receive and drive forward, or to continue building play through **Player B**.\n\nGiven the positioning and immediate threat level, **Player A** offers the most direct attacking progression despite tight marking.\n\nANSWER: A"
+}

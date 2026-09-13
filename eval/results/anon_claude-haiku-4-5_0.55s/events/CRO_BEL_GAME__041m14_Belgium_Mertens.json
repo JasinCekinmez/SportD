@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_BEL_GAME__041m14_Belgium_Mertens",
+  "game": "CRO_BEL_GAME",
+  "stratum": "low_vaep",
+  "minute": "41:14",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0607,
+  "V_optimal": 0.1156,
+  "V_chance": 0.0585,
+  "pct_of_optimal": 0.525,
+  "skill": 0.039,
+  "regret": 0.0549,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0549,
+  "sd": 0.0356,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__041m14_Belgium_Mertens/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__041m14_Belgium_Mertens/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__041m14_Belgium_Mertens/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__041m14_Belgium_Mertens/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__041m14_Belgium_Mertens/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__041m14_Belgium_Mertens/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__041m14_Belgium_Mertens/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__041m14_Belgium_Mertens/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__041m14_Belgium_Mertens_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__041m14_Belgium_Mertens_anon_map.png"
+  },
+  "options": {
+    "D": 0.0607,
+    "C": 0.0533,
+    "B": 0.0232,
+    "A": 0.0396,
+    "SHOOT": 0.1156
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Map:**\n- The on-ball player (gold star) is positioned in the left side of the attacking third, approximately at x=10, y=42\n- Attacking direction: right to left (towards x=0, the opponent's goal)\n- Team T (blue) players: A, B, C, D visible\n- Team O (red) players: E, F, G, H, I, J, K, L, M, N visible\n\n**Defensive Shape:**\nThe red defense is compact in the left side, clustered around the ball. Multiple defenders (F, P, G, H, I, J, K) are tightly packed in the immediate area. The goalkeeper (D - blue) is in position.\n\n**Checking Each Passing Option:**\n\n- **Player A (gold star position)**: This is the ball carrier\n- **Player B**: Located at approximately x=20, y=38 - very close to the ball, likely marked or in congestion\n- **Player C**: At approximately x=25, y=40 - still in the congested left-side area with multiple red defenders nearby\n- **Player D**: At approximately x=30, y=30 - breaking forward into a more advanced position, slightly clearer of immediate pressure\n\n**Space Analysis:**\nThe left flank where the ball is currently located is extremely crowded with both teams. The red defense has compressed tightly. Player D appears to be making a run into space on the right side of the congestion, creating separation from defenders.\n\n**Shot Feasibility:**\nFrom this position (x=10, y=42), a shot would be from a wide angle on the far left of the box, with multiple defenders in the line of sight. This is not a high-quality shooting opportunity.\n\n**Recommendation:**\nPlayer D is making an intelligent run into space away from the defensive cluster. This pass breaks the congestion and moves the ball into a more dangerous area with better shooting angles. The pass to D creates forward momentum and increases the chance of either a shot or further forward progression.\n\nANSWER: D"
+}

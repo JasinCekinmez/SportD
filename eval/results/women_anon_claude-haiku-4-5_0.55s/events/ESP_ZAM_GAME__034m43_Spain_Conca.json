@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_ZAM_GAME__034m43_Spain_Conca",
+  "game": "ESP_ZAM_GAME",
+  "stratum": "medium_vaep",
+  "minute": "34:43",
+  "answer": "C",
+  "astar": "D",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0522,
+  "V_optimal": 0.0807,
+  "V_chance": 0.0378,
+  "pct_of_optimal": 0.647,
+  "skill": 0.336,
+  "regret": 0.0285,
+  "human_regret": 0.0151,
+  "beat_player": false,
+  "margin": 0.0286,
+  "sd": 0.0256,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_ZAM_GAME__034m43_Spain_Conca/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__034m43_Spain_Conca/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__034m43_Spain_Conca/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__034m43_Spain_Conca/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__034m43_Spain_Conca/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__034m43_Spain_Conca/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__034m43_Spain_Conca/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__034m43_Spain_Conca/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_ZAM_GAME__034m43_Spain_Conca/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_ZAM_GAME__034m43_Spain_Conca_masked.png",
+    "player_map": "eval/prepped_women/ESP_ZAM_GAME__034m43_Spain_Conca_anon_map.png"
+  },
+  "options": {
+    "A": 0.0132,
+    "B": 0.028,
+    "C": 0.0522,
+    "D": 0.0807,
+    "SHOOT": 0.0147
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Defense\n\nLooking at the player map, the on-ball team (Blue) is attacking left to right. The ball carrier (gold star) is positioned around x=55, y=15 in the attacking third. Let me assess the defensive shape:\n\n- **Opponent shape**: Red defenders are scattered across the field in a moderate block. There's a cluster of defenders (E, H, J, F, I, G) around the ball carrier's immediate area, creating congestion in the central zones.\n- **Defensive pressure**: Multiple reds are nearby, suggesting the ball carrier has limited time and space.\n\n## Evaluating Each Option\n\n**Player A** (x≈75, y≈40): Advanced, high and wide on the right flank. Far from the ball carrier. No immediate threat markers between A and goal, but the pass is long and into a less dangerous area of the pitch.\n\n**Player B** (x≈60, y≈5): Deep and central, well back from the action. This is a backwards pass that loses attacking momentum.\n\n**Player C** (x≈90, y≈43): Most advanced player, positioned on the right side closer to the goal line. Excellent positioning in the attacking third. Relatively clear of nearby defenders.\n\n**Player D** (x≈90, y≈35): Also advanced on the right, slightly deeper than C but still in a dangerous attacking zone.\n\n**SHOOT**: The ball carrier is at x≈55, meaning approximately 50 meters from goal. Surrounded by defenders in congested space. This is not a clean shooting opportunity—too far, too congested, and easier passing options exist closer to goal.\n\n## The Choice\n\n**C** is the standout option. He is:\n- The most advanced player (closest to goal)\n- On the right flank in space away from the clustered defenders\n- Positioned to receive and create an immediate shooting opportunity or dangerous ball into the box\n- Only ~15m from the goal line—a position from which cutting back or crossing creates immediate goalscoring chances\n\nA pass to C breaks the congestion, advances the ball decisively into the attacking third, and puts the team in a position to score immediately. This is far superior to a speculative 50m shot, a regressive pass to B, or a less advanced pass to A or D.\n\nANSWER: C"
+}

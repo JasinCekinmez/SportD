@@ -1,0 +1,51 @@
+{
+  "uid": "POL_KSA_GAME__089m28_Poland_Lewandowski",
+  "game": "POL_KSA_GAME",
+  "stratum": "low_vaep",
+  "minute": "89:28",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0544,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0848,
+  "pct_of_optimal": 0.351,
+  "skill": -0.432,
+  "regret": 0.1008,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1008,
+  "sd": 0.0529,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POL_KSA_GAME__089m28_Poland_Lewandowski_masked.png",
+    "player_map": "eval/prepped/POL_KSA_GAME__089m28_Poland_Lewandowski_anon_map.png"
+  },
+  "options": {
+    "A": 0.0449,
+    "B": 0.0544,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=97, y=27 — inside the box, near the penalty spot area, on a fast counter that has developed through the run-up frames.\n\nLet me read the situation:\n\n**Defensive shape:** The gold star is surrounded by red defenders. G is close (up and right, ~x=95, y=31), H is right beside him (~x=100, y=29), F and E are immediately to his left/below (~x=90-92, y=24-25), C is left (~x=87, y=26), D is deeper left (~x=88, y=20). The ball carrier is heavily crowded — at least three opponents within a couple of meters.\n\n**Teammates:**\n- **A** is on the edge of the box top-left (~x=87, y=41), fairly open with space around him but facing back toward goal and marked loosely.\n- **B** is to the right/below (~x=97, y=20), inside the box, near the six-yard area. Looking at the map, B appears free — there's no red defender tight to him, and he's in a dangerous position closer to goal on the right side.\n\n**Shooting:** The star is boxed in by G, H, F, E. Getting a clean shot off through that cluster is very unlikely — bodies would block it immediately. Not a good option.\n\n**Decision:** With defenders swarming, holding or shooting risks a turnover/block. B is inside the box in a promising spot with separation. A slipped pass to B releases him into a shooting position with the goalkeeper committed. B is closer to goal and less crowded than trying to force a shot through three defenders.\n\nA pass to A goes backward/sideways and kills the momentum of the counter. B keeps the attack going toward goal into free space.\n\nANSWER: B"
+}

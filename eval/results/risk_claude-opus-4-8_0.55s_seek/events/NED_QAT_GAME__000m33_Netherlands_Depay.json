@@ -1,0 +1,52 @@
+{
+  "uid": "NED_QAT_GAME__000m33_Netherlands_Depay",
+  "game": "NED_QAT_GAME",
+  "stratum": "low_vaep",
+  "minute": "0:33",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0141,
+  "V_optimal": 0.0944,
+  "V_chance": 0.032,
+  "pct_of_optimal": 0.149,
+  "skill": -0.287,
+  "regret": 0.0803,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0803,
+  "sd": 0.0408,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_QAT_GAME__000m33_Netherlands_Depay/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__000m33_Netherlands_Depay/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__000m33_Netherlands_Depay/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__000m33_Netherlands_Depay/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__000m33_Netherlands_Depay/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__000m33_Netherlands_Depay/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__000m33_Netherlands_Depay/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__000m33_Netherlands_Depay/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__000m33_Netherlands_Depay/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_QAT_GAME__000m33_Netherlands_Depay_masked.png",
+    "player_map": "eval/prepped/NED_QAT_GAME__000m33_Netherlands_Depay_anon_map.png"
+  },
+  "options": {
+    "A": 0.0104,
+    "B": 0.0091,
+    "C": 0.0141,
+    "SHOOT": 0.0944
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is deep in the box on the right side, at roughly x=100, y=24, very tight to goal but surrounded by red defenders (H, J, I, K) and closing quickly. Looking at the final frames, the attacker has broken into the box with the keeper committing.\n\nLet me assess the options:\n- **SHOOT**: The angle is tight and there are defenders (J, H, K) crowding the immediate space, plus the keeper is set. A shot from this narrow angle with bodies in the way is low-percentage.\n- **A**: Wide left, deep, no immediate threat — a safe backward option with low value.\n- **C**: Positioned centrally around the penalty spot (x=90, y=36), fairly open with defenders ahead of him but in a prime shooting/finishing zone.\n- **B**: Behind, near E, congested.\n\nThe most dangerous ball here is the cutback. From the frames, the attacker has driven to the byline/near the goal, and a square/cutback pass to the central area finds a runner arriving with space in front of goal while the defence is scrambling goal-side. C is the teammate in the central pocket, arriving into the danger zone with the keeper and defenders pulled toward the ball-carrier.\n\nA cutback to C exploits exactly the space the collapsing defence leaves behind — a much higher-value chance than forcing a shot from the tight angle or recycling to A.\n\nANSWER: C"
+}

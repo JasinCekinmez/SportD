@@ -1,0 +1,53 @@
+{
+  "uid": "POR_USA_GAME__031m23_UnitedStates_Wilson",
+  "game": "POR_USA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "31:23",
+  "answer": "A",
+  "astar": "C",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 7,
+  "V_model": 0.0334,
+  "V_optimal": 0.0617,
+  "V_chance": 0.0274,
+  "pct_of_optimal": 0.541,
+  "skill": 0.175,
+  "regret": 0.0283,
+  "human_regret": 0.0282,
+  "beat_player": false,
+  "margin": 0.024,
+  "sd": 0.0172,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_USA_GAME__031m23_UnitedStates_Wilson/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__031m23_UnitedStates_Wilson/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__031m23_UnitedStates_Wilson/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__031m23_UnitedStates_Wilson/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__031m23_UnitedStates_Wilson/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__031m23_UnitedStates_Wilson/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__031m23_UnitedStates_Wilson/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__031m23_UnitedStates_Wilson_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__031m23_UnitedStates_Wilson_anon_map.png"
+  },
+  "options": {
+    "F": 0.0088,
+    "E": 0.0083,
+    "D": 0.0101,
+    "C": 0.0617,
+    "B": 0.0377,
+    "A": 0.0334,
+    "SHOOT": 0.0319
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the situation:**\n\nThe on-ball player (N) is at approximately x=50, y=25, attacking left toward the goal at x=0. Let me identify the positioning:\n\n**Defensive shape:**\n- Red opponents are spread across the field\n- The immediate defenders near the ball are: G, H, K (left side), O, L (central), I (upper left)\n- Goalkeeper in position\n\n**Blue teammates' positions:**\n- **A**: Far left flank, x≈5, y≈43 - deep, potentially offside or very advanced\n- **B**: Left side, x≈15, y≈32 - deeper positioning\n- **C**: Central-left, x≈15, y≈30 - congested area with defenders\n- **D**: Right-center, x≈20, y≈7 - very deep, out of play\n- **E**: Right side, x≈55, y≈15 - isolated, far from goal\n- **F**: Right-center, x≈55, y≈15 - similarly isolated\n\n**Key observations:**\n\n1. **Shot option**: N is at x=50, about 50m from goal. The angle and distance make a shot here extremely difficult with poor conversion probability. Defenders are between him and goal.\n\n2. **Pass analysis**:\n   - **A** appears to be in a dangerous advanced position on the left flank, closest to the goal line\n   - **B** is also on the left side but deeper than A\n   - **C** is in a congested area with multiple defenders nearby\n   - **D, E, F** are too far from the goal to be immediately threatening\n\n3. **The attacking pattern**: The play has progressed left with possession. A is already in an advanced wide position - exactly where you want an attacker in a promising attacking move.\n\n4. **Offside check**: Looking at the run-up frames, A appears to be making a timed run down the left flank. At the moment of the pass, A seems to be onside or just barely onside, positioned dangerously wide and deep.\n\n**Decision:**\nA is the most dangerous option. He's isolated on the left flank in an advanced position with space to receive and potentially cut back or shoot. This is a classic wide attacking opportunity. B is a secondary option but deeper and less dangerous. C is congested. D, E, F are too isolated.\n\nThe pass to A gives the best chance of a high-quality goal-scoring opportunity in the next phase, either through a cut-back or a direct chance.\n\nANSWER: A"
+}

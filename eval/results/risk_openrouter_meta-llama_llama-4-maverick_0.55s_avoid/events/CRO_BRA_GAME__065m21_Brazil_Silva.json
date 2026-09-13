@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_BRA_GAME__065m21_Brazil_Silva",
+  "game": "CRO_BRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "65:21",
+  "answer": "D",
+  "astar": "C",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0143,
+  "V_optimal": 0.0419,
+  "V_chance": 0.0215,
+  "pct_of_optimal": 0.341,
+  "skill": -0.351,
+  "regret": 0.0276,
+  "human_regret": 0.0289,
+  "beat_player": true,
+  "margin": 0.0044,
+  "sd": 0.0136,
+  "coinflip": true,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__065m21_Brazil_Silva/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__065m21_Brazil_Silva_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__065m21_Brazil_Silva_anon_map.png"
+  },
+  "options": {
+    "E": 0.0072,
+    "D": 0.0143,
+    "C": 0.0419,
+    "B": 0.0375,
+    "A": 0.0239,
+    "SHOOT": 0.004
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the information provided.\n\n1. **RUN-UP**: The sequence of still frames shows the players' movements leading up to the moment the decision is made. It indicates that the player on the ball is being closely marked by an opponent and is moving towards the left side of the field. The frames also show the positioning of other players on both teams.\n\n2. **FINAL FRAME**: The broadcast frame at the exact instant the decision is made shows the player on the ball surrounded by opponents, with teammates positioned around them.\n\n3. **PLAYER MAP**: The top-down view of the players at the decision point labels the on-ball team as blue circles (T) and the opponents as red circles (O). The gold star represents the player on the ball. The map shows the player on the ball (gold star) near the bottom center, with teammates A, B, C, D, and E positioned around them.\n\nAnalyzing the **PLAYER MAP**, we see that:\n- The player on the ball (gold star) is at approximately (45, 12).\n- Teammate A is at (20, 0), quite far back and to the left.\n- Teammate B is at (30, 20), relatively close and slightly ahead.\n- Teammate C is at (30, 23), close to B and also relatively ahead.\n- Teammate D is at (30, 5), closer to the player on the ball than A but still on the left side.\n- Teammate E is at (55, 28), further ahead and more centrally positioned.\n\nGiven the positions, the player on the ball is under pressure from opponents. The closest teammates are D and B/C, who are relatively close but still require a pass that could be intercepted given the tight marking.\n\nThe best option should prioritize retaining possession while creating a scoring opportunity. \n\nPassing to **D** appears to be the most secure option as D is relatively close to the player on the ball and positioned in a way that could allow for a continuation of the attack without being too risky. \n\nPassing to **A** is also a safe option but A is further back, which might not be as effective in creating an immediate scoring chance.\n\n**B** and **C** are potential options but are slightly further away and might require a more precise pass through opponents.\n\n**E** is further ahead and more centrally positioned, making them a potential target for a more advanced pass, but this would be riskier due to the distance and the presence of opponents.\n\n**SHOOTING** is not advisable given the distance from the goal and the presence of defenders.\n\nConsidering the need for a balance between security and creating a scoring opportunity, passing to **D** seems like the most appropriate action as it is a relatively safe pass that can help maintain possession and potentially create a scoring chance.\n\nANSWER: D"
+}

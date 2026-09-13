@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__061m29_Cameroon_Mbeumo",
+  "game": "SUI_CMR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "61:29",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 6,
+  "V_model": 0.0045,
+  "V_optimal": 0.0378,
+  "V_chance": 0.0161,
+  "pct_of_optimal": 0.119,
+  "skill": -0.535,
+  "regret": 0.0333,
+  "human_regret": 0.01,
+  "beat_player": false,
+  "margin": 0.01,
+  "sd": 0.0123,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "annotation_videos/SUI_CMR_GAME/medium_vaep/labeled_image/061m29_Cameroon_Mbeumo.png",
+    "player_map": "annotation_videos/SUI_CMR_GAME/medium_vaep/labeled_image/061m29_Cameroon_Mbeumo.png"
+  },
+  "options": {
+    "E": 0.0045,
+    "D": 0.0039,
+    "C": 0.0093,
+    "B": 0.0133,
+    "A": 0.0278,
+    "SHOOT": 0.0378
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (J) is in a dangerous, crowded area near the penalty box. He is surrounded by multiple defenders (I, G, and others nearby), and the defensive line is compact and well-organized. His immediate options are limited.\n\nPassing to A (who is positioned centrally but deep) would require a long, risky pass over a defensive wall, likely to be intercepted or blocked. Passing to B (who is further back and to the side) would be even more difficult, requiring a long diagonal pass that would leave the attacker vulnerable to a counter-attack.\n\nPassing to C (who is on the far side of the field) is not viable; he is too far away and would require a long, high-risk pass that would likely be intercepted.\n\nPassing to D (who is at the very edge of the penalty area) is a possibility, but he is not in a position to immediately threaten the goal. He would need to make a run into space, which might not be available or safe.\n\nPassing to E (who is positioned centrally and relatively close) is the most viable option. E is in a good position to receive the ball and immediately make a decision. He is not being actively marked by a defender in a way that would make a pass to him difficult. E is positioned to potentially receive the ball and either shoot or make a quick pass to a teammate in a better position.\n\nSHOOTING is not advisable. The goal is heavily defended, and the goalkeeper is positioned to save any shot from this angle. A shot would likely be blocked or saved, and it would give the opposing team a chance to counter-attack.\n\nTherefore, the best option is to pass to E, who is in a good position to receive the ball and make the next move.\n\nANSWER: E"
+}

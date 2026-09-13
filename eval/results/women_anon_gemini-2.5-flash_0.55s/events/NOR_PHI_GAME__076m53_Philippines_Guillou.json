@@ -1,0 +1,41 @@
+{
+  "uid": "NOR_PHI_GAME__076m53_Philippines_Guillou",
+  "game": "NOR_PHI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "76:53",
+  "answer": null,
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0009,
+  "V_optimal": 0.0308,
+  "V_chance": 0.0112,
+  "pct_of_optimal": 0.029,
+  "skill": -0.526,
+  "regret": 0.0299,
+  "human_regret": 0.0289,
+  "beat_player": false,
+  "margin": 0.0289,
+  "sd": 0.0127,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/NOR_PHI_GAME__076m53_Philippines_Guillou_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/NOR_PHI_GAME__076m53_Philippines_Guillou_masked.png",
+    "player_map": "eval/prepped_women/NOR_PHI_GAME__076m53_Philippines_Guillou_anon_map.png"
+  },
+  "options": {
+    "B": 0.0009,
+    "A": 0.0019,
+    "SHOOT": 0.0308
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is under immediate pressure from opponent D. A direct shot from this distance and with a defender so close is a low-percentage option and likely to be blocked. Therefore, the player must release the ball.\n\nLet's evaluate the passing options to teammates A and B, considering the attacking direction (right to left, goal at x=0):\n\n*   **Player on ball (Gold Star):** Located at approximately (x=28, y=27). Under immediate pressure from Red D (x=28, y=25).\n*   **Teammate A:** Located at approximately (x=29, y=32). Teammate A is slightly further from the goal line (x=29) than the player on the ball (x=28), but is in a relatively central position. Red player E (x=30, y=41) is nearby but not directly marking A, leaving A with space to receive the ball.\n*   **Teammate B:** Located at approximately (x=37, y=32). Teammate B is significantly further from the goal line (x=37) than the player on the ball (x=28) and wider. Red player I (x=43, y=36) is nearby but not directly marking B, leaving B with ample space.\n\n**Analysis of options:**\n\n1.  **SHOOT:** Not advisable. The player is under immediate pressure, 28 meters from goal, and multiple defenders are between the ball and the goal. The shot would likely be blocked or off-target.\n2.  **PASS to A:** This pass moves the ball slightly away from the goal line (x=28 to x=29) but maintains a relatively central attacking position. A receives the ball in space and can quickly turn to face the goal. From this position, A can look for a penetrative pass, attempt a shot after a dribble, or combine with other teammates. This option relieves the immediate pressure on the gold star and keeps the ball in a threatening area to \"score soon.\"\n3.  **PASS to B:** This pass moves the ball significantly further from the goal line (x=28 to x=37) and much wider. While B has more time and space than A, the ball is moved away from the central attacking zone. This makes \"scoring soon\" less probable, as B would need to carry the ball a significant distance or make several additional passes to get into a goal-threatening position. It's a safer pass for possession but less direct for scoring quickly.\n\n**Conclusion:**\nWhile both passes move the ball slightly away from the immediate goal line (x-coordinate increasing), passing to A is the superior choice for creating a goal-scoring opportunity \"soon\" without giving the ball away cheaply. A receives the ball in space, maintains a more central attacking presence, and is better positioned to make a subsequent action that directly threatens the goal (e.g., a through pass or a shot after a quick dribble). Passing to B, while safe, moves the ball too far wide and deep to satisfy the \"score soon\" criterion effectively.\n\nThe final answer is $\\boxed{A}$"
+}

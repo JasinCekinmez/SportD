@@ -1,0 +1,51 @@
+{
+  "uid": "SUI_ESP_GAME__078m30_Switzerland_Calligaris",
+  "game": "SUI_ESP_GAME",
+  "stratum": "high_vaep",
+  "minute": "78:30",
+  "answer": "E",
+  "astar": "A",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 5,
+  "n_options": 6,
+  "V_model": 0.029,
+  "V_optimal": 0.1547,
+  "V_chance": 0.0784,
+  "pct_of_optimal": 0.187,
+  "skill": -0.646,
+  "regret": 0.1257,
+  "human_regret": 0.1257,
+  "beat_player": false,
+  "margin": 0.0058,
+  "sd": 0.0536,
+  "coinflip": true,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_ESP_GAME__078m30_Switzerland_Calligaris/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__078m30_Switzerland_Calligaris/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__078m30_Switzerland_Calligaris/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__078m30_Switzerland_Calligaris/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__078m30_Switzerland_Calligaris/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__078m30_Switzerland_Calligaris/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__078m30_Switzerland_Calligaris_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__078m30_Switzerland_Calligaris_anon_map.png"
+  },
+  "options": {
+    "A": 0.1547,
+    "B": 0.1489,
+    "C": 0.0632,
+    "D": 0.0615,
+    "E": 0.029,
+    "SHOOT": 0.0128
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball (gold star), we need to analyze the given information from the three sources: RUN-UP, FINAL FRAME, and PLAYER MAP.\n\n1. **RUN-UP Analysis**: The sequence of still frames shows the movement of players leading up to the moment the decision is made. Observing the frames, we see that the player on the ball is moving towards the right, indicating they are part of the team attacking in that direction. The opponents are trying to defend against this attack. The frames suggest that the player on the ball is being closely marked but manages to maintain possession.\n\n2. **FINAL FRAME Analysis**: The final frame gives us a snapshot of the exact moment the decision is to be made. It shows the player on the ball surrounded by opponents, indicating a potentially challenging situation for maintaining possession or making a pass.\n\n3. **PLAYER MAP Analysis**: The player map provides a clear top-down view of the positions of all players at the decision point. The gold star (player on the ball) is positioned near the edge of the penalty area, with several red circles (opponents) around them. The blue circles (teammates) are positioned in various locations, with some closer to the goal than others.\n\n**Decision Making**:\n- The player on the ball (H) is closely marked by an opponent (K).\n- Teammate E is in a relatively good position, closer to the goal and not directly marked by an opponent visible on the map.\n- Teammates A, B, and D are further away from the goal and/or more closely marked.\n- The option to shoot is available but considering the presence of opponents around the player on the ball and potentially the goalkeeper (not shown on the map but implied to be present), it may not be the most effective choice.\n\n**Analysis of Options**:\n- **PASS to A**: A is quite far from the goal and appears to be relatively well-marked. Passing to A may not be the most effective option as it doesn't directly threaten the opponent's goal.\n- **PASS to B**: B is closer to the goal than A but is still not in a very advantageous position compared to E.\n- **PASS to D**: D is being approached by an opponent (I) and is not as close to the goal as E, making this pass less desirable.\n- **PASS to E**: E is in a good position near the goal, relatively free, and could potentially receive the ball in a scoring position. This pass seems promising.\n- **SHOOT**: While shooting is an option, the presence of defenders and likely the goalkeeper makes it risky. The angle and distance from the goal also need to be considered.\n\n**Conclusion**: Given the positions and movements observed, passing to **E** appears to be the most advantageous option. E is closer to the goal, relatively free, and has a better chance of creating a scoring opportunity. This pass beats the obvious alternatives because it directly threatens the opponent's goal with a potentially scoring chance, more so than shooting from the current position or passing to other teammates who are either more closely marked or further from the goal.\n\nANSWER: E"
+}

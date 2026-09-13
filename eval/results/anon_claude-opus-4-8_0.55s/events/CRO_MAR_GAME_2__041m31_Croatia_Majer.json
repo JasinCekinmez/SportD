@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_MAR_GAME_2__041m31_Croatia_Majer",
+  "game": "CRO_MAR_GAME_2",
+  "stratum": "high_vaep",
+  "minute": "41:31",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0344,
+  "V_optimal": 0.0803,
+  "V_chance": 0.036,
+  "pct_of_optimal": 0.428,
+  "skill": -0.037,
+  "regret": 0.0459,
+  "human_regret": 0.0397,
+  "beat_player": false,
+  "margin": 0.0459,
+  "sd": 0.0213,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_MAR_GAME_2__041m31_Croatia_Majer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_MAR_GAME_2__041m31_Croatia_Majer_masked.png",
+    "player_map": "eval/prepped/CRO_MAR_GAME_2__041m31_Croatia_Majer_anon_map.png"
+  },
+  "options": {
+    "A": 0.0159,
+    "B": 0.0184,
+    "C": 0.0312,
+    "D": 0.0344,
+    "SHOOT": 0.0803
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation carefully.\n\n**Reading the situation:**\nThe gold star (on-ball player) is positioned around x=87, y=34, right at the edge of the penalty area, surrounded by red defenders. This is a counter-attack that has developed into a promising attacking position near the box.\n\n**Defensive shape:**\n- The on-ball player is heavily congested - red defenders G, I, H, J, F are all clustered around him\n- The goalkeeper (K) is at x=103, positioned near the goal\n- Multiple red shirts are collapsing on the ball carrier\n\n**Teammate positions:**\n- **A** (x=83, y=46) - trailing, wide left, not advanced\n- **B** (x=57, y=21) - far back near midfield, too deep\n- **C** (x=85, y=49) - similar to A, wide but not in a scoring position\n- **D** (x=90, y=53) - furthest forward, near the byline/wide right, has advanced into the attacking third with space beyond the defensive cluster\n\n**Analysis:**\nA shot from here is difficult - the player is surrounded by defenders (G, I directly adjacent), and there's no clear lane to goal with bodies in the way. The shooting angle is being closed down.\n\nLooking at the run-up frames, D has made a run up the right side into an advanced position (x=90, y=53). D is beyond most of the defensive congestion and closer to the goal line, in a position to attack the box or cut back. The defenders are ball-focused and collapsing centrally, leaving the wide-right channel available.\n\nPassing to D releases him in behind on the right flank with the defense pulled toward the ball - a dangerous cutback or shooting opportunity from a better angle.\n\nA and C are too square/behind to threaten immediately. B is far too deep.\n\nANSWER: D"
+}

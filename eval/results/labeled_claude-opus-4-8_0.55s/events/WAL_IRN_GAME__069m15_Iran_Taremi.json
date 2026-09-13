@@ -1,0 +1,49 @@
+{
+  "uid": "WAL_IRN_GAME__069m15_Iran_Taremi",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "69:15",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0138,
+  "V_optimal": 0.0388,
+  "V_chance": 0.0171,
+  "pct_of_optimal": 0.356,
+  "skill": -0.154,
+  "regret": 0.025,
+  "human_regret": 0.0201,
+  "beat_player": false,
+  "margin": 0.0201,
+  "sd": 0.0107,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__069m15_Iran_Taremi/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__069m15_Iran_Taremi/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__069m15_Iran_Taremi/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__069m15_Iran_Taremi/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__069m15_Iran_Taremi/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "annotation_videos/WAL_IRN_GAME/medium_vaep/labeled_image/069m15_Iran_Taremi.png",
+    "player_map": "annotation_videos/WAL_IRN_GAME/medium_vaep/labeled_image/069m15_Iran_Taremi.png"
+  },
+  "options": {
+    "D": 0.0066,
+    "C": 0.0078,
+    "B": 0.0138,
+    "A": 0.0187,
+    "SHOOT": 0.0388
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify the player on the ball (gold dot, player J's teammate - actually the gold dot is next to J's position, this is the Iran player in white carrying the ball).\n\nLet me read the situation:\n\n**The RUN-UP sequence:** Iran (white) is counter-attacking toward the Wales goal. The ball carrier (gold dot) has broken through the Welsh (red) defensive line into the box, near the penalty spot area on the left side. Wales defenders are scrambling back.\n\n**The LABELED FRAME:**\n- The ball carrier (gold dot) is inside the box, left-center, with red defender I closing him down and J behind him.\n- **A** (white) is centrally positioned near the top of the box, in decent space but marked closely by red F.\n- **B** (white, #11) is arriving on the right side, arms up calling for the ball, in space near the far post area with red G ahead but B looks to have a run into the box.\n- **D** (white) is out wide left, far from goal.\n- **E** is the goalkeeper (opponent - not a teammate, illegal anyway).\n- The keeper is off his line, positioned near the center of the goal.\n\n**Analysis:**\n- A shot from the ball carrier: he's at a tight angle on the left, with defender I right on him and the keeper set. Low percentage, likely blocked by I.\n- Passing to A: A is central but tightly marked by F - risky, could be intercepted.\n- Passing to B (#11): B is unmarked/free on the far side, arriving with momentum into the box, arms raised for a cutback. A ball across the face of goal to B gives a much better shooting angle against a keeper who is committed to the near side.\n\nThe cutback/pass across to B is the classic high-value play here: the keeper is drawn toward the ball carrier, and B is arriving free on the opposite side with a clear look at goal.\n\nANSWER: B"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "ENG_SEN_GAME__056m43_England_Saka",
+  "game": "ENG_SEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "56:43",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.017,
+  "V_optimal": 0.1773,
+  "V_chance": 0.0499,
+  "pct_of_optimal": 0.096,
+  "skill": -0.258,
+  "regret": 0.1603,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.149,
+  "sd": 0.0753,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_SEN_GAME__056m43_England_Saka/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__056m43_England_Saka/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__056m43_England_Saka/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__056m43_England_Saka/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__056m43_England_Saka/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__056m43_England_Saka/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__056m43_England_Saka/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__056m43_England_Saka/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_SEN_GAME__056m43_England_Saka/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_SEN_GAME__056m43_England_Saka_masked.png",
+    "player_map": "eval/prepped/ENG_SEN_GAME__056m43_England_Saka_anon_map.png"
+  },
+  "options": {
+    "A": 0.0083,
+    "B": 0.0186,
+    "C": 0.0283,
+    "D": 0.017,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Defensive Shape\nLooking at the player map, the opponents (red) are organized with:\n- **E** and **F** in the upper half\n- **D** and **I** on the right flank near the goal\n- **G**, **H** forming a compact central block\n- **K** (the gold star, on the ball) is being pressed immediately\n\nThe defense is relatively compact and deep, protecting the goal line.\n\n## Attacking Options\n\n**SHOOT**: K is at approximately (98, 37) - very far out on the right flank, at an extreme angle to goal. This is an extremely difficult shooting angle with defenders compressed between K and the goal. A shot here has minimal chance of scoring and high risk of being blocked or going out of play.\n\n**PASS OPTIONS**:\n- **A** (approximately 75, 57): Deep in the opponent's half on the opposite flank, isolated and potentially offside. Too far from the play to be useful.\n- **B** (approximately 40, 38): Deep in defensive space, moving away from goal. Backwards pass would lose attacking momentum.\n- **C** (approximately 80, 43): Right-center area, but appears closely marked and positioned near the goal line.\n- **D** (approximately 100, 58): Upper right, well forward and in dangerous attacking space, seemingly less tightly marked than other options.\n\n## The Decision\n\nK is currently too isolated and too far wide to shoot effectively. The compacted red defense occupies the central zones and goal approaches.\n\n**D** is the most advanced attacking option, positioned higher up the pitch (y=58) and appearing less immediately pressured than the central defenders. A pass to D would:\n1. Move the ball into a more dangerous attacking area\n2. Keep attacking momentum forward\n3. Shift play to a player in a better position to create a scoring opportunity\n\nPassing backward or attempting an impossible shot would stall the attack.\n\n**ANSWER: D**"
+}

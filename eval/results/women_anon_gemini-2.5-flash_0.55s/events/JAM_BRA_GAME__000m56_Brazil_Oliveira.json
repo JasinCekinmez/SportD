@@ -1,0 +1,43 @@
+{
+  "uid": "JAM_BRA_GAME__000m56_Brazil_Oliveira",
+  "game": "JAM_BRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "0:56",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0115,
+  "V_optimal": 0.078,
+  "V_chance": 0.0262,
+  "pct_of_optimal": 0.147,
+  "skill": -0.283,
+  "regret": 0.0665,
+  "human_regret": 0.0669,
+  "beat_player": true,
+  "margin": 0.059,
+  "sd": 0.0245,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/JAM_BRA_GAME__000m56_Brazil_Oliveira_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/JAM_BRA_GAME__000m56_Brazil_Oliveira_masked.png",
+    "player_map": "eval/prepped_women/JAM_BRA_GAME__000m56_Brazil_Oliveira_anon_map.png"
+  },
+  "options": {
+    "D": 0.0141,
+    "C": 0.0082,
+    "B": 0.0115,
+    "A": 0.0191,
+    "SHOOT": 0.078
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central position inside the penalty area but is immediately surrounded by multiple opponents (O_J, O_G, O_K) who are blocking a direct path to goal. A shot from this position is likely to be blocked by O_J who is directly in front.\n\nLet's evaluate the passing options:\n\n*   **PASS to A:** Teammate A is very tightly marked by O_F and O_E near the goal line. The passing lane is extremely narrow, making an accurate pass difficult and high-risk. Even if successful, A would be under immediate pressure with little room to act.\n*   **PASS to B:** Teammate B is positioned to the left and slightly behind the player on the ball, still inside the penalty box. While O_G is nearby, B is not directly marked and has more space than A. A short, diagonal pass to B could allow B to receive the ball, potentially take a shot from a slightly different angle, or dribble into more space. This keeps the ball in a dangerous area.\n*   **PASS to C:** Teammate C is further back and to the left, just outside the penalty area. C is relatively open and would have time on the ball. This pass is a safer option for retaining possession and resetting the attack, but it moves the ball away from the immediate goal threat.\n*   **PASS to D:** Teammate D is far out on the left wing, completely unmarked. A pass to D would be a complete switch of play, sacrificing the current dangerous position for a build-up from a wider, less immediate threat.\n\n**Conclusion:**\nShooting is a low-percentage option due to the congested path to goal. Passing to A is too risky due to tight marking. Passing to C or D would move the ball away from an immediate scoring opportunity. The best option is to pass to B. This pass maintains the ball in a dangerous area (inside the penalty box), and B has enough space to control the ball and potentially create a better shooting opportunity, either for themselves or another teammate, without the immediate pressure the current ball-carrier faces.\n\nANSWER: B"
+}

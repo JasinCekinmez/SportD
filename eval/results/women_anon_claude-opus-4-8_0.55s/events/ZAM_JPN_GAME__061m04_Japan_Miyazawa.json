@@ -1,0 +1,53 @@
+{
+  "uid": "ZAM_JPN_GAME__061m04_Japan_Miyazawa",
+  "game": "ZAM_JPN_GAME",
+  "stratum": "low_vaep",
+  "minute": "61:04",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.3702,
+  "V_optimal": 0.3702,
+  "V_chance": 0.1212,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.2554,
+  "sd": 0.1492,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ZAM_JPN_GAME__061m04_Japan_Miyazawa/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__061m04_Japan_Miyazawa/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__061m04_Japan_Miyazawa/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__061m04_Japan_Miyazawa/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__061m04_Japan_Miyazawa/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__061m04_Japan_Miyazawa/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__061m04_Japan_Miyazawa/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__061m04_Japan_Miyazawa/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__061m04_Japan_Miyazawa/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ZAM_JPN_GAME__061m04_Japan_Miyazawa_masked.png",
+    "player_map": "eval/prepped_women/ZAM_JPN_GAME__061m04_Japan_Miyazawa_anon_map.png"
+  },
+  "options": {
+    "D": 0.0425,
+    "C": 0.1148,
+    "B": 0.0266,
+    "A": 0.052,
+    "SHOOT": 0.3702
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is inside the six-yard area on the left side, having received the ball right in front of goal. Looking at the final frame and the map, the star is very close to the goal (x ≈ 5, y ≈ 35), with the goalkeeper coming out.\n\nLet me assess the situation:\n\n- The star is basically on the goal line/edge of the six-yard box, in a central-to-left position facing goal.\n- The keeper (D, blue... actually the keeper would be an opponent, but D is marked blue meaning teammate). The keeper visible in the broadcast is yellow and coming out to the near post.\n- Defenders J, K, F, E, G are swarming around the star — it's very congested.\n- Teammate C is in space at around (13, 47), a bit further out.\n- Teammate A is at the left edge near the post but tightly marked by E.\n- Teammate B (top left) is marked by I.\n\nThe key question: shoot or pass? The star is extremely close to goal, in the six-yard box. However, the angle is tight (near the goal line on the left) and the keeper is advancing to close the near post, plus multiple red defenders (J, K) are right on top of the ball.\n\nFrom this position, right in front of/inside the six-yard box with the keeper committed and defenders converging, hesitating to pass risks losing possession. But the shooting angle is narrow with the keeper spread. Still, being this close to goal — inside the six-yard box — a shot or a quick poke is often the highest-value action before defenders smother it. Passing sideways to C takes the ball away from goal, and A is marked.\n\nGiven the star is essentially at point-blank range inside the six-yard box, the best decision is to shoot before the keeper and defenders close the space entirely.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "IRL_NGA_GAME__061m07_RepublicofIreland_Farrelly",
+  "game": "IRL_NGA_GAME",
+  "stratum": "low_vaep",
+  "minute": "61:07",
+  "answer": "D",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0832,
+  "V_optimal": 0.0832,
+  "V_chance": 0.0274,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0599,
+  "sd": 0.0332,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/IRL_NGA_GAME__061m07_RepublicofIreland_Farrelly/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__061m07_RepublicofIreland_Farrelly/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__061m07_RepublicofIreland_Farrelly/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__061m07_RepublicofIreland_Farrelly/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__061m07_RepublicofIreland_Farrelly/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__061m07_RepublicofIreland_Farrelly/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__061m07_RepublicofIreland_Farrelly/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__061m07_RepublicofIreland_Farrelly/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__061m07_RepublicofIreland_Farrelly/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/IRL_NGA_GAME__061m07_RepublicofIreland_Farrelly_masked.png",
+    "player_map": "eval/prepped_women/IRL_NGA_GAME__061m07_RepublicofIreland_Farrelly_anon_map.png"
+  },
+  "options": {
+    "A": 0.0103,
+    "B": 0.0233,
+    "C": 0.0101,
+    "D": 0.0832,
+    "SHOOT": 0.01
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Situation:**\n\nFrom the player map, the on-ball player (gold star) is positioned around x=60, y=30, roughly at the center of the attacking third. The team is attacking left to right toward the opponent's goal at x=105.\n\n**Defensive Shape Analysis:**\n\nThe opponent's (red) players are:\n- G (top right, x~75, y~40): high and wide\n- I (x~72, y~31): central, marking space\n- H (x~70, y~25): central-left\n- K (x~90, y~25): right side\n- J (x~80, y~12): right side, deeper\n- E (x~60, y~10): left-center, deeper\n\n**Evaluating Passing Options:**\n\n- **A** (x~60, y~20): Directly behind the ball carrier, not advanced. Lateral pass, unlikely to progress.\n- **B** (x~75, y~15): Making a deeper run into the box, but several opponents (particularly I, H, and J) are positioned to intercept or cover this space. B is somewhat isolated.\n- **C** (x~75, y~5): Far forward and deep, but also heavily marked by the defensive shape. High risk of interception.\n- **D** (x~90, y~23): Right side, relatively advanced. This appears to be the most dangerous passing lane—D has space ahead and is in a good position to receive on the flank with room to operate or cross.\n\n**Shooting Analysis:**\n\nFrom x=60, y=30, a shot from here is from 45m out and centrally positioned. The angle is poor and the distance is excessive. No goalkeeper is visible, but this is far too distant and not a high-percentage attempt.\n\n**Best Option:**\n\n**D** is the standout choice. D is:\n1. In an advanced position on the right flank (x=90)\n2. Has space ahead to run into or cross from\n3. Not tightly marked by any immediate defender\n4. Can receive the ball and create a more dangerous attacking situation from the wing\n5. The passing lane is clean and direct\n\nThis is a much better progression than a hopeful shot, a backwards/lateral pass to A, or passes to the congested central areas where B and C are operating.\n\nANSWER: D"
+}

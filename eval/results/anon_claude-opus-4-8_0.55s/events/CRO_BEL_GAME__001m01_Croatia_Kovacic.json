@@ -1,0 +1,51 @@
+{
+  "uid": "CRO_BEL_GAME__001m01_Croatia_Kovačić",
+  "game": "CRO_BEL_GAME",
+  "stratum": "high_vaep",
+  "minute": "1:01",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0966,
+  "V_optimal": 0.1064,
+  "V_chance": 0.0712,
+  "pct_of_optimal": 0.908,
+  "skill": 0.721,
+  "regret": 0.0098,
+  "human_regret": 0.0327,
+  "beat_player": true,
+  "margin": 0.0098,
+  "sd": 0.0373,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__001m01_Croatia_Kovacic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__001m01_Croatia_Kovacic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__001m01_Croatia_Kovacic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__001m01_Croatia_Kovacic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__001m01_Croatia_Kovacic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__001m01_Croatia_Kovacic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__001m01_Croatia_Kovacic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__001m01_Croatia_Kovacic/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__001m01_Croatia_Kovacic/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__001m01_Croatia_Kovacic_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__001m01_Croatia_Kovačić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0107,
+    "B": 0.0966,
+    "SHOOT": 0.1064
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment carefully.\n\n**Reading the situation:**\n\nThe gold star player is central, roughly 12-15 yards out, in a dangerous shooting position right in front of goal. He's just carried the ball into the box.\n\n**The defensive shape:**\n- The goalkeeper (yellow, J on map) is at the near post area, slightly off his line\n- Multiple red defenders (F, G, I) are converging on the ball carrier - he's under immediate pressure with defenders right next to him\n- Defenders D and E are trailing/covering\n\n**Available teammates:**\n- **B** is centrally positioned around the penalty spot (x~93, y~30), slightly behind and to the ball carrier's right. He's in a decent central position but has defender I nearby and the keeper covering that angle.\n- **A** is far back near the top of the box (x~85, y~32), near defender C. He's the trailing option, not in a scoring position.\n\n**The key consideration:**\n\nThe ball carrier is central and close to goal, but he is heavily surrounded - defenders F, G, and I are all closing in tightly, and the keeper is set. A shot from here, with bodies immediately in front, is likely to be blocked.\n\nTeammate B is in an excellent position - central, penalty-spot area, with a clearer sight of goal. Looking at the final broadcast frames, the white-shirted teammate near the penalty spot has his arm raised calling for the ball and has separation from defenders. Sliding the ball to B (a squared/laid-off pass across the six-yard area) would give a much cleaner shot at goal against a keeper who's committed toward the ball carrier.\n\nA shot beats blockers only if the lane is open - here it's crowded. The pass to B exploits the keeper being drawn and opens a tap-in/clear strike.\n\nANSWER: B"
+}

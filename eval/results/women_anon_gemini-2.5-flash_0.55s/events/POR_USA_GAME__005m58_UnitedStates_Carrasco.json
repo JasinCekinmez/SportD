@@ -1,0 +1,43 @@
+{
+  "uid": "POR_USA_GAME__005m58_UnitedStates_Carrasco",
+  "game": "POR_USA_GAME",
+  "stratum": "low_vaep",
+  "minute": "5:58",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1667,
+  "V_optimal": 0.1667,
+  "V_chance": 0.0458,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1375,
+  "sd": 0.0717,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/POR_USA_GAME__005m58_UnitedStates_Carrasco_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__005m58_UnitedStates_Carrasco_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__005m58_UnitedStates_Carrasco_anon_map.png"
+  },
+  "options": {
+    "D": 0.0022,
+    "C": 0.0291,
+    "B": 0.0207,
+    "A": 0.0104,
+    "SHOOT": 0.1667
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, #10 in white) is in an extremely dangerous position, just inside the six-yard box, directly in front of goal.\n\nLet's analyze the options:\n\n1.  **SHOOT:**\n    *   **Pros:** The player is very close to the goal, giving her a high probability of scoring if she can get a shot off. She has just carried the ball into this position, indicating good momentum. Her body is oriented towards the goal.\n    *   **Cons:** Red defender G (#2) is sliding in to block the shot, and Red defender I (#11) is on the goal line, ready to cover. The goalkeeper is also in position.\n    *   **Verdict:** Despite the defenders, the proximity to goal makes a shot the most direct and potent option. A quick, well-placed shot could beat the closing defender and the goalkeeper.\n\n2.  **PASS to A:**\n    *   **Pros:** A (#16) is slightly behind and to the right, in the box.\n    *   **Cons:** Passing back to A would move the ball away from the goal, reducing the immediate scoring threat. A is also marked by Red player H (#4). This is a less threatening option.\n\n3.  **PASS to B:**\n    *   **Pros:** B (#9) is on the goal line, very close to goal.\n    *   **Cons:** Red player I (#11) is tightly marking B, making a pass to B extremely risky and highly likely to be intercepted or immediately defended.\n\n4.  **PASS to C:**\n    *   **Pros:** C (#7) is to the right of the goal, inside the 6-yard box.\n    *   **Cons:** Red player J (#14) is directly in the passing lane to C, and Red player I (#11) is also very close to C, providing tight coverage. This pass would be very difficult to complete without an interception.\n\n5.  **PASS to D:**\n    *   **Pros:** D (#8) is wide right, outside the box, and relatively free.\n    *   **Cons:** Passing to D would move the ball significantly away from the immediate goal-scoring area, sacrificing the current prime opportunity. This would reset the attack rather than converting the immediate threat.\n\n**Conclusion:**\nThe player on the ball has created a golden opportunity by getting so close to the goal. While under pressure from defender G, the shot is still the most advantageous option. All passing lanes to immediate teammates (B and C) are heavily congested or blocked, and passing further back or wide (A and D) would squander the excellent scoring position. The best chance to score quickly is to take the shot, aiming for a corner or finding a gap before the block is fully established.\n\nANSWER: SHOOT"
+}

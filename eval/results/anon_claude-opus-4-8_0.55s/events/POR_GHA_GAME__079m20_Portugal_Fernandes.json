@@ -1,0 +1,53 @@
+{
+  "uid": "POR_GHA_GAME__079m20_Portugal_Fernandes",
+  "game": "POR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "79:20",
+  "answer": "C",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1099,
+  "V_optimal": 0.2258,
+  "V_chance": 0.086,
+  "pct_of_optimal": 0.487,
+  "skill": 0.171,
+  "regret": 0.1159,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1159,
+  "sd": 0.0541,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__079m20_Portugal_Fernandes/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__079m20_Portugal_Fernandes_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__079m20_Portugal_Fernandes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0829,
+    "B": 0.06,
+    "C": 0.1099,
+    "D": 0.0889,
+    "SHOOT": 0.0885
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball is at roughly x=88, y=39, just inside the box on the right edge of the penalty area, being pressured tightly by defenders F, H, J, I who are all around him. A shot from this tight angle with bodies in front is low percentage.\n\nLet me look at the teammates:\n- A is at x=83, y=30, trailing behind and marked-ish but offering a recycle option, not a scoring threat.\n- B is right next to the ball at x=88, y=34, surrounded by red defenders - crowded.\n- C is at x=90, y=25, wider and lower, in space toward the byline but at a tight angle.\n- D is at x=92, y=47, the deepest teammate near the top of the box - but he's near defender G and could be marked.\n\nLooking at the final frames, the goalkeeper is out and there's a runner arriving. The ball carrier has beaten his man down the right and the key is finding the player who can attack the open goal area. C is making a run into the space toward the goal on the far side, relatively free and can get a shot or square across the face.\n\nHowever, C is at a very tight angle near the byline. The best value is the cutback. The player C at the near post/low position and the space in the six-yard area is the danger zone.\n\nGiven the pressure and the crowded shooting lane, a shot is risky. C is arriving in space to attack the goal. A ball to C sets up a much better finish or a cutback.\n\nANSWER: C"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "CHN_ENG_GAME__071m56_England_Kelly",
+  "game": "CHN_ENG_GAME",
+  "stratum": "low_vaep",
+  "minute": "71:56",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0193,
+  "V_optimal": 0.1659,
+  "V_chance": 0.0555,
+  "pct_of_optimal": 0.116,
+  "skill": -0.327,
+  "regret": 0.1466,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1465,
+  "sd": 0.0721,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_ENG_GAME__071m56_England_Kelly/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__071m56_England_Kelly/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__071m56_England_Kelly/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__071m56_England_Kelly/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__071m56_England_Kelly/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__071m56_England_Kelly/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__071m56_England_Kelly/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__071m56_England_Kelly/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_ENG_GAME__071m56_England_Kelly_masked.png",
+    "player_map": "eval/prepped_women/CHN_ENG_GAME__071m56_England_Kelly_anon_map.png"
+  },
+  "options": {
+    "C": 0.0193,
+    "B": 0.0173,
+    "A": 0.0193,
+    "SHOOT": 0.1659
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball is deep in the box, near the goal line/byline area around x=10, y=35, attacking toward the goal at x=0. Let me read the situation.\n\nThe star is surrounded by red defenders (A, E, G, H, I all clustered nearby), and the goalkeeper D is at x≈3, y≈37 - basically on the near post/goal line. Shooting from this tight angle with a wall of defenders (A, E, D) directly between the ball and goal would almost certainly be blocked. Poor idea.\n\nTeammate options:\n- A is a red (opponent), not passable. Wait - A, B, C are the blue passable teammates.\n- B is at x≈17, y≈51 - behind the play, out toward the top of the box, marked/covered by defenders I and A nearby.\n- C is at x≈19, y≈44 - open space to the right, near the penalty spot area, and appears relatively free with only J nearby.\n\nLooking at the final frame and run-up, the ball carrier is by the byline with defenders collapsing. C is pulled back into a pocket of space in a central/right position with a clear angle at goal - a cutback to C matches the classic scenario shown in the images where the attacker at the byline lays it back to a supporting runner arriving at the edge of the six-yard/penalty area.\n\nC has the best shooting position with space, whereas a shot from the star is blocked and B is too wide and covered.\n\nThe cutback to C beats the shot (blocked by the wall) and beats B (covered and worse angle).\n\nANSWER: C"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_GER_GAME__009m54_Germany_Goretzka",
+  "game": "ESP_GER_GAME",
+  "stratum": "low_vaep",
+  "minute": "9:54",
+  "answer": "B",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.041,
+  "V_optimal": 0.123,
+  "V_chance": 0.0412,
+  "pct_of_optimal": 0.333,
+  "skill": -0.003,
+  "regret": 0.082,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.062,
+  "sd": 0.0347,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ESP_GER_GAME__009m54_Germany_Goretzka/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__009m54_Germany_Goretzka/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__009m54_Germany_Goretzka/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__009m54_Germany_Goretzka/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__009m54_Germany_Goretzka/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__009m54_Germany_Goretzka/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__009m54_Germany_Goretzka/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__009m54_Germany_Goretzka/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ESP_GER_GAME__009m54_Germany_Goretzka/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/ESP_GER_GAME/low_vaep/labeled_image/009m54_Germany_Goretzka.jpeg",
+    "player_map": "annotation_videos/ESP_GER_GAME/low_vaep/labeled_image/009m54_Germany_Goretzka.jpeg"
+  },
+  "options": {
+    "C": 0.0246,
+    "B": 0.041,
+    "A": 0.061,
+    "SHOOT": 0.0383
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (marked with the gold dot) is in a central position just outside the opponent's penalty area, with the ball at his feet. The immediate defensive pressure is minimal, with only one opponent (player A) very close and another (player I) further back, but the space is open.\n\nLooking at the teammates:\n- Player A is directly in front of the goal, but is being marked tightly by the goalkeeper and is not a viable option for a pass.\n- Player B is positioned wide on the left flank, but is covered by a defender (player H) who is in a good position to intercept a pass.\n- Player C is positioned centrally but is also under pressure from the defender (player I) and is not in a clear passing lane.\n\nThe best option is to pass to player B. Player B is the only teammate who is in a position to receive the ball in space and immediately threaten the goal. A pass to B would allow the team to exploit the width of the field, bypassing the central defensive pressure, and create a dangerous crossing opportunity. A shot from this position is unlikely to beat the goalkeeper, as the goal is well defended and the angle is not ideal. A pass to A is not viable due to the immediate defensive pressure. A pass to C is not viable due to the defender covering the space.\n\nTherefore, the best option is to pass to player B.\n\nANSWER: B"
+}

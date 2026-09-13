@@ -1,0 +1,46 @@
+{
+  "uid": "HAI_DEN_GAME__088m41_Denmark_Harder",
+  "game": "HAI_DEN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "88:41",
+  "answer": "C",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0336,
+  "V_optimal": 0.0536,
+  "V_chance": 0.0255,
+  "pct_of_optimal": 0.627,
+  "skill": 0.288,
+  "regret": 0.02,
+  "human_regret": 0.0181,
+  "beat_player": false,
+  "margin": 0.02,
+  "sd": 0.0149,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__088m41_Denmark_Harder/0.55s_masked/f01.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__088m41_Denmark_Harder_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__088m41_Denmark_Harder_anon_map.png"
+  },
+  "options": {
+    "E": 0.0056,
+    "D": 0.0115,
+    "C": 0.0336,
+    "B": 0.0215,
+    "A": 0.0536,
+    "SHOOT": 0.0272
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 1 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation carefully.\n\n**The situation:** The gold star (T) has the ball around x=23, y=51, attacking right to left toward the goal at x=0. They're being pressured tightly by red defenders K, J, and O nearby.\n\n**Reading the defence:**\n- The star is heavily surrounded - K is right next to them (x=22, y=49), J is close (x=20, y=57), and O is nearby (x=32, y=52). This is a congested area.\n- The goal is to the left at x=0, but there's a wall of red defenders between the ball and goal: G (x=14, y=47), H (x=17, y=38), F (x=4, y=33), I (x=17, y=28).\n\n**Evaluating teammates:**\n- **A** (x=18, y=49): Close and slightly ahead toward goal, but has red G right on top of them (x=14, y=47). Tightly marked - risky pass into pressure.\n- **B** (x=21, y=59): Behind/level, with red J right next to them. Marked.\n- **C** (x=25, y=28): Wider, lower position, relatively open - I is nearby but this is a safer outlet to relieve pressure and switch the attack to open space on that flank.\n- **D** (x=31, y=63): Behind the play, but fairly open (N is near). This is a backward/recycling option.\n\n**Assessment:**\nA shot isn't viable - too far out (23m), tightly surrounded, and defenders would block it. \n\nThe star is under immediate pressure from three defenders. A pass to A drives toward goal but A is tightly marked by G and would receive under pressure with limited options. \n\nC is a cleaner outlet - open in space on the flank, allowing the team to keep possession and attack the wing where there's room. This avoids the cheap turnover in the congested central zone.\n\nGiven the mandate to score soon without giving the ball away cheaply, C offers safe retention plus a switch to space, but A offers a more direct threat if the pass is clean. Given the tight marking on A, C is the safer, more valuable option to keep the attack alive.\n\nANSWER: C"
+}

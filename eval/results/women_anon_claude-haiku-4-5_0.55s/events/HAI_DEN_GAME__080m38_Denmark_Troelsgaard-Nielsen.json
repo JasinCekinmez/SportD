@@ -1,0 +1,53 @@
+{
+  "uid": "HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen",
+  "game": "HAI_DEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "80:38",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0342,
+  "V_optimal": 0.0817,
+  "V_chance": 0.0423,
+  "pct_of_optimal": 0.419,
+  "skill": -0.206,
+  "regret": 0.0475,
+  "human_regret": 0.0474,
+  "beat_player": false,
+  "margin": 0.018,
+  "sd": 0.0244,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen_anon_map.png"
+  },
+  "options": {
+    "D": 0.0106,
+    "C": 0.0214,
+    "B": 0.0636,
+    "A": 0.0342,
+    "SHOOT": 0.0817
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Defense\n\nLooking at the final frame and map:\n- The gold star (player on ball) is positioned around the left wing, approximately 16m from goal\n- The goalkeeper is visible in the far goal\n- Red opponent markers (E, F, H, K) are clustered around the left side of the pitch, particularly near the player on the ball\n- Blue teammates (A, B, C, D) are spread across the field\n\n## Shape and Space Assessment\n\n**Defensive positioning:**\n- E and F are tight to the ball carrier on the left\n- H and K are also nearby, creating a congested defensive cluster\n- The defense has compressed toward the left flank\n\n**Attacking options:**\n- **A**: On the right side of the field, appears relatively free and deep\n- **B**: In the left-center area, appears to have some space\n- **C**: Central, seems to have defensive attention but potentially playable\n- **D**: Higher up the pitch on the left, but tightly marked by K\n\n## Shot Assessment\n\nFrom approximately 16m out on the wing with defenders pressing tightly:\n- The shooting angle is poor (very acute from the wing)\n- Multiple defenders are immediately around the ball carrier\n- Risk of being blocked or losing possession under pressure is high\n- Low xG from this position\n\n## Pass Analysis\n\n- **To D**: Marked by K; risky and doesn't open up clear shooting lanes\n- **To B**: In midfield, could progress play but not immediately threatening\n- **To C**: Central position with potential to turn and advance or shoot from a better angle\n- **To A**: On the far right wing, free and in space; could shift play to an underloaded flank\n\nThe best option is **A** — shifting play to the right side where the defense is stretched and has left space. This maintains possession in a dangerous area while opening passing lanes for a subsequent, better-angled shot or cross. The left is congested; moving the ball right creates time and space.\n\nANSWER: A"
+}

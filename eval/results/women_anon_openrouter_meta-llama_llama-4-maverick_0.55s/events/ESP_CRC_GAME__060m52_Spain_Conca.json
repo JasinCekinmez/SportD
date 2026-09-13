@@ -1,0 +1,51 @@
+{
+  "uid": "ESP_CRC_GAME__060m52_Spain_Conca",
+  "game": "ESP_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "60:52",
+  "answer": "B",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0269,
+  "V_optimal": 0.0599,
+  "V_chance": 0.032,
+  "pct_of_optimal": 0.449,
+  "skill": -0.184,
+  "regret": 0.033,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0306,
+  "sd": 0.0192,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m52_Spain_Conca/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m52_Spain_Conca/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m52_Spain_Conca/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m52_Spain_Conca/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m52_Spain_Conca/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m52_Spain_Conca/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m52_Spain_Conca/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m52_Spain_Conca/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_CRC_GAME__060m52_Spain_Conca_masked.png",
+    "player_map": "eval/prepped_women/ESP_CRC_GAME__060m52_Spain_Conca_anon_map.png"
+  },
+  "options": {
+    "A": 0.0119,
+    "B": 0.0269,
+    "C": 0.0599,
+    "SHOOT": 0.0294
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball (gold star) is part of the team attacking from left to right. The Player Map shows the positions of the players at the decision point.\n\n2. **Analyzing the Player Map**: \n   - The gold star (player on the ball) is positioned at approximately (80, 26) on the x-y coordinates, with the opponent's goal at x = 105.\n   - The blue circles represent the on-ball team's players (T), and the red circles represent the opponents (O).\n   - The teammates available for a pass are labeled A, B, and C.\n\n3. **Assessing Teammate Positions**:\n   - **A**: Positioned at around (82, 45), relatively close to the player on the ball but further up the field.\n   - **B**: Located at approximately (78, 33), closer to the player on the ball and slightly behind them.\n   - **C**: At around (82, 20), near the player on the ball but closer to the sideline.\n\n4. **Evaluating Opponent Positions**:\n   - The opponents are clustered around the player on the ball and the potential passing targets, indicating a defensive effort to protect their goal.\n\n5. **Decision Making**:\n   - The player on the ball is relatively close to the goal (x = 105) and has a clear path to the goal, albeit with opponents nearby.\n   - **Passing Options**:\n     - **A**: Is further up the field but is closely marked by an opponent (F or H), making a pass risky due to potential interception.\n     - **B**: Is closer and might offer a safer passing option, but the opponent (G) is very close to the player on the ball, suggesting a potential interception.\n     - **C**: Is near the sideline and has some space, but the presence of opponents nearby still poses a risk.\n   - **Shooting**:\n     - The distance to the goal is considerable, and there are opponents between the player on the ball and the goal.\n\n6. **Choosing the Best Action**:\n   - Given the proximity of opponents to both the player on the ball and the potential passing targets, the risk of losing possession is high with any pass.\n   - The RUN-UP frames indicate that the player on the ball is moving forward and has managed to advance the ball significantly towards the opponent's goal.\n\n7. **Conclusion**:\n   - The most viable option appears to be passing to **B**, as they are in a relatively safer position compared to A, who is closely marked, and C, who is near the sideline. B is closer to the player on the ball and might provide a better opportunity to maintain possession and potentially create a scoring chance.\n\nANSWER: B"
+}

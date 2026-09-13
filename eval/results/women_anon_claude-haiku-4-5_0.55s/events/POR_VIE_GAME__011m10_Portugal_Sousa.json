@@ -1,0 +1,53 @@
+{
+  "uid": "POR_VIE_GAME__011m10_Portugal_Sousa",
+  "game": "POR_VIE_GAME",
+  "stratum": "low_vaep",
+  "minute": "11:10",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.1258,
+  "V_optimal": 0.1645,
+  "V_chance": 0.1057,
+  "pct_of_optimal": 0.765,
+  "skill": 0.342,
+  "regret": 0.0387,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0387,
+  "sd": 0.0483,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_VIE_GAME__011m10_Portugal_Sousa/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m10_Portugal_Sousa/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m10_Portugal_Sousa/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m10_Portugal_Sousa/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m10_Portugal_Sousa/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m10_Portugal_Sousa/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m10_Portugal_Sousa/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m10_Portugal_Sousa/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m10_Portugal_Sousa/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_VIE_GAME__011m10_Portugal_Sousa_masked.png",
+    "player_map": "eval/prepped_women/POR_VIE_GAME__011m10_Portugal_Sousa_anon_map.png"
+  },
+  "options": {
+    "A": 0.0231,
+    "B": 0.1217,
+    "C": 0.0934,
+    "D": 0.1258,
+    "SHOOT": 0.1645
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking moment systematically.\n\n**Reading the Defense:**\nThe opponent (red) has set up a compact defensive shape near their goal. Looking at the map, there are 5 red players (O, F, G, M, L) arranged between the ball carrier (gold star) and the goal line. The goalkeeper is in position.\n\n**Identifying Free Teammates:**\n- **A**: Deep left, relatively unmarked but far from goal\n- **B**: Central, slightly deeper, not in an advanced position\n- **C**: Far left, advanced but on the wing\n- **D**: Right side, appears to have some space\n- **Player on ball (gold star)**: Currently at approximately x=95, y=35\n\n**Space Analysis:**\nThe defenders are clustered tightly around x=95-105 and y=25-40. There's congestion in the box with multiple red shirts (D, F, G, M, L) packed in. \n\nLooking at the run-up frames, the attacking movement has pushed the ball into a congested area. The defensive shape is organized and compact - not broken.\n\n**Quality Assessment:**\n\n1. **SHOOT**: The ball carrier is at approximately x=95, y=35. This is close range but the goalkeeper is in position and there are multiple defenders in the line between the shooter and goal. The shot would likely be blocked or saved. Not optimal.\n\n2. **PASS to D**: D is on the right side at roughly x=100, y=30. This is a very tight angle, still congested with defenders between him and goal. Limited improvement over a direct shot.\n\n3. **PASS to A**: A is at roughly x=85, y=25 - deeper and to the left. While more space exists away from immediate congestion, this is backwards and sideways movement when already in the box.\n\n4. **PASS to B**: Similar issue to A - moving laterally/backwards from an advanced position.\n\n5. **PASS to C**: C is on the far left at roughly x=90, y=42 - advanced but on the wing. This could stretch the defense horizontally.\n\n**The Best Option:**\nGiven the congested box and organized defense, **a pass to C** (on the left wing) makes most sense. C is in an advanced position and the pass moves the ball away from the tightest defensive knot, potentially creating a crossing or shooting opportunity from a wider angle. However, this seems marginal.\n\nActually, reviewing more carefully - **D appears to be in a slightly better position** with better attacking angle than the others, though still constrained.\n\nThe most decisive action would be to find the player with actual space and a shot opportunity. **PASS to D** gives the best shooting chance in the next touch.\n\nANSWER: D"
+}

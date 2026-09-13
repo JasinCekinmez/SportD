@@ -1,0 +1,52 @@
+{
+  "uid": "HAI_DEN_GAME__024m40_Denmark_Vangsgaard",
+  "game": "HAI_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "24:40",
+  "answer": "C",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0085,
+  "V_optimal": 0.0425,
+  "V_chance": 0.0189,
+  "pct_of_optimal": 0.2,
+  "skill": -0.438,
+  "regret": 0.034,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.01,
+  "sd": 0.013,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__024m40_Denmark_Vangsgaard/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__024m40_Denmark_Vangsgaard_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__024m40_Denmark_Vangsgaard_anon_map.png"
+  },
+  "options": {
+    "D": 0.0099,
+    "C": 0.0085,
+    "B": 0.0305,
+    "A": 0.0325,
+    "SHOOT": 0.0129
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, H) is in a dangerous, high-pressure situation. The immediate decision is whether to shoot or pass. A shot from this position, while potentially scoring, is highly unlikely to beat the goalkeeper, who is positioned centrally and appears ready to react. The shot would also be a high-risk, low-reward option that could easily be saved or blocked, especially given the defensive pressure from multiple red circles (opponents) closing in.\n\nThe best option is to pass to a teammate who is in a better position to exploit the space and continue the attack. Looking at the player map, the teammate at position C is the optimal choice. C is positioned centrally, just behind the defensive line, and is the only teammate who is not being directly marked by an opponent. C is also in a position to receive the ball and immediately make a forward run or pass into the final third, where there is clear space. Passing to C allows the team to maintain possession, avoid a turnover, and create a more dangerous attacking opportunity. The other teammates (A, B, D) are either too far away or are being tightly marked by opponents, making them less viable options.\n\nTherefore, the best immediate action is to pass to C.\n\nANSWER: C"
+}

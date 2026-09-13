@@ -1,0 +1,51 @@
+{
+  "uid": "POR_USA_GAME__095m08_UnitedStates_Rapinoe",
+  "game": "POR_USA_GAME",
+  "stratum": "low_vaep",
+  "minute": "95:08",
+  "answer": "B",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0262,
+  "V_optimal": 0.0308,
+  "V_chance": 0.0183,
+  "pct_of_optimal": 0.851,
+  "skill": 0.632,
+  "regret": 0.0046,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0046,
+  "sd": 0.0107,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_USA_GAME__095m08_UnitedStates_Rapinoe/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__095m08_UnitedStates_Rapinoe/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__095m08_UnitedStates_Rapinoe/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__095m08_UnitedStates_Rapinoe/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__095m08_UnitedStates_Rapinoe/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__095m08_UnitedStates_Rapinoe/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__095m08_UnitedStates_Rapinoe/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__095m08_UnitedStates_Rapinoe/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__095m08_UnitedStates_Rapinoe_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__095m08_UnitedStates_Rapinoe_anon_map.png"
+  },
+  "options": {
+    "C": 0.0052,
+    "B": 0.0262,
+    "A": 0.0308,
+    "SHOOT": 0.011
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation step by step.\n\n**Reading the Defense and Space:**\n\nFrom the player map, the on-ball team (Blue) is attacking left (toward x=0). The player with the ball (gold star) is at approximately (23, 16) in midfield.\n\n**Defensive Shape:**\n- Red defenders (O) are positioned:\n  - F at (32, 35) - upper middle\n  - I at (48, 15) - right side\n  - L at (45, 23) - right side\n  - C at (50, 23) - right side\n  - H at (40, 20) - right-center\n  - E at (25, 20) - close to the ball\n  - G at (28, 20) - close to the ball\n  - D at (25, 24) - nearby\n\n**Available Teammates:**\n- A at (27, 28) - slightly ahead and to the right\n- B at (24, 12) - deeper, below the ball\n- C at (50, 23) - this appears to be a RED defender, not a blue teammate (marked as O)\n\nWait, let me reread: C is shown on the map as both labeled and near the attacking direction. Looking at the key: Blue = on-ball team (T), Red = opponents (O). The map shows C as red at (50, 23), so C is NOT an option.\n\n**Viable Passing Options:**\n- **A at (27, 28)**: Positioned slightly forward and right. However, there are defenders E, G, and D clustered around (25, 20), creating congestion. A would need to receive in a congested area.\n- **B at (24, 12)**: Deep position, away from the immediate press. This offers an outlet but moves backward.\n\n**Shot Assessment:**\nFrom (23, 16), approximately 65+ meters from goal, with defenders E and G nearby pressing, a shot is extremely low percentage and risky.\n\n**Best Option:**\nGiven the defensive congestion in the central area and the pressing defenders E and G, **passing to B** provides:\n1. An outlet away from pressure\n2. Space for the secondary pass\n3. Avoids a turnover in a dangerous area\n4. B can then progress the ball forward with more time and space\n\n**ANSWER: B**"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "SUI_CMR_GAME__088m02_Switzerland_Xhaka",
+  "game": "SUI_CMR_GAME",
+  "stratum": "high_vaep",
+  "minute": "88:02",
+  "answer": "D",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0884,
+  "V_optimal": 0.0884,
+  "V_chance": 0.0521,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0339,
+  "beat_player": true,
+  "margin": 0.0339,
+  "sd": 0.0179,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__088m02_Switzerland_Xhaka/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__088m02_Switzerland_Xhaka_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__088m02_Switzerland_Xhaka_anon_map.png"
+  },
+  "options": {
+    "A": 0.037,
+    "B": 0.0463,
+    "C": 0.0342,
+    "D": 0.0884,
+    "SHOOT": 0.0545
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n## Reading the Situation\n\n**Attacking Shape:**\n- Team (Blue) is attacking left to right, goal at x=105\n- Player on ball (gold star) is at approximately x=90, y=37\n- This is the right side of the opponent's penalty area\n\n**Defensive Shape:**\n- Opponents (Red) have 6 players visible in the immediate area: E, F, G, I, K, L\n- The defense is compact and concentrated around the ball carrier\n- Multiple red players are between the ball and goal\n\n**Available Teammates:**\n- **A** (x≈60, y≈13): Deep in midfield, well behind play\n- **B** (x≈88, y≈45): Wide left, roughly level with the ball but slightly deeper\n- **C** (x≈92, y≈32): Not clearly visible on map - may be blocked/off-camera\n- **D** (x≈93, y≈36): Very close to the ball carrier, between ball and goal\n- **L** (x≈92, y≈20): Close to ball carrier\n\n**Offside Check:**\nLooking at the defensive line (L is the deepest red defender at x≈92), teammates B, D, and L are all roughly in line or deeper than the defensive line.\n\n## Analyzing the Options\n\n**SHOOT:** \n- Position is approximately 15m from goal at a tight angle\n- Multiple defenders (I, K, L) are between the shooter and goal\n- A direct shot has low probability of success due to congestion\n\n**PASS to A:**\n- Long backward pass to midfield\n- Loses the attacking momentum and advanced position\n- Doesn't take advantage of being so close to goal\n\n**PASS to B:**\n- Ball carrier to the left\n- B appears open but receiving on the wing\n- Would need another pass/cross to create a chance\n- Takes time the attacking sequence can't afford\n\n**PASS to D:**\n- D is closest and in an advanced position near goal\n- Appears to have space in front of him (between x=93-105)\n- At x≈93, y≈36, he's well-placed for a shooting opportunity\n- Quick one-touch pass can bypass the congestion around the current ball carrier\n\n## Decision\n\nThe congestion immediately around the ball carrier and the proximity to goal make a backward pass inefficient. D is in a superior position to create an immediate scoring opportunity, with space ahead of him and the defense now focused on the current ball carrier. A quick pass to D maintains attacking momentum while moving the ball to a player in better shooting position.\n\nANSWER: D"
+}

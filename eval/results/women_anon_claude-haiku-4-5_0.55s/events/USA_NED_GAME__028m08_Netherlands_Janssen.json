@@ -1,0 +1,53 @@
+{
+  "uid": "USA_NED_GAME__028m08_Netherlands_Janssen",
+  "game": "USA_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "28:08",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0276,
+  "V_optimal": 0.0416,
+  "V_chance": 0.0248,
+  "pct_of_optimal": 0.663,
+  "skill": 0.167,
+  "regret": 0.014,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.014,
+  "sd": 0.0113,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__028m08_Netherlands_Janssen/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__028m08_Netherlands_Janssen_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__028m08_Netherlands_Janssen_anon_map.png"
+  },
+  "options": {
+    "D": 0.0213,
+    "C": 0.0097,
+    "B": 0.0238,
+    "A": 0.0276,
+    "SHOOT": 0.0416
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defensive Shape:**\n\nLooking at the player map, the red defenders (O) are clustered heavily on the left side of the field around x=15-20m. They form a tight defensive block near their goal. The on-ball player (gold star) is at approximately x=18, y=29 - right in the thick of this congestion.\n\n**Identifying Free Teammates:**\n\nLet me locate the blue teammates:\n- **A** (upper left area, around x=12, y=50): Very high up the field, but appears to be deep/retreating\n- **B** (around x=18, y=31): Very close to the ball carrier, tightly marked in the congestion\n- **C** (around x=15, y=31): Also in the congested area with multiple defenders nearby\n- **D** (around x=18, y=25): Slightly deeper, but still in a crowded zone\n- **E** (around x=16, y=30): In the middle of the pack, marked\n- Other letters indicate defenders are all around\n\n**The Space Assessment:**\n\nThe critical issue is that the on-ball player is operating in a very tight, congested area. Multiple opponents (H, I, G, E, F cluster) are pressing. The passing lanes to B, C, D, and E are all contested because defenders are directly between the ball carrier and these teammates.\n\n**Shot Analysis:**\n\nThe on-ball player is approximately 18 meters from goal (x=18 when the goal line is at x=0). This is a tight angle, congested area, with no clear sight line to goal. A shot from here would likely be blocked by the defender density.\n\n**The Key Observation:**\n\nPlayer **A** is positioned much higher up the field (~y=50), away from the congestion. While deep positionally, A represents the only escape route from this defensive press. Getting the ball to A breaks the pressure, allows the team to reset with a clearer possession, and moves into space where the next phase can be developed more effectively.\n\nHowever, given the tight angles and congestion, a penetrative pass to any immediate teammate risks interception. But **A** offers the clearest path forward by moving the ball away from the press into relatively open space higher up the pitch.\n\nActually, reconsidering: **SHOOT** is not viable here due to defender density and poor angle. Among the passes, **A** is the only teammate not in immediate danger of losing possession.\n\nANSWER: A"
+}

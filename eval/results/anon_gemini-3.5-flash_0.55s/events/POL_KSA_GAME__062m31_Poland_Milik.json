@@ -1,0 +1,41 @@
+{
+  "uid": "POL_KSA_GAME__062m31_Poland_Milik",
+  "game": "POL_KSA_GAME",
+  "stratum": "low_vaep",
+  "minute": "62:31",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1394,
+  "V_optimal": 0.1394,
+  "V_chance": 0.074,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0965,
+  "sd": 0.0491,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POL_KSA_GAME__062m31_Poland_Milik_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POL_KSA_GAME__062m31_Poland_Milik_masked.png",
+    "player_map": "eval/prepped/POL_KSA_GAME__062m31_Poland_Milik_anon_map.png"
+  },
+  "options": {
+    "A": 0.043,
+    "B": 0.0397,
+    "SHOOT": 0.1394
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (the gold star, located centrally in the penalty box around 8 meters from the goal) has just received a cutback pass. He is in a prime scoring position with the goal directly in front of him. \n\nPassing to either teammate would waste a clear-cut opportunity to score:\n- **A** is positioned much further back (around the edge of the penalty area) and is marked.\n- **B** has just delivered the pass and is at a tight angle near the goal line.\n\nThe player must take the shot immediately.\n\nANSWER: SHOOT"
+}

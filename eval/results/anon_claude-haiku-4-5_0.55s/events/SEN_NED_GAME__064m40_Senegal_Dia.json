@@ -1,0 +1,53 @@
+{
+  "uid": "SEN_NED_GAME__064m40_Senegal_Dia",
+  "game": "SEN_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "64:40",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0546,
+  "V_optimal": 0.0546,
+  "V_chance": 0.0293,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0242,
+  "sd": 0.0173,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__064m40_Senegal_Dia/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/SEN_NED_GAME__064m40_Senegal_Dia_masked.png",
+    "player_map": "eval/prepped/SEN_NED_GAME__064m40_Senegal_Dia_anon_map.png"
+  },
+  "options": {
+    "A": 0.0158,
+    "B": 0.0165,
+    "C": 0.0304,
+    "SHOOT": 0.0546
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Looking at this moment, I need to assess the defensive shape and passing lanes available.\n\n**Reading the situation:**\n\nFrom the player map, the on-ball player (gold star) is positioned at approximately x=90, y=18 in the right attacking third. The opponents' goal is at x=105.\n\n**Defensive positioning:**\n- O (red) at roughly x=92, y=35 - directly ahead and goal-side\n- D (red) at x=88, y=28 - covering the central area\n- E (red) at x=85, y=25 - tucking in defensively\n- Other opponents (C, G, I) are further out or wider\n- The goalkeeper (1) is positioned at the goal line\n\n**Evaluating the passing options:**\n\n- **B (x=90, y=8)**: Deep in the box but extremely offside - the player on the ball is already ahead of them. Not a legal pass.\n\n- **A (x=87, y=25)**: Positioned in midfield, well behind the attacking action and too far from goal. This is a lateral or backward pass with no immediate threat.\n\n- **C (x=88, y=42)**: Far up the left flank, away from the immediate danger area. Would require a slow, long crossfield pass and isn't in a shooting position.\n\n**The shooting option:**\n\nFrom x=90, y=18 (just inside the right side of the box at the byline), the player has a direct angle at goal with the goalkeeper at x=105. While this is an acute angle from the corner of the box, it's still within reasonable shooting range for a low cross-shot or cutback. Crucially, there's no defender immediately blocking the shot.\n\n**Why this beats the passes:**\n\nAll three pass options are either offside (B), passive and non-threatening (A), or move the ball away from goal (C). In contrast, shooting keeps the immediate momentum toward goal and maintains attacking pressure with a half-chance that could deflect dangerously into the box or squeeze through traffic.\n\nGiven the advanced position and the weakness of available passing options, taking a shot here is the highest-probability action to create a scoring chance.\n\nANSWER: SHOOT"
+}

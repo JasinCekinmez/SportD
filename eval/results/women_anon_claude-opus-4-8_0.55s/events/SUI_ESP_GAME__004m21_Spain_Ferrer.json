@@ -1,0 +1,51 @@
+{
+  "uid": "SUI_ESP_GAME__004m21_Spain_Ferrer",
+  "game": "SUI_ESP_GAME",
+  "stratum": "low_vaep",
+  "minute": "4:21",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.4666,
+  "V_optimal": 0.4666,
+  "V_chance": 0.1683,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.4435,
+  "sd": 0.2237,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__004m21_Spain_Ferrer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__004m21_Spain_Ferrer_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__004m21_Spain_Ferrer_anon_map.png"
+  },
+  "options": {
+    "B": 0.0151,
+    "A": 0.0231,
+    "SHOOT": 0.4666
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star player is right in front of goal, very close to the net (around x=4-5, y=35). Looking at the final frame, the attacker is at the near post area with the goalkeeper coming off the line, and there's a defender challenging.\n\nLet me read the situation. The player on the ball is extremely close to goal - essentially in the six-yard area. Teammate A is just behind/beside at (5, 31), and teammate B is much further out at around (14, 36), near the edge of the box.\n\nFrom the map, the star is inside the six-yard box with defenders C (right on top of the ball) and E crowding. The goalkeeper (green in the frames) is coming out. A cutback to A would just recreate a scramble in the same congested zone. B is too far out and would take a shot from range through traffic.\n\nGiven the player is right in front of an open goal frame with the ball at their feet and the keeper committed/beaten, the highest-value action is to finish. The shooting angle at this range - even tight - beats any pass that reinvites the crowd of red defenders. A pass here wastes the golden position and risks a block or interception in a packed box.\n\nThis is a shot-first situation: point-blank range, keeper off line, defenders can't recover in time.\n\nANSWER: SHOOT"
+}

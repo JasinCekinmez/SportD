@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_CAN_GAME__034m52_Croatia_Livaja",
+  "game": "CRO_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "34:52",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1458,
+  "V_optimal": 0.1458,
+  "V_chance": 0.0472,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1045,
+  "sd": 0.0589,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__034m52_Croatia_Livaja/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__034m52_Croatia_Livaja_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__034m52_Croatia_Livaja_anon_map.png"
+  },
+  "options": {
+    "A": 0.0138,
+    "B": 0.0238,
+    "C": 0.0112,
+    "D": 0.0412,
+    "SHOOT": 0.1458
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Defence\n\nLooking at the player map, the attacking team (blue, with gold star) is in the right half of the pitch, deep in the opponent's penalty area. The opposing defenders (red) are positioned:\n- **F & G**: Pressing tightly around the ball carrier\n- **J**: Far right side\n- **E**: Central area\n- The goalkeeper is back at the goal line\n\n## Assessing Available Passing Options\n\n**Player A**: Positioned left-of-centre, relatively isolated. Appears to have space but is deeper in the build-up and would require a backwards/sideways pass—this kills momentum.\n\n**Player B**: Lower left area, wide and deep. Not in a dangerous position; another backwards option.\n\n**Player C**: Upper-left area, isolated and far from the immediate action.\n\n**Player D**: Positioned to the left of the ball carrier, but appears to be closely marked by defender F.\n\n## The Shot Option\n\nThe ball carrier (gold star) is:\n- At approximately x=90, y=25 on the map\n- Only ~15 metres from goal (goal line at x=105)\n- In a central, relatively high-probability shooting position\n- Defenders F and G are pressing but haven't yet blocked a direct shot attempt\n\n## Why This Works\n\nA shot from here is the optimal choice because:\n1. **Proximity to goal**: The player is in the final third with minimal defenders between him and the goalkeeper\n2. **No superior passing option**: None of the available teammates (A, B, C, D) are in a more advanced or clearer scoring position\n3. **Time is critical**: With two defenders closing rapidly, delaying to pass allows the defence to reorganise\n4. **High-probability chance**: From this range and angle, a shot has a genuine chance of creating a goal-scoring opportunity\n\nAll passing options are either backwards, to crowded areas, or to less dangerous positions. A shot here creates immediate jeopardy for the defence.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting",
+  "game": "SUI_CMR_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:49",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0267,
+  "V_optimal": 0.0678,
+  "V_chance": 0.0341,
+  "pct_of_optimal": 0.394,
+  "skill": -0.219,
+  "regret": 0.0411,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0243,
+  "sd": 0.0207,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting_anon_map.png"
+  },
+  "options": {
+    "E": 0.0148,
+    "D": 0.0368,
+    "C": 0.0267,
+    "B": 0.0149,
+    "A": 0.0435,
+    "SHOOT": 0.0678
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a high-pressing, narrow corridor just outside the penalty area. The immediate defensive shape is tight, with multiple opponents (red circles) closing in from both sides and behind. The key is to identify the *only* viable option that creates a clear scoring opportunity without being immediately intercepted.\n\n**Analysis of the Situation:**\n\n1.  **The Immediate Threat:** The player is surrounded. Opponents J, I, and H are in very close proximity, with H directly behind and J to the side. The goalkeeper is also positioned to react to a shot. Any shot from this position would be a speculative long-range effort, easily blocked or saved.\n\n2.  **The Passing Options:**\n    *   **Passing to A:** A is positioned very close to the goal line, near the corner flag. He is under immense pressure from the opponent at position I. A pass to A would likely be intercepted before he can get a shot off, or result in a clearance.\n    *   **Passing to B:** B is positioned high up the field, near the top of the penalty area. However, he is heavily marked by opponent J, who is actively closing him down. This is a risky pass that would likely be cut off.\n    *   **Passing to C:** C is positioned centrally, just inside the penalty box. He is the *only* player in this frame who has a clear, unmarked space to receive the ball. He is not under immediate pressure from any opponent, and he is in a position to immediately shoot or pass to a teammate. This is a high-percentage option.\n    *   **Passing to D:** D is positioned slightly further out, near the penalty arc. He is under pressure from opponent L, who is moving to close him down. This is a less attractive option than C.\n    *   **Passing to E:** E is positioned very wide, near the touchline. He is under pressure from opponent L and is not in a position to immediately threaten the goal. This is a poor option.\n\n3.  **The Decision:**\n    The best option is to pass to **C**. C is the only teammate who is unmarked and in a position to immediately create a scoring chance. A pass to C would allow the team to maintain possession, avoid the immediate pressure, and exploit the space in the penalty area. This is a much better option than a shot, which would be easily saved, or a pass to any of the other teammates who are either under pressure or not in a position to score.\n\nANSWER: C"
+}

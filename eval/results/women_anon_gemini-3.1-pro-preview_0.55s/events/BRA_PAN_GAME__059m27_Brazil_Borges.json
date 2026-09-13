@@ -1,0 +1,42 @@
+{
+  "uid": "BRA_PAN_GAME__059m27_Brazil_Borges",
+  "game": "BRA_PAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "59:27",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1163,
+  "V_optimal": 0.1163,
+  "V_chance": 0.0799,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0542,
+  "beat_player": true,
+  "margin": 0.008,
+  "sd": 0.031,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-3.1-pro-preview",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/BRA_PAN_GAME__059m27_Brazil_Borges_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/BRA_PAN_GAME__059m27_Brazil_Borges_masked.png",
+    "player_map": "eval/prepped_women/BRA_PAN_GAME__059m27_Brazil_Borges_anon_map.png"
+  },
+  "options": {
+    "A": 0.0352,
+    "B": 0.0597,
+    "C": 0.1083,
+    "SHOOT": 0.1163
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball is well-positioned centrally, just inside the penalty area, with the ball bouncing favorably. \n\nEvaluating the options:\n- **PASS to A**: A is further from goal, and playing backwards would waste the attacking momentum and allow the defense to fully reset. \n- **PASS to C**: C is located to the right but is closely monitored by defender H, making a pass difficult and not significantly improving the scoring angle compared to the current position.\n- **SHOOT**: The player has a direct look at the goal from a highly dangerous, central area (~15 yards out). Despite defenders nearby, striking the bouncing ball quickly presents the best immediate scoring opportunity before the defense can block the lane.\n\nA shot is the most threatening and direct action here.\n\nANSWER: SHOOT"
+}

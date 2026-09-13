@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_CAN_GAME__079m29_Canada_Larin",
+  "game": "BEL_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "79:29",
+  "answer": "SHOOT",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.1043,
+  "V_optimal": 0.1349,
+  "V_chance": 0.0654,
+  "pct_of_optimal": 0.773,
+  "skill": 0.559,
+  "regret": 0.0306,
+  "human_regret": 0.0305,
+  "beat_player": false,
+  "margin": 0.0305,
+  "sd": 0.0435,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__079m29_Canada_Larin/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__079m29_Canada_Larin/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__079m29_Canada_Larin/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__079m29_Canada_Larin/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__079m29_Canada_Larin/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__079m29_Canada_Larin/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__079m29_Canada_Larin/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__079m29_Canada_Larin/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__079m29_Canada_Larin_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__079m29_Canada_Larin_anon_map.png"
+  },
+  "options": {
+    "E": 0.0225,
+    "D": 0.0078,
+    "C": 0.0468,
+    "B": 0.0764,
+    "A": 0.1349,
+    "SHOOT": 0.1043
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very advanced position, near the penalty spot area, attacking toward the goal on the left (x=0).\n\nLet me read the situation:\n\n**Position of the star:** Around x=10, y=36 — inside the box, close to goal, but surrounded by red defenders (G, H, I, J are all clustered nearby). This is a congested area.\n\n**The goal** is behind the defenders at x=0. The goalkeeper (F) is positioned at around x=3, y=34 — guarding the near post/central area.\n\n**Teammates:**\n- A and B are right next to the star at x=10, y=31 — also crowded by defenders (I is on top of them).\n- C is at x=13, y=45 — has an opponent J nearby.\n- D is at x=18, y=63 — far wide, marked by L, offside-looking position, deep angle.\n- E is at x=34, y=37 — well behind play, near center circle, no immediate threat.\n\n**Shooting assessment:** The star is inside the box with the keeper committed. Looking at the final frame and run-up, the attacker has burst into the box with defenders trailing/collapsing. There's a shooting lane toward goal — the keeper is off his line and the angle, while defenders are close, is a genuine goal-scoring position. The frames show the ball carrier arriving at the top of the box with a lane opening.\n\n**Passing alternatives:** A and B are equally congested with a defender draped on them — a pass there gets swallowed. C is being marked. D is too wide and deep. E is a backward pass that kills momentum in a golden chance.\n\nGiven the star is inside the penalty area with defenders reacting late and the keeper exposed, the highest-value action is to take the shot before defenders close down. A lateral pass into traffic risks losing this promising position.\n\nANSWER: SHOOT"
+}

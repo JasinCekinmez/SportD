@@ -1,0 +1,42 @@
+{
+  "uid": "POR_GHA_GAME__041m14_Portugal_Guerreiro",
+  "game": "POR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "41:14",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0551,
+  "V_optimal": 0.0551,
+  "V_chance": 0.0319,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0132,
+  "beat_player": true,
+  "margin": 0.0258,
+  "sd": 0.0133,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_GHA_GAME__041m14_Portugal_Guerreiro_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_GHA_GAME__041m14_Portugal_Guerreiro_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__041m14_Portugal_Guerreiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.0169,
+    "B": 0.0261,
+    "C": 0.0293,
+    "SHOOT": 0.0551
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very advanced position, inside the penalty box, slightly to the right of the center. He is facing the goal, but the immediate path to goal is heavily congested by two opponents, F and E, who are converging on him.\n\nLet's analyze the options:\n\n1.  **SHOOT:**\n    *   **Pros:** The player is very close to the goal, and a powerful, well-placed shot could find the net. Even if blocked, it could lead to a deflection, a rebound for a teammate, or a corner kick, thus maintaining attacking pressure and not \"giving the ball away cheaply.\" The player's body orientation from the video clip suggests he might be preparing for a shot.\n    *   **Cons:** Opponents F and E are directly in the shooting lane, making a clean shot very difficult and increasing the likelihood of a block. The goalkeeper is also in position.\n\n2.  **PASS to A:**\n    *   **Pros:** Teammate A is further towards the goal than the player on the ball, located roughly at the penalty spot.\n    *   **Cons:** A is tightly marked by opponent H, who is directly between A and the goal, and also by J. If A receives the ball, he would be under immediate pressure and likely unable to turn and shoot effectively, or might even lose possession quickly. The pass itself would need to thread through F and E.\n\n3.  **PASS to B:**\n    *   **Pros:** B is very close to the goal.\n    *   **Cons:** B is heavily marked by opponents J and K and is positioned very deep in the box, giving him an extremely tight angle to shoot. A pass to B carries a very high risk of interception or immediate loss of possession by B.\n\n4.  **PASS to C:**\n    *   **Pros:** C is very close to the goal.\n    *   **Cons:** Similar to B, C is very tightly marked by opponent L and is positioned almost on the goal line, making a shot from there highly improbable. This pass is also high risk for interception or loss of possession.\n\n**Conclusion:**\nThe defense is very compact, and all passing options (A, B, C) are to teammates who are heavily marked. A pass to any of these players carries a significant risk of being intercepted or leading to the receiver losing possession almost immediately, which would be considered \"giving the ball away cheaply.\"\n\nWhile a direct shot for the player on the ball is likely to be blocked due to the presence of F and E, a blocked shot often results in the ball staying in a dangerous area (rebound), going out for a corner kick, or being cleared, none of which are as \"cheap\" as an intercepted pass in the penalty box that could lead to a counter-attack. Given the congestion and lack of truly open teammates in better positions, taking the shot, even with its low probability of scoring directly, is the option that best attempts to score soon while minimizing the risk of a cheap turnover.\n\nThe final decision is to shoot.\n\nANSWER: SHOOT"
+}

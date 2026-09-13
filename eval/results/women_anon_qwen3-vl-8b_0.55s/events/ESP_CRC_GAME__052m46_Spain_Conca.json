@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_CRC_GAME__052m46_Spain_Conca",
+  "game": "ESP_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "52:46",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0363,
+  "V_optimal": 0.2632,
+  "V_chance": 0.0569,
+  "pct_of_optimal": 0.138,
+  "skill": -0.1,
+  "regret": 0.2269,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1397,
+  "sd": 0.0828,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_CRC_GAME__052m46_Spain_Conca/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__052m46_Spain_Conca/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__052m46_Spain_Conca/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__052m46_Spain_Conca/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__052m46_Spain_Conca/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__052m46_Spain_Conca/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__052m46_Spain_Conca/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__052m46_Spain_Conca/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_CRC_GAME__052m46_Spain_Conca_masked.png",
+    "player_map": "eval/prepped_women/ESP_CRC_GAME__052m46_Spain_Conca_anon_map.png"
+  },
+  "options": {
+    "A": 0.0369,
+    "B": 0.1236,
+    "C": 0.0401,
+    "D": 0.0476,
+    "SHOOT": 0.0363
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous, high-pressure situation. He is in the opponent’s penalty area, surrounded by a compact defensive line. The key is to assess the immediate options: passing to a teammate or shooting.\n\nLet’s analyze the spatial situation from the map:\n\n*   **The Defence:** The red circles (opponents) are tightly packed. Players D, E, F, G, H, I, J, K, and L are all within a small area, forming a wall. The goalkeeper is positioned centrally, ready to react.\n*   **The Attacking Team:** The blue circles (teammates) are sparse. Player A is the closest teammate, positioned about 3-4 meters behind the ball carrier, but still within the defensive wall. Players B, C, and D are further back and to the sides, but they are all in a very tight formation, with little room to receive a pass and immediately turn to attack.\n*   **The Space:** There is no clear, open space for a pass to a teammate to exploit. The defensive line is too compact. Any pass to A, B, C, or D would likely be intercepted or result in a turnover, as they are all surrounded by defenders.\n\n**Why SHOOT is the best option:**\n\n*   **Immediate Threat:** The player on the ball is in a position where a shot is the most direct way to score. The goalkeeper is positioned to react, but the angle and proximity mean the shot is likely to be on target.\n*   **Beat the Best Pass:** The best pass would be to A, who is the closest teammate. However, A is also surrounded by defenders (E, F, G, H, I, J, K, L) and is not in a position to turn and shoot. A pass to A would be intercepted or result in a turnover.\n*   **No Clear Option:** There is no clear option for a pass to a teammate. The teammates are all in a tight formation, and any pass would be intercepted.\n\n**Conclusion:**\n\nThe player on the ball should shoot. This is the most direct and effective option, given the tight defensive formation and the lack of clear passing options. A shot is more likely to result in a goal than a pass, which would likely be intercepted or result in a turnover.\n\nANSWER: SHOOT"
+}

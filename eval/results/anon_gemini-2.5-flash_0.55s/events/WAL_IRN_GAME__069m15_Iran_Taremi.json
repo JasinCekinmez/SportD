@@ -1,0 +1,43 @@
+{
+  "uid": "WAL_IRN_GAME__069m15_Iran_Taremi",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "69:15",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0138,
+  "V_optimal": 0.0388,
+  "V_chance": 0.0171,
+  "pct_of_optimal": 0.356,
+  "skill": -0.154,
+  "regret": 0.025,
+  "human_regret": 0.0201,
+  "beat_player": false,
+  "margin": 0.0201,
+  "sd": 0.0107,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/WAL_IRN_GAME__069m15_Iran_Taremi_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__069m15_Iran_Taremi_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__069m15_Iran_Taremi_anon_map.png"
+  },
+  "options": {
+    "D": 0.0066,
+    "C": 0.0078,
+    "B": 0.0138,
+    "A": 0.0187,
+    "SHOOT": 0.0388
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very tight spot, deep inside the penalty box. He is immediately challenged by opponent F, who is sliding in for a block, and is also surrounded by opponents A, J, and H. Attempting a shot from this position is highly risky; it's almost certain to be blocked or saved, leading to a cheap loss of possession.\n\nLet's evaluate the passing options:\n\n*   **PASS to A:** Teammate A is very closely marked by opponent H and has opponent F between him and the ball. A pass to A would likely result in A also being pressured and losing possession.\n*   **PASS to C:** Teammate C is quite far back and central, offering a safe, backward pass to reset the attack. While it ensures possession, it moves the ball significantly away from the goal, which might not align with \"score soon.\"\n*   **PASS to D:** Teammate D is outside the box, slightly to the right. Opponent K is somewhat close, but D has more space than A. This is also a backward pass, similar to C, but slightly closer to the box. It's a safer option for possession but still moves the attack away from the immediate threat.\n*   **PASS to B:** Teammate B is wide open on the far left flank, near the corner of the penalty area. There are no immediate defenders pressuring B. A pass to B would relieve the immediate pressure on the gold star player and allow B to receive the ball in a dangerous area. From this position, B could deliver a cross into the box, drive towards the goal, or even cut back inside. This option maintains possession in an attacking zone, creates a new angle of attack, and offers a good chance to create a scoring opportunity soon. The pass is relatively long but to an unmarked teammate, making it a viable and impactful choice.\n\nConsidering the immediate pressure on the gold star player and the objective to score soon without losing the ball cheaply, a shot is not advisable. Passing to A is too risky due to tight marking. Passing backward to C or D is safe but less progressive. Passing to B is the best choice as it moves the ball to an unmarked teammate in a wide, dangerous area, allowing the attack to continue with renewed momentum and a good opportunity to create a scoring chance.\n\nANSWER: B"
+}

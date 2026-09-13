@@ -1,0 +1,43 @@
+{
+  "uid": "AUS_DEN_GAME__064m02_Australia_Egmond",
+  "game": "AUS_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "64:02",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.417,
+  "V_optimal": 0.417,
+  "V_chance": 0.1222,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.3344,
+  "sd": 0.1748,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_DEN_GAME__064m02_Australia_Egmond_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__064m02_Australia_Egmond_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__064m02_Australia_Egmond_anon_map.png"
+  },
+  "options": {
+    "A": 0.0157,
+    "B": 0.0519,
+    "C": 0.0825,
+    "D": 0.0439,
+    "SHOOT": 0.417
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is positioned inside the 18-yard box, roughly 10-12 meters from the goal, slightly to the left of the center. This is a prime shooting position.\n\nLet's analyze the options:\n\n1.  **SHOOT:**\n    *   **Pros:** The player is in a central, dangerous area. A quick, powerful shot could find a way through the defenders or surprise the goalkeeper. The player has just driven into this space, maintaining momentum.\n    *   **Cons:** Two defenders (F and L) are directly in the shooting lane. Defender F is very close and appears to be lunging to block the shot. The goalkeeper is also well-positioned.\n\n2.  **PASS to A:**\n    *   Teammate A is very wide and far from the goal, outside the penalty area. Passing to A would move the ball away from the immediate danger zone and significantly reduce the chance of scoring soon.\n\n3.  **PASS to B:**\n    *   Teammate B is inside the box but is tightly marked by defender E, with defender F also cutting off a direct pass. B is also facing away from the goal, making it difficult to receive and turn for a shot. This pass is risky and unlikely to lead to a good scoring chance.\n\n4.  **PASS to C:**\n    *   Teammate C is in a very tight position near the byline, heavily marked by defenders H and I. The angle to goal is extremely narrow, making a shot from C very difficult even if the pass reached them. This pass is also high-risk.\n\n5.  **PASS to D:**\n    *   Teammate D is on the goal line, inside the six-yard box, but is being tightly marked by defender K. The goalkeeper is also very close to D. The angle is practically impossible for a shot, and the pass itself is highly likely to be intercepted or blocked.\n\n**Conclusion:**\nAll passing options to teammates in goal-scoring areas (B, C, D) are severely compromised by tight marking and/or poor angles. Passing to A would reset the attack from a less dangerous position. The player on the ball is in a good central shooting position. While there are defenders in the way, a direct shot from this range is still the most immediate and highest-percentage way to attempt to score, compared to attempting a low-probability pass that is likely to be intercepted or lead to a lost ball. The player has created this shooting opportunity by driving into the box, and should capitalize on it.\n\nANSWER: SHOOT"
+}

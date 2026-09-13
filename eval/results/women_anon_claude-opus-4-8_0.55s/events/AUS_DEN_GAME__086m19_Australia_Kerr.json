@@ -1,0 +1,52 @@
+{
+  "uid": "AUS_DEN_GAME__086m19_Australia_Kerr",
+  "game": "AUS_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "86:19",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0466,
+  "V_optimal": 0.0808,
+  "V_chance": 0.0419,
+  "pct_of_optimal": 0.577,
+  "skill": 0.122,
+  "regret": 0.0342,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0342,
+  "sd": 0.028,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_DEN_GAME__086m19_Australia_Kerr/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__086m19_Australia_Kerr/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__086m19_Australia_Kerr/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__086m19_Australia_Kerr/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__086m19_Australia_Kerr/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__086m19_Australia_Kerr/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__086m19_Australia_Kerr/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__086m19_Australia_Kerr/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__086m19_Australia_Kerr/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__086m19_Australia_Kerr_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__086m19_Australia_Kerr_anon_map.png"
+  },
+  "options": {
+    "A": 0.0098,
+    "B": 0.0302,
+    "C": 0.0466,
+    "SHOOT": 0.0808
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=93, y=22, just inside the box on a fast counter-attack. Let me read the situation.\n\n**The shot option:** The star is at a fairly tight angle near the edge of the box, but crucially there are defenders (F, I, H) immediately around/in front, and the keeper (J) is set on the near post area at x=104. Shooting from this angle through traffic is low percentage.\n\n**The passes:**\n- **A** is behind the ball at x=83, y=22 - a backward/lateral pass that kills the counter momentum. No.\n- **B** is at x=91, y=14, slightly behind and covered by E nearby. Not ideal.\n- **C** is the key one: at x=93, y=37, on the far side of the box, and looking at the final frame the keeper has come off his line toward the ball carrier. C is arriving into the center of the box with space between the retreating defenders. A square/cutback across the six-yard area to C gives a much better finishing angle on an open, sliding-toward-ball keeper.\n\nLooking at the broadcast final frame, the keeper is well off his line and drifting toward the near post/ball carrier. A ball played across to the arriving teammate on the far side would leave a tap-in into a largely open net. That beats a tight-angle shot into a crowded near post.\n\nC is making the run into the danger zone and is the highest-value option.\n\nANSWER: C"
+}

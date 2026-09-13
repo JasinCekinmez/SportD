@@ -1,0 +1,42 @@
+{
+  "uid": "AUS_DEN_GAME__009m41_Denmark_Harder",
+  "game": "AUS_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "9:41",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0495,
+  "V_optimal": 0.0724,
+  "V_chance": 0.0467,
+  "pct_of_optimal": 0.684,
+  "skill": 0.11,
+  "regret": 0.0229,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0229,
+  "sd": 0.019,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.1-pro-preview",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_DEN_GAME__009m41_Denmark_Harder_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__009m41_Denmark_Harder_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__009m41_Denmark_Harder_anon_map.png"
+  },
+  "options": {
+    "C": 0.0422,
+    "B": 0.0226,
+    "A": 0.0495,
+    "SHOOT": 0.0724
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To find the best option, we must analyze the available passing lanes and the positions of the teammates relative to the goal and the defenders. \n\n*   **SHOOT:** The ball carrier is at a wide angle with defenders (F, G) closing quickly. A shot from here has a very low probability of scoring.\n*   **PASS to C:** While C is trailing into what looks like a dangerous pocket of space at the edge of the box, the direct passing lane is heavily obstructed. Opponents I and K are positioned almost exactly on the trajectory required to reach C, making this a high-risk pass.\n*   **PASS to B:** B is unmarked on the far side of the penalty area, but a pass here requires a long, floated cross that must bypass multiple defenders (J, H) and gives the goalkeeper (D) ample time to react or intercept. \n*   **PASS to A:** A is making a direct, aggressive run into the heart of the penalty area. Despite being bracketed by defenders E and J, A has inside leverage and momentum. The passing lane from the ball carrier to A is open (the space between y=45 and y=37 is empty on the map). A firm, low pass played squarely or slightly ahead of A creates an immediate, high-probability scoring chance from close range. \n\nPassing to A capitalizes on the central run and bypasses the clustered defenders effectively.\n\nANSWER: A"
+}

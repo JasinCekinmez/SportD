@@ -1,0 +1,52 @@
+{
+  "uid": "POR_URU_GAME__063m36_Portugal_Sequeira",
+  "game": "POR_URU_GAME",
+  "stratum": "high_vaep",
+  "minute": "63:36",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1552,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0567,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.1436,
+  "beat_player": true,
+  "margin": 0.1126,
+  "sd": 0.055,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__063m36_Portugal_Sequeira/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__063m36_Portugal_Sequeira_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__063m36_Portugal_Sequeira_anon_map.png"
+  },
+  "options": {
+    "A": 0.0116,
+    "B": 0.0175,
+    "C": 0.0426,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Field State:**\n\nFrom the player map, the on-ball player (gold star) is positioned at approximately x=95, y=34, very close to the opponent's goal (x=105). The team is attacking left to right.\n\n**Defensive Shape:**\n- Red F is high and wide on the right flank (x=95, y=54)\n- Red G is central-right (x=88, y=43)\n- Red H is tight to the goal line, very close to the ball carrier (x=100, y=36)\n- The remaining reds are deeper or wider\n\n**Offensive Options:**\n\n**Teammate A (x=88, y=26):** Positioned lower and deeper, not in an advanced position. A pass here would be backwards/sideways and lose attacking momentum in a critical moment near the box.\n\n**Teammate B (x=92, y=32):** Positioned nearby but appears to be marked or in close proximity to defenders. Not in a clear shooting position.\n\n**Teammate C (x=105, y=34):** This player appears to be off the visible map or in an unclear position based on the coordinate system. Cannot reliably assess this option.\n\n**SHOOT Assessment:**\nThe ball carrier is at x=95, approximately 10 meters from goal with the ball at their feet. Red H is close but appears to be on the cover/blocking line rather than perfectly positioned to block. Looking at the final frames, there's a narrow but shootable window. The goalkeeper will need to react. From this distance and angle (slightly right of center), a shot has a reasonable chance of finding the target, especially if struck with accuracy toward the far post.\n\n**Decision Logic:**\n- Passing backward to A loses all attacking advantage\n- B is not clearly free and would require the defender to be beaten\n- The ball carrier has a direct shooting opportunity with only ~10m to goal\n- Time and space are precious in the penalty area\n- A quality shot from here is more likely to produce a goal-scoring chance than a lateral pass\n\n**ANSWER: SHOOT**"
+}

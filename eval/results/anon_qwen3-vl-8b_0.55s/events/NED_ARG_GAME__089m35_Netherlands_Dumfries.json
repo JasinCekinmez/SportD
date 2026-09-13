@@ -1,0 +1,52 @@
+{
+  "uid": "NED_ARG_GAME__089m35_Netherlands_Dumfries",
+  "game": "NED_ARG_GAME",
+  "stratum": "low_vaep",
+  "minute": "89:35",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 6,
+  "V_model": 0.0249,
+  "V_optimal": 0.0973,
+  "V_chance": 0.0372,
+  "pct_of_optimal": 0.256,
+  "skill": -0.204,
+  "regret": 0.0724,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.064,
+  "sd": 0.0336,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ARG_GAME__089m35_Netherlands_Dumfries/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__089m35_Netherlands_Dumfries/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__089m35_Netherlands_Dumfries/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__089m35_Netherlands_Dumfries/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__089m35_Netherlands_Dumfries/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__089m35_Netherlands_Dumfries/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__089m35_Netherlands_Dumfries/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ARG_GAME__089m35_Netherlands_Dumfries_masked.png",
+    "player_map": "eval/prepped/NED_ARG_GAME__089m35_Netherlands_Dumfries_anon_map.png"
+  },
+  "options": {
+    "A": 0.0065,
+    "B": 0.0296,
+    "C": 0.0314,
+    "D": 0.0334,
+    "E": 0.0249,
+    "SHOOT": 0.0973
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball is in a highly congested area just outside the penalty box, surrounded by multiple defenders (red circles) who are tightly packed and actively marking. The on-ball team's attacking line is compressed, with teammates A, B, C, D, and E all clustered in a small area near the goal line. The defenders are positioned to cut off passing lanes and anticipate a shot.\n\nA shot from this position is extremely unlikely to succeed. The goalkeeper is positioned centrally, and the wall of defenders is too close to the goal line to allow for any space to shoot into. The angle is narrow, and the goalkeeper can easily anticipate and block the shot.\n\nThe best option is to pass. The most viable passing option is to teammate **E**. E is the only teammate who is positioned slightly further away from the immediate defensive wall and is not being directly marked by a defender. E is also in a position to receive the ball and immediately turn or shoot. The pass to E would open up space for a potential shot or a cross into the box.\n\nPassing to A, B, C, or D would be ineffective. A, B, and C are all tightly marked by defenders and are in positions where a pass would be intercepted. D is also in a crowded area and would be difficult to get a clean pass to.\n\nTherefore, the best decision is to pass to E.\n\nANSWER: E"
+}

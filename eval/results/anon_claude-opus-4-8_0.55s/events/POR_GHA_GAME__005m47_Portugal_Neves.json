@@ -1,0 +1,53 @@
+{
+  "uid": "POR_GHA_GAME__005m47_Portugal_Neves",
+  "game": "POR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "5:47",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 6,
+  "V_model": 0.0113,
+  "V_optimal": 0.0811,
+  "V_chance": 0.0286,
+  "pct_of_optimal": 0.139,
+  "skill": -0.33,
+  "regret": 0.0698,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0515,
+  "sd": 0.0292,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__005m47_Portugal_Neves_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__005m47_Portugal_Neves_anon_map.png"
+  },
+  "options": {
+    "A": 0.0113,
+    "B": 0.0093,
+    "C": 0.0249,
+    "D": 0.0155,
+    "F": 0.0296,
+    "SHOOT": 0.0811
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is heavily surrounded. Let me read the situation.\n\nThe star is at roughly x=87, y=37, deep in the attacking third but crowded by multiple red defenders: H, J, K, L are all right on top of him, with I just below and N/F/M nearby. This is a congested, tight-space situation with the player being challenged (the run-up frames show him being tackled/knocked over as he drives in).\n\nLet me assess the passing options:\n- **A** (x=72, y=39): Behind and to the left, in space. This is a safe recycle option, well clear of red pressure.\n- **B** (x=78, y=58): Wide left, but has G (red) nearby and M above. Less clean.\n- **C** (x=82, y=37): Close, but H (red) is right beside him and defenders swarm.\n- **D** (x=82, y=43): Slightly behind, relatively open, a safe lay-off.\n- **F** (x=89, y=51): Advanced but marked by N and near the byline.\n\nShooting: from x=87, y=37, that's a poor angle wide of goal with the keeper (O) set at x=104 and multiple bodies in the way. A shot here is low-percentage and easily blocked by the wall of red.\n\nGiven the star is being pressured/tackled and losing balance, the priority is to not lose the ball cheaply. **A** is the cleanest outlet - completely free, behind the play, allowing the team to keep possession and reset the attack from a better angle. **D** is also open but tighter to the congestion. Passing back to A keeps the ball, escapes the swarm, and lets Portugal recirculate.\n\nA shot loses possession; forward passes to C/F run into defenders.\n\nANSWER: A"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_CAN_GAME__057m24_Canada_Davies",
+  "game": "CRO_CAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "57:24",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0155,
+  "V_optimal": 0.0341,
+  "V_chance": 0.0192,
+  "pct_of_optimal": 0.455,
+  "skill": -0.248,
+  "regret": 0.0186,
+  "human_regret": 0.0207,
+  "beat_player": true,
+  "margin": 0.011,
+  "sd": 0.0081,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__057m24_Canada_Davies_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__057m24_Canada_Davies_anon_map.png"
+  },
+  "options": {
+    "D": 0.0133,
+    "C": 0.01,
+    "B": 0.0155,
+    "A": 0.0231,
+    "SHOOT": 0.0341
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm at the byline near the goal line, deep in the box on the right side (attacking right to left). Let me read the situation.\n\nLooking at the map, the gold star is very close to the goal line at roughly x=12, y=54. Defenders are packed around me: red circles right beside me, plus a cluster in the box (E, F, H, J, K around the penalty spot area).\n\nMy teammates:\n- **A** (blue): sitting near x=13, y=35 — in the box but surrounded by red defenders (F, H right beside it). Congested.\n- **B** (blue): at x=17, y=25 — edge of the box on the far side, somewhat open with space around, arriving late.\n- **C** (blue): at x=19, y=38 — near penalty spot but K (red) is right there marking.\n- **D** (blue): at x=23, y=47 — slightly deeper, an outlet on the right/top of the box with some space.\n\nShooting from this tight angle on the byline against a set goalkeeper is very low percentage — the angle is nearly closed.\n\nThe best value is a cutback. From the byline, a low cutback into the space around the penalty spot is the classic high-danger ball. C is near the spot but marked by K. B is arriving into space at the top edge with a cleaner run and less immediate pressure. A is too congested. D is a safer retention outlet but deeper and less threatening.\n\nThe cutback to B gives a runner arriving with space and time to strike from a central position, and it's the ball defenders struggle to deal with. It balances threat and reliability better than forcing it to the marked C or the crowded A.\n\nANSWER: B"
+}

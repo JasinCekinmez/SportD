@@ -1,0 +1,42 @@
+{
+  "uid": "POR_SUI_GAME__093m45_Portugal_Dias",
+  "game": "POR_SUI_GAME",
+  "stratum": "high_vaep",
+  "minute": "93:45",
+  "answer": "C",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.2851,
+  "V_optimal": 0.3472,
+  "V_chance": 0.2256,
+  "pct_of_optimal": 0.821,
+  "skill": 0.49,
+  "regret": 0.0621,
+  "human_regret": 0.2412,
+  "beat_player": true,
+  "margin": 0.0621,
+  "sd": 0.0979,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_SUI_GAME__093m45_Portugal_Dias_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_SUI_GAME__093m45_Portugal_Dias_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__093m45_Portugal_Dias_anon_map.png"
+  },
+  "options": {
+    "B": 0.164,
+    "C": 0.2851,
+    "D": 0.3472,
+    "SHOOT": 0.1059
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold Star, G) is taking a corner kick. The goal is on the right.\n\n**Analysis of the situation:**\n*   The penalty area is extremely congested with opponent (red) players. There are 10 red players plus the goalkeeper packed into and around the 6-yard box and penalty spot.\n*   All potential teammates (blue players B, C, D) are marked by at least one, and often multiple, opponents.\n    *   **B** is in a central position, heavily marked by opponents J and K. Any pass to B would be very difficult to control or get a shot away due to the tight marking.\n    *   **C** is at the far post, inside the 6-yard box, marked by M and O.\n    *   **D** is slightly behind C, also at the far post, also marked by M and O.\n*   A direct shot (Olimpico) from a corner is an extremely low-percentage attempt. The angle is very tight, and the goalkeeper is well-positioned.\n\n**Evaluating the options:**\n1.  **SHOOT:** Given the extremely tight angle and the goalkeeper's likely positioning, a direct shot from the corner is highly unlikely to result in a goal and would likely result in a turnover or a goal kick. This is a very low-percentage option.\n2.  **PASS to B:** B is in the most central and most heavily marked position. Attempting a short or driven pass into this dense cluster of players would almost certainly lead to an interception or a scramble where the opponents have the advantage. This is a high-risk, low-reward pass.\n3.  **PASS to C or D:** Both C and D are positioned at the far post, which is a common target area for corner kicks. While they are marked by opponents M and O, delivering a cross into this zone is a standard corner strategy. A well-placed cross, even into a contested area, can lead to a header, a flick-on, or a second ball opportunity if the defense misjudges the flight or clears poorly. Between C and D, C is positioned slightly deeper in the 6-yard box, closer to the goal line, which is generally considered a more dangerous area for an attacking header from a corner. Despite the marking, aiming for the far post (C or D) offers the best chance to create an attacking situation compared to a direct shot or a pass to the overly crowded central area.\n\n**Conclusion:**\nGiven the dense defensive setup, no option guarantees a high chance of scoring. However, the most conventional and statistically 'least bad' strategy for a corner in this situation is to deliver a cross into a dangerous area. Targeting the far post, where C is positioned, is a standard approach. While C is marked, a well-flighted ball could still allow C to contest for a header or create a dangerous situation in front of the goal.\n\nANSWER: C"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "NED_ARG_GAME__090m37_Netherlands_Jong",
+  "game": "NED_ARG_GAME",
+  "stratum": "medium_vaep",
+  "minute": "90:37",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0084,
+  "V_optimal": 0.0348,
+  "V_chance": 0.0142,
+  "pct_of_optimal": 0.241,
+  "skill": -0.285,
+  "regret": 0.0264,
+  "human_regret": 0.018,
+  "beat_player": false,
+  "margin": 0.0242,
+  "sd": 0.0109,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__090m37_Netherlands_Jong/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ARG_GAME__090m37_Netherlands_Jong_masked.png",
+    "player_map": "eval/prepped/NED_ARG_GAME__090m37_Netherlands_Jong_anon_map.png"
+  },
+  "options": {
+    "A": 0.0032,
+    "B": 0.0106,
+    "C": 0.0084,
+    "SHOOT": 0.0348
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n**Situation Reading:**\n- Ball carrier (gold star) is positioned around x=85, y=35, deep in the attacking half\n- The team is attacking left-to-right toward x=105 (opponent's goal on the right)\n- Three passing options available: A, B, C\n\n**Defensive Shape:**\nLooking at the opponent positions (red circles):\n- E and D are positioned centrally-left, screening passes back\n- K is right-side, marking space near the goal\n- L is far right (likely goalkeeper position)\n- J and I are central, closer to goal\n- G is deeper, less immediately threatening\n\n**Passing Options Analysis:**\n\n**Option A (x≈65, y≈35):** \n- Positioned well back, almost at midfield\n- Would be a backward/lateral pass to reset play\n- Loses attacking momentum; no immediate scoring threat\n- Not optimal given advanced position\n\n**Option B (x≈80, y≈33):**\n- Very close to the ball carrier, roughly level\n- Limited space to receive and operate\n- Doesn't advance the attack significantly\n- High turnover risk in congested area\n\n**Option C (x≈105, y≈30):**\n- **Critical observation:** C appears to be in/very near the opponent's penalty box\n- Positioned on the right flank with space ahead\n- At x=105, C is at or beyond the goal line on the map—this suggests either an offside concern OR C is genuinely free on the wing\n- If C is onside and free, this is a dangerous pass into the box\n\n**Shot Assessment:**\nFrom x=85, y=35, the angle to goal (x=105) is narrow and the defenders K and I are positioned between the ball and goal. A shot from here would be:\n- Low-percentage due to angle and defender blocking\n- Unlikely to beat the goalkeeper\n- Wasteful of an advanced position\n\n**Conclusion:**\nDespite the tight positioning, **C represents the most dangerous option**. If C is legitimately onside (which the positioning suggests given the advanced play state), a pass to C on the wing creates an immediate box-side crossing or shooting opportunity. This is vastly superior to a low-percentage shot or a sideways pass that kills momentum.\n\nANSWER: C"
+}

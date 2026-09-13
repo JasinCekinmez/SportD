@@ -1,0 +1,43 @@
+{
+  "uid": "SUI_ESP_GAME__013m45_Spain_Pascual",
+  "game": "SUI_ESP_GAME",
+  "stratum": "medium_vaep",
+  "minute": "13:45",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0258,
+  "V_optimal": 0.0552,
+  "V_chance": 0.0273,
+  "pct_of_optimal": 0.467,
+  "skill": -0.053,
+  "regret": 0.0294,
+  "human_regret": 0.0294,
+  "beat_player": false,
+  "margin": 0.0294,
+  "sd": 0.0132,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/SUI_ESP_GAME__013m45_Spain_Pascual_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__013m45_Spain_Pascual_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__013m45_Spain_Pascual_anon_map.png"
+  },
+  "options": {
+    "D": 0.0186,
+    "C": 0.0144,
+    "B": 0.0224,
+    "A": 0.0258,
+    "SHOOT": 0.0552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous position, just inside the 18-yard box on the left side. However, a red defender (E) is directly in front of them and closing down extremely quickly, making a clean shot very difficult. The shooting lane to the goal is also congested with multiple red defenders (E, F, G, H, I, J). Attempting a shot from this position under such immediate pressure has a very high probability of being blocked, leading to a cheap turnover and ending the attacking phase.\n\nLet's evaluate the passing options:\n*   **PASS to B:** Teammate B is tightly marked by red player J, making a pass to B very risky and likely to be intercepted or result in a loss of possession.\n*   **PASS to C:** Teammate C is deeper and wider on the left flank. A pass to C would be a longer, more complex pass under pressure, moving the ball away from the central scoring zone.\n*   **PASS to D:** Teammate D is very deep and central, outside the box. A pass to D would significantly retreat the attack, reducing the immediate scoring threat.\n*   **PASS to A:** Teammate A is positioned slightly behind and to the left of the gold star, inside the box, closer to the byline. A appears relatively free, with space to receive the ball. A short, diagonal pass to A would allow the blue team to retain possession in a dangerous area. From A's position, they could then look to deliver a cross or a cutback into the congested box, or even recycle possession to maintain the attack. While it doesn't lead to an immediate shot for the gold star, it prevents a cheap turnover and creates another opportunity from a different angle, which is a more sensible approach given the immediate pressure on the ball.\n\nConsidering the intense defensive pressure on the player on the ball and the high risk of a blocked shot, passing to A is the best choice. It prioritizes retaining possession in the attacking third and allows for a new attacking angle, fulfilling the criteria of scoring soon without giving the ball away cheaply.\n\nANSWER: A"
+}

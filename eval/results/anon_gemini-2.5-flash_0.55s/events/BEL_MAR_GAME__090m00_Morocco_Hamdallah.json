@@ -1,0 +1,41 @@
+{
+  "uid": "BEL_MAR_GAME__090m00_Morocco_Hamdallah",
+  "game": "BEL_MAR_GAME",
+  "stratum": "low_vaep",
+  "minute": "90:00",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1024,
+  "V_optimal": 0.1024,
+  "V_chance": 0.0709,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0309,
+  "sd": 0.0263,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_MAR_GAME__090m00_Morocco_Hamdallah_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__090m00_Morocco_Hamdallah_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__090m00_Morocco_Hamdallah_anon_map.png"
+  },
+  "options": {
+    "B": 0.0389,
+    "A": 0.0715,
+    "SHOOT": 0.1024
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very dangerous position, deep inside the penalty area and very close to the goal.\n\nHere's an analysis of the options:\n\n1.  **SHOOT:** The player is practically at the six-yard box, almost one-on-one with the goalkeeper. While defender C is close, the player on the ball has a direct line of sight to the goal. A quick, powerful shot to the far post or low could be very effective. This is a high-percentage scoring opportunity from this range. The goalkeeper is covering the near post, leaving some space.\n2.  **PASS to A:** Teammate A is heavily marked by defender C and is slightly behind the player on the ball, making it a backward pass and likely a worse shooting angle. This option carries a high risk of immediate possession loss or a difficult shot for A.\n3.  **PASS to B:** Teammate B is further out and appears to have a slightly more central angle to the goal. However, the pass would need to go past defender F, introducing a risk of interception. Even if the pass reaches B, B would likely need a touch to control the ball, giving the defense (especially F and G) time to close down. The player on the ball's current position is more immediate and dangerous.\n\nConsidering the immediate proximity to the goal and the direct shooting opportunity, taking the shot is the best decision. The player on the ball has beaten the immediate defenders and is in a prime scoring zone. A quick, well-placed shot is the highest probability play here.\n\nANSWER: SHOOT"
+}

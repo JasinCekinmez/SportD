@@ -1,0 +1,53 @@
+{
+  "uid": "POR_URU_GAME__031m57_Uruguay_Colmán",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "31:57",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0387,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0661,
+  "pct_of_optimal": 0.249,
+  "skill": -0.308,
+  "regret": 0.1165,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0906,
+  "sd": 0.0544,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__031m57_Uruguay_Colman/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__031m57_Uruguay_Colman_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__031m57_Uruguay_Colmán_anon_map.png"
+  },
+  "options": {
+    "D": 0.0387,
+    "C": 0.0179,
+    "B": 0.0541,
+    "A": 0.0646,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense and Positioning:**\n\nFrom the player map, the on-ball team (blue) is attacking left (toward x=0). The ball carrier (gold star) is at approximately (16, 35) in the left half of the pitch.\n\n**Identifying Player Positions:**\n- **A** (19, 19): Deep, withdrawn position, away from goal\n- **B** (18, 37): Very close to the ball carrier, relatively central\n- **C** (14, 41): Not visible on the map provided\n- **D** (27, 47): Highest up the pitch, most advanced toward goal\n- **E** (32, 34): Opponent (red)\n- **H** (14, 25): Opponent (red)\n- **I** (18, 31): Opponent (red)\n- **J** (16, 33): Opponent (red)\n- **K** (21, 33): Opponent (red)\n\n**Defensive Structure:**\nThe opposition has formed a tight compact block in the left half around coordinates (14-21, 25-37). There are multiple red defenders (E, H, I, J, K) tightly packed around the ball carrier's position.\n\n**Evaluating Options:**\n\n1. **PASS to A**: A is deep and withdrawn (y=19). This would be a backwards or square pass into a congested area with poor attacking intent. Not helpful for scoring soon.\n\n2. **PASS to B**: B is extremely close to the ball carrier (almost adjacent at 18, 37). The defensive block is dense here. This is a very short pass in a crowded zone with limited space to create danger.\n\n3. **PASS to D**: D is the most advanced player at (27, 47) - higher up the pitch and away from the compact defensive block. This pass would break through the crowded left-side defense and reach a player in a more advanced, less congested position.\n\n4. **SHOOT**: From (16, 35), surrounded by defenders at close range, a shot has very low probability of success and high risk of interception.\n\n**Why D is the Best Choice:**\n\n- D is the furthest forward and in the most dangerous attacking position\n- D is away from the defensive cluster, meaning the pass breaks through the press\n- The pass to D would create attacking opportunity with space rather than perpetuating congestion\n- This move transitions quickly from crowded defense to an advanced attacking position\n\nThe alternatives either go backward (A), stay in congestion (B), or attempt a low-percentage shot (SHOOT).\n\nANSWER: D"
+}

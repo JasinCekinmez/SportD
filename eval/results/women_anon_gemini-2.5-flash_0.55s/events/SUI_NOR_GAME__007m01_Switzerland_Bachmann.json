@@ -1,0 +1,42 @@
+{
+  "uid": "SUI_NOR_GAME__007m01_Switzerland_Bachmann",
+  "game": "SUI_NOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "7:01",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.213,
+  "V_optimal": 0.213,
+  "V_chance": 0.103,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0999,
+  "sd": 0.0763,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/SUI_NOR_GAME__007m01_Switzerland_Bachmann_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/SUI_NOR_GAME__007m01_Switzerland_Bachmann_masked.png",
+    "player_map": "eval/prepped_women/SUI_NOR_GAME__007m01_Switzerland_Bachmann_anon_map.png"
+  },
+  "options": {
+    "A": 0.0411,
+    "B": 0.0446,
+    "C": 0.1131,
+    "SHOOT": 0.213
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (F) is in a central position inside the penalty area, approximately 10-12 meters from the goal. The attacking team is pressing high, with several players in and around the box.\n\nHowever, the opposition's defense is also very compact and well-organized. Defender E is aggressively lunging towards F to block a potential shot, and defender D is covering teammate C. Defenders G and I are marking teammate B. Teammate A is out wide and not in a goal-scoring position.\n\nLet's evaluate the options:\n\n1.  **PASS to A:** A is too far wide and deep to pose an immediate goal threat. Passing to A would likely reset the attack from a less dangerous position, and the pass would have to travel across a congested area. This is not the best option for scoring soon.\n\n2.  **PASS to B:** B is inside the box, but slightly behind F and to the right. The pass path to B is obstructed by defenders G and I, making it a high-risk pass. Even if the pass reaches B, B would still be in a crowded area facing similar defensive pressure as F, without a clear shooting lane.\n\n3.  **PASS to C:** C is in a good forward position, closer to the left post, but is closely marked by defender D. Defender E, who is lunging at F, is also in the general vicinity of the passing lane to C. Threading a pass through D and E to C would be extremely difficult and high-risk, likely leading to an interception.\n\n4.  **SHOOT:** Player F is directly facing the goal and is at a good distance for a shot. While defender E is lunging to block, and other defenders (D, H, J) are nearby, shooting offers the most direct and immediate threat to goal. Given the tight marking on all potential pass recipients and the high risk of an intercepted pass, a quick, powerful shot (even if blocked) could lead to a deflection, a rebound for a follow-up shot, or a corner kick, which is generally preferable to giving the ball away cheaply with a risky pass. The close proximity to goal means a well-struck shot could find a gap or beat the goalkeeper despite the defensive presence.\n\nConsidering the immediate pressure from defender E and the lack of truly \"open\" teammates, a quick shot is the best option to maintain offensive pressure and attempt to score.\n\nANSWER: SHOOT"
+}

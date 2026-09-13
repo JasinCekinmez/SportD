@@ -1,0 +1,51 @@
+{
+  "uid": "QAT_ECU_GAME__008m28_Ecuador_Lastra",
+  "game": "QAT_ECU_GAME",
+  "stratum": "high_vaep",
+  "minute": "8:28",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0138,
+  "V_optimal": 0.0687,
+  "V_chance": 0.0368,
+  "pct_of_optimal": 0.201,
+  "skill": -0.721,
+  "regret": 0.0549,
+  "human_regret": 0.0444,
+  "beat_player": false,
+  "margin": 0.0408,
+  "sd": 0.0209,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__008m28_Ecuador_Lastra/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__008m28_Ecuador_Lastra/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__008m28_Ecuador_Lastra/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__008m28_Ecuador_Lastra/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__008m28_Ecuador_Lastra/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__008m28_Ecuador_Lastra/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__008m28_Ecuador_Lastra/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__008m28_Ecuador_Lastra/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__008m28_Ecuador_Lastra/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__008m28_Ecuador_Lastra_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__008m28_Ecuador_Lastra_anon_map.png"
+  },
+  "options": {
+    "B": 0.0138,
+    "A": 0.0279,
+    "SHOOT": 0.0687
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment carefully.\n\nFrom the run-up frames, this is a counter-attack situation. The yellow team (Ecuador) is breaking into the box against Qatar. The player on the ball (gold star) has just entered the penalty area with the goal to his left.\n\nLooking at the final frame and player map:\n- The gold star (on-ball player) is at roughly x=14, y=24, inside the box\n- The goalkeeper is out and positioned near the goal\n- Teammate A is near x=15, y=32, but surrounded by three red defenders (E, D, H) — heavily covered and marked\n- Teammate B is at x=14, y=12, in space on the far side, with only defender F somewhat near but F is at x=13, y=17\n\nThe shooting angle: The gold star is at a tight angle, and there's a red defender (marked as the overlapping circle near the star) right on him. Shooting from here would be into a crowded area with the keeper set.\n\nTeammate B is the key insight. Looking at the map, B is at the edge of the box on the left/lower side (from the attacking perspective, this is a wider position toward the far post area). B has separation from defenders — only F is nearby, and B appears to have a clearer look. \n\nIn the broadcast frames, the ball ends up being squared/laid off to a teammate arriving centrally with the keeper committed. B is arriving in a dangerous pocket with space, giving a better finishing angle than the tight-angled shot the star currently has.\n\nPassing to A means passing into three defenders — a giveaway. Shooting from the star's tight angle with a defender on him is low-percentage. B offers the highest-value option: a teammate in space for a cleaner strike at goal.\n\nANSWER: B"
+}

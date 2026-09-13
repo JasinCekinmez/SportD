@@ -1,0 +1,43 @@
+{
+  "uid": "USA_VIE_GAME__049m41_UnitedStates_Heaps",
+  "game": "USA_VIE_GAME",
+  "stratum": "high_vaep",
+  "minute": "49:41",
+  "answer": "SHOOT",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.1645,
+  "V_optimal": 0.2456,
+  "V_chance": 0.18,
+  "pct_of_optimal": 0.67,
+  "skill": -0.237,
+  "regret": 0.0811,
+  "human_regret": 0.0811,
+  "beat_player": false,
+  "margin": 0.0708,
+  "sd": 0.0316,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/USA_VIE_GAME__049m41_UnitedStates_Heaps_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/USA_VIE_GAME__049m41_UnitedStates_Heaps_masked.png",
+    "player_map": "eval/prepped_women/USA_VIE_GAME__049m41_UnitedStates_Heaps_anon_map.png"
+  },
+  "options": {
+    "A": 0.2456,
+    "B": 0.1748,
+    "C": 0.1474,
+    "D": 0.1679,
+    "SHOOT": 0.1645
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous central position, just inside the 18-yard box, approximately 10-12 meters from the goal. They are facing the goal.\n\nLet's analyze the options:\n\n1.  **SHOOT:** The player is in a prime shooting position. While under immediate pressure from opponent I, and with opponent H also closing in, a quick shot could catch the goalkeeper off guard or find a gap in the crowded defense. The angle to goal is good. This is the most direct path to scoring.\n\n2.  **PASS to A:** Teammate A is inside the box, but directly marked by opponent I who is also pressuring the gold star. A pass to A would be very difficult to execute and likely intercepted or put A under immediate pressure facing away from goal.\n\n3.  **PASS to B:** Teammate B is further back and to the left, inside the box. Passing to B would mean B receiving the ball facing away from goal, and opponent I is still in the passing lane. This doesn't improve the scoring opportunity.\n\n4.  **PASS to C:** Teammate C is behind and to the left of the gold star, inside the box. Similar to A and B, C is in a difficult position to receive a pass, facing away from goal and with opponent I in the way.\n\n5.  **PASS to D:** Teammate D is very wide on the right flank, outside the box. While D is open, passing to D would take the ball away from the immediate goal-scoring zone and require a completely new attack to be built from a less dangerous area. This would not \"best help his team score soon.\"\n\nConsidering the immediate pressure and the strong central position, none of the passes offer a clearer or safer path to an immediate scoring chance. The passing lanes to teammates A, B, and C are largely blocked by defenders (especially I). Passing to D would remove the immediate threat. Therefore, the best option is to take a shot, leveraging the good position and aiming to get the ball on target before the defense fully closes down or a blocking attempt can be made.\n\nANSWER: SHOOT"
+}

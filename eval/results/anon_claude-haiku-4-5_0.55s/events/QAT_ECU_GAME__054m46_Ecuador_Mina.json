@@ -1,0 +1,51 @@
+{
+  "uid": "QAT_ECU_GAME__054m46_Ecuador_Mina",
+  "game": "QAT_ECU_GAME",
+  "stratum": "high_vaep",
+  "minute": "54:46",
+  "answer": "SHOOT",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0888,
+  "V_optimal": 0.1252,
+  "V_chance": 0.0902,
+  "pct_of_optimal": 0.709,
+  "skill": -0.039,
+  "regret": 0.0364,
+  "human_regret": 0.0364,
+  "beat_player": false,
+  "margin": 0.0364,
+  "sd": 0.0243,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__054m46_Ecuador_Mina/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__054m46_Ecuador_Mina_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__054m46_Ecuador_Mina_anon_map.png"
+  },
+  "options": {
+    "B": 0.0565,
+    "A": 0.1252,
+    "SHOOT": 0.0888
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Setup:**\n- Player D (gold star) is on the ball near the left side of the opponent's penalty area, approximately at x=20m, y=27m\n- The on-ball team (blue) is attacking RIGHT to LEFT toward x=0\n- I need to assess the defensive shape and identify genuinely free passing options vs. shooting\n\n**Defensive Shape Analysis:**\nLooking at the player map and final frames:\n- Red defenders E, F are tightly packed around the ball\n- Red defender H is positioned higher up at approximately x=20m, y=47m\n- Red defender C is deeper at x=8m, y=32m\n- The goalkeeper (light blue) is in the net\n\n**Passing Options Assessment:**\n\n**Option A (Blue circle at ~x=12m, y=37m):**\n- Located to the left/deeper from D's position\n- Red defender C is at x=8m, y=32m - reasonably close and could intercept\n- Pass would move the ball backwards/sideways, losing attacking momentum\n- Not ideal - reduces immediate threat\n\n**Option B (Blue circle at ~x=18m, y=41m):**\n- Located higher/further from goal than D\n- Still in a congested area with defenders nearby\n- Would require another touch to create a shooting opportunity\n- Moves away from the goal-line\n\n**Shooting Option:**\n- D is at approximately x=20m, y=27m - well within the penalty area\n- This is a dangerous central/left-sided position close to goal\n- The goalkeeper is positioned but D has a direct attempt\n- Defenders E and F are immediately around the ball but a quick shot beats defenders' ability to block\n- This is a high-xG position with a clear sight line\n\n**Key Observation from the run-up frames:**\nThe sequence shows D receiving the ball in a dynamic attacking phase with forward momentum. The congestion around D suggests the defense is closing down quickly. A pass to either A or B would require additional build-up play and risk interception given the tight defensive positioning.\n\n**Decision:**\nFrom this position—central, close to goal, with clear sight line to net and immediate defensive pressure—a shot presents the highest probability of creating danger. Both passing options move the ball to less threatening positions where the team would need to reset the attack.\n\nANSWER: SHOOT"
+}

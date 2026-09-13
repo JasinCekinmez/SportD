@@ -1,0 +1,52 @@
+{
+  "uid": "QAT_ECU_GAME__048m53_Ecuador_Lastra",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "48:53",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 6,
+  "V_model": 0.0001,
+  "V_optimal": 0.0363,
+  "V_chance": 0.0089,
+  "pct_of_optimal": 0.003,
+  "skill": -0.32,
+  "regret": 0.0362,
+  "human_regret": 0.0265,
+  "beat_player": false,
+  "margin": 0.0265,
+  "sd": 0.0117,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__048m53_Ecuador_Lastra_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__048m53_Ecuador_Lastra_anon_map.png"
+  },
+  "options": {
+    "E": 0.0001,
+    "D": 0.0025,
+    "C": 0.0021,
+    "B": 0.0026,
+    "A": 0.0097,
+    "SHOOT": 0.0363
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a crowded central area, surrounded by multiple opponents (red circles). The key is to identify the most dangerous and least pressured passing option.\n\nLooking at the player map, the on-ball team's shape is compact, with players B, C, D, E, and F forming a tight cluster near the center. The opponents are spread out, but the immediate danger is the two defenders (red circles) directly in front of the gold star and the one to his left (from the attacking direction). A shot from this position is highly unlikely to beat the goalkeeper, as the goal is well-covered and the angle is narrow. The defenders are positioned to intercept a rushed shot.\n\nThe best option is to pass to a teammate who is in space and can create a clear opportunity. Player E is the most viable target. E is positioned slightly ahead and to the left of the gold star, in a relatively open area between two opponents. E is not immediately under pressure from the nearest defender, who is focused on the central area. Passing to E would allow the ball to be played forward into a more dangerous position, potentially creating a 2v1 or 3v2 situation. E can then either shoot or continue the attack with a better angle.\n\nPassing to A, B, or D would be less effective. A is too far forward and would likely be cut off by the defensive line. B is too close to the ball and would be immediately challenged by a defender. D is also too far forward and would be under pressure from the central defender.\n\nTherefore, the best decision is to pass to E, who is in the most open space and can best continue the attack.\n\nANSWER: E"
+}

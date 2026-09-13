@@ -1,0 +1,51 @@
+{
+  "uid": "POL_KSA_GAME__081m28_Poland_Lewandowski",
+  "game": "POL_KSA_GAME",
+  "stratum": "low_vaep",
+  "minute": "81:28",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 2,
+  "V_model": 0.05,
+  "V_optimal": 0.1552,
+  "V_chance": 0.1026,
+  "pct_of_optimal": 0.322,
+  "skill": -1.0,
+  "regret": 0.1052,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1052,
+  "sd": 0.0496,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__081m28_Poland_Lewandowski/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "annotation_videos/POL_KSA_GAME/low_vaep/labeled_image/081m28_Poland_Lewandowski.png",
+    "player_map": "annotation_videos/POL_KSA_GAME/low_vaep/labeled_image/081m28_Poland_Lewandowski.png"
+  },
+  "options": {
+    "A": 0.05,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, we need to analyze the given images and understand the context of the game.\n\nThe run-up images (1-10) show a sequence of events leading up to the decision point. They depict the players' movements and positions on the field. The labeled frame provides a snapshot of the exact moment when the decision is made.\n\nUpon examining the images, we can see that the player on the ball (marked with a gold dot) is positioned near the edge of the penalty area. The defense is somewhat disorganized, with several players scattered around the box.\n\nIn the labeled frame, the player on the ball has several teammates around him, labeled A, B, C, D, E, and F. We need to assess their positions relative to the defense and the goal.\n\n*   Player A is relatively close to the player on the ball but is being closely marked by an opponent.\n*   Player B is further away and appears to be in a relatively safe position, but there is no clear passing lane.\n*   Player C is closer to the goal and has some space, but the passing lane is not entirely clear due to the presence of defenders.\n*   Player D is in a good position, having a clear path to the goal and potentially being in a scoring position if they receive the ball.\n\nConsidering the options:\n\n*   **PASS to A**: A is closely marked, making this pass risky as it could be intercepted.\n*   **PASS to B**: B is further away and not in a more advantageous position than D.\n*   **PASS to C**: C is closer to the goal but still relatively well-marked.\n*   **PASS to D**: D is in a good position to potentially score or create a scoring opportunity.\n*   **SHOOT**: The player on the ball is at an angle and not directly in front of the goal. Shooting from this position may not be the most effective option due to the angle and potential presence of the goalkeeper.\n\nGiven the analysis, the best option appears to be passing to **D**, as they are in a relatively good position to create a scoring opportunity. This pass seems to be the most promising in terms of advancing the ball towards the goal without giving it away cheaply.\n\nANSWER: D"
+}

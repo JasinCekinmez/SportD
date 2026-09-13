@@ -1,0 +1,51 @@
+{
+  "uid": "POR_SUI_GAME__074m49_Portugal_Aveiro",
+  "game": "POR_SUI_GAME",
+  "stratum": "low_vaep",
+  "minute": "74:49",
+  "answer": "F",
+  "astar": "F",
+  "human": "F",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 7,
+  "V_model": 0.0331,
+  "V_optimal": 0.0331,
+  "V_chance": 0.0083,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0071,
+  "sd": 0.0108,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__074m49_Portugal_Aveiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__074m49_Portugal_Aveiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__074m49_Portugal_Aveiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__074m49_Portugal_Aveiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__074m49_Portugal_Aveiro/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__074m49_Portugal_Aveiro_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__074m49_Portugal_Aveiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.0023,
+    "B": 0.0051,
+    "C": 0.0068,
+    "D": 0.0065,
+    "E": 0.0079,
+    "F": 0.026,
+    "SHOOT": 0.0032
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Defensive Shape\nThe opponent has a compact defensive structure in and around the penalty area, with several red players clustered centrally. The defensive line appears relatively organized.\n\n## Player Positioning\n- **F**: Central, well-placed forward in the box\n- **E**: Upper central area, good positioning\n- **C**: Left side, deeper\n- **B**: Left side, good width\n- **D**: Central, near the ball carrier\n- **A**: Far left, deepest position\n\n## Key Observations\n\n1. **F's positioning**: F is in a dangerous central position near the goal, seemingly in space between defenders. This is an advanced, threatening position.\n\n2. **Distance to goal**: The ball carrier (gold star) is approximately 60m from goal - too far for a reliable shot attempt. The angle and distance make shooting prohibitively risky.\n\n3. **Space analysis**: \n   - F has clear space ahead and appears to be in a goalscoring position\n   - Multiple red defenders (I, L, M, K) are positioned nearby, but F appears to have created separation\n   - The passing lane to F appears open\n\n4. **Alternative passes**:\n   - **E**: Higher up but less immediately threatening\n   - **B/C**: Out wide, building play but less direct\n   - **D**: Central but not in an advanced enough position\n   - **A**: Too deep\n\n## Decision\n\nA pass to **F** is the strongest option because:\n- F is in an advanced, goal-threatening position with clear space\n- The pass is direct and penetrating, moving the team closer to scoring\n- F can receive and either shoot or create immediately\n- This is far more dangerous than attempting a shot from 60m out or playing a sideways/backward pass\n\nANSWER: F"
+}

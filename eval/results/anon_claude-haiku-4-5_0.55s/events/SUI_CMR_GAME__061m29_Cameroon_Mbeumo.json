@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__061m29_Cameroon_Mbeumo",
+  "game": "SUI_CMR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "61:29",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0278,
+  "V_optimal": 0.0378,
+  "V_chance": 0.0161,
+  "pct_of_optimal": 0.735,
+  "skill": 0.539,
+  "regret": 0.01,
+  "human_regret": 0.01,
+  "beat_player": false,
+  "margin": 0.01,
+  "sd": 0.0123,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__061m29_Cameroon_Mbeumo/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__061m29_Cameroon_Mbeumo_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__061m29_Cameroon_Mbeumo_anon_map.png"
+  },
+  "options": {
+    "E": 0.0045,
+    "D": 0.0039,
+    "C": 0.0093,
+    "B": 0.0133,
+    "A": 0.0278,
+    "SHOOT": 0.0378
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Defense and Position:**\n\nThe on-ball team (blue) is attacking LEFT (toward x=0). The player with the ball (gold star) is positioned around x=17, y=24 - in the left-side midfield area, fairly advanced.\n\n**Analyzing Available Passing Options:**\n\n- **A** (x≈18, y≈35): Close by, in midfield. Relatively well-marked.\n- **B** (x≈16, y≈23): Very close to the ball carrier, nearly at same position. Not providing much separation.\n- **C** (x≈30, y≈17): Deep/back position, not advanced. Moving away from goal.\n- **D** (x≈45, y≈58): Far from the ball, deep defensive position. No immediate threat.\n- **E** (x≈37, y≈44): Advanced position, but checking the defensive shape, appears to be in a crowded area with opponent markers nearby.\n\n**Reading the Defense:**\n\nThe opposition (red circles) shows:\n- Multiple defenders clustered around the left flank where the ball is (F, M, L, G, H, I, J, K, N, O)\n- The defense is compact and organized in a narrow band\n- There's significant congestion in this area\n\n**Critical Observation from the Run-up Frames:**\n\nLooking at the sequence, the red team has compressed their defense heavily on the left side. The space appears very congested around the ball.\n\n**The Shot Option:**\n\nFrom x≈17, y≈24, approximately 17 meters from goal with a clear shooting angle - this is actually a viable long-range attempt. However, this is from a wide angle and distance with defenders nearby.\n\n**Best Option Analysis:**\n\nLooking more carefully at the positioning:\n- The defense is extremely compact on the left\n- Passing to A or B doesn't advance play meaningfully\n- C and D are retreating\n- E is advanced but in contested space\n\nHowever, **none of the passes look particularly clean**, and the congestion suggests this is a moment where a shot might be premature. \n\nWait - re-examining: The player should look for the most dangerous pass that breaks the defensive shape. **A** appears to be the most advanced of the viable options in the midfield, positioned to potentially receive and drive forward.\n\nActually, the best read here is that the defense is too tight for a pass to work cleanly. But evaluating the passes: **D** is the most advanced player in space, offering a potential outlet to a less-marked area higher up the field, despite his depth.\n\nNo - **A** offers the best combination of proximity and advancement into dangerous space.\n\nANSWER: A"
+}

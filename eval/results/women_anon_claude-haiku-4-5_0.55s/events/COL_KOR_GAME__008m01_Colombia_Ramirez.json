@@ -1,0 +1,53 @@
+{
+  "uid": "COL_KOR_GAME__008m01_Colombia_Ramírez",
+  "game": "COL_KOR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "8:01",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0656,
+  "V_optimal": 0.067,
+  "V_chance": 0.0426,
+  "pct_of_optimal": 0.979,
+  "skill": 0.943,
+  "regret": 0.0014,
+  "human_regret": 0.0002,
+  "beat_player": false,
+  "margin": 0.0014,
+  "sd": 0.0205,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__008m01_Colombia_Ramirez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/COL_KOR_GAME__008m01_Colombia_Ramirez_masked.png",
+    "player_map": "eval/prepped_women/COL_KOR_GAME__008m01_Colombia_Ramírez_anon_map.png"
+  },
+  "options": {
+    "A": 0.0181,
+    "B": 0.0357,
+    "C": 0.0266,
+    "D": 0.0656,
+    "SHOOT": 0.067
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**READING THE DEFENSE:**\n\nFrom the player map, I can see:\n- The on-ball player (gold star) is at approximately x=90, y=47\n- The opposing team has defenders clustered in the penalty area\n- There's a goalkeeper (marked as blue in the goal area)\n\n**ASSESSING THE PASSING OPTIONS:**\n\n- **Player A** (x≈90, y≈57): Positioned high and to the left, appears to be in a good advanced position but is marked by opponent defenders nearby. Not clearly through on goal.\n\n- **Player B** (x≈95, y≈43): On the right side, appears to be in a reasonable position but not clearly open for a dangerous chance.\n\n- **Player C** (x≈95, y≈25): Deep on the right, far from goal. Not useful for immediate attacking.\n\n- **Player D** (x≈92, y≈37): Centrally positioned, appears relatively open compared to others.\n\n**SHOT ASSESSMENT:**\n\nThe on-ball player is at approximately 15 meters from goal, slightly to the right of the penalty area. From the video frames, I can see the goalkeeper is positioned in the goal. The shot angle is not ideal—the player is too wide and not in an optimal shooting position.\n\n**KEY OBSERVATIONS:**\n\nLooking at the defensive shape, the opponents have compressed around the penalty area with multiple defenders (F, G, H, I, J, K, L, C visible in red). Player D appears to have the most space and is in a central position where a pass could create a better chance or allow for a quick combination.\n\nHowever, examining the spatial distribution more carefully: the red defenders are tightly packed, suggesting limited passing lanes. A shot from this wide position, while not ideal, might catch the goalkeeper out given the crowd of defenders.\n\nBut **Player D** appears to be in a clearer, more central position where a pass could set up a better quality chance or a one-touch shot from a better angle.\n\n**DECISION:**\n\nPass to D—he's the most open recipient in a dangerous central area where he can either shoot or create further.\n\nANSWER: D"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "DEN_TUN_GAME__032m01_Denmark_Kristensen",
+  "game": "DEN_TUN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "32:01",
+  "answer": "E",
+  "astar": "F",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 7,
+  "V_model": 0.0211,
+  "V_optimal": 0.0452,
+  "V_chance": 0.02,
+  "pct_of_optimal": 0.467,
+  "skill": 0.044,
+  "regret": 0.0241,
+  "human_regret": 0.0051,
+  "beat_player": false,
+  "margin": 0.0189,
+  "sd": 0.0131,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "annotation_videos/DEN_TUN_GAME/medium_vaep/labeled_image/032m01_Denmark_Kristensen.png",
+    "player_map": "annotation_videos/DEN_TUN_GAME/medium_vaep/labeled_image/032m01_Denmark_Kristensen.png"
+  },
+  "options": {
+    "A": 0.0082,
+    "B": 0.0191,
+    "C": 0.008,
+    "D": 0.0263,
+    "E": 0.0211,
+    "F": 0.0452,
+    "SHOOT": 0.012
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E, F. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (marked with the gold dot) is in a wide position on the right flank, with the ball at his feet. He is facing a Danish defense that is relatively compact but not in a perfect block. The key to this decision is identifying the most dangerous and immediate passing option.\n\nLooking at the labeled frame, the player on the ball has several teammates nearby:\n- Player A is positioned centrally, but is not the most direct option.\n- Player B is running towards the ball, but is still some distance away and not in a position to receive a through-ball.\n- Player C is further up the field, but is being tracked by a defender.\n- Player D is positioned centrally and is relatively isolated from immediate pressure.\n- Player E is in a good position to receive a pass and has space to run into.\n- Player F is in a more advanced position, but is being tracked by a defender.\n\nThe most immediate and dangerous option is to pass to Player E. E is in a good position to receive the ball and has space to run into. He is not being tracked by a defender and is in a position to create a scoring opportunity. Passing to E would be a more dangerous option than passing to any of the other teammates.\n\nA shot from this position would be very difficult to score, as the Danish defense is relatively compact and the angle is not ideal. The best option is to pass to E and create a scoring opportunity.\n\nANSWER: E"
+}

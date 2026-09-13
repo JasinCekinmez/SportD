@@ -1,0 +1,51 @@
+{
+  "uid": "NED_ARG_GAME__113m35_Argentina_Lautaro",
+  "game": "NED_ARG_GAME",
+  "stratum": "high_vaep",
+  "minute": "113:35",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0207,
+  "V_optimal": 0.0914,
+  "V_chance": 0.0346,
+  "pct_of_optimal": 0.226,
+  "skill": -0.245,
+  "regret": 0.0707,
+  "human_regret": 0.0732,
+  "beat_player": true,
+  "margin": 0.0574,
+  "sd": 0.0276,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ARG_GAME__113m35_Argentina_Lautaro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__113m35_Argentina_Lautaro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__113m35_Argentina_Lautaro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__113m35_Argentina_Lautaro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__113m35_Argentina_Lautaro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__113m35_Argentina_Lautaro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__113m35_Argentina_Lautaro/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ARG_GAME__113m35_Argentina_Lautaro_masked.png",
+    "player_map": "eval/prepped/NED_ARG_GAME__113m35_Argentina_Lautaro_anon_map.png"
+  },
+  "options": {
+    "D": 0.0088,
+    "C": 0.0207,
+    "B": 0.0182,
+    "A": 0.034,
+    "SHOOT": 0.0914
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Setup:**\n- The on-ball player (gold star) is in the left side of the field, roughly at x=5, y=47\n- Team T is attacking LEFT (towards x=0, the opponent's goal)\n- I need to identify which teammates are in dangerous attacking positions\n\n**Analyzing Teammate Positions:**\n- **A**: Far left (x≈5, y≈37) - Deep/wide, not in immediate scoring threat\n- **B**: Left side (x≈12, y≈47) - Close to ball carrier, offering support pass\n- **C**: Central-left (x≈18, y≈25) - Making a run into space deeper than the ball carrier\n- **D**: Upper left (x≈20, y≈52) - Moving but slightly deeper/higher\n\n**Reading the Defensive Shape:**\nLooking at the opponent positions (red circles):\n- E, H, G are clustered on the left side around the ball\n- J, L are in central areas\n- K is on the right side of the cluster\n- The defense is compressed on the left where the ball currently is\n\n**Evaluating the Options:**\n\n1. **PASS to B**: Safe but lateral/backward pass. Doesn't advance the attack meaningfully.\n\n2. **PASS to A**: Further out wide, appears to be in space but wide positions don't create immediate scoring chances from that deep.\n\n3. **PASS to C**: This is the key option. C is making a run into the interior, deeper into attacking territory (x≈18), moving toward the goal. This player appears to have beaten the defensive line and is in a dangerous central position for a shot or further play.\n\n4. **PASS to D**: Moving but not in an immediately dangerous position; more of a secondary option.\n\n5. **SHOOT**: From x≈5, y≈47, the player is too far from goal (roughly 40+ meters away) with defenders nearby. Not a high-quality shooting opportunity.\n\n**The Decision:**\nC is making a penetrating run into the box area with space ahead. This pass breaks the defensive line and puts the team in a genuine scoring position. The pass is shorter than a shot attempt and targets the teammate who is most advanced in a dangerous area.\n\nANSWER: C"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_BEL_GAME__065m39_Belgium_Meunier",
+  "game": "CRO_BEL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "65:39",
+  "answer": "D",
+  "astar": "A",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 8,
+  "V_model": 0.0219,
+  "V_optimal": 0.0792,
+  "V_chance": 0.0322,
+  "pct_of_optimal": 0.277,
+  "skill": -0.22,
+  "regret": 0.0573,
+  "human_regret": 0.021,
+  "beat_player": false,
+  "margin": 0.0231,
+  "sd": 0.0221,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__065m39_Belgium_Meunier/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__065m39_Belgium_Meunier/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__065m39_Belgium_Meunier/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__065m39_Belgium_Meunier/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__065m39_Belgium_Meunier/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__065m39_Belgium_Meunier_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__065m39_Belgium_Meunier_anon_map.png"
+  },
+  "options": {
+    "G": 0.021,
+    "F": 0.0211,
+    "E": 0.0188,
+    "D": 0.0219,
+    "C": 0.056,
+    "B": 0.0297,
+    "A": 0.0792,
+    "SHOOT": 0.0102
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation for the Belgium player (in red kit, but shown as blue \"on-ball team\").\n\n**Reading the situation:**\n- The gold star player is on the ball around x=28, y=53, attacking toward the left goal (x=0).\n- The goal is far to the left; the player is roughly 25-30m out but at an angle.\n- Multiple opponents (red) are packed around the box: L, I, M, J, K clustered near the penalty area, plus O directly marking the ball carrier and Q nearby.\n\n**Evaluating teammates:**\n- **A** (x=22, y=34): Near the edge of the box but tightly surrounded by J, M, I, K — heavily congested. Risky.\n- **B** (x=24, y=6): Deep, wide left, safe but not progressive — backward/lateral.\n- **C** (x=27, y=59): Just behind/beside the carrier, near L. Lateral, no advantage.\n- **D** (x=24, y=20): Wide left, some space, but N and K are close.\n- **E** (x=37, y=28): Central but behind the play, would slow the attack.\n- **F** (x=42, y=20): Behind, safe outlet.\n- **G** (x=34, y=45): Slightly behind and to the side, marked loosely.\n\n**The key read:** The defense is compact centrally. A shot from x=28 at an angle with O closing and bodies in the lane is low-percentage and likely blocked.\n\nTeammate **A** is the most advanced attacking option near the penalty spot, but he's smothered by 3-4 defenders — a pass there invites a turnover.\n\nLooking for the best progressive but safe option: **D** is wide left with a lane opening toward the byline, allowing a cross or cutback into the congested box from a better angle. This keeps possession while advancing into the final third channel with less traffic than the central cluster.\n\nA shot now is too cluttered; A is too crowded. D offers width and a safer progression to create a genuine chance.\n\nANSWER: D"
+}

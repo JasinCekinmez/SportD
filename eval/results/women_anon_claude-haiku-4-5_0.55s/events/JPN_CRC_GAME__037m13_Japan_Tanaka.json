@@ -1,0 +1,53 @@
+{
+  "uid": "JPN_CRC_GAME__037m13_Japan_Tanaka",
+  "game": "JPN_CRC_GAME",
+  "stratum": "medium_vaep",
+  "minute": "37:13",
+  "answer": "C",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.022,
+  "V_optimal": 0.1101,
+  "V_chance": 0.0769,
+  "pct_of_optimal": 0.2,
+  "skill": -1.654,
+  "regret": 0.0881,
+  "human_regret": 0.016,
+  "beat_player": false,
+  "margin": 0.016,
+  "sd": 0.0282,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/JPN_CRC_GAME__037m13_Japan_Tanaka/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__037m13_Japan_Tanaka/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__037m13_Japan_Tanaka/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__037m13_Japan_Tanaka/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__037m13_Japan_Tanaka/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__037m13_Japan_Tanaka/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__037m13_Japan_Tanaka/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__037m13_Japan_Tanaka/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__037m13_Japan_Tanaka/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/JPN_CRC_GAME__037m13_Japan_Tanaka_masked.png",
+    "player_map": "eval/prepped_women/JPN_CRC_GAME__037m13_Japan_Tanaka_anon_map.png"
+  },
+  "options": {
+    "A": 0.1101,
+    "B": 0.0729,
+    "C": 0.022,
+    "D": 0.0853,
+    "SHOOT": 0.0942
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Current Situation\n- Player on ball (gold star) is in the right-wing area, roughly x=90, y=37\n- Team attacking left-to-right toward x=105 (opponent's goal)\n- This is a dangerous attacking position near the box\n\n## Defensive Shape\nLooking at the opponent positions (red):\n- **F** is high up around x=95, y=53 - potential offside trap participant\n- **G** is x=95, y=43 - central defender\n- **J** is x=93, y=35 - marking closely nearby\n- **K** is x=97, y=37 - right side defender\n- **I** is x=93, y=30 - deeper\n- **E** is x=90, y=23 - goalkeeper area\n\n## Available Teammates (Blue)\n- **A** at x=90, y=40 - wide midfielder, slightly higher up field\n- **B** at x=90, y=24 - deep, in goalkeeper area\n- **C** at x=98, y=57 - advanced, high and wide left\n- **D** (not clearly visible on map, but listed as option)\n\n## Shot Analysis\nFrom x=90, y=37, the shooting angle to goal at x=105 is decent but:\n- The ball is still ~15m from goal\n- Defenders **J** and **K** are very close (within 2-3m)\n- Goalkeeper **E** has clear sight lines\n- This is not a high-quality shooting opportunity from distance with close pressure\n\n## Pass Analysis\n- **C** is in an advanced position (x=98, y=57) - very high up the pitch. This appears to be an overlapping run on the left wing. C is FREE with space to operate. A pass here creates a dangerous wide opportunity\n- **A** at x=90, y=40 is close but not clearly in better position\n- **B** is too deep to be useful here\n\n## Key Insight\n**C's positioning** (x=98, y=57) suggests an attacking overload on the left side. C appears to have made a run beyond the opposition's defensive line and has space. A pass to C would:\n1. Move the ball into a more advanced position (x=98 vs x=90)\n2. Give it to a teammate with clear space to work\n3. Potentially create a shooting opportunity for C or a cutback\n\nThis is far superior to a long-range shot under pressure from defenders J and K.\n\nANSWER: C"
+}

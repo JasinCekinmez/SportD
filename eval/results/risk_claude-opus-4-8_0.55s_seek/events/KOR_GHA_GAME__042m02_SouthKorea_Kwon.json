@@ -1,0 +1,52 @@
+{
+  "uid": "KOR_GHA_GAME__042m02_SouthKorea_Kwon",
+  "game": "KOR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "42:02",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0089,
+  "V_optimal": 0.0336,
+  "V_chance": 0.0221,
+  "pct_of_optimal": 0.265,
+  "skill": -1.153,
+  "regret": 0.0247,
+  "human_regret": 0.0246,
+  "beat_player": false,
+  "margin": 0.0029,
+  "sd": 0.0106,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__042m02_SouthKorea_Kwon/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__042m02_SouthKorea_Kwon_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__042m02_SouthKorea_Kwon_anon_map.png"
+  },
+  "options": {
+    "A": 0.0153,
+    "B": 0.0089,
+    "C": 0.0307,
+    "SHOOT": 0.0336
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is in the box at roughly x=100, y=22 — a very tight angle near the byline with the goalkeeper (H) positioned to cover the near post and multiple defenders around.\n\nLet me assess the options:\n\n- **SHOOT**: From x=100, y=22, this is an extremely tight angle. The keeper is set at the near post and the shooting angle to goal is severely compromised. Low percentage.\n\n- **Pass to C**: C is deeper (x=96, y=14), even wider and further back near the byline. That's a lateral/backward option to a poor scoring position — low upside.\n\n- **Pass to A/B**: Both A and B sit high near the top of the box (x≈88-90, y≈42-43), on the far side of the penalty arc. They're marked by E close behind, but the cutback across the face of goal is the classic high-value play here. A cutback pulls the ball away from the keeper and into the danger zone where an incoming shot from the edge/center of the box has a much wider, better angle at goal.\n\nLooking at the run-up frames, the attacker has driven into the box and defenders/keeper are all committed toward the ball at the near post. This is the textbook situation to pull it back across the six-yard area. B is slightly more central and better positioned to attack a cutback than A, though both are viable. B occupies the more dangerous central shooting lane.\n\nThe cutback beats shooting from a dead angle and beats the backward pass to C. Between A and B, B is the more central, higher-threat receiver.\n\nANSWER: B"
+}

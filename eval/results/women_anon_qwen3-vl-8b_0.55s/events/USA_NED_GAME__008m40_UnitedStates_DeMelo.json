@@ -1,0 +1,53 @@
+{
+  "uid": "USA_NED_GAME__008m40_UnitedStates_DeMelo",
+  "game": "USA_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "8:40",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0394,
+  "V_optimal": 0.1718,
+  "V_chance": 0.0563,
+  "pct_of_optimal": 0.229,
+  "skill": -0.147,
+  "regret": 0.1324,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1325,
+  "sd": 0.0689,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__008m40_UnitedStates_DeMelo/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__008m40_UnitedStates_DeMelo_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__008m40_UnitedStates_DeMelo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0066,
+    "B": 0.038,
+    "D": 0.0258,
+    "E": 0.0394,
+    "SHOOT": 0.1718
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, 'L') is in a tight, congested area just outside the penalty box, surrounded by multiple defenders. The immediate defensive shape is a wall: defenders 'H', 'I', and 'J' are tightly packed around him, with 'K' and 'M' also in close proximity. This makes a direct shot highly risky; the goalkeeper is positioned to cover the near post, and the defenders are likely to block or intercept a rushed attempt.\n\nThe best option is to pass to a teammate who can exploit the space created by the defensive line. Looking at the map, teammate 'E' is positioned in the central channel, just inside the penalty box. This is a critical area of space that the defenders have not fully occupied. 'E' is not directly marked by a defender and is in a position to receive the ball and either shoot or pass to a teammate in the box.\n\nPassing to 'A' or 'B' is less optimal. 'A' is deep and far from the goal, while 'B' is on the far side of the penalty area and is likely to be covered by the offside trap or is too far away to be a direct threat. 'D' is also not in a favorable position; he is further back and not in a channel where he can immediately threaten the goal.\n\nPassing to 'E' is the best choice because it moves the ball into the most dangerous area of the pitch. 'E' is in a position to either shoot at goal or make a quick pass to a teammate like 'K' or 'M' who are positioned to finish. This pass breaks the defensive line and creates a scoring opportunity without giving the ball away cheaply.\n\nANSWER: E"
+}

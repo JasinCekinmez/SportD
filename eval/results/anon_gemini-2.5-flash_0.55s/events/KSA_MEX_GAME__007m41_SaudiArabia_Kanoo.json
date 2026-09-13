@@ -1,0 +1,43 @@
+{
+  "uid": "KSA_MEX_GAME__007m41_SaudiArabia_Kanoo",
+  "game": "KSA_MEX_GAME",
+  "stratum": "low_vaep",
+  "minute": "7:41",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0792,
+  "V_optimal": 0.0792,
+  "V_chance": 0.0333,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0507,
+  "sd": 0.0273,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/KSA_MEX_GAME__007m41_SaudiArabia_Kanoo_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/KSA_MEX_GAME__007m41_SaudiArabia_Kanoo_masked.png",
+    "player_map": "eval/prepped/KSA_MEX_GAME__007m41_SaudiArabia_Kanoo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0175,
+    "B": 0.0165,
+    "C": 0.025,
+    "D": 0.0285,
+    "SHOOT": 0.0792
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a strong attacking position, deep inside the penalty area, slightly to the right of the goal. He is approximately 12 meters from the goal.\n\nLet's analyze the options:\n\n1.  **SHOOT:**\n    *   **Pros:** The player is within shooting range and has the ball under control inside the box. He has a decent angle to the goal, particularly towards the near post. A quick, powerful shot could beat the goalkeeper and the immediate defender.\n    *   **Cons:** Defender H (red circle, X=93, Y=31) is very close to the player, attempting to block a shot or close down the angle. The goalkeeper (J) is well-positioned. However, a well-placed shot can still overcome these obstacles.\n\n2.  **PASS to A:**\n    *   **Pros:** Teammate A (blue circle, X=90, Y=41) is in a central position, inside the box, slightly further from the goal than the player on the ball. If A receives the ball in space, he could have a good shooting opportunity.\n    *   **Cons:** A is marked by opponent G (red circle, X=90, Y=40). A pass to A would need to thread through or around defender H and past G, making it a difficult and risky pass. If successful, A would still be under immediate pressure from G.\n\n3.  **PASS to B:**\n    *   **Pros:** B (blue circle, X=91, Y=43) is also central, but slightly behind A.\n    *   **Cons:** B is heavily marked by both F and G (red circles, X=91, Y=38 and X=90, Y=40). A pass to B would be even more difficult and less likely to create a scoring chance than a pass to A, as it's further from goal and more congested.\n\n4.  **PASS to C:**\n    *   **Pros:** C (blue circle, X=92, Y=33) is closer to the gold star, in a central position.\n    *   **Cons:** C is tightly marked by opponent I (red circle, X=94, Y=30). This area is very congested, and a pass to C would put him under immediate pressure, making it very difficult to control, turn, or shoot.\n\n5.  **PASS to D:**\n    *   **Pros:** D (blue circle, X=89, Y=30) is deeper and more central, could offer a reset of possession.\n    *   **Cons:** D is behind the gold star, requiring a backward pass under pressure. He is also marked by opponent E (red circle, X=89, Y=29). This pass would move the ball away from the goal-scoring area and is unlikely to lead to a quick scoring opportunity.\n\n**Conclusion:**\nThe player on the ball is in a prime goal-scoring position. While defender H is close, all other passing options are to marked teammates, which increases the risk of losing possession cheaply without creating a better scoring opportunity. A shot, despite the defender, represents the most direct and potentially rewarding action. The player has just received the ball and is setting up to shoot, indicating he sees a window of opportunity. Even if the shot is blocked or saved, it could lead to a rebound or a corner, keeping the attack alive. Passing to a marked teammate is more likely to result in an interception or a loss of momentum in the attack.\n\nANSWER: SHOOT"
+}

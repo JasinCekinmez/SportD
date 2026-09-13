@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_CRC_GAME__060m09_Spain_Fuentes",
+  "game": "ESP_CRC_GAME",
+  "stratum": "medium_vaep",
+  "minute": "60:09",
+  "answer": "C",
+  "astar": "D",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0251,
+  "V_optimal": 0.0514,
+  "V_chance": 0.0236,
+  "pct_of_optimal": 0.488,
+  "skill": 0.053,
+  "regret": 0.0263,
+  "human_regret": 0.0125,
+  "beat_player": false,
+  "margin": 0.0263,
+  "sd": 0.0135,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m09_Spain_Fuentes/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m09_Spain_Fuentes/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m09_Spain_Fuentes/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m09_Spain_Fuentes/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m09_Spain_Fuentes/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m09_Spain_Fuentes/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m09_Spain_Fuentes/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_CRC_GAME__060m09_Spain_Fuentes_masked.png",
+    "player_map": "eval/prepped_women/ESP_CRC_GAME__060m09_Spain_Fuentes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0178,
+    "B": 0.0193,
+    "C": 0.0251,
+    "D": 0.0514,
+    "E": 0.0201,
+    "SHOOT": 0.008
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball is part of the team attacking from left to right. The Player Map provides a clear visual representation of the positions of both the on-ball team (T, in blue) and the opponents (O, in red) at the moment the decision is made.\n\n2. **Analyzing the Player Map**: \n   - The gold star represents the player on the ball, who is positioned at approximately (75, 10) on the x-y coordinates.\n   - The on-ball team is attacking towards the right side of the map.\n   - The opponents are generally positioned closer to their goal (the right side), with some players marking the on-ball team's players.\n\n3. **Assessing Teammate Positions and Opponent Marking**:\n   - Teammate A is quite far from the player on the ball and is not in a significantly advantageous position compared to the player on the ball.\n   - Teammate B is closely marked by an opponent (F), making a pass to B risky as it could be intercepted.\n   - Teammate C is relatively close to the player on the ball and appears to have some space, moving towards the right.\n   - Teammates D and E are further ahead but are also closely marked by opponents.\n\n4. **Evaluating the Options**:\n   - **PASS**: The most promising pass seems to be to Teammate C, as they are relatively close and have some space to maneuver. Passing to A might be too lateral and doesn't significantly advance the team's position. B is too closely marked, and D and E, while further ahead, are also under pressure from opponents.\n   - **SHOOT**: The player on the ball is relatively close to the opponent's goal and has a reasonable angle for a shot. However, the presence of several defenders between them and the goal makes the shot challenging.\n\n5. **Decision Making**:\n   - Given the positions and the dynamics observed in the RUN-UP frames, the player on the ball has managed to advance with the ball. The closest and most viable option appears to be passing to Teammate C, who is making a run into the space ahead. This pass is relatively short, reducing the risk of interception, and it allows the team to maintain possession while advancing.\n\n6. **Conclusion**:\n   - The best action for the player on the ball is to pass to Teammate C. This decision is based on C's relative closeness, the space they have to run into, and the comparative risks and benefits of other options like shooting or passing to other teammates.\n\nANSWER: C"
+}

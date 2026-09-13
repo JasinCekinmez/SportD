@@ -1,0 +1,43 @@
+{
+  "uid": "POL_KSA_GAME__053m33_Poland_Bielik",
+  "game": "POL_KSA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "53:33",
+  "answer": "C",
+  "astar": "D",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0364,
+  "V_optimal": 0.0409,
+  "V_chance": 0.0218,
+  "pct_of_optimal": 0.89,
+  "skill": 0.765,
+  "regret": 0.0045,
+  "human_regret": 0.0242,
+  "beat_player": true,
+  "margin": 0.0046,
+  "sd": 0.0132,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POL_KSA_GAME__053m33_Poland_Bielik_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POL_KSA_GAME__053m33_Poland_Bielik_masked.png",
+    "player_map": "eval/prepped/POL_KSA_GAME__053m33_Poland_Bielik_anon_map.png"
+  },
+  "options": {
+    "A": 0.0114,
+    "B": 0.0158,
+    "C": 0.0364,
+    "D": 0.0409,
+    "SHOOT": 0.0044
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best decision for the player on the ball (the gold star), we analyze the positioning of his teammates and the opponent's defensive structure:\n\n* **Teammate C** is in an excellent, central attacking position (x=70, y=32). He is completely unmarked and has a large pocket of space between the opponent's defensive lines (with opponent I positioned wider at y=41 and opponent K deeper at y=29). A flick or headed pass into his path allows him to take the ball in stride and drive directly towards the box.\n* **Teammate B** is under more pressure, with opponent H in close proximity and J closing down the space.\n* **Teammate D** is closely marked by opponent K.\n* **Teammate A** is too deep and wide to keep the attacking momentum going.\n\nBy flicking the ball to **C**, the player on the ball can exploit the central gap in Poland's defense and create a direct goalscoring opportunity.\n\nANSWER: C"
+}

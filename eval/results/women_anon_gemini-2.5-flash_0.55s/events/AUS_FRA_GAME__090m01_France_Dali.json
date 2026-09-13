@@ -1,0 +1,43 @@
+{
+  "uid": "AUS_FRA_GAME__090m01_France_Dali",
+  "game": "AUS_FRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "90:01",
+  "answer": "C",
+  "astar": "A",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0206,
+  "V_optimal": 0.0554,
+  "V_chance": 0.0279,
+  "pct_of_optimal": 0.372,
+  "skill": -0.265,
+  "regret": 0.0348,
+  "human_regret": 0.0313,
+  "beat_player": false,
+  "margin": 0.0261,
+  "sd": 0.0139,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_FRA_GAME__090m01_France_Dali_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__090m01_France_Dali_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__090m01_France_Dali_anon_map.png"
+  },
+  "options": {
+    "D": 0.0241,
+    "C": 0.0206,
+    "B": 0.0293,
+    "A": 0.0554,
+    "SHOOT": 0.0101
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central attacking position, but is currently being pressed by opponents J and K. A direct shot from this distance (approx. 25-30 yards) is a low-percentage option, especially with defenders closing in, making it likely to be blocked or off-target and thus giving away possession cheaply.\n\nLet's evaluate the passing options:\n*   **PASS to A:** Teammate A is tightly marked by opponent F and also has G nearby. A pass to A would likely lead to immediate pressure and a high chance of losing possession.\n*   **PASS to B:** Teammate B is slightly behind and to the left, still in a congested central area. While a short pass, it doesn't significantly improve the attacking position and B would quickly come under pressure from K and H.\n*   **PASS to D:** Teammate D is very wide and deep. A pass to D would be a safe option to retain possession and recycle play, but it would move the ball away from the danger zone and not contribute to \"scoring soon.\"\n*   **PASS to C:** Teammate C is positioned wide on the left wing, just outside the penalty area. Opponent H is the closest defender, but C has a good amount of space to receive the ball and drive forward. A pass to C would stretch the opponent's defense horizontally, potentially creating a clearer path for C to cross the ball, dribble inside, or find a cut-back pass. This option maintains possession in an attacking phase and opens up a new avenue for a scoring opportunity, rather than forcing a low-percentage shot or pass into congestion.\n\nTherefore, the best option is to pass to C to exploit the width and space.\n\nANSWER: C"
+}

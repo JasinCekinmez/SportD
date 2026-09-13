@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_CRC_GAME__060m09_Spain_Fuentes",
+  "game": "ESP_CRC_GAME",
+  "stratum": "medium_vaep",
+  "minute": "60:09",
+  "answer": "C",
+  "astar": "D",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0251,
+  "V_optimal": 0.0514,
+  "V_chance": 0.0236,
+  "pct_of_optimal": 0.488,
+  "skill": 0.053,
+  "regret": 0.0263,
+  "human_regret": 0.0125,
+  "beat_player": false,
+  "margin": 0.0263,
+  "sd": 0.0135,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m09_Spain_Fuentes/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m09_Spain_Fuentes/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m09_Spain_Fuentes/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m09_Spain_Fuentes/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m09_Spain_Fuentes/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m09_Spain_Fuentes/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__060m09_Spain_Fuentes/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_CRC_GAME__060m09_Spain_Fuentes_masked.png",
+    "player_map": "eval/prepped_women/ESP_CRC_GAME__060m09_Spain_Fuentes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0178,
+    "B": 0.0193,
+    "C": 0.0251,
+    "D": 0.0514,
+    "E": 0.0201,
+    "SHOOT": 0.008
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze the situation on the field.\n\nThe gold star (player 10) is on the ball at approximately (75, 10), attacking left to right, in the attacking third on the right side.\n\nLet me assess the teammates:\n- **A** (72, 25): Behind and to the left, deeper. A backward/lateral option.\n- **B** (77, 15): Just ahead and slightly right, but marked tightly by H (78, 14).\n- **C** (82, 5): Ahead on the right wing/flank, appears to have space near the touchline.\n- **D** (80, 24): Ahead and central, near the penalty area edge, but K (84, 22) is close.\n- **E** (85, 35): Furthest advanced, in the box area, but marked by L (87, 30) nearby.\n\nNow the defensive shape:\n- F (73, 12) is right beside the ball carrier - immediate pressure.\n- H marks B tightly.\n- K covers D.\n- L covers E.\n\nLooking at C at (82, 5): C is advancing forward down the right side into space with no red defender close by. The nearest opponent I (82, 11) is slightly ahead but C is running into open space toward the byline. This is a progressive pass that gets the ball into the attacking area on the flank with room to attack the box.\n\nD is central and dangerous but K is right there to intercept/challenge. B is tightly marked by H. E is well-marked by L.\n\nC offers the cleanest, safest forward progression with space to advance and deliver a cross or drive toward goal. A shot from (75,10) is too wide and far with defenders in the lane.\n\nC is the best choice - forward, into space, low risk of turnover.\n\nANSWER: C"
+}

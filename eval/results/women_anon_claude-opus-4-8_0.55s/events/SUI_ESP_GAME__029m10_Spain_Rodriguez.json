@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_ESP_GAME__029m10_Spain_Rodríguez",
+  "game": "SUI_ESP_GAME",
+  "stratum": "medium_vaep",
+  "minute": "29:10",
+  "answer": "D",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0257,
+  "V_optimal": 0.0445,
+  "V_chance": 0.0252,
+  "pct_of_optimal": 0.578,
+  "skill": 0.025,
+  "regret": 0.0188,
+  "human_regret": 0.0182,
+  "beat_player": false,
+  "margin": 0.0097,
+  "sd": 0.0122,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__029m10_Spain_Rodriguez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__029m10_Spain_Rodriguez_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__029m10_Spain_Rodríguez_anon_map.png"
+  },
+  "options": {
+    "D": 0.0257,
+    "C": 0.0348,
+    "B": 0.0102,
+    "A": 0.0445,
+    "SHOOT": 0.0109
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is near the left byline, deep in the attacking third, being pressured by defender A (red) right beside them. The angle to goal is extremely tight — a shot from this position, wide of the near post with the keeper guarding it, is a poor-percentage option.\n\nLet me assess the passing options:\n\n- **A (~15, 65):** Higher up near the byline, but very close to the ball carrier and also has a poor angle, plus a red defender is right there. Not helpful.\n- **B (~18, 22):** Sitting back near the edge of the box on the far side, but that's a lateral/backward option deep in a congested area with red H nearby. Doesn't create a scoring chance directly.\n- **C (~20, 46):** Positioned centrally around the penalty spot area, between red markers J and L. Somewhat covered.\n- **D (~20, 52):** This is the key one. D is central, roughly on the edge of the six-yard/penalty area line, in a dangerous shooting position. Looking at the frames, D is arriving into space centrally in front of goal with a much better angle than the ball carrier has.\n\nD is in the most dangerous central position with a clear look at goal, whereas C is more tightly marked by J and L. A cutback/pass to D across the face of the six-yard box gives a teammate a shot from a central, high-value location — far superior to the ball carrier's near-impossible shooting angle.\n\nThe shot is off the table (terrible angle, defender blocking). The best value comes from squaring it to the central runner D in the prime scoring zone.\n\nANSWER: D"
+}

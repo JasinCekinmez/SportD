@@ -1,0 +1,52 @@
+{
+  "uid": "SUI_CMR_GAME__023m06_Cameroon_Anguissa",
+  "game": "SUI_CMR_GAME",
+  "stratum": "high_vaep",
+  "minute": "23:06",
+  "answer": "C",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0485,
+  "V_optimal": 0.1122,
+  "V_chance": 0.068,
+  "pct_of_optimal": 0.432,
+  "skill": -0.441,
+  "regret": 0.0637,
+  "human_regret": 0.0456,
+  "beat_player": false,
+  "margin": 0.0443,
+  "sd": 0.0243,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__023m06_Cameroon_Anguissa_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__023m06_Cameroon_Anguissa_anon_map.png"
+  },
+  "options": {
+    "C": 0.0485,
+    "B": 0.1122,
+    "A": 0.0433,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n## Reading the Situation\n\n**Ball carrier position:** The gold star is at approximately (25, 27) in the left third of the field, having just received the ball.\n\n**Attacking direction:** Right to left (towards x=0), so the team is attacking the goal on the LEFT side of the map.\n\n**Defensive shape:** \n- Multiple red opponents (D, E, H, G, J, I, K, F, L) are clustered densely around the ball carrier and in the left third\n- The defense is compact and organized, forming a wall/block in the left attacking area\n- The opponents have positioned themselves between the ball and the goal\n\n**Available teammates:**\n- **A**: Far left, approximately (5, 43) - appears deep/wide, relatively isolated\n- **B**: Below the ball carrier at approximately (10, 24) - very close, likely marked or in congested space\n- **C**: Slightly ahead at approximately (15, 30) - also in the congested left third area\n\n## Space Analysis\n\nLooking at the **run-up frames**, the defense is very tightly packed around the ball and the left side. There is minimal separation for a clean passing lane to C or B. Both are essentially in the same congested area as the ball carrier.\n\n**A** is wider and deeper on the flank, but receiving there would move the ball BACKWARDS/sideways rather than forward toward the goal.\n\n**Shooting prospect:** From position (25, 27), with a dense defensive block directly in front and between the ball carrier and goal, a shot would likely be:\n- Blocked by the compact defensive shape\n- Low quality/low percentage\n- Poor positioning for a high-quality attempt\n\n## The Problem\n\nAll three passing options are either:\n1. In the same congested space (B, C)\n2. Moving backward/sideways (A)\n\nHowever, this is a moment where the team HAS possession in an advanced area. Given the congestion, the best option among imperfect choices is to play a quick pass to **C**, who is slightly more advanced and positioned to potentially break through the line or create a better second-phase attack. B is too congested, and A moves backward.\n\nActually, reconsidering the defensive density: with this many opponents so tightly clustered, **SHOOT** might force a reaction, but from this angle with this congestion, it's a very low-percentage attempt.\n\nThe most rational choice is **C** - the most advanced teammate in a position to receive and potentially break the line or create danger.\n\nANSWER: C"
+}

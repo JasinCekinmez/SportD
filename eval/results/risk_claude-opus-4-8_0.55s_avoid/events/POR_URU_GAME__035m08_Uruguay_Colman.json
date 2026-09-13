@@ -1,0 +1,53 @@
+{
+  "uid": "POR_URU_GAME__035m08_Uruguay_Colmán",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "35:08",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1249,
+  "V_optimal": 0.1249,
+  "V_chance": 0.0511,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0787,
+  "sd": 0.0443,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__035m08_Uruguay_Colman_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__035m08_Uruguay_Colmán_anon_map.png"
+  },
+  "options": {
+    "D": 0.0179,
+    "C": 0.0379,
+    "B": 0.0287,
+    "A": 0.0462,
+    "SHOOT": 0.1249
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation for the gold star player.\n\n**Reading the situation:**\n- The team is attacking right to left, so the goal is on the LEFT (x=0).\n- The gold star (on-ball player) is at roughly (10, 25), very close to the penalty area, inside shooting range.\n- Looking at the final frame, this is a fast counter-attack that has reached the edge of the box with the goalkeeper visible on the far right of goal.\n\n**Teammate positions:**\n- A: (7, 29) - just ahead/left, but surrounded by red defenders E, F\n- B: (10, 12) - back and wide, deep, safe but not dangerous\n- C: (12, 41) - wide right, behind play\n- D: (14, 27) - just behind the star, marked by K\n\n**Defensive shape:**\n- The star is heavily surrounded: E, F, H are all close (H at ~9,24 right next to the star). L, I nearby too.\n- The star is being pressured tightly. This is a congested area.\n\n**Assessing options:**\n- SHOOT: The star is at ~10m from goal, but there are multiple defenders (H, F) immediately in front, plus the star appears crowded. The angle is decent but bodies are in the way. In the final frame, the shooter looks to have space developing.\n- A: Tightly marked by E and F - risky pass into traffic.\n- D: Marked by K, slightly behind - safe-ish but not advancing.\n- B: Deep and safe but kills the attack.\n\nLooking at the final broadcast frame, the ball carrier is right at the top of the box with the goalkeeper committed to the near side and defenders scrambling. This is the classic counter-attack finishing moment. The player has beaten the line and has a sight of goal from ~10-12m. Given the momentum of the counter and the crowding of passing lanes (A and D both marked), the highest-value action that doesn't risk a cheap giveaway into congestion is to take the shot while the defenders are still recovering and off-balance.\n\nThe passing options are all into or near defenders. The shot from this central position on a broken defense is the justified action.\n\nANSWER: SHOOT"
+}

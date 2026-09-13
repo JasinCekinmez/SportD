@@ -1,0 +1,43 @@
+{
+  "uid": "ARG_SWE_GAME__055m50_Argentina_Ruiz",
+  "game": "ARG_SWE_GAME",
+  "stratum": "low_vaep",
+  "minute": "55:50",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0417,
+  "V_optimal": 0.0417,
+  "V_chance": 0.0243,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0108,
+  "sd": 0.0119,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ARG_SWE_GAME__055m50_Argentina_Ruiz_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ARG_SWE_GAME__055m50_Argentina_Ruiz_masked.png",
+    "player_map": "eval/prepped_women/ARG_SWE_GAME__055m50_Argentina_Ruiz_anon_map.png"
+  },
+  "options": {
+    "A": 0.0101,
+    "C": 0.0186,
+    "D": 0.0309,
+    "E": 0.0201,
+    "SHOOT": 0.0417
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous central position, approximately 15-18 yards from goal, with a good shooting angle. While there are opponents (H and J) closing in, a quick shot could catch the defense off guard. The path to goal is somewhat obstructed by defenders (J, M, N), but a powerful and accurate strike has a reasonable chance of getting through or testing the goalkeeper.\n\nLet's evaluate the passing options:\n*   **PASS to A:** Teammate A is very wide on the left and deep, outside the box. A pass here would reset the attack and lose all momentum built up in a dangerous central area.\n*   **PASS to C:** Teammate C is inside the box on the right, but tightly marked by opponent K. The angle for C to shoot would be very acute, and there's a high risk of the pass being intercepted or blocked.\n*   **PASS to D:** Teammate D is wide on the right and deep, outside the box. Similar to A, a pass to D would move the ball away from goal and likely slow down the attack.\n\nCompared to these passing options, which either move the ball to less threatening positions or involve a high risk of turnover due to marking, taking a shot is the most direct way to threaten the goal. The player is in a prime shooting zone, and a quick release would exploit the momentary space before the defenders can fully block the shooting lane.\n\nANSWER: SHOOT"
+}

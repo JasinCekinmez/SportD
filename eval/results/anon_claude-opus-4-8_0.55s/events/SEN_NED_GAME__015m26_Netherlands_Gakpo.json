@@ -1,0 +1,53 @@
+{
+  "uid": "SEN_NED_GAME__015m26_Netherlands_Gakpo",
+  "game": "SEN_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "15:26",
+  "answer": "A",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0314,
+  "V_optimal": 0.0612,
+  "V_chance": 0.0267,
+  "pct_of_optimal": 0.513,
+  "skill": 0.136,
+  "regret": 0.0298,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0269,
+  "sd": 0.0149,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__015m26_Netherlands_Gakpo/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/SEN_NED_GAME__015m26_Netherlands_Gakpo_masked.png",
+    "player_map": "eval/prepped/SEN_NED_GAME__015m26_Netherlands_Gakpo_anon_map.png"
+  },
+  "options": {
+    "C": 0.019,
+    "B": 0.0222,
+    "A": 0.0314,
+    "SHOOT": 0.0343
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is deep into the box on the left flank, very close to the byline area, with defender F right on top of him. A shot from this tight angle with a defender pressing is low-percentage.\n\nLooking at the teammates:\n- A is central, around the penalty spot area, but tightly surrounded by red (E right beside, D and I nearby). A pass there is congested and risky.\n- B is behind/beside the ball-carrier near the byline, not advancing the attack toward goal.\n- C is positioned centrally at the top of the box (around x=22, y=42), but has red J right next to him.\n\nThe most dangerous option is a cutback. The ball-carrier is near the byline with defenders and keeper facing the wrong way. Player A is closest to goal in a central shooting position. Despite the red presence, a low cutback to A puts the ball in the highest-value shooting zone (the penalty spot), where the keeper is committed near-post and defenders are turned. B is too passive and C is further from goal with a marker.\n\nA cutback to A gives the best chance to score immediately.\n\nANSWER: A"
+}

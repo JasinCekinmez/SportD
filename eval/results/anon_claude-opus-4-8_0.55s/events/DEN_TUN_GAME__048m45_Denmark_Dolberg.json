@@ -1,0 +1,52 @@
+{
+  "uid": "DEN_TUN_GAME__048m45_Denmark_Dolberg",
+  "game": "DEN_TUN_GAME",
+  "stratum": "high_vaep",
+  "minute": "48:45",
+  "answer": "E",
+  "astar": "E",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 6,
+  "V_model": 0.0538,
+  "V_optimal": 0.0538,
+  "V_chance": 0.0189,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.039,
+  "beat_player": true,
+  "margin": 0.0255,
+  "sd": 0.0162,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/DEN_TUN_GAME__048m45_Denmark_Dolberg/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__048m45_Denmark_Dolberg/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__048m45_Denmark_Dolberg/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__048m45_Denmark_Dolberg/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__048m45_Denmark_Dolberg/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__048m45_Denmark_Dolberg/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__048m45_Denmark_Dolberg/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/DEN_TUN_GAME__048m45_Denmark_Dolberg_masked.png",
+    "player_map": "eval/prepped/DEN_TUN_GAME__048m45_Denmark_Dolberg_anon_map.png"
+  },
+  "options": {
+    "A": 0.0033,
+    "B": 0.0118,
+    "C": 0.0075,
+    "D": 0.0088,
+    "E": 0.0538,
+    "SHOOT": 0.0283
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me read the situation carefully.\n\nThe gold star (I) is on the ball at roughly x=79, y=24 — this is actually an OPPONENT-colored position in my reading, but the star is the on-ball player, and per the setup he's on the blue (T) team attacking left to right. Wait — let me re-examine. The star is at the red 'I' cluster, but the instructions say the star is on team T. I'll treat the star as the on-ball attacker attacking right.\n\nSurrounding him are many red opponents: G (behind-left), H (just above), K (to his right toward goal), J and F/D nearby. The star is heavily surrounded by red shirts — a congested area near the top of the box on the counter.\n\nAvailable teammates (blue):\n- A: wide left/back, x=62 — too far back, negative for progression.\n- B: x=70, y=31 — slightly behind and to the left, marked area but a safe option.\n- C: x=74, y=16 — trailing runner low, but behind the ball.\n- D: x=79, y=43 — high but tightly flanked by red F and J. Covered.\n- E: x=82, y=33 — ahead and to the right, in space between the red defenders, advancing toward goal.\n\nLooking at the run-up frames, this is a fast counter-attack. The ball carrier is driving into the final third. E is positioned ahead, slightly right, in a pocket of space with a clear lane goalward, while D is boxed in by two defenders.\n\nA shot is not on — the star is ~25m out with defenders (H, K, G) immediately around him and a poor angle; low percentage and likely blocked.\n\nThe best forward option is E: he's the most advanced teammate in space, continuing the counter toward goal, and the passing lane between H and K appears playable. It progresses the attack rather than going backward (A, B) or square into coverage (D).\n\nANSWER: E"
+}

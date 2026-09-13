@@ -1,0 +1,43 @@
+{
+  "uid": "SUI_ESP_GAME__029m10_Spain_Rodríguez",
+  "game": "SUI_ESP_GAME",
+  "stratum": "medium_vaep",
+  "minute": "29:10",
+  "answer": "A",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0445,
+  "V_optimal": 0.0445,
+  "V_chance": 0.0252,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0182,
+  "beat_player": true,
+  "margin": 0.0097,
+  "sd": 0.0122,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/SUI_ESP_GAME__029m10_Spain_Rodriguez_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__029m10_Spain_Rodriguez_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__029m10_Spain_Rodríguez_anon_map.png"
+  },
+  "options": {
+    "D": 0.0257,
+    "C": 0.0348,
+    "B": 0.0102,
+    "A": 0.0445,
+    "SHOOT": 0.0109
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central attacking position just outside the penalty box. However, she is under immediate pressure from opponent F, who is positioned to block a direct shot on goal. Opponent I is also nearby, further closing down shooting lanes. Therefore, a shot is unlikely to be successful and risks turning over possession cheaply.\n\nLet's evaluate the passing options:\n*   **PASS to C or D:** Both C and D are tightly marked by opponents (I and D for C, M and I for D). A pass to either would be difficult to complete and would likely lead to a turnover or a congested situation with little space to create a scoring chance.\n*   **PASS to B:** B is deep and wide on the left, outside the penalty area, and marked by opponent H. A pass to B would move the ball away from the immediate goal threat and make it harder to score soon.\n*   **PASS to A:** A is positioned high and wide on the left, inside the penalty box, making a run towards the goal. While opponent F is relatively central, a precise through ball into the space that A is running into could bypass F and put A in a very dangerous position, potentially one-on-one with a defender or with a clear shooting angle. This pass has the highest potential to directly create a goal-scoring opportunity in the immediate future without being overly risky if executed well.\n\nGiven the congested central area and the positioning of teammate A in a dangerous attacking zone, a well-weighted pass to A is the most effective choice.\n\nANSWER: A"
+}

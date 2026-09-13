@@ -1,0 +1,51 @@
+{
+  "uid": "AUS_FRA_GAME__040m20_Australia_Fowler",
+  "game": "AUS_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:20",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0725,
+  "V_optimal": 0.2073,
+  "V_chance": 0.1105,
+  "pct_of_optimal": 0.35,
+  "skill": -0.392,
+  "regret": 0.1348,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1348,
+  "sd": 0.073,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__040m20_Australia_Fowler/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__040m20_Australia_Fowler_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__040m20_Australia_Fowler_anon_map.png"
+  },
+  "options": {
+    "A": 0.0725,
+    "B": 0.0516,
+    "SHOOT": 0.2073
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment carefully.\n\n**Reading the situation:**\n\nThis is the famous Australia vs France Women's World Cup quarterfinal (Sam Kerr chance / goalmouth scramble). The gold star player is in the box, very close to goal (x ≈ 98-100), but surrounded by a wall of red opponents (C, D, I, H, E, G, J, K all clustered tightly around the ball and goal).\n\n**The defensive shape:**\n- The gold star is completely swarmed - opponents C, H, G, J, K are all within a meter or two, and D, I are between the ball and goal.\n- The goalkeeper and defenders have collapsed the space. A shot from here would be blocked almost immediately by the packed bodies (J, K, G are directly in the shooting lane toward goal at x=105).\n\n**The passing options:**\n- **Teammate A** is back at roughly (88, 16) - well behind play, wide and to the left, in open space with no red pressure nearby. This is a safe recycle/reset option but doesn't create an immediate scoring threat.\n- **Teammate B** is at roughly (100, 20), extremely close but surrounded by G, J, K opponents - passing there is into heavy traffic and likely gets cut out or blocked.\n\n**Decision reasoning:**\n\nA shot here faces a completely blocked lane - three defenders and the keeper are between the ball and the net. Low percentage and likely blocked, giving up possession.\n\nPassing to B is into a crowd - immediate turnover risk with 3 opponents on him.\n\nPassing to A is the clean option: A is unmarked in space to the left, allowing the team to keep possession, reset, and swing the ball for a better crossing/shooting angle rather than forcing it into the packed six-yard box.\n\nGiven the ball is genuinely swarmed with no clear shooting lane, the safe retention pass to the free man (A) is the best decision to avoid giving the ball away cheaply while keeping the attack alive.\n\nANSWER: A"
+}

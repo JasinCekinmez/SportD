@@ -1,0 +1,53 @@
+{
+  "uid": "SEN_NED_GAME__058m56_Netherlands_Janssen",
+  "game": "SEN_NED_GAME",
+  "stratum": "medium_vaep",
+  "minute": "58:56",
+  "answer": "C",
+  "astar": "A",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.005,
+  "V_optimal": 0.0301,
+  "V_chance": 0.0176,
+  "pct_of_optimal": 0.166,
+  "skill": -1.016,
+  "regret": 0.0251,
+  "human_regret": 0.0228,
+  "beat_player": false,
+  "margin": 0.0024,
+  "sd": 0.0109,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SEN_NED_GAME__058m56_Netherlands_Janssen/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__058m56_Netherlands_Janssen/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__058m56_Netherlands_Janssen/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__058m56_Netherlands_Janssen/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__058m56_Netherlands_Janssen/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__058m56_Netherlands_Janssen/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__058m56_Netherlands_Janssen/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__058m56_Netherlands_Janssen/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__058m56_Netherlands_Janssen/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/SEN_NED_GAME__058m56_Netherlands_Janssen/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/SEN_NED_GAME__058m56_Netherlands_Janssen_masked.png",
+    "player_map": "eval/prepped/SEN_NED_GAME__058m56_Netherlands_Janssen_anon_map.png"
+  },
+  "options": {
+    "C": 0.005,
+    "B": 0.0277,
+    "A": 0.0301,
+    "SHOOT": 0.0078
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Defensive Shape\n\nLooking at the player map, the on-ball player (gold star) is positioned around x=35-40m, roughly at the edge of the box. The opponent (O) has:\n- Players G, H, D, E clustered tightly on the left side of their defense\n- Players I and J in central/deeper positions\n- Player K positioned right of center\n\nThe defense is compressed and reactive, with heavy congestion on the left flank where the ball currently is.\n\n## Assessing Available Passes\n\n**Teammate A (top left):** Positioned in the congested left flank area around x=15-20m. This pass would move backward/sideways into the crowded zone where opponents G, H, D, E dominate. High risk of immediate pressure and turnover.\n\n**Teammate B (center, x≈25-30m, y≈38m):** Positioned slightly deeper and more central. Still relatively close to the congestion. Not ideal for breaking through.\n\n**Teammate C (top right, x≈35m, y≈55m):** The key player. Positioned significantly higher up the pitch and away from defensive traffic. This is the most advanced blue player and sits in a pocket of space.\n\n## Space Analysis\n\nThe defensive block is oriented toward the left flank. Teammate C occupies relatively open space in the upper half of the field—exactly where the team wants to progress. A ball to C moves the attack into less-defended territory and potentially higher-percentage chance creation from a better position.\n\n## Shot Feasibility\n\nThe current position (x≈35-40m) is too deep and at an angle where shooting would be speculative with multiple defenders between the ball and goal. The shot has low expected value.\n\n## Decision\n\nA pass to **C** breaks the defensive concentration by moving the ball into space higher on the pitch, away from the congestion. This advances the attack into a more dangerous area with better angles for either further progression or quality shooting opportunity.\n\nANSWER: C"
+}

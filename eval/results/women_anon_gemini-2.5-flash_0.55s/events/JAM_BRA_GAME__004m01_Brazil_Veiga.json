@@ -1,0 +1,41 @@
+{
+  "uid": "JAM_BRA_GAME__004m01_Brazil_Veiga",
+  "game": "JAM_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "4:01",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1494,
+  "V_optimal": 0.1494,
+  "V_chance": 0.0763,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.088,
+  "sd": 0.0569,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/JAM_BRA_GAME__004m01_Brazil_Veiga_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/JAM_BRA_GAME__004m01_Brazil_Veiga_masked.png",
+    "player_map": "eval/prepped_women/JAM_BRA_GAME__004m01_Brazil_Veiga_anon_map.png"
+  },
+  "options": {
+    "B": 0.0613,
+    "A": 0.0181,
+    "SHOOT": 0.1494
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a prime central shooting position, just inside the 18-yard box. While opponent D is closing down directly in front, a shot from this distance and central location offers the most direct and potent threat to score. The player has momentum from their run into this dangerous area.\n\n*   **Passing to A:** Teammate A is tightly marked by opponents G and E, making a pass to A risky and likely to result in a loss of possession or a shot under heavy pressure from a tighter angle.\n*   **Passing to B:** Teammate B is further from goal and at a wider angle. While B might be slightly less marked than A, a pass to B would take the ball away from the immediate, central scoring threat, requiring B to then create a new opportunity from a less advantageous position, thus delaying the attack.\n\nGiven the gold star's central and close proximity to goal, taking a shot, even with defender D in the way, represents the best opportunity to score soon. The risk of the shot being blocked is present, but the potential reward is high, and it capitalizes on the dangerous position the player has created for themselves.\n\nANSWER: SHOOT"
+}

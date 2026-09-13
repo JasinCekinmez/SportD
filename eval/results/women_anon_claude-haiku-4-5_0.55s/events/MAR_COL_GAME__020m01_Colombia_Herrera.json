@@ -1,0 +1,53 @@
+{
+  "uid": "MAR_COL_GAME__020m01_Colombia_Herrera",
+  "game": "MAR_COL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "20:01",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0622,
+  "V_optimal": 0.093,
+  "V_chance": 0.0457,
+  "pct_of_optimal": 0.669,
+  "skill": 0.349,
+  "regret": 0.0308,
+  "human_regret": 0.001,
+  "beat_player": false,
+  "margin": 0.0308,
+  "sd": 0.0279,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/MAR_COL_GAME__020m01_Colombia_Herrera/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__020m01_Colombia_Herrera/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__020m01_Colombia_Herrera/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__020m01_Colombia_Herrera/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__020m01_Colombia_Herrera/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__020m01_Colombia_Herrera/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__020m01_Colombia_Herrera/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__020m01_Colombia_Herrera/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__020m01_Colombia_Herrera_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__020m01_Colombia_Herrera_anon_map.png"
+  },
+  "options": {
+    "E": 0.0226,
+    "D": 0.0321,
+    "C": 0.0345,
+    "B": 0.0622,
+    "A": 0.0297,
+    "SHOOT": 0.093
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Defensive Shape & Position\nThe ball carrier (gold star) is approximately 17m from goal, slightly left of center. The opposing defense is clustered around the ball area with several defenders marking tightly around x=15-20m. There's a goalkeeper visible in frame.\n\n## Teammate Positioning (from the map)\n\n- **A**: Far left wing, approximately x=5, y=43 - very deep and wide\n- **B**: Central-advanced, x=17, y=47 - ahead and slightly right of the ball carrier\n- **C**: Central, x=21, y=43 - nearby, central\n- **D**: Central-right, x=24, y=28 - to the right and deeper\n- **E**: Central, x=24, y=22 - deeper, more central\n- **M & K**: Red opponents marking tightly\n\n## Key Observations\n\n1. **B's Position**: B is the most advanced teammate, positioned ahead of the ball carrier at y=47. This is dangerous for the defense as B appears to be in a good attacking position in the box area.\n\n2. **Defensive Pressure**: There are 3-4 defenders clustered around the current position (F, G, K visible as red). The defense is compact but this means:\n   - Limited space to shoot from current position\n   - High press creates passing lanes if executed quickly\n\n3. **Shot Quality**: From 17m, slightly left of center, with defenders closing in - this is not an ideal shooting position. The angle and distance suggest lower probability of success.\n\n4. **B's Advantage**: B is making a forward run into dangerous space (y=47 is closer to goal than the current position at y=34). A quick pass to B would get the ball to a teammate in a more advanced, goalward position with potentially more space to shoot or create.\n\n5. **Offside Risk**: B appears to be onside based on the defensive line positioning.\n\n## Decision\n\nThe pass to **B** is clearly superior. B is in a more advanced position, the defense is compact around the current ball carrier (meaning a quick pass can exploit gaps), and B will have more space and a better shooting angle once receiving the ball. The tight defense actually creates the opportunity for a quick 1-2 or direct pass forward.\n\nA shot now faces tight marking and a less favorable angle. Passing to B maintains attacking momentum and puts the ball in a more dangerous area.\n\nANSWER: B"
+}

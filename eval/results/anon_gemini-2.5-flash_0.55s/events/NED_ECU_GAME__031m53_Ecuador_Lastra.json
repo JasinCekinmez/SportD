@@ -1,0 +1,41 @@
+{
+  "uid": "NED_ECU_GAME__031m53_Ecuador_Lastra",
+  "game": "NED_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "31:53",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0117,
+  "V_optimal": 0.0407,
+  "V_chance": 0.028,
+  "pct_of_optimal": 0.287,
+  "skill": -1.283,
+  "regret": 0.029,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0091,
+  "sd": 0.0118,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/NED_ECU_GAME__031m53_Ecuador_Lastra_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/NED_ECU_GAME__031m53_Ecuador_Lastra_masked.png",
+    "player_map": "eval/prepped/NED_ECU_GAME__031m53_Ecuador_Lastra_anon_map.png"
+  },
+  "options": {
+    "B": 0.0117,
+    "A": 0.0316,
+    "SHOOT": 0.0407
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very tight position, almost on the byline inside the 18-yard box.\n\n1.  **SHOOT:** A shot from this angle is extremely difficult. The goalkeeper (O-C) has the near post well covered, and defender O-E is in a good position to block any attempt towards the center of the goal. The probability of scoring from here is very low.\n\n2.  **PASS to A:** Teammate A (T-A) is in a central position, but the passing lane is almost entirely blocked by defender O-E. Additionally, T-A is being marked by O-D. This pass is very likely to be intercepted.\n\n3.  **PASS to B:** Teammate B (T-B) is making a run into a more central, albeit slightly deeper, position around the edge of the 6-yard box. Crucially, he has more space around him compared to T-A. A cut-back pass to T-B would give him a much better, more central angle to shoot from. The passing lane to T-B is also less congested than the lane to T-A. This option offers the highest probability of creating a good scoring chance.\n\nConsidering the tight angle for a shot and the blocked passing lane to A, a cut-back pass to B is the most intelligent option.\n\nANSWER: B"
+}

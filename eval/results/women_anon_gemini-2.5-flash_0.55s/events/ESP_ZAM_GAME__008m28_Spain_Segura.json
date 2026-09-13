@@ -1,0 +1,42 @@
+{
+  "uid": "ESP_ZAM_GAME__008m28_Spain_Segura",
+  "game": "ESP_ZAM_GAME",
+  "stratum": "low_vaep",
+  "minute": "8:28",
+  "answer": "C",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.097,
+  "V_optimal": 0.097,
+  "V_chance": 0.0338,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0388,
+  "sd": 0.0301,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_ZAM_GAME__008m28_Spain_Segura_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_ZAM_GAME__008m28_Spain_Segura_masked.png",
+    "player_map": "eval/prepped_women/ESP_ZAM_GAME__008m28_Spain_Segura_anon_map.png"
+  },
+  "options": {
+    "A": 0.0072,
+    "B": 0.0309,
+    "C": 0.039,
+    "SHOOT": 0.0582
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold Star, F) is just inside the 18-yard box, in a very congested area.\n1.  **SHOOT:** There are at least three red defenders (E, I, J) immediately surrounding the player on the ball. Defender E is directly in front, blocking a clear path to goal. A shot from this position is highly likely to be blocked, leading to a cheap turnover of possession.\n2.  **PASS to A:** Teammate A is also in a very congested area, with defender E directly between F and A, and also very close to A. A pass to A would be difficult to execute and would immediately put A under intense pressure, likely resulting in loss of possession or a poor shot.\n3.  **PASS to B:** Teammate B is tightly marked by defender J, who is positioned to cut off a pass to B and apply immediate pressure. Passing to B carries a high risk of interception or B losing possession immediately.\n4.  **PASS to C:** Teammate C is positioned wider on the right, slightly outside the penalty box. Crucially, C appears to be the *freest* player. Defender D is further left, and K is marking the far post, leaving C with significant space. A pass to C would draw the defense wider, relieve pressure on the central players (F, A, B), and allow C to either deliver a cross into the box (where F, A, and B are already well-positioned for an incoming ball) or maintain possession and look for another avenue of attack. This option offers the best balance of maintaining possession, creating space, and setting up a subsequent dangerous attacking action, without giving the ball away cheaply.\n\nGiven the immediate defensive pressure and lack of a clear shooting lane or passing option to a free central player, playing it wide to the free teammate C is the best decision to recycle possession and create a new, potentially more dangerous, attacking opportunity.\n\nANSWER: C"
+}

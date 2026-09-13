@@ -1,0 +1,42 @@
+{
+  "uid": "NOR_PHI_GAME__091m06_Norway_Jøsendal",
+  "game": "NOR_PHI_GAME",
+  "stratum": "high_vaep",
+  "minute": "91:06",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0194,
+  "V_optimal": 0.0566,
+  "V_chance": 0.0336,
+  "pct_of_optimal": 0.343,
+  "skill": -0.617,
+  "regret": 0.0372,
+  "human_regret": 0.0365,
+  "beat_player": false,
+  "margin": 0.0181,
+  "sd": 0.0147,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/NOR_PHI_GAME__091m06_Norway_Jsendal_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/NOR_PHI_GAME__091m06_Norway_Jsendal_masked.png",
+    "player_map": "eval/prepped_women/NOR_PHI_GAME__091m06_Norway_Jøsendal_anon_map.png"
+  },
+  "options": {
+    "A": 0.0384,
+    "B": 0.0194,
+    "C": 0.02,
+    "SHOOT": 0.0566
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The ball carrier is in a very tight angle near the endline, making a direct shot highly improbable. Teammate **C** is heavily marked by defenders in the six-yard box, and the passing lane to **A** is congested by central defenders. \n\nTeammate **B** is positioned completely unmarked on the far side of the penalty area with significant space. A high cross to the far post to find **B** is the most promising attacking option.\n\nANSWER: B"
+}

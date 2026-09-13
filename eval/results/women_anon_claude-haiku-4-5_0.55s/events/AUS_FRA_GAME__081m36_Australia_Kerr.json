@@ -1,0 +1,53 @@
+{
+  "uid": "AUS_FRA_GAME__081m36_Australia_Kerr",
+  "game": "AUS_FRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "81:36",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "E",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1232,
+  "V_optimal": 0.1232,
+  "V_chance": 0.055,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.091,
+  "beat_player": true,
+  "margin": 0.0594,
+  "sd": 0.0349,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__081m36_Australia_Kerr/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__081m36_Australia_Kerr/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__081m36_Australia_Kerr/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__081m36_Australia_Kerr/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__081m36_Australia_Kerr/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__081m36_Australia_Kerr/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__081m36_Australia_Kerr/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__081m36_Australia_Kerr/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__081m36_Australia_Kerr/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__081m36_Australia_Kerr_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__081m36_Australia_Kerr_anon_map.png"
+  },
+  "options": {
+    "A": 0.0367,
+    "B": 0.0192,
+    "C": 0.0638,
+    "E": 0.0322,
+    "SHOOT": 0.1232
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Reading the Defence\n\nLooking at the player map, the on-ball player (gold star) is in a dangerous position near the opponent's box, roughly at x=95, y=25. The blue team is attacking LEFT to RIGHT toward x=105 (the goal line).\n\n## Opponent Positioning\n\nThe red defenders are clustered around the box:\n- **F, K, I, M** are on the right side (near the goal)\n- **J, L, G** form a defensive block in the lower half\n- This is a congested defensive shape with multiple layers\n\n## Teammate Positions & Availability\n\n**A** (x≈90, y≈36): Positioned wide left, quite deep, away from the immediate action. Not in a dangerous position.\n\n**B** (x≈93, y≈34): Slightly deeper than the ball carrier, not in an advanced position.\n\n**C** (x≈90, y≈27): Central, at approximately the same depth or slightly deeper than the ball.\n\n**E** (x≈100, y≈33): On the right side, but appears to be in a crowded area with multiple defenders nearby (F, K, I visible).\n\n## Space & Shooting Analysis\n\nThe ball carrier is in the attacking third, very close to the box. This is a prime shooting opportunity:\n- **Distance to goal**: ~10 meters - well within shooting range\n- **Ball position**: Already in a dangerous attacking zone\n- **Defensive congestion**: While defenders are nearby, they're not perfectly blocking a shot\n- The crowded defense near the box actually creates shooting lanes rather than passing opportunities\n\n## Why Not Pass?\n\n- **A**: Too deep and wide, away from the danger zone. A pass here retreats possession.\n- **B**: Slightly deeper than the ball - not an improvement.\n- **C**: Similar depth to ball carrier, not advancing the attack.\n- **E**: Surrounded by defenders in a congested area - risky and no clear advantage.\n\nAll passing options involve either retreating, moving sideways, or passing into congestion. None improve the attacking threat compared to the ball carrier's current position.\n\n## Conclusion\n\nThe player on the ball is in the optimal position - close to goal in the attacking third with a shooting opportunity. From this distance and position, a shot is more likely to create an immediate goal-scoring chance than any available pass option, which would either retreat the ball or move it into congested areas without gaining tactical advantage.\n\nANSWER: SHOOT"
+}

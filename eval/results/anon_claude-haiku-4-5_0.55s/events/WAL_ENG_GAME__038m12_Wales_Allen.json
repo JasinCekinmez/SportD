@@ -1,0 +1,51 @@
+{
+  "uid": "WAL_ENG_GAME__038m12_Wales_Allen",
+  "game": "WAL_ENG_GAME",
+  "stratum": "high_vaep",
+  "minute": "38:12",
+  "answer": "D",
+  "astar": "G",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 8,
+  "V_model": 0.0279,
+  "V_optimal": 0.0909,
+  "V_chance": 0.0349,
+  "pct_of_optimal": 0.307,
+  "skill": -0.125,
+  "regret": 0.063,
+  "human_regret": 0.0497,
+  "beat_player": false,
+  "margin": 0.0497,
+  "sd": 0.0221,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_ENG_GAME__038m12_Wales_Allen/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__038m12_Wales_Allen/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__038m12_Wales_Allen/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__038m12_Wales_Allen/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_ENG_GAME__038m12_Wales_Allen_masked.png",
+    "player_map": "eval/prepped/WAL_ENG_GAME__038m12_Wales_Allen_anon_map.png"
+  },
+  "options": {
+    "A": 0.0081,
+    "B": 0.0381,
+    "C": 0.0168,
+    "D": 0.0279,
+    "E": 0.0303,
+    "F": 0.0261,
+    "G": 0.0909,
+    "SHOOT": 0.0411
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Runup:**\nThe frames show the blue team (attacking left-to-right) building from deep. The ball carrier is moving forward with the ball, and I can see teammates spreading across the field in what appears to be a structured attacking move. Red defenders are responding but the attacking team seems to have numbers in support.\n\n**Current Position Analysis:**\nThe player on the ball (gold star) is positioned just outside the opponent's penalty area, roughly at x=90, y=25. This is a dangerous attacking area.\n\n**Defensive Shape:**\n- The red defense is compact but not perfectly organized\n- There are multiple red defenders clustered around the goal (L, M, E, P, D, A, O, Q, R, G, K visible)\n- The goalkeeper is in position\n\n**Availability of Teammates:**\n- **A** (x≈65, y≈20): Far back, deep in midfield. Would require a backward pass and loses momentum.\n- **B** (x≈90, y≈35): Slightly deeper and wider. Covered by red defenders.\n- **C** (x≈95, y≈42): Wide right, advancing but not in an immediate scoring position.\n- **D** (x≈98, y≈30): Running into the box, appears to have some space.\n- **E** (x≈100, y≈38): Very wide, unlikely to have an effective shooting angle.\n- **F** (x≈100, y≈28): In or near the box.\n- **G** (x≈102, y≈32): Far right, wide position.\n\n**Shot Analysis:**\nThe player is at approximately 90m with a relatively direct line to goal. However, there are multiple defenders between the ball and goal (the defensive cluster shows several red players in congested space). The shooting angle is not ideal, and a low-percentage shot from this distance with defenders blocking seems risky.\n\n**Best Pass Option:**\nLooking at the map, **D** appears to be making a run into the box with space around him (x≈98, y≈30), creating separation from immediate defenders. This would be a short, penetrative pass that puts a teammate in a more advanced position with better shooting opportunities.\n\nAlternatively, **F** (x≈100, y≈28) is also advancing into the danger zone.\n\nThe run-up frames show momentum building toward the goal. A quick pass to D or F who are arriving in the box provides a better chance to score than a congested shot from the current position with multiple defenders in the passing lane.\n\n**ANSWER: D**"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "CRC_ZAM_GAME__008m16_CostaRica_Rodriguez",
+  "game": "CRC_ZAM_GAME",
+  "stratum": "high_vaep",
+  "minute": "8:16",
+  "answer": "SHOOT",
+  "astar": "D",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0346,
+  "V_optimal": 0.1527,
+  "V_chance": 0.0566,
+  "pct_of_optimal": 0.227,
+  "skill": -0.229,
+  "regret": 0.1181,
+  "human_regret": 0.1286,
+  "beat_player": true,
+  "margin": 0.091,
+  "sd": 0.0481,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CRC_ZAM_GAME__008m16_CostaRica_Rodriguez/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CRC_ZAM_GAME__008m16_CostaRica_Rodriguez/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CRC_ZAM_GAME__008m16_CostaRica_Rodriguez/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CRC_ZAM_GAME__008m16_CostaRica_Rodriguez/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CRC_ZAM_GAME__008m16_CostaRica_Rodriguez/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CRC_ZAM_GAME__008m16_CostaRica_Rodriguez/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CRC_ZAM_GAME__008m16_CostaRica_Rodriguez/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/CRC_ZAM_GAME__008m16_CostaRica_Rodriguez/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/CRC_ZAM_GAME__008m16_CostaRica_Rodriguez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CRC_ZAM_GAME__008m16_CostaRica_Rodriguez_masked.png",
+    "player_map": "eval/prepped_women/CRC_ZAM_GAME__008m16_CostaRica_Rodriguez_anon_map.png"
+  },
+  "options": {
+    "A": 0.0098,
+    "B": 0.0618,
+    "C": 0.0242,
+    "D": 0.1527,
+    "SHOOT": 0.0346
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Sequence\n\nFrom the run-up frames, I can see:\n- The on-ball player (gold star) is moving right toward the opponent's goal\n- The white team (on-ball) is moving forward in organized attacking shape\n- The red defense is compressed and reactionary, positioned between the ball and goal\n- There's active pressing but no immediate charging defender right on the ball carrier\n\n## Final Frame & Map Analysis\n\n**Ball position:** Around x=90, y=40 - in the right side of the attacking third, roughly at the edge of the penalty area\n\n**Key observations:**\n\n1. **Shooting opportunity assessment:**\n   - The player is at approximately 15m from goal, slightly right of center\n   - This is within shooting range\n   - However, there are red defenders (J, H, K) forming a compact block between the ball and goal\n   - The goalkeeper is well-positioned\n\n2. **Passing options:**\n   - **A (left side, x~80, y~30):** Covered by defenders; no clear lane\n   - **B (center-back area, x~80, y~20):** Too deep; breaks up the attack\n   - **C (top right, x~90, y~52):** Isolated at the top; high risk of turnover with limited shooting angle\n   - **D (right side, x~85, y~30):** In the right channel but appears marked\n\n3. **The critical factor:**\n   - The player has gained dangerous attacking territory with the ball at his feet\n   - The defense is compressed but not yet fully closed down on the ball carrier\n   - A shot now forces a response from the goalkeeper and defense, potentially creating a rebound or forcing an error\n   - All passing lanes to teammates appear either blocked or would move the ball backward/sideways\n\n## Conclusion\n\nWhile the defense is organized, **this is a scoring opportunity moment**. The player has pushed into the penalty area on the right flank with space to shoot. A shot from this position:\n- Forces the goalkeeper into a save (creating rebound opportunities)\n- Is taken from an angle where defenders can't easily block\n- Beats the alternative of passing into congested areas where possession is likely lost\n\nThe defense has shape but hasn't suffocated the space yet. Strike now.\n\nANSWER: SHOOT"
+}

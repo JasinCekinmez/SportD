@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_BRA_GAME__022m36_Brazil_Andrade",
+  "game": "CRO_BRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "22:36",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0343,
+  "V_optimal": 0.0687,
+  "V_chance": 0.039,
+  "pct_of_optimal": 0.499,
+  "skill": -0.158,
+  "regret": 0.0344,
+  "human_regret": 0.0356,
+  "beat_player": true,
+  "margin": 0.0181,
+  "sd": 0.0171,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__022m36_Brazil_Andrade/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__022m36_Brazil_Andrade_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__022m36_Brazil_Andrade_anon_map.png"
+  },
+  "options": {
+    "D": 0.0343,
+    "C": 0.0172,
+    "B": 0.0506,
+    "A": 0.0242,
+    "SHOOT": 0.0687
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**READING THE DEFENSE & POSITIONING:**\n\nLooking at the player map:\n- The on-ball player (gold star, appears to be around x=15, y=45) is in the left attacking area\n- The defending team (red letters) has: E, G, F, I, H, B clustered on the left side; L, D, M spread across the middle and right\n- The on-ball team (blue) has: A, G near the ball; B, C, D in deeper/wider positions\n\n**ASSESSING PASSING OPTIONS:**\n\n- **Player A**: Located at approximately (12, 50) - very close to the ball carrier, but appears to be in a congested area with multiple defenders (F, G, I nearby). Not clearly free.\n\n- **Player B**: At approximately (18, 33) - in midfield, relatively central. This is deeper and more defensive.\n\n- **Player C**: At approximately (18, 16) - far back, deep defensive positioning. Too far from goal.\n\n- **Player D**: At approximately (30, 44) - this is the most advanced option moving toward goal, in space away from the immediate congestion. D has clear separation from defenders.\n\n**SHOOTING ASSESSMENT:**\nFrom x=15, y=45, this is far from goal (goal line is at x=0). The shot angle is poor, distance is too great, and accuracy would be low with defenders pressing. Not a viable option.\n\n**THE DECISION:**\n\nPlayer D is clearly the best option. He's:\n1. Advanced toward the opponent's goal\n2. In open space away from the congested left side\n3. Moving into attacking positions\n4. Not in an offside position\n5. Would receive the ball with time and space to create a better chance\n\nPassing to A keeps the ball in a congested area. C and B are too deep.\n\nANSWER: D"
+}

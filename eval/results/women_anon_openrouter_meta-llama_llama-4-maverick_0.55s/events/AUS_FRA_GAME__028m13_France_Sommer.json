@@ -1,0 +1,51 @@
+{
+  "uid": "AUS_FRA_GAME__028m13_France_Sommer",
+  "game": "AUS_FRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "28:13",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0027,
+  "V_optimal": 0.0285,
+  "V_chance": 0.0117,
+  "pct_of_optimal": 0.095,
+  "skill": -0.539,
+  "regret": 0.0258,
+  "human_regret": 0.0231,
+  "beat_player": false,
+  "margin": 0.0245,
+  "sd": 0.0106,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__028m13_France_Sommer_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__028m13_France_Sommer_anon_map.png"
+  },
+  "options": {
+    "B": 0.004,
+    "A": 0.0027,
+    "SHOOT": 0.0285
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball, marked by a gold star, is part of the team in blue (T) and is attacking from right to left. The opponents are in red (O).\n\n2. **Analyzing the Player Map**: \n   - The gold star (player on the ball) is positioned near the bottom left corner of the penalty area, close to the sideline.\n   - The blue teammates are labeled A and B. A is closer to the goal line and slightly more central than the player on the ball, while B is positioned between the player on the ball and A, closer to the player on the ball.\n   - The red opponents are scattered around the penalty area, with several players between the player on the ball and the goal.\n\n3. **Assessing Options**:\n   - **PASS to A**: A is in a relatively central position near the goal line. To assess if A is a viable option, we need to check if they are closely marked or offside. The images suggest A is not offside and is making a run into a relatively open area near the goal, although there are opponents around.\n   - **PASS to B**: B is closer to the player on the ball and appears to be in a less advantageous position compared to A, being closer to the sideline and potentially more easily defended.\n   - **SHOOT**: The player on the ball has the option to shoot. The distance to the goal is considerable, and there are opponents between them and the goalkeeper.\n\n4. **Evaluating the Defence and Space**:\n   - The defence is somewhat spread out, but there are still several opponents between the player on the ball and the goal.\n   - A appears to be making a run into a potentially dangerous area.\n\n5. **Decision Making**:\n   - Given the positions, passing to A seems like a promising option because A is making a run towards the goal and is not offside. This pass could potentially create a scoring opportunity.\n   - Passing to B is less appealing due to B's position being closer to the sideline and potentially under more defensive pressure.\n   - Shooting from this distance may not be the most effective option given the presence of defenders and the goalkeeper.\n\n6. **Choosing the Best Action**:\n   - The most promising action is to pass to A, as it appears to be the most dangerous and potentially effective play given the current positioning of players.\n\nANSWER: A"
+}

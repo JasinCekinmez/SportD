@@ -1,0 +1,52 @@
+{
+  "uid": "MAR_COL_GAME__010m18_Colombia_Ramírez",
+  "game": "MAR_COL_GAME",
+  "stratum": "low_vaep",
+  "minute": "10:18",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0143,
+  "V_optimal": 0.0965,
+  "V_chance": 0.0317,
+  "pct_of_optimal": 0.148,
+  "skill": -0.268,
+  "regret": 0.0822,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0823,
+  "sd": 0.0424,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__010m18_Colombia_Ramirez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__010m18_Colombia_Ramirez_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__010m18_Colombia_Ramírez_anon_map.png"
+  },
+  "options": {
+    "C": 0.0064,
+    "B": 0.0094,
+    "A": 0.0143,
+    "SHOOT": 0.0965
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this moment carefully.\n\n**Reading the situation:**\nThe gold star (on-ball player) is deep in the attacking third, near x=5, y=45 - very close to the byline on the left side (their attacking goal is at x=0). The player has broken through toward the goal.\n\n**Teammate positions:**\n- **A**: at x=13, y=29 - deep, behind the star, near the penalty spot area but surrounded by opponent G\n- **B**: at x=17, y=54 - up and behind, marked tightly by opponent I\n- **C**: at x=27, y=47 - furthest back, no immediate marker but far from goal\n\n**Defenders:**\n- D (x=1, y=38) is near the goal/byline\n- F (x=7, y=45) is right next to the star\n- The goalkeeper appears to be off the map (goal at x=0)\n\n**Analysis from the frames:**\nIn the final broadcast frames, the ball carrier (Colombia yellow #11-type player) has surged into the box on the left, being tracked by a Morocco defender. The keeper is coming off her line. The ball is being carried toward the byline with the goal to the left.\n\nLooking at the last images, the attacker is near the byline with the keeper committed and defenders converging. A shot from this tight angle near the byline is difficult - the keeper is positioned and the angle is very narrow.\n\nA cutback pass is the classic and highest-value option here. Teammate **A** is arriving centrally near the penalty spot but is closely tracked by defender G. Teammate **C** is unmarked but too far back (x=27) for an immediate finish. Teammate **B** is marked by I.\n\nGiven the star is near the byline with a poor shooting angle, and the keeper is committed, the cutback to the central arriving runner is the goal-scoring play. **A** is the closest runner into the danger zone (penalty spot), even if tracked - a low cutback there creates the best chance.\n\nThe narrow angle makes SHOOT low-percentage, and B/C are too far/marked for an instant chance.\n\nANSWER: A"
+}

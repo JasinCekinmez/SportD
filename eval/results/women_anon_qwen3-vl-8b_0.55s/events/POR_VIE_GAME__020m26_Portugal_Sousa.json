@@ -1,0 +1,52 @@
+{
+  "uid": "POR_VIE_GAME__020m26_Portugal_Sousa",
+  "game": "POR_VIE_GAME",
+  "stratum": "low_vaep",
+  "minute": "20:26",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1608,
+  "V_optimal": 0.1608,
+  "V_chance": 0.0728,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0825,
+  "sd": 0.0609,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_VIE_GAME__020m26_Portugal_Sousa/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__020m26_Portugal_Sousa/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__020m26_Portugal_Sousa/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__020m26_Portugal_Sousa/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__020m26_Portugal_Sousa/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__020m26_Portugal_Sousa/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__020m26_Portugal_Sousa/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__020m26_Portugal_Sousa/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__020m26_Portugal_Sousa/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_VIE_GAME__020m26_Portugal_Sousa_masked.png",
+    "player_map": "eval/prepped_women/POR_VIE_GAME__020m26_Portugal_Sousa_anon_map.png"
+  },
+  "options": {
+    "A": 0.0364,
+    "B": 0.0159,
+    "C": 0.0783,
+    "SHOOT": 0.1608
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, labeled 'E' on the map) is in a very tight, congested area near the penalty area. The defensive line is compact, with multiple red opponents (O) clustered around the goalmouth and in the box, effectively clogging the space. The nearest red defenders are directly in front of E, and the goalkeeper is positioned centrally, ready to react.\n\nLooking at the available teammates (blue circles), the options are:\n- A: Very close to E, but positioned directly in front of the goal, with a red defender (I) already marking him. Passing to A would likely be intercepted or result in a clearance.\n- B: Positioned high up the field, but is not in a position to receive a through ball or make an immediate impact on goal. He is too far away to be a safe option.\n- C: Positioned slightly behind and to the side, but is also marked by a red defender (H) who is closing in. A pass to C would be risky and likely intercepted.\n\nThe most viable option is to shoot. While the goalkeeper is in position, the angle of the shot is wide, and the defenders are not perfectly aligned to block a shot from this position. The player on the ball has a clear view of the goal, and the defenders are not in a position to close him down immediately. A shot from this position is more likely to result in a goal than a pass, which would likely be intercepted or cleared.\n\nTherefore, the best decision is to shoot.\n\nANSWER: SHOOT"
+}

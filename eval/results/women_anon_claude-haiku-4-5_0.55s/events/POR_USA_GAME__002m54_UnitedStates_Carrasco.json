@@ -1,0 +1,51 @@
+{
+  "uid": "POR_USA_GAME__002m54_UnitedStates_Carrasco",
+  "game": "POR_USA_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:54",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0404,
+  "V_optimal": 0.2221,
+  "V_chance": 0.0912,
+  "pct_of_optimal": 0.182,
+  "skill": -0.388,
+  "regret": 0.1817,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1567,
+  "sd": 0.0861,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_USA_GAME__002m54_UnitedStates_Carrasco/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__002m54_UnitedStates_Carrasco/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__002m54_UnitedStates_Carrasco/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__002m54_UnitedStates_Carrasco/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__002m54_UnitedStates_Carrasco/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__002m54_UnitedStates_Carrasco/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__002m54_UnitedStates_Carrasco/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__002m54_UnitedStates_Carrasco/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__002m54_UnitedStates_Carrasco_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__002m54_UnitedStates_Carrasco_anon_map.png"
+  },
+  "options": {
+    "C": 0.0654,
+    "B": 0.0404,
+    "A": 0.0368,
+    "SHOOT": 0.2221
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n**Situation Reading:**\n- Player with the ball (gold star) is positioned in the left side of the attacking third, roughly at the edge of the penalty area\n- The team is attacking LEFT (towards x=0)\n- Looking at the player map: Blue teammates are marked A, B, C; Red opponents are E, H, D, G, I, J, and the goalkeeper\n\n**Defense Shape:**\nThe red defense is tightly clustered around the ball carrier in the left side of the box. Multiple defenders (E, H, D, G, I) are immediately surrounding the ball location.\n\n**Available Pass Options:**\n\n1. **Pass to A** (top left): A is positioned high and wide on the left flank. However, A appears to be relatively isolated and deeper - a pass would be lateral/backwards and doesn't create immediate danger.\n\n2. **Pass to B** (center, between the ball and goal): B is positioned centrally and appears to be making a penetrating run into space between/behind the defensive line. This is the most dangerous passing option - B has space and time to receive and is closer to goal with a clearer shooting opportunity.\n\n3. **Pass to C** (right side): C is positioned far to the right wing, away from the immediate action and goal. This would be a square/backwards pass with low immediate threat.\n\n**Shot Assessment:**\nThe player on the ball is tightly marked by multiple defenders (E, H, D, G, I) very close. From the left side of the box with defenders crowding, a shot would likely be blocked or forced to be low-quality. The ball carrier is not in a clear shooting position.\n\n**Conclusion:**\n**B** is the obvious choice. B is making a penetrating run into central space with time and room to receive, and would have a much better shooting opportunity than the current ball carrier. This passes to a teammate in more dangerous space rather than forcing a low-percentage shot from a congested area.\n\nANSWER: B"
+}

@@ -1,0 +1,41 @@
+{
+  "uid": "HAI_DEN_GAME__099m03_Denmark_Jensen",
+  "game": "HAI_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "99:03",
+  "answer": "A",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.0458,
+  "V_optimal": 0.0458,
+  "V_chance": 0.0143,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0199,
+  "sd": 0.0155,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/HAI_DEN_GAME__099m03_Denmark_Jensen_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__099m03_Denmark_Jensen_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__099m03_Denmark_Jensen_anon_map.png"
+  },
+  "options": {
+    "B": 0.0108,
+    "A": 0.0259,
+    "SHOOT": 0.0061
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is under immediate pressure from opponent F, with C also closing in quickly. A shot from this distance (approximately 40 meters) with multiple defenders in the way is highly improbable to score and would almost certainly result in a cheap turnover. Therefore, a pass is the only viable option.\n\nLet's analyze the passing options:\n\n1.  **PASS to B:** Teammate B is positioned further central, around the halfway line, and is tightly marked by opponent H. If the player on the ball passes to B, B will immediately be under pressure from H, making it very difficult for B to turn, dribble, or create a forward-moving play. This pass is unlikely to lead to a scoring opportunity and carries a high risk of losing possession in a neutral area.\n\n2.  **PASS to A:** Teammate A is positioned more advanced and slightly to the left, closer to the opponent's goal. While A is being tracked by opponent E, and the passing lane from the player on the ball to A is tight due to opponents C and F, this option offers the most potential to advance the ball into a dangerous area. A well-weighted and precise pass to A could allow A to receive the ball on the half-turn, shield it from E, and potentially drive towards the penalty area or combine with other teammates. Although there's a risk of interception or A losing possession, the potential reward of progressing the attack into a more threatening zone outweighs the other options. Given the immediate pressure on the player on the ball, a quick pass is necessary, and A is in a position to potentially create something.\n\nConsidering the objective of scoring soon without giving the ball away cheaply, the shot is out, and the pass to B offers little offensive upside. The pass to A, despite its challenges, represents the best chance to bypass the immediate pressure and move the ball into a position where a scoring opportunity could develop.\n\nANSWER: A"
+}

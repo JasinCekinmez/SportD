@@ -1,0 +1,41 @@
+{
+  "uid": "BEL_MAR_GAME__034m13_Morocco_Mouh",
+  "game": "BEL_MAR_GAME",
+  "stratum": "low_vaep",
+  "minute": "34:13",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.022,
+  "V_optimal": 0.0554,
+  "V_chance": 0.0383,
+  "pct_of_optimal": 0.397,
+  "skill": -0.957,
+  "regret": 0.0334,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0178,
+  "sd": 0.0139,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_MAR_GAME__034m13_Morocco_Mouh_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__034m13_Morocco_Mouh_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__034m13_Morocco_Mouh_anon_map.png"
+  },
+  "options": {
+    "B": 0.022,
+    "A": 0.0376,
+    "SHOOT": 0.0554
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in an extremely tight position, practically on the byline inside the penalty box.\n-   **Defensive Pressure:** Two defenders (D and E) are directly in front of him, blocking any clear path to goal. The goalkeeper (C) is well-positioned to cover the near post and any shot from such a tight angle. Defender H is also nearby, covering potential cutbacks.\n-   **Angle to Goal:** The angle for a shot is almost non-existent. Any shot from this position would be severely hampered by the acute angle, the presence of multiple defenders, and the goalkeeper's positioning. A shot here has a very low probability of success and a high probability of being blocked, saved, or going wide, leading to a cheap turnover.\n-   **Teammate B:** Teammate B is positioned outside the penalty box, centrally, with more space and time. A pass to B would effectively reset the attack, moving the ball away from the immediate danger zone but crucially retaining possession. From B's position, he could look to switch play, make a cross, or initiate another attacking move without the immediate pressure the player on the ball faces. While it's a backward pass, it prevents a likely loss of possession from a low-percentage shot.\n\nConsidering the objective to \"score soon without giving the ball away cheaply\":\n-   A **SHOOT** attempt from the gold star's current position is highly likely to result in a cheap turnover (blocked or saved) due to the severe angle and dense defensive presence. The chance of scoring \"soon\" from such a shot is very low.\n-   A **PASS to B** ensures possession is maintained. While it moves the ball away from the goal in the immediate instance, it allows the team to regroup and build a more promising attack from a less constrained position. This option significantly reduces the risk of a cheap turnover and keeps the possibility of scoring \"soon\" alive through continued possession and build-up.\n\nTherefore, passing to B is the more pragmatic and effective choice to maintain possession and create a better opportunity later, rather than forcing a low-percentage shot.\n\nANSWER: B"
+}

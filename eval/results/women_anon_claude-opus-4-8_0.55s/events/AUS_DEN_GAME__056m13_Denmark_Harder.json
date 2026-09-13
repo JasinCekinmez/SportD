@@ -1,0 +1,51 @@
+{
+  "uid": "AUS_DEN_GAME__056m13_Denmark_Harder",
+  "game": "AUS_DEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "56:13",
+  "answer": "A",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0866,
+  "V_optimal": 0.1095,
+  "V_chance": 0.0861,
+  "pct_of_optimal": 0.791,
+  "skill": 0.02,
+  "regret": 0.0229,
+  "human_regret": 0.066,
+  "beat_player": true,
+  "margin": 0.0046,
+  "sd": 0.0289,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_DEN_GAME__056m13_Denmark_Harder/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__056m13_Denmark_Harder/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__056m13_Denmark_Harder/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__056m13_Denmark_Harder/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__056m13_Denmark_Harder/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__056m13_Denmark_Harder/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__056m13_Denmark_Harder/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__056m13_Denmark_Harder/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__056m13_Denmark_Harder_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__056m13_Denmark_Harder_anon_map.png"
+  },
+  "options": {
+    "C": 0.1095,
+    "B": 0.1049,
+    "A": 0.0866,
+    "SHOOT": 0.0435
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, red team on the field/blue on map) is breaking into the box on a fast counter-attack. Let me read the situation carefully.\n\nLooking at the final frame and the run-up: the on-ball player has driven into the penalty area on the left channel. She is being pressured by a yellow defender close behind her, and the goalkeeper is off her line at the far post area. Teammates (red shirts, numbers 9 and 19) are arriving centrally.\n\nOn the map:\n- The star player is at roughly x=21, y=39, deep in the attacking third close to goal.\n- Teammate B is at x=17, y=47 and C at x=16, y=52 — both are ahead and to the near side, well positioned but they are surrounded/level with red defenders G, H.\n- Teammate A is at x=15, y=21 — arriving at the far post, in space and central, no defender tight to her.\n- The keeper (D) is out at x=3, y=35.\n\nThe angle for a shot from the star's position is tight and there's a defender right on her shoulder. The keeper is positioned to cover the near angle.\n\nTeammate A is making the run to the back/far post area, arriving into open space (x=15, y=21) with no red defender close. A square/cutback ball across the face of goal to A gives a tap-in into a largely open net, since the keeper (D) has come toward the near side. This is the classic cutback that beats the alternatives — B and C are too congested and higher, and a shot from the tight angle is lower percentage.\n\nThe cutback to the arriving runner A is the highest-value, lowest-risk option.\n\nANSWER: A"
+}

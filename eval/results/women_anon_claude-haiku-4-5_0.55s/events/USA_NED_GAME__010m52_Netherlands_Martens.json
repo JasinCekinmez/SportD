@@ -1,0 +1,53 @@
+{
+  "uid": "USA_NED_GAME__010m52_Netherlands_Martens",
+  "game": "USA_NED_GAME",
+  "stratum": "medium_vaep",
+  "minute": "10:52",
+  "answer": "A",
+  "astar": "B",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0259,
+  "V_optimal": 0.0408,
+  "V_chance": 0.0176,
+  "pct_of_optimal": 0.635,
+  "skill": 0.359,
+  "regret": 0.0149,
+  "human_regret": 0.0149,
+  "beat_player": false,
+  "margin": 0.0149,
+  "sd": 0.0117,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__010m52_Netherlands_Martens/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__010m52_Netherlands_Martens/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__010m52_Netherlands_Martens/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__010m52_Netherlands_Martens/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__010m52_Netherlands_Martens/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__010m52_Netherlands_Martens/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__010m52_Netherlands_Martens/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__010m52_Netherlands_Martens/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__010m52_Netherlands_Martens_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__010m52_Netherlands_Martens_anon_map.png"
+  },
+  "options": {
+    "E": 0.0092,
+    "D": 0.0049,
+    "C": 0.0127,
+    "B": 0.0408,
+    "A": 0.0259,
+    "SHOOT": 0.0119
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Defensive Shape & Positioning\n\nLooking at the player map:\n- The on-ball player (gold star) is positioned around x=45, y=45\n- Attacking left toward goal at x=0\n- Defenders are relatively compact around the ball area\n\n## Free Players Assessment\n\n**Player A (x≈18, y≈40):** Positioned deeper/wider on the left flank. Appears available but would require a backwards or square pass - not advancing toward goal quickly.\n\n**Player B (x≈35, y≈35):** In a central deeper position. Available but not in an immediately threatening position.\n\n**Player C (x≈30, y≈20):** Far from the ball, deeper in midfield. Not in an advanced attacking position.\n\n**Player D (x≈50, y≈35):** Positioned to the right, away from goal direction. Not advancing the attack.\n\n**Player E (x≈40, y≈35):** Central, available, but similar to B - deeper than ideal for a penetrating pass.\n\n## Shot Assessment\n\nFrom x≈45, y≈45, this is **outside the penalty area** (which starts around x≈17). The shooting angle is reasonable but the distance is significant (roughly 28+ meters from goal), and with defenders in the vicinity, a shot here has low conversion probability.\n\n## The Critical Issue\n\nThe most troubling aspect is that **there are no teammates in truly dangerous advanced positions** near the goal. The defensive structure is compact, and most blue players are either:\n- Too deep (C, A)\n- Too wide/away from the attacking corridor (D)\n- Moderately available but not penetrating (B, E)\n\n## Decision\n\nGiven the lack of clear, dangerous passing lanes, this is a situation where **patience and possession retention** matter. **Player B** offers the best option as a central midfielder who can receive and potentially open further passing opportunities, or **Player E** in a similar role. \n\nHowever, examining the run-up frames, **Player A** appears to be making an advanced run down the left flank in the sequence, and reaching him with a through ball could create danger.\n\nActually, looking more carefully at positioning: **Player B** at x≈35 is the most centrally available player who could receive and distribute, or **Player A** if the through ball is on.\n\nThe best choice is **PASS to A** - to use the width and create attacking momentum down the left flank where there appears to be space developing.\n\nANSWER: A"
+}

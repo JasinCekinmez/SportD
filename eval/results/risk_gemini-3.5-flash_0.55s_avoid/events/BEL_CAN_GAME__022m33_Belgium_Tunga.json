@@ -1,0 +1,43 @@
+{
+  "uid": "BEL_CAN_GAME__022m33_Belgium_Tunga",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "22:33",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0958,
+  "V_optimal": 0.1393,
+  "V_chance": 0.0608,
+  "pct_of_optimal": 0.688,
+  "skill": 0.446,
+  "regret": 0.0435,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0435,
+  "sd": 0.0533,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_CAN_GAME__022m33_Belgium_Tunga_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__022m33_Belgium_Tunga_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__022m33_Belgium_Tunga_anon_map.png"
+  },
+  "options": {
+    "A": 0.0113,
+    "B": 0.0324,
+    "C": 0.0958,
+    "D": 0.0254,
+    "SHOOT": 0.1393
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Based on the player positioning and defensive shape at the moment the ball is played:\n\n1. **Analyzing the Player on the Ball (Tajon Buchanan - Gold Star):** Buchanan is arriving at the ball at a very tight angle, outside the width of the goalposts (at $y=26$, whereas the goal runs from $y=30.3$ to $y=37.7$). A first-time shot from this position is low-probability and heavily contested by the recovering defender.\n2. **Analyzing Teammate C (Jonathan David - Blue C):** David is positioned centrally inside the six-yard box ($y=35$, almost dead center) and has found space between the goalkeeper and the retreating central defenders. \n3. **Evaluating the Passing Lane:** The direct line of pass from Buchanan ($99, 26$) to David ($100, 35$) is completely open, as the nearest defender (K) is on Buchanan's back and the goalkeeper (L) is positioned closer to the near post. A simple square pass or tap-across to **C** presents an extremely high-probability tap-in into an open net.\n\nTherefore, the best decision to maximize the chance of scoring is to pass to teammate **C**.\n\nANSWER: C"
+}

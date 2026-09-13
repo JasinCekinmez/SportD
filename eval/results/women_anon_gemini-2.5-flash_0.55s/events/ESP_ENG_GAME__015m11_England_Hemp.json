@@ -1,0 +1,43 @@
+{
+  "uid": "ESP_ENG_GAME__015m11_England_Hemp",
+  "game": "ESP_ENG_GAME",
+  "stratum": "low_vaep",
+  "minute": "15:11",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1207,
+  "V_optimal": 0.1207,
+  "V_chance": 0.0568,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.059,
+  "sd": 0.0391,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_ENG_GAME__015m11_England_Hemp_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_ENG_GAME__015m11_England_Hemp_masked.png",
+    "player_map": "eval/prepped_women/ESP_ENG_GAME__015m11_England_Hemp_anon_map.png"
+  },
+  "options": {
+    "D": 0.0275,
+    "C": 0.0617,
+    "B": 0.0388,
+    "A": 0.0355,
+    "SHOOT": 0.1207
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball is in an extremely advanced and dangerous position, just outside the six-yard box.\n\nLet's analyze the options:\n\n1.  **PASS to A:** Teammate A is very wide on the left wing, well outside the penalty area. A pass to A would be safe but would move the ball significantly away from the goal, losing the immediate scoring threat and allowing the defense to regroup. This doesn't help the team \"score soon.\"\n\n2.  **PASS to B:** Teammate B is deeper and to the left of the ball-handler. Opponent H (red 31) is very close to both the ball-handler and B, making a pass to B risky and likely to be intercepted or blocked. Furthermore, it's a backward pass from a prime attacking position.\n\n3.  **PASS to C:** Teammate C (blue 18) is in a central, highly dangerous position, even closer to goal than the ball-handler. However, C is extremely tightly marked by opponents G (red 10) and J (red 11), who are practically on top of C. Attempting a pass to C would be very high risk, almost certainly resulting in an interception and giving the ball away cheaply.\n\n4.  **PASS to D:** Teammate D (blue 2) is in the penalty area but further from goal than C and the ball-handler. D is marked by opponent L (red 22). Similar to C, a pass to D is highly risky and unlikely to create a clear scoring opportunity.\n\n5.  **SHOOT:** The player on the ball is just a few yards from goal. While opponent H (red 31) is directly in front, and K (red 17) is also closing in, the proximity to the goal means a shot is the most direct way to score. All passing options to advanced teammates (C, D) are severely constrained by tight marking, making them high-risk with low reward. Passing to deeper or wider teammates (A, B) would dissipate the immediate scoring threat. Given the critical position, even a difficult shot has a better chance of leading to a goal (either directly, via a deflection, or a rebound) than trying to thread a pass through multiple defenders to a marked teammate. The other options involve a higher probability of giving the ball away cheaply or abandoning a prime attacking opportunity.\n\nTherefore, despite the immediate pressure, a shot is the best option to try and \"score soon\" without \"giving the ball away cheaply\" through a highly improbable pass.\n\nANSWER: SHOOT"
+}

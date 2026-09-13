@@ -1,0 +1,51 @@
+{
+  "uid": "KOR_GHA_GAME__051m52_SouthKorea_Kwon",
+  "game": "KOR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "51:52",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0076,
+  "V_optimal": 0.0309,
+  "V_chance": 0.0152,
+  "pct_of_optimal": 0.246,
+  "skill": -0.481,
+  "regret": 0.0233,
+  "human_regret": 0.0233,
+  "beat_player": false,
+  "margin": 0.0233,
+  "sd": 0.0102,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/KOR_GHA_GAME/medium_vaep/labeled_image/051m52_SouthKorea_Kwon.png",
+    "player_map": "annotation_videos/KOR_GHA_GAME/medium_vaep/labeled_image/051m52_SouthKorea_Kwon.png"
+  },
+  "options": {
+    "A": 0.007,
+    "B": 0.0076,
+    "SHOOT": 0.0309
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (marked with the gold dot) is in a relatively advanced position, close to the penalty area, but is surrounded by defenders. The immediate defensive pressure is from players D and E, who are in close proximity and appear to be marking him or the space he is trying to exploit.\n\nLooking at the options:\n- Passing to A: Player A is positioned far away, near the halfway line. A pass to A would be extremely long and risky, likely giving the defense ample time to recover and intercept or counterattack. It would not create an immediate scoring opportunity.\n- Passing to B: Player B is positioned directly in front of the player on the ball, slightly to the left. This is a very short, quick pass. It would likely be a first-time pass into the feet of B, who is in a good position to receive and either shoot or continue the attack. B is not immediately marked by a defender in a way that would make the pass impossible. This is a safe, high-percentage option that maintains possession and moves the ball into a more dangerous area.\n- Shooting: A shot from this position, while the player is under pressure, would be very difficult to execute cleanly. The goalkeeper is in position, and the angle appears to be tight. The defenders are closing in, making it a high-risk, low-reward option. A shot at this moment would likely be blocked or saved.\n\nThe best option is to pass to B. This is a short, safe pass that gets the ball to a teammate in a better position to attack. It avoids the high risk of a shot and the long, dangerous pass to A. It also keeps the team's momentum going and maintains control of the game.\n\nANSWER: B"
+}

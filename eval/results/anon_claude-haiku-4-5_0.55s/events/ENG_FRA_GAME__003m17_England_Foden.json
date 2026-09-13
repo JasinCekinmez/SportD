@@ -1,0 +1,53 @@
+{
+  "uid": "ENG_FRA_GAME__003m17_England_Foden",
+  "game": "ENG_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "3:17",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1,
+  "V_optimal": 0.1,
+  "V_chance": 0.0336,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0316,
+  "sd": 0.046,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__003m17_England_Foden/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_FRA_GAME__003m17_England_Foden_masked.png",
+    "player_map": "eval/prepped/ENG_FRA_GAME__003m17_England_Foden_anon_map.png"
+  },
+  "options": {
+    "A": -0.0,
+    "B": -0.0001,
+    "C": -0.0001,
+    "D": 0.0684,
+    "SHOOT": 0.1
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation systematically.\n\n**Reading the Defense and Space:**\n\nLooking at the player map:\n- The on-ball player (gold star) is at approximately x=90, y=33\n- The goal line is at x=105\n- There are several red defenders (O) clustered in and around the penalty box\n- Key defenders: I (near the ball), L (slightly deeper), K and D positions suggest they're marking the central area, M is high and wide\n\n**Analyzing Each Passing Option:**\n\n- **A (x≈82, y≈30)**: Positioned to the left of the ball carrier, deeper. Not in an advanced position to create immediate danger. Would be a backwards/sideways pass.\n\n- **B (x≈72, y≈19)**: Central midfielder, well behind the action. Too far from goal to be threatening.\n\n- **C (x≈80, y≈8)**: Deep and wide on the right flank. Very far from goal, not in a position to create immediate scoring opportunity.\n\n- **D (x≈95, y≈18)**: Right-back or defender, lower on the pitch. Not an attacking option.\n\n**The Shot Option:**\n\nThe ball carrier is at approximately x=90, y=33 - roughly 15 meters from goal (x=105). This is outside the penalty box but in a reasonable shooting position. However, there are multiple defenders (I, L, K) between the ball and goal, creating obstruction.\n\n**Key Observation from the Frame Sequence:**\n\nThe run-up frames show the blue team has built momentum moving right. The ball carrier has space to their right and slightly forward. Defender I is tight but not blocking a direct shot lane entirely.\n\n**Assessment:**\n\nFrom this position:\n- Passing backwards to A, B, or C doesn't advance the attack or create clear shooting chances\n- D is a defender, not a passing option for attack\n- The shot is at reasonable range but congested by defenders\n\nHowever, looking more carefully at the positioning: **D appears to be making a forward run into space** (at x≈95, y≈18, closer to the goal line than others). A cutback or low pass to D could create a clear shooting opportunity, but D is quite deep.\n\nThe most direct and dangerous option is **SHOOT** - the ball carrier has a clear sight line with multiple defenders in front creating a scramble situation, and a shot from this distance (15m) with traffic could deflect in or create a rebound.\n\nActually, reconsidering: **D (x≈95, y≈18)** appears to be in a dangerous attacking position having pushed forward into the box. A pass to D would give him a cleaner chance.\n\nBut the clearest option given congestion is to test the goalkeeper.\n\n**ANSWER: SHOOT**"
+}

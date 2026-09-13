@@ -1,0 +1,43 @@
+{
+  "uid": "MAR_COL_GAME__083m48_Morocco_Chebbak",
+  "game": "MAR_COL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "83:48",
+  "answer": "A",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0142,
+  "V_optimal": 0.0599,
+  "V_chance": 0.0442,
+  "pct_of_optimal": 0.237,
+  "skill": -1.907,
+  "regret": 0.0457,
+  "human_regret": 0.016,
+  "beat_player": false,
+  "margin": 0.0063,
+  "sd": 0.0145,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/MAR_COL_GAME__083m48_Morocco_Chebbak_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__083m48_Morocco_Chebbak_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__083m48_Morocco_Chebbak_anon_map.png"
+  },
+  "options": {
+    "A": 0.0142,
+    "B": 0.0493,
+    "C": 0.0599,
+    "D": 0.0536,
+    "SHOOT": 0.0439
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central attacking position just outside the penalty area. However, the path to goal is heavily congested by multiple red defenders (F, G, H) who are positioned directly in front, forming a solid defensive block. A shot from this position would be low percentage and likely blocked.\n\nLet's analyze the passing options:\n*   **PASS to B:** Teammate B is positioned deeper and slightly to the left, which would mean passing the ball backward or sideways, moving away from the goal. This does not help to \"score soon.\"\n*   **PASS to C:** Teammate C is just inside the box, but is very tightly marked by opponent H, and the passing lane is also challenged by G. A pass here carries a high risk of interception or immediate loss of possession upon receipt.\n*   **PASS to D:** Teammate D is also inside the box, marked by opponent J. Furthermore, opponent G is directly in the passing lane to D, making this pass very difficult and risky.\n*   **PASS to A:** Teammate A is positioned high and wide on the left wing. While this is a longer pass, A is the only teammate with a significant amount of space. If the pass is successfully delivered to A, A would have time and space to control the ball, drive towards the box, or deliver a cross into the penalty area where teammates C and D (and potentially others arriving) could attack. This option avoids the defensive congestion in the center and moves the ball to an open player in an attacking position, increasing the probability of creating a scoring opportunity without giving the ball away cheaply.\n\nGiven the congested central area and the tight marking on C and D, a shot is not advisable. Passing back to B is safe but non-threatening. Therefore, the best option is to exploit the space created on the wing.\n\nANSWER: A"
+}

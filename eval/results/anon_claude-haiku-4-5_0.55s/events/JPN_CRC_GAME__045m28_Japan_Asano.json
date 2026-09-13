@@ -1,0 +1,53 @@
+{
+  "uid": "JPN_CRC_GAME__045m28_Japan_Asano",
+  "game": "JPN_CRC_GAME",
+  "stratum": "medium_vaep",
+  "minute": "45:28",
+  "answer": "D",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 6,
+  "V_model": 0.1092,
+  "V_optimal": 0.1092,
+  "V_chance": 0.0629,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0197,
+  "beat_player": true,
+  "margin": 0.0197,
+  "sd": 0.0297,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/JPN_CRC_GAME__045m28_Japan_Asano_masked.png",
+    "player_map": "eval/prepped/JPN_CRC_GAME__045m28_Japan_Asano_anon_map.png"
+  },
+  "options": {
+    "A": 0.0225,
+    "B": 0.0675,
+    "C": 0.0577,
+    "D": 0.1092,
+    "E": 0.0307,
+    "SHOOT": 0.0895
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation systematically.\n\n**Reading the Defense and Space:**\n\nLooking at the player map, the on-ball player (B, marked with gold star) is positioned around x=80, y=22 in the attacking third. The opponent's goal is at x=105.\n\n**Analyzing Positioning:**\n\n- **Player C**: Located at approximately x=100, y=50 - very high and wide, likely offside or out of immediate play\n- **Player D**: At approximately x=90, y=28 - relatively close, near the box\n- **Player E**: At approximately x=15, y=54 - far back, not in attacking position\n- **Player A**: At approximately x=15, y=41 - far back, not in attacking position\n\n**Defensive Shape:**\n\nThe red opponents (O) are clustered around the box:\n- Multiple defenders (J, K, L, M, N, O) form a defensive line at roughly x=90-100\n- Goalkeeper appears to be in position\n- The space immediately around B is relatively congested\n\n**Key Observations from the Run-up:**\n\nThe sequence shows B receiving the ball in a fairly advanced position. The movement suggests teammates are still adjusting positions - some are making runs into the box area.\n\n**Option Analysis:**\n\n1. **SHOOT**: B is at roughly x=80, y=22 - about 25 meters from goal at an angle. The shot would be from a difficult angle, with multiple defenders in the line of sight and goalkeeper set.\n\n2. **PASS to D**: D is at x=90, y=28, closer to goal and in a more advanced position. This appears to be a simple pass into a player in better shooting position.\n\n3. **Other passes** (A, E, C): These are either too far back or too wide to be immediately dangerous.\n\n**Decision:**\n\nPass to **D**. Player D is positioned closer to goal (approximately 15 meters out), in a better shooting position, and appears to have space to either shoot or create further. This is a higher-percentage play than shooting from B's current position, which is at a poor angle with congested space ahead.\n\nANSWER: D"
+}

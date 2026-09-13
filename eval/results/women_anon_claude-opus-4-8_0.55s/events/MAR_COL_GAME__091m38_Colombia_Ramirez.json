@@ -1,0 +1,52 @@
+{
+  "uid": "MAR_COL_GAME__091m38_Colombia_Ramírez",
+  "game": "MAR_COL_GAME",
+  "stratum": "high_vaep",
+  "minute": "91:38",
+  "answer": "C",
+  "astar": "C",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0997,
+  "V_optimal": 0.0997,
+  "V_chance": 0.04,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0409,
+  "beat_player": true,
+  "margin": 0.0583,
+  "sd": 0.0311,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/MAR_COL_GAME__091m38_Colombia_Ramirez/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__091m38_Colombia_Ramirez/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__091m38_Colombia_Ramirez/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__091m38_Colombia_Ramirez/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__091m38_Colombia_Ramirez/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__091m38_Colombia_Ramirez/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__091m38_Colombia_Ramirez/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__091m38_Colombia_Ramirez/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__091m38_Colombia_Ramirez_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__091m38_Colombia_Ramírez_anon_map.png"
+  },
+  "options": {
+    "D": 0.0057,
+    "C": 0.0997,
+    "B": 0.0405,
+    "A": 0.0414,
+    "SHOOT": 0.0125
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation for the on-ball player (gold star).\n\n**Reading the situation:**\n\nThe on-ball player (gold star) is near the right sideline in the attacking third, attacking right-to-left toward the goal at x=0. He's surrounded by opponents H, I, and F is nearby - this is a congested area near the touchline.\n\n**Assessing the defence:**\n- The opponents F, H, I are clustered tightly around the ball carrier and teammate B (near x=17, y=55) - this pocket is heavily marked.\n- E and G are opponents positioned centrally, guarding the box entrance (around x=17-19, y=40-46).\n- A (blue) is deep near the penalty area edge (x=17, y=36) but has opponent G right in front of him.\n- C (blue) is at x=25, y=44 - in central space, appears relatively open with only E nearby.\n- J (opponent) sits at x=30, y=36, marking the passing lane somewhat.\n\n**Evaluating options:**\n- **B**: Very close but completely surrounded by F, H, I. Passing here invites an immediate turnover in a dangerous area. Too risky.\n- **A**: Deep and marked by G; a pass there is backward and pressured.\n- **C**: Positioned centrally in more open space, able to receive facing goal and drive an attack. E is the only nearby opponent, and C has room to turn.\n- **D**: Not clearly visible/available.\n- **SHOOT**: The player is out wide near the touchline, roughly 20+ meters out at a very tight angle with defenders between him and goal. Not a viable shot.\n\n**Decision:**\nA shot is off — bad angle, defenders blocking, too far wide. B is a trap surrounded by three reds. The best option is C, who occupies central space, can receive facing the goal, and keeps possession while advancing the attack into a more dangerous central area.\n\nANSWER: C"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_MAR_GAME__074m43_Morocco_Ounahi",
+  "game": "BEL_MAR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "74:43",
+  "answer": "B",
+  "astar": "A",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0305,
+  "V_optimal": 0.0357,
+  "V_chance": 0.0201,
+  "pct_of_optimal": 0.854,
+  "skill": 0.667,
+  "regret": 0.0052,
+  "human_regret": 0.0051,
+  "beat_player": false,
+  "margin": 0.0051,
+  "sd": 0.0125,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__074m43_Morocco_Ounahi_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__074m43_Morocco_Ounahi_anon_map.png"
+  },
+  "options": {
+    "C": 0.0077,
+    "B": 0.0305,
+    "A": 0.0357,
+    "SHOOT": 0.0065
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this counterattack situation carefully.\n\n**Reading the situation:**\nThe star player (#7, Ziyech-like position) is on the ball around x=35, y=53, attacking right-to-left toward goal (x=0). This is a fast counterattack, as shown in the run-up frames — the team broke away with numbers.\n\n**The defensive shape:**\n- Red opponents (O) are numerous and recovering: J, G, M are close behind/around the ball carrier, F and I are ahead, E is central, D is deep near the goal, H is central-low.\n- The defense is scrambling back but still has bodies between the ball and goal.\n\n**My teammates:**\n- **A** — positioned at x=24, y=43, fairly advanced and central, but surrounded by red defenders (E right next to him, D behind, F nearby). Tightly marked.\n- **B** — positioned at x=24, y=28, on the left/lower channel, more advanced toward goal (x=24). H is near him but B has some separation and is in a wide-open lane on the left side.\n- **C** — up high at x=33, y=68, wide on the far touchline, not really goal-threatening and covered by J.\n\n**Analysis:**\nA shot from x=35 (roughly 35m out) with multiple defenders in the lane is low-percentage — not the best option.\n\nC is too wide and high, non-threatening.\n\nA is central and advanced but crowded by defenders — a pass there risks being intercepted or immediately closed down.\n\n**B** is the key. B sits in the left channel, further forward (closer to goal), with space ahead of him toward the box. The lane to B looks open (H is the nearest but B has a step). Playing B in on the left releases a runner into a dangerous attacking position, continuing the counterattack momentum while the defense is still recovering and disorganized.\n\nSliding it to B keeps the attack flowing into space rather than into traffic.\n\nANSWER: B"
+}

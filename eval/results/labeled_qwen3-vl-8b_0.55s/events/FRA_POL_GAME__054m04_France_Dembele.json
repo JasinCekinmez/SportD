@@ -1,0 +1,53 @@
+{
+  "uid": "FRA_POL_GAME__054m04_France_Dembélé",
+  "game": "FRA_POL_GAME",
+  "stratum": "low_vaep",
+  "minute": "54:04",
+  "answer": "B",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0167,
+  "V_optimal": 0.1303,
+  "V_chance": 0.0129,
+  "pct_of_optimal": 0.128,
+  "skill": 0.032,
+  "regret": 0.1136,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.108,
+  "sd": 0.0474,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "annotation_videos/FRA_POL_GAME/low_vaep/labeled_image/054m04_France_Dembélé.png",
+    "player_map": "annotation_videos/FRA_POL_GAME/low_vaep/labeled_image/054m04_France_Dembélé.png"
+  },
+  "options": {
+    "A": 0.0093,
+    "B": 0.0167,
+    "C": 0.0224,
+    "SHOOT": 0.0034
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (marked with the gold dot) is in a central midfield position, surrounded by a compact French defensive line. The immediate challenge is that the Polish defense is well-organized, with players positioned to cut off passing lanes and cover potential outlets.\n\nLooking at the labeled frame, the key options are:\n- **Pass to A**: A is positioned centrally but is being closely marked by a Polish defender. He is not in a clear channel or space to receive a through ball or a simple pass.\n- **Pass to B**: B is running diagonally towards the right flank, creating space behind the Polish defense. He is not immediately under pressure and is moving into an area where a pass could exploit the defensive line. He is the most advanced and open teammate.\n- **Pass to C**: C is positioned near the center circle but is being shadowed by a Polish player. He is not a clear option for a direct pass.\n\nThe obvious alternative is to **SHOOT**. However, the shot from this position is highly unlikely to beat the goalkeeper, as the goal is well-covered by defenders, and the angle is not ideal. The shot would be a long-range attempt with minimal chance of success.\n\nThe best option is to **PASS to B**. B is the most advanced and open teammate, running into space behind the Polish defensive line. A pass to B would allow the French team to maintain possession, move the ball into a more dangerous area, and create a better scoring opportunity. This is a calculated risk that maximizes the chance of a successful attack without giving the ball away cheaply.\n\nANSWER: B"
+}

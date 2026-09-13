@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting",
+  "game": "SUI_CMR_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:49",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0267,
+  "V_optimal": 0.0678,
+  "V_chance": 0.0341,
+  "pct_of_optimal": 0.394,
+  "skill": -0.219,
+  "regret": 0.0411,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0243,
+  "sd": 0.0207,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting_anon_map.png"
+  },
+  "options": {
+    "E": 0.0148,
+    "D": 0.0368,
+    "C": 0.0267,
+    "B": 0.0149,
+    "A": 0.0435,
+    "SHOOT": 0.0678
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is in the box, roughly 12-15m out at a tight angle, but there are three red defenders (I, J, L) plus the keeper immediately around him. Let me read the situation.\n\nLooking at the final frame: the ball carrier is on the right side of the six-yard/penalty area with the keeper (blue) at the near post. There's heavy red traffic centrally.\n\nLet me evaluate options:\n- **SHOOT**: Angle is tight and there are two defenders (I, J) between the star and goal, plus the keeper positioned. Low-percentage, likely blocked.\n- **A**: Deep near the goal line/six-yard box on the far side (x~7, y~30). This is a cutback into the penalty spot area, but A is heavily surrounded by red (F, G, H all cluster around A). Crowded.\n- **B**: Up high near the byline (x~12, y~58), away from goal, covered somewhat but has space. Not a scoring position.\n- **C**: Just behind the star (x~20, y~43), open, but facing away from immediate goal threat.\n- **D** and **E**: Trailing runners further out, safe but not immediately dangerous.\n\nThe key read: A is in a prime central position near the goal but is swarmed by three red defenders. C is genuinely free just behind, in space, and could set up a cleaner shot from a better angle, but it's a lateral/backward ball.\n\nGiven the crowding and tight angle, a low cutback/pass toward the penalty spot is the classic dangerous choice — but A is marked by F, G, H. C is the only teammate with real space and a forward-facing shooting/creating opportunity from a better central angle.\n\nA cutback to C, arriving into space centrally around the penalty spot area with a better angle, beats a blocked shot and beats the swarmed A.\n\nANSWER: C"
+}

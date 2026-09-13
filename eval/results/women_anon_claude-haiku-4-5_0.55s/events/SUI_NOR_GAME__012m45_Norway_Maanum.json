@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_NOR_GAME__012m45_Norway_Maanum",
+  "game": "SUI_NOR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "12:45",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0287,
+  "V_optimal": 0.0552,
+  "V_chance": 0.0311,
+  "pct_of_optimal": 0.52,
+  "skill": -0.1,
+  "regret": 0.0265,
+  "human_regret": 0.0262,
+  "beat_player": false,
+  "margin": 0.0262,
+  "sd": 0.0115,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__012m45_Norway_Maanum/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_NOR_GAME__012m45_Norway_Maanum_masked.png",
+    "player_map": "eval/prepped_women/SUI_NOR_GAME__012m45_Norway_Maanum_anon_map.png"
+  },
+  "options": {
+    "D": 0.0203,
+    "C": 0.0287,
+    "B": 0.029,
+    "A": 0.0224,
+    "SHOOT": 0.0552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Situation:**\n\nFrom the player map, the blue team (Team T, attacking right to left) has the ball with the gold star player positioned around x=5-10, y=50. Let me identify the options:\n\n- **A**: Far left wing, around x=5, y=50 - very close to the ball carrier, appears to be the player who just passed or is nearby\n- **B**: Central-left area, around x=10, y=42 - in midfield\n- **C**: Left side, around x=15, y=57 - advanced position on the wing\n- **D**: Right side, around x=35, y=31 - deep and far from play\n- **E**: Left side, around x=5, y=42 - nearby\n\nThe opponent (red team) has dense coverage on the left side where the ball is, with defenders clustered around the ball carrier's area.\n\n**Analyzing Each Option:**\n\n1. **SHOOT**: The ball carrier is at around x=5-10, which is roughly 50-55 meters from goal (attacking left). This is far too distant for a realistic shooting opportunity. The angle is also poor from the wing. This wastes possession.\n\n2. **PASS to D**: D is deep and isolated on the right wing at x=35. This would be a long, difficult pass across the field back to where they came from—losing attacking momentum and going backwards.\n\n3. **PASS to B**: B is in central midfield at roughly x=10, y=42. However, looking at the run-up frames, there appear to be defenders between the ball and B. This pass risks interception.\n\n4. **PASS to E**: E is very close at x=5, y=42. However, E appears to be in a congested area with defender coverage. Limited space.\n\n5. **PASS to C**: C is advanced up the left wing at x=15, y=57—ahead of the ball carrier and in a more open area. C is in a higher, more attacking position and appears less pressured than other options. This progresses the ball forward into space where C can receive it on the wing and make a dangerous crossing or cutting move.\n\n**Decision:**\n\nC is the best option. C is positioned ahead (further toward goal), is relatively free of immediate pressure compared to the congested central area, and offers a forward pass that maintains attacking momentum down the left wing where there is more space.\n\nANSWER: C"
+}

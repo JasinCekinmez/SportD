@@ -1,0 +1,53 @@
+{
+  "uid": "FRA_POL_GAME__054m04_France_Dembélé",
+  "game": "FRA_POL_GAME",
+  "stratum": "low_vaep",
+  "minute": "54:04",
+  "answer": "B",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0167,
+  "V_optimal": 0.1303,
+  "V_chance": 0.0129,
+  "pct_of_optimal": 0.128,
+  "skill": 0.032,
+  "regret": 0.1136,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.108,
+  "sd": 0.0474,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__054m04_France_Dembele/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/FRA_POL_GAME__054m04_France_Dembele_masked.png",
+    "player_map": "eval/prepped/FRA_POL_GAME__054m04_France_Dembélé_anon_map.png"
+  },
+  "options": {
+    "A": 0.0093,
+    "B": 0.0167,
+    "C": 0.0224,
+    "SHOOT": 0.0034
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Situation:**\n\nFrom the player map, the on-ball player (gold star) is at approximately x=68, y=2 - very deep and central, near the opponent's goal line but in a dangerous position (likely just received the ball or is about to shoot).\n\n**Analyzing the Available Options:**\n\n**Teammate Positions:**\n- **A** (x≈60, y≈33): Central midfield area, reasonably advanced\n- **B** (x≈55, y≈45): Far advanced on the left wing, highest up the pitch\n- **C** (x≈75, y≈10): Right side, deep but closer to goal line\n- **H** (x≈70, y≈32): Advanced, relatively close to the ball carrier\n\n**Opponent (Red) Positions:**\nThe opponents are scattered:\n- **D** (x≈70, y≈38): Central, ahead of A\n- **J** (x≈75, y≈24): Right-central area\n- **G** (x≈75, y≈14): Deep right\n- **F, E, I** (x≈60-75, y≈6-10): Clustered near the goal line on the right\n\n**Key Analysis:**\n\n1. **Shooting Option:** The ball is at x=68, y=2 - extremely close to goal but appears to be in a congested area with defenders (G, F, E, I) clustered nearby. A direct shot from this deep angle and crowded space is low-probability.\n\n2. **Pass to A:** A is in midfield (x=60, y=33) but **D is marking him closely** at y=38. This pass would likely be intercepted or A would be immediately pressured with limited space to create danger.\n\n3. **Pass to B:** B is at x=55, y=45 - the most advanced teammate, on the left wing. This is deep territory but B has space and could create a crossing opportunity or dangerous play from the wing. However, the ball would need to travel backward (from x=68 to x=55), losing attacking momentum.\n\n4. **Pass to C:** C is at x=75, y=10 - very close to the ball carrier, right side, deep but near the goal line. However, C is in a congested area with defenders F, G, I nearby. Limited space to operate.\n\n**The Deciding Factor:**\n\nLooking at the run-up frames, the team has built attacking momentum down the right side. **B on the left wing at y=45 is the highest positioned teammate with genuine space and opportunity to receive the ball in a threatening area.** While it appears counterintuitive (passing backward), B can receive, turn, and create immediate danger from an advanced wing position with clear space around him (no immediate defenders marked on him).\n\nThe shot is too congested, passes to A and C put the ball into crowded areas where defenders are nearby.\n\n**ANSWER: B**"
+}

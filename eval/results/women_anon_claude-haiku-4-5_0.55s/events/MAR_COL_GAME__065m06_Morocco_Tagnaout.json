@@ -1,0 +1,53 @@
+{
+  "uid": "MAR_COL_GAME__065m06_Morocco_Tagnaout",
+  "game": "MAR_COL_GAME",
+  "stratum": "low_vaep",
+  "minute": "65:06",
+  "answer": "E",
+  "astar": "E",
+  "human": "E",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 6,
+  "V_model": 0.0568,
+  "V_optimal": 0.0568,
+  "V_chance": 0.0258,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0094,
+  "sd": 0.0174,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/MAR_COL_GAME__065m06_Morocco_Tagnaout/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__065m06_Morocco_Tagnaout/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__065m06_Morocco_Tagnaout/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__065m06_Morocco_Tagnaout/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__065m06_Morocco_Tagnaout/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__065m06_Morocco_Tagnaout/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__065m06_Morocco_Tagnaout/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__065m06_Morocco_Tagnaout/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__065m06_Morocco_Tagnaout_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__065m06_Morocco_Tagnaout_anon_map.png"
+  },
+  "options": {
+    "A": 0.0118,
+    "B": 0.0213,
+    "C": 0.0393,
+    "D": 0.0294,
+    "E": 0.0474,
+    "SHOOT": 0.0055
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Defense and Space:**\n\nLooking at the player map:\n- The on-ball player (I) is positioned just outside the center circle, roughly at x=60, y=44\n- The attacking direction is left to right (toward x=105)\n- The opponent's goalkeeper (F) is positioned deep at x=52, y=30\n\n**Analyzing Available Passing Options:**\n\n- **A** (x=55, y=35): Deeper and slightly left - moving backwards, not ideal for quick attack\n- **B** (x=65, y=62): Far forward and high up the pitch, appears isolated and likely offside given the attacking positioning\n- **C** (x=70, y=20): Dropped deep, on the wing, but far from goal and would require multiple passes\n- **D** (x=75, y=48): In a promising forward position, relatively central\n- **E** (x=80, y=40): Advanced and to the right, in good attacking space\n\n**Defensive Shape Assessment:**\n\nThe opponents (red circles H, G, J, K) are positioned around the center and right side:\n- **H** and **G** are in central/left positions\n- **J** and **K** are on the right side\n- The defense appears relatively scattered with gaps\n\n**Shot Analysis:**\n\nFrom position I (x=60, y=44), a shot toward goal (x=105) would be:\n- Approximately 45 meters out\n- At an angle slightly off-center\n- The goalkeeper F is positioned centrally\n- Too far for an accurate, high-probability shot from this position\n\n**Best Pass Option:**\n\n**E** is in the most threatening position:\n- Advanced to x=80 (closer to goal)\n- At y=40 (relatively central, good shooting angle)\n- Has space ahead and appears to have moved into a gap in the defense\n- Can receive and shoot immediately with a much higher probability of scoring\n\n**D** is secondary but less advanced than E.\n\nE is clearly the most dangerous option - closer to goal with time and space to create an immediate scoring opportunity.\n\nANSWER: E"
+}

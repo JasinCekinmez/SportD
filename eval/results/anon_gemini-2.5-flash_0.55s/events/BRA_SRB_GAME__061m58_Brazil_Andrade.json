@@ -1,0 +1,43 @@
+{
+  "uid": "BRA_SRB_GAME__061m58_Brazil_Andrade",
+  "game": "BRA_SRB_GAME",
+  "stratum": "low_vaep",
+  "minute": "61:58",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0341,
+  "V_optimal": 0.4569,
+  "V_chance": 0.1224,
+  "pct_of_optimal": 0.075,
+  "skill": -0.264,
+  "regret": 0.4228,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.3696,
+  "sd": 0.1921,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BRA_SRB_GAME__061m58_Brazil_Andrade_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BRA_SRB_GAME__061m58_Brazil_Andrade_masked.png",
+    "player_map": "eval/prepped/BRA_SRB_GAME__061m58_Brazil_Andrade_anon_map.png"
+  },
+  "options": {
+    "A": 0.0137,
+    "B": 0.0341,
+    "C": 0.0198,
+    "E": 0.0873,
+    "SHOOT": 0.4569
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a challenging position. He is inside the penalty box, but two defenders (I and J) are immediately closing him down, creating a dense block directly between him and the goal. Attempting a shot from here is highly likely to be blocked, wasting possession.\n\nLet's evaluate the pass options:\n\n*   **PASS to A:** Player A is far wide on the right wing, outside the penalty box. A pass to A would take the ball away from the immediate danger zone and not lead to a quick scoring opportunity.\n*   **PASS to E:** Player E is very wide on the right, almost on the goal line, and tightly marked by opponent J. The angle for a shot would be extremely tight, and getting the ball to E is difficult given J's position.\n*   **PASS to B:** Player B is positioned to the left of the gold star, further into the box, slightly behind the immediate defensive line formed by I and J. B is making a run into space, and the path for a diagonal pass from the gold star to B is open, threading between the converging defenders (I and J) and the central opponents. If B receives the ball, he will be in a much more central and less congested position, with a clearer view of the goal and a better shooting angle, or the ability to take a touch and pick his spot. Opponent G is behind B, not directly marking him. This pass effectively bypasses the immediate defensive pressure on the ball-carrier and creates a superior scoring chance.\n\nTherefore, passing to B is the best option to quickly create a scoring opportunity without losing possession cheaply.\n\nANSWER: B"
+}

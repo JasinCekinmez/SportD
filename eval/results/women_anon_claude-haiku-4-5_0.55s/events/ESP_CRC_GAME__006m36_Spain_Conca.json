@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_CRC_GAME__006m36_Spain_Conca",
+  "game": "ESP_CRC_GAME",
+  "stratum": "medium_vaep",
+  "minute": "6:36",
+  "answer": "A",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0072,
+  "V_optimal": 0.2016,
+  "V_chance": 0.1006,
+  "pct_of_optimal": 0.036,
+  "skill": -0.925,
+  "regret": 0.1944,
+  "human_regret": 0.0297,
+  "beat_player": false,
+  "margin": 0.0297,
+  "sd": 0.0727,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_CRC_GAME__006m36_Spain_Conca/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__006m36_Spain_Conca/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__006m36_Spain_Conca/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__006m36_Spain_Conca/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__006m36_Spain_Conca/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__006m36_Spain_Conca/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__006m36_Spain_Conca/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__006m36_Spain_Conca/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__006m36_Spain_Conca/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_CRC_GAME__006m36_Spain_Conca_masked.png",
+    "player_map": "eval/prepped_women/ESP_CRC_GAME__006m36_Spain_Conca_anon_map.png"
+  },
+  "options": {
+    "A": 0.0072,
+    "B": 0.0474,
+    "C": 0.2016,
+    "D": 0.075,
+    "SHOOT": 0.1718
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Run-Up:**\nThe sequence shows the on-ball player (gold star) receiving the ball in the right side of the attacking third. The team is building play methodically. I can see defensive pressure coming from multiple opponents, but there appears to be some space developing on the left side of the field.\n\n**Analyzing the Final Frame & Player Map:**\n- **On-ball player position**: Right side of the box, approximately at x=90, y=38\n- **Opponent shape**: The defense is compact around the box with players (H, I, M, N) clustered centrally and on the right\n- **Available passing options**:\n  - **A** (x≈90, y≈52): High and wide left, relatively free but far from goal\n  - **B** (x≈88, y≈45): Central, but appears to have defender H nearby - tight space\n  - **C** (x≈85, y≈38): Not clearly labeled on the run-up, position unclear\n  - **D**: Not visible on the map\n\n**Key observations**:\n1. The on-ball player has some shooting space but is at a wide angle (roughly 25-30 degrees from goal line)\n2. Defender M is very close and actively pressing\n3. Player A is in a dangerous position on the left with space around them - they appear free of immediate marking\n4. The goal is at x=105, so shooting from x=90 at this angle would be difficult\n5. A appears to be in a better attacking position for a subsequent shot or chance creation\n\n**Evaluation**:\n- **SHOOT**: Poor angle, defender M closing down, low probability of a quality shot\n- **PASS to A**: Creates a higher-quality attacking chance with more time/space for A to either shoot or create further\n- **PASS to B**: Crowded, defender H is nearby\n- **PASS to C/D**: Less clear positioning or not properly marked\n\nThe best option is to pass to **A**, who has space and time to take a more direct attempt on goal, rather than forcing a poor-angle shot here with a defender bearing down.\n\nANSWER: A"
+}

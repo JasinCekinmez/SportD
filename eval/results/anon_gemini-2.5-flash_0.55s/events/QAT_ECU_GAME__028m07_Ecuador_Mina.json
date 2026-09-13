@@ -1,0 +1,43 @@
+{
+  "uid": "QAT_ECU_GAME__028m07_Ecuador_Mina",
+  "game": "QAT_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "28:07",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0539,
+  "V_optimal": 0.0539,
+  "V_chance": 0.0291,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0179,
+  "sd": 0.0163,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/QAT_ECU_GAME__028m07_Ecuador_Mina_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__028m07_Ecuador_Mina_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__028m07_Ecuador_Mina_anon_map.png"
+  },
+  "options": {
+    "D": 0.0116,
+    "C": 0.036,
+    "B": 0.0242,
+    "A": 0.0199,
+    "SHOOT": 0.0539
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous central position, just outside the penalty box, approximately 25 meters from the goal. He has just received the ball and has a split second before the closest defenders (F and G) fully close him down.\n\nLet's analyze the options:\n\n1.  **SHOOT:**\n    *   **Pros:** The player is in a prime scoring zone. A quick, powerful shot could exploit the moment of transition after receiving the ball, catching the defenders and goalkeeper off guard. While F is directly in front, a well-placed low shot to either side of F could find the net. Even if blocked, it could lead to a corner or rebound.\n    *   **Cons:** Defenders F and G are converging, presenting a risk of the shot being blocked.\n\n2.  **PASS to A:**\n    *   **Pros:** A is inside the box and closer to goal.\n    *   **Cons:** A is tightly marked by two red defenders (E and J), making a precise pass difficult and risking immediate loss of possession or A being unable to turn or shoot effectively under pressure.\n\n3.  **PASS to B:**\n    *   **Pros:** B is inside the box.\n    *   **Cons:** B is very tightly marked by H. This pass is into a heavily congested area and highly risky.\n\n4.  **PASS to C:**\n    *   **Pros:** C is relatively free on the far left side of the penalty area.\n    *   **Cons:** This is a longer, diagonal pass across the defense. It takes the ball further away from the central, most dangerous area, and gives the defense time to shift. C would then need to create his own shooting opportunity or cross.\n\n5.  **PASS to D:**\n    *   **Pros:** D is inside the box on the right.\n    *   **Cons:** D is tightly marked by I. Similar to B, this pass is into a congested area.\n\n**Conclusion:**\nThe player on the ball is in the most threatening position. While defenders are closing, he has a narrow window to unleash a shot before they fully set their blocks. A direct shot is the most immediate way to challenge the goal. Passing to A, B, or D involves threading the needle into tightly marked areas, carrying a high risk of interception or immediate loss of possession without a clear path to goal. Passing to C moves the ball away from the central threat, delaying the attack. Given the player's central position and the momentary space, a decisive shot is the option that best helps his team score soon.\n\nANSWER: SHOOT"
+}

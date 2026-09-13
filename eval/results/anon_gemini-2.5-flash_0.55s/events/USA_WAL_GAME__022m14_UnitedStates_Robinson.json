@@ -1,0 +1,43 @@
+{
+  "uid": "USA_WAL_GAME__022m14_UnitedStates_Robinson",
+  "game": "USA_WAL_GAME",
+  "stratum": "high_vaep",
+  "minute": "22:14",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0601,
+  "V_optimal": 0.0601,
+  "V_chance": 0.0233,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0354,
+  "beat_player": true,
+  "margin": 0.0354,
+  "sd": 0.0176,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/USA_WAL_GAME__022m14_UnitedStates_Robinson_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/USA_WAL_GAME__022m14_UnitedStates_Robinson_masked.png",
+    "player_map": "eval/prepped/USA_WAL_GAME__022m14_UnitedStates_Robinson_anon_map.png"
+  },
+  "options": {
+    "A": 0.0094,
+    "B": 0.0087,
+    "C": 0.0135,
+    "D": 0.0247,
+    "SHOOT": 0.0601
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very dangerous central position, just inside the six-yard box. He is facing the goal, and while there are many red defenders between him and the net, he is in a prime shooting location.\n\nLet's evaluate the options:\n\n*   **Pass to A:** Player A is far outside the penalty area on the left. A pass there would move the ball away from a direct scoring opportunity and significantly reduce the immediate threat.\n*   **Pass to B:** Player B is to the left of the gold star, slightly behind a red defender (F). A pass to B would put him at an angle and still in a very crowded area. It doesn't appear to offer a clearer shooting lane than the gold star's current position.\n*   **Pass to C:** Player C appears to be on the ground or well behind the play, near the left post but very close to or behind the goal line. This is not a viable passing option.\n*   **Pass to D:** Player D is directly in front of the gold star, but he is completely surrounded by at least four red defenders (G, I, M, K). A pass to D would almost certainly be intercepted or result in immediate loss of possession.\n*   **SHOOT:** The gold star is in a very close and central position. While defenders are clustered, a quick, powerful shot could find a way through the legs, past a deflection, or directly into the net. Given the chaos in the box and the lack of clearly superior passing options, a shot from this proximity is the most direct path to goal. All other pass options are either too far, too risky, or to a player who is not in a better position.\n\nConsidering the immediate proximity to goal and the lack of a clearly superior passing lane to a free teammate in a better position, the best option is to take the shot.\n\nANSWER: SHOOT"
+}

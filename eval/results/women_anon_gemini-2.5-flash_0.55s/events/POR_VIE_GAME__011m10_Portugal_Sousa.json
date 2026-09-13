@@ -1,0 +1,43 @@
+{
+  "uid": "POR_VIE_GAME__011m10_Portugal_Sousa",
+  "game": "POR_VIE_GAME",
+  "stratum": "low_vaep",
+  "minute": "11:10",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1645,
+  "V_optimal": 0.1645,
+  "V_chance": 0.1057,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0387,
+  "sd": 0.0483,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/POR_VIE_GAME__011m10_Portugal_Sousa_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/POR_VIE_GAME__011m10_Portugal_Sousa_masked.png",
+    "player_map": "eval/prepped_women/POR_VIE_GAME__011m10_Portugal_Sousa_anon_map.png"
+  },
+  "options": {
+    "A": 0.0231,
+    "B": 0.1217,
+    "C": 0.0934,
+    "D": 0.1258,
+    "SHOOT": 0.1645
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very strong central position, approximately 10-12 meters from the goal. They have a good angle to shoot.\n\nLet's evaluate the passing options:\n*   **PASS to A:** Player A is on the left side of the penalty area, further from the goal than the player on the ball, and is marked by opponent E. A pass to A would require A to take another touch or shoot from a more acute angle.\n*   **PASS to B:** Player B is deep on the right wing, near the byline, and is heavily marked by opponents J and M. A pass here would take the ball away from goal and into a very tight area, making a shot or effective cross difficult.\n*   **PASS to C:** Player C is very close to the goal line on the left side, potentially offside or in a very tight angle, and is blocked by opponents G and L. This is not a viable passing option for a scoring chance.\n*   **PASS to D:** Player D is just in front of the gold star but is very tightly marked by opponent J, with K also nearby. D would receive the ball under immediate pressure and would likely have to turn to shoot, making a clean strike difficult.\n\nConsidering the shooting option:\nThe player on the ball has a direct sight of the goal. Although there are defenders in the vicinity, they have created a moment of space to get a shot off. The distance to goal and the central position make this a prime shooting opportunity. No teammate is in a significantly better position to receive the ball and score, and most passing lanes are either blocked or lead to a less advantageous position. Given the excellent shooting position, taking the shot offers the highest probability of scoring.\n\nANSWER: SHOOT"
+}

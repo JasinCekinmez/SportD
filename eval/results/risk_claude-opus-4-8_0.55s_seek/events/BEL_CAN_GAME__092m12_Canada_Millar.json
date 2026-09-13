@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_CAN_GAME__092m12_Canada_Millar",
+  "game": "BEL_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "92:12",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0141,
+  "V_optimal": 0.0478,
+  "V_chance": 0.0246,
+  "pct_of_optimal": 0.295,
+  "skill": -0.451,
+  "regret": 0.0337,
+  "human_regret": 0.0277,
+  "beat_player": false,
+  "margin": 0.0193,
+  "sd": 0.0119,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__092m12_Canada_Millar_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__092m12_Canada_Millar_anon_map.png"
+  },
+  "options": {
+    "D": 0.0141,
+    "C": 0.0126,
+    "B": 0.02,
+    "A": 0.0284,
+    "SHOOT": 0.0478
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at this moment. The gold star player is on the ball in a very tight, congested area near the left side of the box (attacking right to left, opponent goal at x=0).\n\nLet me read the situation:\n- The player on the ball is at roughly x=12, y=18, deep in the attacking third close to the byline area.\n- He's surrounded by red defenders (J, F, L directly adjacent, K, I nearby).\n- Teammate C is close at his right shoulder (x=17, y=19) but also marked by L.\n- Teammate B is at (x=12, y=27), tightly covered by K and I.\n- Teammate A is at (x=13, y=34), with red H and G right next to him — heavily marked.\n- Teammate D is the freest option, at (x=19, y=45), pulled wide with space around him, no red defender immediately adjacent.\n\nThe shooting angle from the star's position is extremely tight (near the byline, x=12, y=18) with a wall of defenders and the keeper. A shot from here is very low value.\n\nThe central options (A, B) are packed with red. C is marked.\n\nD is genuinely open, in space at the top of the box on the far side of the area. A cutback/pass out to D gives him a chance to shoot or drive at a retreating, disorganized defense. This is the classic pull-back to the arriving runner in space — the highest-value ambitious ball here because everyone else is crowded and D has time and a shooting lane into a box full of scrambling defenders.\n\nThe pass to D breaks the congestion, finds the free man with a shot on, and keeps the attack alive with real goal threat.\n\nANSWER: D"
+}

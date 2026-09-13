@@ -1,0 +1,43 @@
+{
+  "uid": "NOR_PHI_GAME__096m24_Norway_Risa",
+  "game": "NOR_PHI_GAME",
+  "stratum": "high_vaep",
+  "minute": "96:24",
+  "answer": "D",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0882,
+  "V_optimal": 0.0882,
+  "V_chance": 0.0386,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0605,
+  "beat_player": true,
+  "margin": 0.0552,
+  "sd": 0.0233,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/NOR_PHI_GAME__096m24_Norway_Risa_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/NOR_PHI_GAME__096m24_Norway_Risa_masked.png",
+    "player_map": "eval/prepped_women/NOR_PHI_GAME__096m24_Norway_Risa_anon_map.png"
+  },
+  "options": {
+    "A": 0.033,
+    "B": 0.0196,
+    "C": 0.0245,
+    "D": 0.0882,
+    "SHOOT": 0.0277
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (F) is under immediate pressure from opponent G, and H is also nearby, making a shot or a short pass through the center very difficult and prone to being blocked.\n\nLet's analyze the potential passes:\n*   **Pass to A:** Teammate A is tightly marked by opponent J. Even if A is onside (which is debatable from the map, but assuming K is the second-to-last defender, A is onside), a pass to her would be immediately contested by J, making it difficult for A to do anything productive. The passing lane is also somewhat cluttered.\n*   **Pass to B:** Teammate B is also closely marked by opponent H. A pass to B would put her under similar pressure to F, and the lane is partially blocked by H and G. This would not significantly advance the attack.\n*   **Shoot:** F is surrounded by multiple defenders (G, H, I, K). A shot from this position would have a very low probability of reaching the goal due to the number of bodies in the way.\n\nNow consider **Pass to D**:\n*   Teammate D is in a wide-right attacking position, inside the penalty area.\n*   Crucially, D is completely unmarked and has significant space around her.\n*   The passing lane from F to D is open. A diagonal pass to D would bypass several central defenders and move the ball into a dangerous area.\n*   Upon receiving the ball, D would have time and space to assess her options: she could drive towards the goal line for a cutback, attempt a shot from a wide angle, or deliver a cross into the box where other teammates might be arriving. This option creates a new, less predictable attacking threat.\n\nTherefore, the best option is to pass to D, as it relieves pressure, exploits space, and puts a teammate in a good position to create a goal-scoring opportunity.\n\nANSWER: D"
+}

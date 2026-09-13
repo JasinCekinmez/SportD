@@ -1,0 +1,42 @@
+{
+  "uid": "SEN_NED_GAME__015m26_Netherlands_Gakpo",
+  "game": "SEN_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "15:26",
+  "answer": "B",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0612,
+  "V_optimal": 0.0612,
+  "V_chance": 0.0267,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0269,
+  "sd": 0.0149,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/SEN_NED_GAME__015m26_Netherlands_Gakpo_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/SEN_NED_GAME/low_vaep/labeled_image/015m26_Netherlands_Gakpo.png",
+    "player_map": "annotation_videos/SEN_NED_GAME/low_vaep/labeled_image/015m26_Netherlands_Gakpo.png"
+  },
+  "options": {
+    "C": 0.019,
+    "B": 0.0222,
+    "A": 0.0314,
+    "SHOOT": 0.0343
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To make the most of this attack, the player on the ball should **PASS to B**. \n\nHere is the tactical breakdown:\n- **The Defence:** The Senegal defenders are heavily focused on the ball carrier (gold dot). Defender G is closing down rapidly to block any immediate shot, while defender F is covering the near post. This leaves a massive void on the right side of the penalty area.\n- **Teammate B:** He is completely unmarked on the right, well onside, and in an excellent position to receive the ball and take a clear shot at goal.\n- **Other Options:** \n  - **A** is making a central run but is surrounded by two defenders (E and H), making a pass to him highly risky.\n  - **C** is trailing the play outside the box, so passing to him would lose the momentum of this deep penetration.\n  - **SHOOT:** Attempting a shot here is likely to be blocked by the covering defender G or saved easily by goalkeeper D, who has the near post covered.\n\nPassing to B is the most open, high-probability scoring opportunity.\n\nANSWER: B"
+}

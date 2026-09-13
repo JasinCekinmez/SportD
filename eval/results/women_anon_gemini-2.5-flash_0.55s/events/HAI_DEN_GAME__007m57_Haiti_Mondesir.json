@@ -1,0 +1,43 @@
+{
+  "uid": "HAI_DEN_GAME__007m57_Haiti_Mondesir",
+  "game": "HAI_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "7:57",
+  "answer": "C",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0463,
+  "V_optimal": 0.0463,
+  "V_chance": 0.019,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0134,
+  "sd": 0.0134,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/HAI_DEN_GAME__007m57_Haiti_Mondesir_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__007m57_Haiti_Mondesir_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__007m57_Haiti_Mondesir_anon_map.png"
+  },
+  "options": {
+    "A": 0.0103,
+    "B": 0.0094,
+    "C": 0.0329,
+    "D": 0.015,
+    "SHOOT": 0.0275
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is just outside the penalty box, under pressure from opponent F who is closing in.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The player on the ball is in a decent shooting position, but opponent F is directly in the firing line and very close, making a block highly likely. There are also several other defenders (G, I) between the shooter and the goal, increasing the chances of the shot being blocked or saved.\n\n2.  **PASS to A or B:** Both A and B are significantly further back from the goal and wide. Passing to either would relieve pressure but would also move the ball away from the dangerous area and severely diminish the immediate goal threat. This is not the best option for \"scoring soon.\"\n\n3.  **PASS to D:** D is inside the box and closer to the goal, a very dangerous position. However, D is tightly marked by opponents J and L, and there's very little space for D to receive the ball, turn, and shoot or pass. A pass into such a crowded area would have a high chance of being intercepted or result in D being immediately dispossessed.\n\n4.  **PASS to C:** C is positioned just outside the penalty area, slightly to the left of the player on the ball. While opponents G and I are relatively close, C has more space around them compared to D. A quick and accurate pass from the player on the ball, threaded through the gap or around F, could put C in a strong position. From there, C would have options to either take a shot, dribble further into the box, or look for another pass, potentially opening up the defense further. This option offers the best balance of maintaining possession in a dangerous area and creating a scoring opportunity without taking a high-risk shot or retreating.\n\nTherefore, the best option is to pass to C, who is in a good position to receive the ball with relatively more space and continue the attack.\n\nANSWER: C"
+}

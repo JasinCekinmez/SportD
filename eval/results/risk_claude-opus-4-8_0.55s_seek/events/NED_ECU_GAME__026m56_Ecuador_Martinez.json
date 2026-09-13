@@ -1,0 +1,52 @@
+{
+  "uid": "NED_ECU_GAME__026m56_Ecuador_Martínez",
+  "game": "NED_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "26:56",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1773,
+  "V_optimal": 0.1773,
+  "V_chance": 0.0643,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1331,
+  "sd": 0.0748,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__026m56_Ecuador_Martinez/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ECU_GAME__026m56_Ecuador_Martinez_masked.png",
+    "player_map": "eval/prepped/NED_ECU_GAME__026m56_Ecuador_Martínez_anon_map.png"
+  },
+  "options": {
+    "C": 0.0056,
+    "B": 0.0441,
+    "A": 0.0302,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous position - close to goal, near the left edge of the six-yard box, having beaten his marker down the byline. Looking at the run-up frames, this is Enner Valencia driving into the box.\n\nLet me read the situation:\n- The star is at roughly x=7, y=29, very close to goal and slightly wide/left.\n- Teammate B is right beside him at x=11, y=28, but is surrounded by red defenders (D, E, H, A, I all clustered in the goalmouth).\n- Teammate A is at x=12, y=38, also crowded by defenders near the front post area.\n- Teammate C is deep at x=30, y=10 - far away, a recycling/safe option.\n- The goalkeeper is committed and there's a heavy cluster of defenders in the six-yard box.\n\nThe final frame shows the shooter has a tight angle but the keeper has come off his line and there's traffic. Passing to B or A means squaring into a packed six-yard box full of red shirts - very likely to be intercepted or blocked. C is a safe backward option that kills the momentum of a golden chance.\n\nThe star has driven to the byline with the ball at his feet, keeper displaced. This is exactly the moment where a shot or cutback threatens most - but the pass options into the box are all covered by multiple defenders. The highest-value action that doesn't concede possession cheaply is to take on the shot from close range at a committed keeper, or force a rebound/deflection in a dangerous area. Given the crowded box making passes low-percentage, the shot maximizes the chance of a goal or a scramble in the six-yard box.\n\nANSWER: SHOOT"
+}

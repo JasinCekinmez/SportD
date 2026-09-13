@@ -1,0 +1,41 @@
+{
+  "uid": "KSA_MEX_GAME__094m40_SaudiArabia_Dawsari",
+  "game": "KSA_MEX_GAME",
+  "stratum": "medium_vaep",
+  "minute": "94:40",
+  "answer": "B",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1776,
+  "V_optimal": 0.1776,
+  "V_chance": 0.1345,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0003,
+  "beat_player": true,
+  "margin": 0.0003,
+  "sd": 0.0557,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/KSA_MEX_GAME__094m40_SaudiArabia_Dawsari_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/KSA_MEX_GAME__094m40_SaudiArabia_Dawsari_masked.png",
+    "player_map": "eval/prepped/KSA_MEX_GAME__094m40_SaudiArabia_Dawsari_anon_map.png"
+  },
+  "options": {
+    "A": 0.0487,
+    "B": 0.1776,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (I) is in a decent shooting position, just inside the 18-yard box. However, two opponents (E and G) are directly in front of him, closing down the space and forming a solid block. A shot from this position would be very likely to be blocked.\n\nLooking at the teammates:\n*   **Teammate A** is wide right, near the goal line. While he has some space from defender D, a pass to him would move the attack further away from the goal's central area. His angle for a shot would be extremely tight, and he'd likely need to cross the ball, reducing the immediate scoring threat.\n*   **Teammate B** is in an excellent, central position, very close to the goal, inside the 6-yard box. Although opponent C is marking him, B is positioned *between* C and the goal. A quick, low pass from I into B's path would put B in a prime position for a tap-in or a very quick shot, where the goalkeeper would have minimal time to react. The defenders E and G are focused on I, potentially leaving a slight window for the pass to B.\n\nGiven the immediate defensive pressure on the player with the ball, a shot is a low-percentage option due to the high chance of it being blocked. Passing to A would move the ball to a less dangerous area. The pass to B, despite the presence of defender C, offers the highest probability of creating a direct, close-range scoring opportunity. It requires precision but carries the greatest reward.\n\nANSWER: B"
+}

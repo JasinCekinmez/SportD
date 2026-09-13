@@ -1,0 +1,53 @@
+{
+  "uid": "NED_USA_GAME__009m31_Netherlands_Depay",
+  "game": "NED_USA_GAME",
+  "stratum": "low_vaep",
+  "minute": "9:31",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0149,
+  "V_optimal": 0.1407,
+  "V_chance": 0.0536,
+  "pct_of_optimal": 0.106,
+  "skill": -0.444,
+  "regret": 0.1258,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0798,
+  "sd": 0.0536,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_USA_GAME__009m31_Netherlands_Depay/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_USA_GAME__009m31_Netherlands_Depay/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_USA_GAME__009m31_Netherlands_Depay/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_USA_GAME__009m31_Netherlands_Depay/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_USA_GAME__009m31_Netherlands_Depay/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_USA_GAME__009m31_Netherlands_Depay/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_USA_GAME__009m31_Netherlands_Depay/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_USA_GAME__009m31_Netherlands_Depay/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_USA_GAME__009m31_Netherlands_Depay/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_USA_GAME__009m31_Netherlands_Depay_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__009m31_Netherlands_Depay_anon_map.png"
+  },
+  "options": {
+    "A": 0.0155,
+    "B": 0.0358,
+    "C": 0.0149,
+    "D": 0.0609,
+    "SHOOT": 0.1407
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very congested area, surrounded by red defenders. Let me read the situation.\n\nLooking at the map and final frame: the star is right in the middle of a cluster of defenders (E, G, K, D all close by). This is a counter-attack that has reached the box, but the on-ball player has run into heavy traffic.\n\n**Teammates available:**\n- **A** — positioned back near x=90, y=15, just outside the box on the left flank. Some space around him but behind the play.\n- **B** — deep in the cluster near the top, marked by defenders, offside-looking and covered.\n- **C** — wide right at x=100, y=7, near the byline. He appears free with space, arriving on the far side.\n- **D** — right next to the star, tightly marked in the congestion.\n\n**Analysis:**\n- Shooting from the star's position is poor — surrounded by 2-3 defenders who would block it, and the angle/traffic is bad.\n- B and D are both in the crowded zone, marked, high risk of turnover.\n- A is safe but backward/lateral, doesn't advance the attack meaningfully.\n- **C** is the key: in the final frames he's arriving free on the far side of the box near the byline. A ball to C opens a clear cutback/finishing chance with the keeper committed. The looking at the last frame, the space on the right toward the byline is open and C is unmarked there.\n\nThe best value combining safety and threat is playing C, who is free and in a dangerous cutback position, rather than forcing a shot through bodies or passing into the marked cluster.\n\nANSWER: C"
+}

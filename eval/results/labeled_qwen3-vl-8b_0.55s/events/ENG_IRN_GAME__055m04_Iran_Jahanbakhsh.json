@@ -1,0 +1,52 @@
+{
+  "uid": "ENG_IRN_GAME__055m04_Iran_Jahanbakhsh",
+  "game": "ENG_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "55:04",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0159,
+  "V_optimal": 0.1313,
+  "V_chance": 0.0437,
+  "pct_of_optimal": 0.121,
+  "skill": -0.317,
+  "regret": 0.1154,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1046,
+  "sd": 0.0578,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__055m04_Iran_Jahanbakhsh/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/ENG_IRN_GAME/low_vaep/labeled_image/055m04_Iran_Jahanbakhsh.jpeg",
+    "player_map": "annotation_videos/ENG_IRN_GAME/low_vaep/labeled_image/055m04_Iran_Jahanbakhsh.jpeg"
+  },
+  "options": {
+    "C": 0.0008,
+    "B": 0.0159,
+    "A": 0.0267,
+    "SHOOT": 0.1313
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (marked with the gold dot) is in a dangerous position, deep in the opponent's half, with the goal visible but heavily contested. The immediate defensive pressure is high, with multiple defenders closing in. The best option is to pass to a teammate who is in a better position to maintain possession and advance the attack.\n\nLooking at the labeled frame and the run-up, the key is identifying the most viable passing option. The player on the ball is being pressured from the front and sides. A shot from this position is unlikely to be successful, as the goalkeeper is in position and the angle is tight, with defenders likely to block or intercept.\n\nThe best teammate to pass to is B. B is positioned in the middle of the penalty area, just inside the box, and appears to be the only teammate who is not immediately marked by a defender. B is running towards the goal, creating space, and is the most advanced teammate in a position to receive the ball and potentially shoot or cross.\n\nPassing to A or C is less optimal. A is further back and not in an attacking position, making it harder to maintain pressure on goal. C is also positioned too far away to be an immediate threat.\n\nTherefore, the best immediate action is to pass to B, who is the most advanced and unmarked teammate, to continue the attack and increase the chance of scoring.\n\nANSWER: B"
+}

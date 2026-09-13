@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_SWE_GAME__010m47_Spain_Ferrer",
+  "game": "ESP_SWE_GAME",
+  "stratum": "high_vaep",
+  "minute": "10:47",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1412,
+  "V_optimal": 0.1412,
+  "V_chance": 0.0686,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.1058,
+  "beat_player": true,
+  "margin": 0.0276,
+  "sd": 0.0467,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__010m47_Spain_Ferrer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__010m47_Spain_Ferrer_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__010m47_Spain_Ferrer_anon_map.png"
+  },
+  "options": {
+    "A": 0.036,
+    "B": 0.0168,
+    "C": 0.0355,
+    "D": 0.1137,
+    "SHOOT": 0.1412
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is right at the edge of the six-yard box, very close to the goal, in a chaotic scramble situation. Let me read the scene.\n\nFrom the run-up frames, this is a corner/cross scramble near the Swedish goal. The ball has been worked to a Spanish player crashing in at the near post area with defenders and the keeper collapsing around her.\n\nLooking at the map:\n- The star is at roughly x=104, y=27 — essentially on the goal line/inside the six-yard box.\n- The keeper and multiple red defenders (H, I, D, F, K) are packed right around the goal.\n- Teammate A is out near the penalty spot (x=89, y=29) — too far back, and passing backward wastes a golden position.\n- Teammate B is wide left at x=97, y=46 — away from goal, no immediate threat.\n- Teammates C and D: D is right in the congestion (x=101, y=32), surrounded by reds; a pass there is high-risk in traffic.\n\nThe star is essentially point-blank at the goal. When you are this close with the ball, hesitating to pass into a crowded box invites a block or clearance. The keeper is scrambling and defenders are recovering — the window is now. A shot from a yard out beats any pass because every pass option is either backward (A), wide and harmless (B), or into a cluster of red bodies (D).\n\nGiven the position virtually on the goal line with the ball, the correct action is to hit it toward goal immediately before the collapsing defenders and keeper close the gap.\n\nANSWER: SHOOT"
+}

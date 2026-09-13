@@ -1,0 +1,43 @@
+{
+  "uid": "POR_URU_GAME__015m28_Portugal_Silva",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "15:28",
+  "answer": "D",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0992,
+  "V_optimal": 0.0992,
+  "V_chance": 0.0314,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0345,
+  "sd": 0.0318,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_URU_GAME__015m28_Portugal_Silva_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_URU_GAME__015m28_Portugal_Silva_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__015m28_Portugal_Silva_anon_map.png"
+  },
+  "options": {
+    "A": 0.0144,
+    "B": 0.0178,
+    "C": 0.0647,
+    "D": 0.0482,
+    "SHOOT": 0.0119
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central position, just over the halfway line. His team is attacking left to right.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The player is far too far from the goal for a realistic shot on target. There are also several opposition players between him and the goal, making a shot a very low-percentage option and likely to be blocked.\n\n2.  **PASS to A:** Teammate A is positioned slightly behind the ball carrier, and is marked by opponent F and G. Passing to A would mean going backwards or sideways and would likely put A under immediate pressure, offering little to progress the attack.\n\n3.  **PASS to B:** Teammate B is even further back and to the left, also marked by opponent I. This pass would take the ball away from the attacking direction and offers no forward momentum.\n\n4.  **PASS to C:** Teammate C is positioned slightly ahead but is very tightly marked by opponent K and also has M nearby. A pass to C would almost certainly be intercepted or C would immediately lose possession. This is a very high-risk pass with very little chance of success.\n\n5.  **PASS to D:** Teammate D is the most advanced blue player among the options, positioned on the right wing and moving into space. While opponent L is somewhat in the passing lane, D is making a run forward and wide. A well-weighted pass could bypass L and allow D to receive the ball in a dangerous position near the attacking third, providing width and an opportunity to drive towards the goal or deliver a cross. This is the only pass that clearly aims to progress the attack into a dangerous area. It requires a precise pass but offers the highest potential reward for creating a scoring opportunity.\n\nConsidering the need to progress the attack without giving the ball away cheaply, D is the best option. The other passing options are either going backwards/sideways or into heavily congested areas. A shot is not viable.\n\nANSWER: D"
+}

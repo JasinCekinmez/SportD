@@ -1,0 +1,41 @@
+{
+  "uid": "KOR_GHA_GAME__081m21_Ghana_Arthuer",
+  "game": "KOR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "81:21",
+  "answer": "A",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.055,
+  "V_optimal": 0.055,
+  "V_chance": 0.029,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0155,
+  "sd": 0.0163,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/KOR_GHA_GAME__081m21_Ghana_Arthuer_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/KOR_GHA_GAME/low_vaep/labeled_image/081m21_Ghana_Arthuer.png",
+    "player_map": "annotation_videos/KOR_GHA_GAME/low_vaep/labeled_image/081m21_Ghana_Arthuer.png"
+  },
+  "options": {
+    "B": 0.0098,
+    "A": 0.0377,
+    "SHOOT": 0.0394
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Based on the positioning of the players at the decision point:\n\n* **SHOOT** is not the best option because defender **E** is directly in front of the ball-carrier, blocking the path to the goal, while goalkeeper **C** is well-positioned to cover the near post. \n* **PASS to B** is a safe option, but **B** is too far back from the penalty area, which would slow down the counter-attack and allow the defense to recover.\n* **PASS to A** is the most effective choice. Teammate **A** is making a run into the center of the penalty area and has outpaced his defender (**G**). By playing a low pass across the box into the path of **A**, he will be set up with a clear, high-probability shot on goal while goalkeeper **C** is shifted towards the near post.\n\nANSWER: A"
+}

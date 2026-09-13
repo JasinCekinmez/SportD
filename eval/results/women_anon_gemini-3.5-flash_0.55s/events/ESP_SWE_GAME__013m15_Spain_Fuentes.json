@@ -1,0 +1,43 @@
+{
+  "uid": "ESP_SWE_GAME__013m15_Spain_Fuentes",
+  "game": "ESP_SWE_GAME",
+  "stratum": "high_vaep",
+  "minute": "13:15",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0496,
+  "V_optimal": 0.086,
+  "V_chance": 0.0484,
+  "pct_of_optimal": 0.577,
+  "skill": 0.032,
+  "regret": 0.0364,
+  "human_regret": 0.0715,
+  "beat_player": true,
+  "margin": 0.032,
+  "sd": 0.0256,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_SWE_GAME__013m15_Spain_Fuentes_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__013m15_Spain_Fuentes_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__013m15_Spain_Fuentes_anon_map.png"
+  },
+  "options": {
+    "A": 0.01,
+    "C": 0.0496,
+    "D": 0.0541,
+    "E": 0.0423,
+    "SHOOT": 0.086
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To make the most of this attacking opportunity, the player on the ball should switch the play to the opposite side of the penalty area:\n\n* **The shape of the defense:** Spain's defensive block has shifted heavily to the right side (the bottom of the player map) to close down the ball-carrier, creating a highly congested area around teammates **E**, **A**, and **D**. \n* **The space:** Teammate **C** is completely unmarked on the far side of the penalty area (top of the player map) with ample time and space to receive the ball and take a high-quality shot.\n* **Why not SHOOT or pass to others:** Shooting from this angle is blocked by several defenders directly in front of the ball. Passing to **D** or **E** is highly risky due to the tight defensive coverage, whereas **C** is completely free.\n\nANSWER: C"
+}

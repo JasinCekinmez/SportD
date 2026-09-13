@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_SWE_GAME__003m16_Sweden_Blackstenius",
+  "game": "ESP_SWE_GAME",
+  "stratum": "high_vaep",
+  "minute": "3:16",
+  "answer": "C",
+  "astar": "B",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0094,
+  "V_optimal": 0.0719,
+  "V_chance": 0.0411,
+  "pct_of_optimal": 0.131,
+  "skill": -1.029,
+  "regret": 0.0625,
+  "human_regret": 0.0366,
+  "beat_player": false,
+  "margin": 0.0241,
+  "sd": 0.0203,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__003m16_Sweden_Blackstenius/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__003m16_Sweden_Blackstenius_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__003m16_Sweden_Blackstenius_anon_map.png"
+  },
+  "options": {
+    "C": 0.0094,
+    "B": 0.0719,
+    "A": 0.0353,
+    "SHOOT": 0.0478
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very congested position, surrounded by red defenders (E, G, H immediately, plus F, J, K nearby). This is deep in the attacking third, roughly on the edge of the penalty area.\n\nLet me assess the options:\n\n**SHOOT** - The star is heavily surrounded, with defenders E, G, and H directly closing down, and the goal is still a fair distance away (x ~22, goal at x=0). A shot would be blocked immediately by the wall of red bodies. Poor option.\n\n**Pass to A** - A is a teammate at roughly (17, 47), but marked tightly by F right beside them, and A is behind/level with heavy traffic. Dangerous, congested pass.\n\n**Pass to B** - B is at roughly (21, 41), just to the upper-right of the star. But B is also in traffic with J and G nearby. A short pass here keeps possession but into a crowded zone.\n\n**Pass to C** - C is at (30, 22), trailing behind and to the right in clear space. This is a much safer outlet — C is open, with no red defender immediately near. It relieves the pressure of being swarmed, resets the attack, and lets the team keep the ball while looking for a better angle. C is the only genuinely free teammate.\n\nGiven the star is about to be dispossessed by three converging defenders, forcing a shot or a pass into traffic risks a cheap turnover. C offers a safe, open passing lane to retain possession and recirculate the attack.\n\nANSWER: C"
+}

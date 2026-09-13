@@ -1,0 +1,50 @@
+{
+  "uid": "COL_KOR_GAME__087m24_Colombia_Pineda",
+  "game": "COL_KOR_GAME",
+  "stratum": "high_vaep",
+  "minute": "87:24",
+  "answer": "A",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 2,
+  "V_model": 0.0935,
+  "V_optimal": 0.0935,
+  "V_chance": 0.0603,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0664,
+  "beat_player": true,
+  "margin": 0.0664,
+  "sd": 0.0313,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/COL_KOR_GAME__087m24_Colombia_Pineda/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__087m24_Colombia_Pineda/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__087m24_Colombia_Pineda/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__087m24_Colombia_Pineda/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__087m24_Colombia_Pineda/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__087m24_Colombia_Pineda/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__087m24_Colombia_Pineda/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__087m24_Colombia_Pineda/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/COL_KOR_GAME__087m24_Colombia_Pineda/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/COL_KOR_GAME__087m24_Colombia_Pineda_masked.png",
+    "player_map": "eval/prepped_women/COL_KOR_GAME__087m24_Colombia_Pineda_anon_map.png"
+  },
+  "options": {
+    "A": 0.0935,
+    "SHOOT": 0.0271
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the position:**\n\nThe player on the ball (gold star) is at approximately (87, 19) on the map, quite deep in the opponent's half but still outside the box. The on-ball team is attacking left to right toward goal at x=105.\n\n**Defensive shape:**\n- Red D is at (89, 15) - very close, directly between the ball and goal\n- Red C is at (87, 20) - essentially marking the ball carrier\n- Red G, F, E are clustered around (90-93, 28-35) - forming a block in the middle\n- Red B is at (90, 31) - deeper cover\n- Red H is at (95, 35) - far post coverage\n\n**Available passing option:**\n- Blue A is at (88, 43) - positioned higher/deeper, in space away from immediate defenders\n\n**Shot analysis:**\nFrom this position (87, 19), roughly 18 meters from goal and at an angle, with Red D directly in front and Red C marking tightly, a shot would be:\n- Heavily contested by Red D\n- Poor angle from the side of the box\n- Low probability of creating a clear goalscoring chance\n\n**Pass to A analysis:**\nA is positioned in genuinely free space at (88, 43) - higher up the pitch, away from the congested defensive block. While this is deeper than the current position, it would:\n- Get the ball away from immediate pressure\n- Move to an undefended area\n- Allow the team to reset and potentially create better attacking shape\n- Avoid losing the ball to a contested shot\n\n**The critical issue:** The current position is heavily marked (both C and D nearby), and the defensive block is organized in the middle. A shot here is low-quality. The pass to A breaks the pressure and reaches a free teammate, allowing the attack to reorganize with better ball control.\n\nANSWER: A"
+}

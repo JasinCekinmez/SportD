@@ -1,0 +1,51 @@
+{
+  "uid": "CRO_BRA_GAME__075m47_Brazil_Junior",
+  "game": "CRO_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "75:47",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0241,
+  "V_optimal": 0.1068,
+  "V_chance": 0.063,
+  "pct_of_optimal": 0.226,
+  "skill": -0.89,
+  "regret": 0.0827,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0486,
+  "sd": 0.035,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__075m47_Brazil_Junior/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/CRO_BRA_GAME/low_vaep/labeled_image/075m47_Brazil_Junior.png",
+    "player_map": "annotation_videos/CRO_BRA_GAME/low_vaep/labeled_image/075m47_Brazil_Junior.png"
+  },
+  "options": {
+    "B": 0.0241,
+    "A": 0.0582,
+    "SHOOT": 0.1068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (D) has broken through into the box on the right side, with the ball just ahead. Let me read the situation.\n\nThe goalkeeper (C) has come off his line and is positioned centrally, slightly toward the near post area, committing to close down the angle. Player D is at a tight angle near the penalty spot area but slightly wide.\n\nLooking at the options:\n- **SHOOT**: The angle is tight, the keeper is set and advancing, and there are defenders (E, F) collapsing back toward the goal. A shot from this position with the keeper spread and covering the near angle is low-percentage.\n- **Pass to A**: A is a Brazilian teammate trailing to D's left, but he's marked/covered by defenders in that central zone and not in a clean shooting position.\n- **Pass to B**: B is arriving centrally, in front of goal, with the defender F on the far side but crucially B is in a more central position facing an open angle. The keeper has committed toward D's side, leaving the central/far area exposed. A square/cutback pass to B lays the ball into a much better finishing position against an out-of-position keeper.\n\nThe cutback to B is the classic and highest-value play here: the keeper is committed to the ball carrier's near-side threat, and B is arriving centrally into space where a first-time finish beats a scrambling keeper. This beats the low-angle shot and beats the covered pass to A.\n\nANSWER: B"
+}

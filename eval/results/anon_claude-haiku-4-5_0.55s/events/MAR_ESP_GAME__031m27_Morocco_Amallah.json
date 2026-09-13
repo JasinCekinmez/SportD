@@ -1,0 +1,48 @@
+{
+  "uid": "MAR_ESP_GAME__031m27_Morocco_Amallah",
+  "game": "MAR_ESP_GAME",
+  "stratum": "high_vaep",
+  "minute": "31:27",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0096,
+  "V_optimal": 0.0452,
+  "V_chance": 0.0219,
+  "pct_of_optimal": 0.212,
+  "skill": -0.526,
+  "regret": 0.0356,
+  "human_regret": 0.0344,
+  "beat_player": false,
+  "margin": 0.0344,
+  "sd": 0.0151,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/MAR_ESP_GAME__031m27_Morocco_Amallah/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__031m27_Morocco_Amallah/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__031m27_Morocco_Amallah/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__031m27_Morocco_Amallah/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__031m27_Morocco_Amallah/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__031m27_Morocco_Amallah/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped/MAR_ESP_GAME__031m27_Morocco_Amallah_masked.png",
+    "player_map": "eval/prepped/MAR_ESP_GAME__031m27_Morocco_Amallah_anon_map.png"
+  },
+  "options": {
+    "A": 0.0108,
+    "B": 0.0096,
+    "SHOOT": 0.0452
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defensive Shape:**\n- The on-ball player (gold star, labeled F) is at approximately x=88, y=45, in the right half of the pitch\n- Opponent defenders are positioned around him: C (x=80, y=50), D (x=82, y=36), H (x=95, y=34)\n- The goalkeeper is in position\n\n**Assessing Available Teammates:**\n- **Player A** (x=75, y=36): Central position, relatively deep, appears to have some space but is not in an advanced attacking position\n- **Player B** (x=75, y=60): Far upfield on the left wing, well advanced and appears to have space away from immediate defenders\n\n**Evaluating the Shot:**\nFrom position F at x=88, y=45:\n- F is approximately 17 meters from goal (x ≈ 88, goal line at x=105)\n- Defender H is at x=95, y=34, very close and could block\n- Defender D is at x=82, y=36, in a covering position\n- The shot angle is not ideal - F is not centrally placed, and multiple defenders are nearby\n- A shot from here would likely be blocked or go wide\n\n**Pass Analysis:**\n\n**Pass to A:** A is at x=75, y=36 (deeper, central). This pass would go backward and sideways. While A has some space, this doesn't advance the attack efficiently and loses the momentum of the current attacking play.\n\n**Pass to B:** B is at x=75, y=60 (advanced left wing position, well up the pitch). This is approximately 15 meters away. Looking at the defensive positioning:\n- B appears to have clear space\n- No red defenders are immediately marking B\n- B is in an advanced attacking position that creates a better chance\n- B is away from the congestion around F and the nearby defenders C, D, H\n\n**Decision:**\nThe shot from F is contested and low-quality. However, a pass to B, who is well-advanced and appears unmarked in space on the left wing, keeps the attack alive with a better-positioned teammate who can create or finish. B's positioning is superior for a scoring opportunity.\n\nANSWER: B"
+}

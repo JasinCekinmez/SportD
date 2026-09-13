@@ -1,0 +1,53 @@
+{
+  "uid": "KSA_MEX_GAME__026m25_Mexico_Alvarado",
+  "game": "KSA_MEX_GAME",
+  "stratum": "low_vaep",
+  "minute": "26:25",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1662,
+  "V_optimal": 0.1662,
+  "V_chance": 0.0891,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0281,
+  "sd": 0.0631,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KSA_MEX_GAME__026m25_Mexico_Alvarado/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__026m25_Mexico_Alvarado/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__026m25_Mexico_Alvarado/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__026m25_Mexico_Alvarado/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__026m25_Mexico_Alvarado/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__026m25_Mexico_Alvarado/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__026m25_Mexico_Alvarado/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__026m25_Mexico_Alvarado/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__026m25_Mexico_Alvarado/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KSA_MEX_GAME__026m25_Mexico_Alvarado_masked.png",
+    "player_map": "eval/prepped/KSA_MEX_GAME__026m25_Mexico_Alvarado_anon_map.png"
+  },
+  "options": {
+    "D": 0.0141,
+    "C": 0.0208,
+    "B": 0.1381,
+    "A": 0.1063,
+    "SHOOT": 0.1662
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is right in front of goal, extremely close range, with the ball at his feet. Let me read the situation.\n\nLooking at the final frames, the ball has been played across the face of goal into a crowded six-yard box. The player on the ball (star) is positioned right at the near post area, essentially on top of the goalkeeper and defenders, at roughly x=4, y=29 — that is inside the six-yard box directly in front of goal.\n\nLet me assess the passing options:\n- **A** (x≈5, y≈23): teammate slightly behind and to the side, near the edge of the box.\n- **B** (x≈7, y≈31): teammate right beside the star, but very tightly surrounded by red defenders (F, G, H all clustered).\n- **C** (x≈9, y≈50): far wide, no scoring value.\n- **D** (x≈21, y≈21): far out, safe but backward and away from goal.\n\nThe star is in a genuine goal-scoring position — point-blank range, in front of an exposed goal (the keeper is committed/scrambling as seen in the frames). Any pass here risks being cut out by the swarm of red defenders (E, F, G, H) packed in the box. A lay-off to B walks straight into that red cluster. Passing to A or D throws away a golden chance from a position where you are already on the ball six yards out.\n\nWhen you are this close with even a sliver of goal available and the keeper out of position, the shot is by far the highest-value action. Threading a pass through four defenders is the cheap giveaway to avoid; the shot is the reliable route to a goal from point-blank range.\n\nANSWER: SHOOT"
+}

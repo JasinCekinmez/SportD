@@ -1,0 +1,52 @@
+{
+  "uid": "NED_ARG_GAME__118m36_Argentina_Lautaro",
+  "game": "NED_ARG_GAME",
+  "stratum": "low_vaep",
+  "minute": "118:36",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0082,
+  "V_optimal": 0.0811,
+  "V_chance": 0.0238,
+  "pct_of_optimal": 0.101,
+  "skill": -0.271,
+  "regret": 0.0729,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0724,
+  "sd": 0.0377,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/NED_ARG_GAME/low_vaep/labeled_image/118m36_Argentina_Lautaro.png",
+    "player_map": "annotation_videos/NED_ARG_GAME/low_vaep/labeled_image/118m36_Argentina_Lautaro.png"
+  },
+  "options": {
+    "C": -0.003,
+    "B": 0.0082,
+    "A": 0.0087,
+    "SHOOT": 0.0811
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation for the player on the ball (gold dot) in the box area.\n\n**Reading the scene:**\n- The player on the ball (Argentina, white) is just outside/inside the top of the penalty area, with defender E (orange) closing him down from the right.\n- The goalkeeper D is far to the right side of his goal.\n- Teammate A is to the left, being tracked by defenders H and I.\n- Teammate B is central, deeper (behind the play), fairly open with space around him.\n- Teammate C is far left, near the touchline, deep.\n- Defenders F and G are positioned to the right, covering the central/right lanes toward goal.\n\n**Evaluating options:**\n\n- **SHOOT:** The angle is tight and the ball carrier is being pressured immediately by E. The keeper is off his line but positioned. A shot from this position, under pressure, into a covered near-post situation is low percentage.\n\n- **PASS to A:** A is to the left but sandwiched by H and I. A pass there is contested and doesn't advance toward goal - it's a lateral/backward option into pressure.\n\n- **PASS to C:** Too far and deep, out wide - loses the attacking momentum entirely.\n\n- **PASS to B:** B is central, in space, with defenders F and G ahead but B is arriving into the zone with a clear line. However B is behind the ball, meaning a layoff. \n\nLooking again - the carrier has beaten his man and is driving toward goal. The pass to B is the classic cutback into the space at the top of the box where B is arriving unmarked, giving a clean shooting chance as defenders are all goal-side and ball-watching. This is exactly the buildup to Argentina's famous cutback goal sequence in this match.\n\nThe cutback to B is the highest-value option: B is unmarked centrally with a clear sight of goal, whereas shooting from a tight angle under pressure is lower percentage.\n\nANSWER: B"
+}

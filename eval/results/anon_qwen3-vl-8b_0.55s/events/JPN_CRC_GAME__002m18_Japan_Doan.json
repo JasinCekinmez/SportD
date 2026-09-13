@@ -1,0 +1,51 @@
+{
+  "uid": "JPN_CRC_GAME__002m18_Japan_Doan",
+  "game": "JPN_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:18",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 7,
+  "V_model": 0.0077,
+  "V_optimal": 0.0287,
+  "V_chance": 0.0083,
+  "pct_of_optimal": 0.268,
+  "skill": -0.032,
+  "regret": 0.021,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0167,
+  "sd": 0.0108,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__002m18_Japan_Doan/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/JPN_CRC_GAME__002m18_Japan_Doan_masked.png",
+    "player_map": "eval/prepped/JPN_CRC_GAME__002m18_Japan_Doan_anon_map.png"
+  },
+  "options": {
+    "A": 0.0011,
+    "B": 0.0031,
+    "C": 0.002,
+    "D": 0.0038,
+    "E": 0.0077,
+    "F": 0.012,
+    "SHOOT": 0.0287
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Looking at the sequence and the final frame, the player on the ball (gold star) is in a crowded area just outside the penalty box, surrounded by multiple defenders. The on-ball team (blue) is attacking from left to right. The player is facing a very tight defensive wall.\n\nLet's analyze the options:\n\n1.  **SHOOT:** The shot from this position is highly unlikely to be successful. The goalkeeper is positioned well, and there are at least three defenders in a compact shape directly in front of the goal. The angle is tight, and the player is not in a clear one-on-one situation. A shot here would be a speculative, low-percentage attempt that risks giving away possession.\n\n2.  **PASS to a teammate:**\n    -   **A, B, C, D, E, F:** These are the available teammates. Looking at their positions on the map, they are all clustered in the penalty area or just outside it. The closest teammate is likely E, who is directly in front of the goal and appears to be the most central and potentially most free player. However, even E is surrounded by defenders. The defenders are in a compact, organized shape, and passing to any of the blue players in this area would likely result in an immediate tackle or interception. The defenders are positioned to cover all potential passing lanes to the goal area.\n\nThe key insight is the shape of the defense. The red defenders are tightly packed, forming a wall that is difficult to penetrate with a pass. The only viable option is to pass to a teammate who is in a position to immediately turn and shoot or create a chance. However, the teammates are not in open space; they are all under pressure.\n\nGiven the constraints, the best option is to pass to the teammate who is most centrally located and potentially has the best chance to control the ball and create a shot. Looking at the map, player **E** is positioned centrally in front of the goal, and while under pressure, they are the most likely to have the best angle to receive the pass and potentially shoot or pass to a more open teammate.\n\nTherefore, the best decision is to pass to E, as it is the most realistic way to maintain possession and create a scoring opportunity, even if it's a high-risk pass.\n\nANSWER: E"
+}

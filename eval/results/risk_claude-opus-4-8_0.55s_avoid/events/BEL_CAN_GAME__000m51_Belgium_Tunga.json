@@ -1,0 +1,51 @@
+{
+  "uid": "BEL_CAN_GAME__000m51_Belgium_Tunga",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "0:51",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0103,
+  "V_optimal": 0.0339,
+  "V_chance": 0.0178,
+  "pct_of_optimal": 0.304,
+  "skill": -0.463,
+  "regret": 0.0236,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0236,
+  "sd": 0.0121,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__000m51_Belgium_Tunga/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__000m51_Belgium_Tunga_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__000m51_Belgium_Tunga_anon_map.png"
+  },
+  "options": {
+    "A": 0.0103,
+    "B": 0.0091,
+    "SHOOT": 0.0339
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to assess the gold star player's situation carefully.\n\n**Reading the map:**\n- The gold star is at roughly x=80, y=40, surrounded by red opponents: D (behind-left), F (right, very close), H (right, close), G (upper-right), E (lower-right).\n- This is a heavily congested area near the edge of the penalty box.\n- Teammate A is a blue circle at roughly x=75, y=32 — slightly behind and to the right, fairly open with only E nearby.\n- Teammate B is at x=80, y=53 — up and to the left, in space, no immediate red marker right on him.\n\n**Reading the run-up:**\nThe sequence shows a Belgium (red) player carrying the ball into the Canada (white) defensive block, being converged upon. The star is swarmed by defenders — F and H are essentially on top of him, and G, D, E are all close.\n\n**Evaluating options:**\n- **SHOOT:** The star is at x=80, still ~25m from goal with F and H right in front blocking the lane, and multiple bodies between him and the keeper (I is on the line). A shot here would almost certainly be blocked. Low percentage.\n- **PASS to B:** B is up-field at y=53, in space but the passing lane runs past G. It's a lateral/backward-ish ball that keeps possession but doesn't immediately threaten.\n- **PASS to A:** A is close (x=75, y=32), fairly open with space to his right side. This is a short, secure lay-off that escapes the pressure of F/H swarming the ball. A can then attack the space on the right flank where there's room toward goal.\n\nGiven the star is completely surrounded and about to lose the ball, the priority is secure retention. A is the closest, safest option and relieves the immediate pressure while keeping the ball in a dangerous area. B is more open but the pass travels through more traffic and is more speculative.\n\nThe simple, high-percentage lay-off to A keeps possession and lets the attack breathe.\n\nANSWER: A"
+}

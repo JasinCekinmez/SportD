@@ -1,0 +1,53 @@
+{
+  "uid": "USA_WAL_GAME__022m14_UnitedStates_Robinson",
+  "game": "USA_WAL_GAME",
+  "stratum": "high_vaep",
+  "minute": "22:14",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0601,
+  "V_optimal": 0.0601,
+  "V_chance": 0.0233,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0354,
+  "beat_player": true,
+  "margin": 0.0354,
+  "sd": 0.0176,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__022m14_UnitedStates_Robinson/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/USA_WAL_GAME__022m14_UnitedStates_Robinson_masked.png",
+    "player_map": "eval/prepped/USA_WAL_GAME__022m14_UnitedStates_Robinson_anon_map.png"
+  },
+  "options": {
+    "A": 0.0094,
+    "B": 0.0087,
+    "C": 0.0135,
+    "D": 0.0247,
+    "SHOOT": 0.0601
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Situation:**\n\nFrom the player map, the on-ball player (gold star) is positioned at approximately x=95, y=47 on the right wing/attacking third of the field. The team is attacking left-to-right toward the goal at x=105.\n\n**Defensive Shape:**\n- Red opponents (O) are clustered heavily in the central penalty area around x=90-100, y=35-50\n- There's a goalkeeper (implied at x=105) and defenders blocking direct shooting lanes\n- The defense is compact and organized in the box\n\n**Teammate Positioning:**\n- **A** (x≈88, y≈40): Deep midfielder, well back, not in advanced position\n- **B**: Not visible on the map - must be off-camera or outside the frame\n- **C** (x≈78, y≈28): Deep left/center back position, too far from goal to be useful\n- **D** (x≈88, y≈42): Central midfielder, but marked/covered by defenders\n- **Other blue players** (H, G, M, K, N, J): These appear to be further back or marked\n\n**Space Analysis:**\n- The right wing position where the ball carrier is located is crowded with defenders\n- There's no clear passing lane to an unmarked teammate in a more dangerous position\n- A direct shot from x≈95, y≈47 would be very difficult - it's a tight angle on the wing with multiple defenders blocking\n\n**The Critical Issue:**\nThe player is isolated on the right wing with defenders converging. The teammates in advanced positions (D, A) are not clearly free and are at awkward angles. However, looking at the run-up frames, there appears to be movement into the box.\n\n**Best Option:**\nGiven the positioning, **SHOOT** is the most dangerous option. While the angle is tight, the ball is at the byline/edge of box area (x≈95, y≈47), which is a prime position for a low cross or cutback pass. However, examining the immediate space: a shot here could create a rebound or at minimum forces the keeper to react.\n\nActually, reconsidering: **D** appears to be the most advanced central midfielder in a reasonable position to receive and have a shooting opportunity, though covered.\n\nBut the strongest play is to **SHOOT** - force the issue from this advanced position where a goalkeeper save or deflection can create chaos in the box.\n\nANSWER: SHOOT"
+}

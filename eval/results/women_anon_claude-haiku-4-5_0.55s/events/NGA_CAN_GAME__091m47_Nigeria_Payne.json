@@ -1,0 +1,53 @@
+{
+  "uid": "NGA_CAN_GAME__091m47_Nigeria_Payne",
+  "game": "NGA_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "91:47",
+  "answer": "SHOOT",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.006,
+  "V_optimal": 0.0654,
+  "V_chance": 0.029,
+  "pct_of_optimal": 0.092,
+  "skill": -0.633,
+  "regret": 0.0594,
+  "human_regret": 0.0273,
+  "beat_player": false,
+  "margin": 0.0314,
+  "sd": 0.0188,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/NGA_CAN_GAME__091m47_Nigeria_Payne_masked.png",
+    "player_map": "eval/prepped_women/NGA_CAN_GAME__091m47_Nigeria_Payne_anon_map.png"
+  },
+  "options": {
+    "A": 0.0205,
+    "B": 0.0192,
+    "C": 0.0654,
+    "D": 0.034,
+    "SHOOT": 0.006
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation systematically.\n\n**Reading the Defense:**\n\nFrom the player map, the on-ball player (gold star) is positioned around x=70, y=5 - deep in the attacking third, near the right side of the field. The team is attacking left-to-right toward x=105.\n\n**Opponent Positioning:**\n- F (opponent): x=70, y=35 - high up, not immediately threatening\n- K (opponent): x=85, y=30 - wide right\n- E (opponent): x=65, y=20 - central\n- G (opponent): x=65, y=10 - central, near the ball\n- I (opponent): x=80, y=12 - right-central\n- M (opponent): x=90, y=10 - right-central\n- J (opponent): x=85, y=7 - right-central\n- L (opponent): x=85, y=20 - right side\n\n**Teammate Positioning:**\n- A (blue): x=60, y=10 - left of ball, deeper\n- B (blue): x=55, y=5 - far left, deepest\n- C (blue): x=75, y=21 - right-central, higher up\n- D (blue): x=85, y=10 - right side, advanced\n- J (gold star - on ball): x=70, y=5\n\n**Space Analysis:**\n\nThe ball carrier is very close to goal (only ~35m away from the goal line at x=105). Looking at the run-up frames, defenders are densely packed in the immediate penalty area - G, I, M, and J are all clustered tightly around the ball.\n\n**Pass Options:**\n- **A**: Slightly open but deeper, would require a back pass\n- **B**: Even deeper, requires back pass\n- **C**: Moving in a good direction but marked by L (opponent at x=85, y=20)\n- **D**: Advanced on the right, but I and M are both very close (x=80-90, y=7-12), making him heavily marked\n\n**Shot Option:**\nThe ball carrier is at x=70, approximately 35m from goal. While not ideal range, the cluster of defenders (G especially at x=65, y=10) suggests the shooting lane might be congested.\n\n**Decision:**\n\nGiven the congestion in the box and the advanced position, **SHOOT** is the best option. The ball carrier is in a dangerous area with limited time before defenders close in further. From the run-up frames, the player appears to be making a decisive movement toward goal. A shot from this position, even if not perfectly placed, exploits the current moment before the defense can reorganize.\n\nAll passing options either go backward (A, B) or to tightly marked players (C with L, D with I and M). The shot beats these alternatives because:\n1. It's direct and immediate\n2. Defenders are clustered and may block but can't prevent a chance\n3. Any delay allows defenders to reset\n\nANSWER: SHOOT"
+}

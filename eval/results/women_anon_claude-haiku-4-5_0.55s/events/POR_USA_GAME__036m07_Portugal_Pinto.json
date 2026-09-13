@@ -1,0 +1,52 @@
+{
+  "uid": "POR_USA_GAME__036m07_Portugal_Pinto",
+  "game": "POR_USA_GAME",
+  "stratum": "high_vaep",
+  "minute": "36:07",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0161,
+  "V_optimal": 0.0831,
+  "V_chance": 0.0294,
+  "pct_of_optimal": 0.194,
+  "skill": -0.248,
+  "regret": 0.067,
+  "human_regret": 0.0694,
+  "beat_player": true,
+  "margin": 0.0625,
+  "sd": 0.0253,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_USA_GAME__036m07_Portugal_Pinto/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__036m07_Portugal_Pinto/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__036m07_Portugal_Pinto/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__036m07_Portugal_Pinto/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__036m07_Portugal_Pinto/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__036m07_Portugal_Pinto/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__036m07_Portugal_Pinto/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__036m07_Portugal_Pinto/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__036m07_Portugal_Pinto_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__036m07_Portugal_Pinto_anon_map.png"
+  },
+  "options": {
+    "A": 0.0136,
+    "B": 0.0206,
+    "C": 0.0161,
+    "D": 0.0137,
+    "SHOOT": 0.0831
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the field position:**\n- The on-ball player (gold star) is in the right side of the attacking third, roughly at x=95, y=20\n- The team is attacking left-to-right toward x=105 (the opponent's goal)\n- This is a dangerous advanced position near the box\n\n**Analyzing the defense:**\nLooking at the opponent positions (red circles):\n- There are several defenders clustered around the box\n- The goalkeeper (GK) is positioned in the goal\n- Multiple red players (I, G, K, L, N, EH) are tightly marking the box area\n- Defenders are well-organized and compact\n\n**Analyzing available teammates:**\n- **A**: Far back at x=90, y=40 - deep midfielder, too far away to be part of this attack\n- **B**: Even deeper at x=100, y=8 - goalkeeper position, not relevant\n- **C**: Appears to be at roughly x=98, y=38 - slightly back and to the left, not in immediate shooting position\n- **D**: At x=98, y=35 - similar position to C, providing support but not in a prime finishing position\n\n**Shot analysis:**\nFrom the current position (x=95, y=20), the on-ball player has:\n- A relatively narrow angle to goal\n- Multiple defenders between him and goal (I, EH blocking much of the view)\n- This is a difficult shooting opportunity with low probability of success\n\n**Pass analysis:**\n- **Pass to A**: Could provide a better angle from the left, but A is quite deep\n- **Pass to C or D**: These players are closer but still in supporting positions rather than clear finishing chances\n- The space appears congested - defenders are well-organized\n\n**The critical issue:**\nThe player is in an advanced position but the defense is compact and organized. The passing options (A, C, D) are all in deeper or side positions rather than being in better finishing spots themselves. However, given the congested defense immediately around the ball, a low-probability shot is worse than redistributing to a teammate who might find better space or create a clearer opportunity.\n\nThe best option is to pass to the nearest supporting player who can either continue the attack or find a teammate in better position.\n\nANSWER: C"
+}

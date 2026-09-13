@@ -1,0 +1,50 @@
+{
+  "uid": "WAL_IRN_GAME__006m37_Iran_Azmoun",
+  "game": "WAL_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "6:37",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0032,
+  "V_optimal": 0.0529,
+  "V_chance": 0.0277,
+  "pct_of_optimal": 0.06,
+  "skill": -0.974,
+  "regret": 0.0497,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0213,
+  "sd": 0.0188,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__006m37_Iran_Azmoun/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__006m37_Iran_Azmoun/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__006m37_Iran_Azmoun/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__006m37_Iran_Azmoun/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__006m37_Iran_Azmoun/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__006m37_Iran_Azmoun/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__006m37_Iran_Azmoun/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__006m37_Iran_Azmoun_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__006m37_Iran_Azmoun_anon_map.png"
+  },
+  "options": {
+    "C": 0.0032,
+    "B": 0.0232,
+    "A": 0.0316,
+    "SHOOT": 0.0529
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Setup:**\n- The on-ball player (gold star) is in the left side of the pitch, roughly at x=17, y=26\n- They are attacking RIGHT to LEFT (toward x=0, the opponent's goal)\n- Blue team (attacking) has players A, B, C available to pass to\n- Red team (defending) is positioned across the field\n\n**Analyzing Player Positions from the Map:**\n\n*Attacking Team (Blue):*\n- **A**: x≈17, y≈28 - very close to the ball, slightly deeper/forward\n- **B**: x≈22, y≈37 - wide right position\n- **C**: x≈32, y≈19 - central, further forward/deeper toward goal\n\n*Defending Team (Red):*\n- **D**: x≈7, y≈33\n- **E**: x≈14, y≈30\n- **F**: x≈15, y≈36\n- **H**: x≈17, y≈40\n- **J**: x≈19, y≈14\n- **K**: x≈26, y≈24\n\n**Shape of Play:**\nThe attacking formation shows congestion on the left flank (where the ball is). Players A and B are nearby but tightly marked by defenders E, F, and H. The ball carrier has limited space immediately around them.\n\n**Evaluating Options:**\n\n1. **PASS to A**: A is very close but appears marked/monitored by E and F. Limited progress forward and high turnover risk.\n\n2. **PASS to B**: B is on the right flank at y≈37, relatively unmarked vertically but requires the ball to travel backward/laterally. Creates width but loses forward momentum.\n\n3. **PASS to C**: C is centrally positioned at x≈32, y≈19 - significantly forward of the ball and appears relatively clear of immediate pressure from K (who is nearby at x≈26). This pass moves the ball forward toward goal and into better attacking space.\n\n4. **SHOOT**: From x≈17, y≈26, roughly 17 meters from goal at a poor angle. The ball carrier has no clear shooting lane and defenders are compact. This is not a high-quality shot opportunity.\n\n**Decision:**\nC is the clearest passing option because:\n- He's in an advanced position (closer to goal)\n- He appears least tightly marked\n- The pass progresses the ball forward rather than laterally or backward\n- It maintains attacking momentum through a congested area\n- It gives the team the best chance to create a shooting opportunity next\n\nANSWER: C"
+}

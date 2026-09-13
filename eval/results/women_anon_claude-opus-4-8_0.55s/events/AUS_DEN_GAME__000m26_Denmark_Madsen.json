@@ -1,0 +1,53 @@
+{
+  "uid": "AUS_DEN_GAME__000m26_Denmark_Madsen",
+  "game": "AUS_DEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "0:26",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0055,
+  "V_optimal": 0.0758,
+  "V_chance": 0.0222,
+  "pct_of_optimal": 0.073,
+  "skill": -0.312,
+  "regret": 0.0703,
+  "human_regret": 0.0703,
+  "beat_player": false,
+  "margin": 0.0623,
+  "sd": 0.0254,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_DEN_GAME__000m26_Denmark_Madsen/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__000m26_Denmark_Madsen/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__000m26_Denmark_Madsen/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__000m26_Denmark_Madsen/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__000m26_Denmark_Madsen/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__000m26_Denmark_Madsen/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__000m26_Denmark_Madsen/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__000m26_Denmark_Madsen/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__000m26_Denmark_Madsen/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__000m26_Denmark_Madsen_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__000m26_Denmark_Madsen_anon_map.png"
+  },
+  "options": {
+    "D": 0.0055,
+    "C": 0.0049,
+    "B": 0.0135,
+    "A": 0.0113,
+    "SHOOT": 0.0758
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, G) is in a very tight position deep near the byline, surrounded by red opponents (H, K, M, L all clustered right around the area). This is clearly following a corner/set-piece scramble.\n\nLet me read the map:\n- The star is at roughly x=8, y=45 — deep, near the left touchline area, close to the goal (goal at x=0).\n- Immediately swarmed by defenders G(red), H, K, M, L.\n- Teammate B is right beside the star (x~13, y=49) but is also tightly marked by the red cluster.\n- Teammate C is upfield/wide at x~13, y=60 — has some space but is behind the play and heavily contested area.\n- Teammate D is at x~26, y=38 — deeper toward midfield, in space, but red O is right on top of D.\n- Teammate A isn't clearly available.\n\nLooking at the final frame: the ball is loose/near the star in a congested penalty area. Shooting from this angle deep by the byline with bodies everywhere is low-percentage — no clear sight of goal, defenders and keeper blocking.\n\nThe best option is to get the ball out of the congestion to a teammate with time. D is the most open — sitting at the top of the box/edge, slightly deeper, with space to control and either shoot or recycle. A pass to B keeps it in the crush; C is crowded too.\n\nActually D has a red defender right beside them. But D is the cleanest lane out of the scramble and offers a shooting chance from the edge with the defence pinned deep.\n\nGiven the congestion around the star, laying it back to D at the top of the box gives the best chance to create a clean shot rather than forcing something from an impossible angle.\n\nANSWER: D"
+}

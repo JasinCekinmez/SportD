@@ -1,0 +1,42 @@
+{
+  "uid": "POR_URU_GAME__078m47_Portugal_Fernandes",
+  "game": "POR_URU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "78:47",
+  "answer": "A",
+  "astar": "C",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0256,
+  "V_optimal": 0.0741,
+  "V_chance": 0.0363,
+  "pct_of_optimal": 0.345,
+  "skill": -0.282,
+  "regret": 0.0485,
+  "human_regret": 0.0237,
+  "beat_player": false,
+  "margin": 0.0411,
+  "sd": 0.0214,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_URU_GAME__078m47_Portugal_Fernandes_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/POR_URU_GAME/medium_vaep/labeled_image/078m47_Portugal_Fernandes.png",
+    "player_map": "annotation_videos/POR_URU_GAME/medium_vaep/labeled_image/078m47_Portugal_Fernandes.png"
+  },
+  "options": {
+    "A": 0.0256,
+    "B": 0.033,
+    "C": 0.0741,
+    "SHOOT": 0.0124
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Based on the positioning of the defenders and the attacking run, the player on the ball should pass to teammate **A**. \n\n**A** is completely unmarked in a wide-right position, making a run into the penalty area with plenty of space to receive the ball, control it, and either shoot or play a dangerous cross. In contrast, teammates **B** and **C** are heavily marked by the Uruguay defense inside the box, and a direct shot from this position is likely to be blocked by the defender **E** directly in front of the ball.\n\nANSWER: A"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "DEN_TUN_GAME__032m01_Denmark_Kristensen",
+  "game": "DEN_TUN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "32:01",
+  "answer": "E",
+  "astar": "F",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 7,
+  "V_model": 0.0211,
+  "V_optimal": 0.0452,
+  "V_chance": 0.02,
+  "pct_of_optimal": 0.467,
+  "skill": 0.044,
+  "regret": 0.0241,
+  "human_regret": 0.0051,
+  "beat_player": false,
+  "margin": 0.0189,
+  "sd": 0.0131,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/DEN_TUN_GAME__032m01_Denmark_Kristensen_masked.png",
+    "player_map": "eval/prepped/DEN_TUN_GAME__032m01_Denmark_Kristensen_anon_map.png"
+  },
+  "options": {
+    "A": 0.0082,
+    "B": 0.0191,
+    "C": 0.008,
+    "D": 0.0263,
+    "E": 0.0211,
+    "F": 0.0452,
+    "SHOOT": 0.012
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this counter-attacking situation carefully.\n\n**Reading the situation:**\nThe gold star player is on the ball at roughly (73, 27), attacking left to right. This is a fast break/counter-attack scenario based on the run-up frames showing players sprinting forward.\n\n**Teammate positions:**\n- A (66, 46) - behind, on the left, out of the action\n- B (70, 33) - close, slightly ahead-left, but marked by G (red at 68, 39)\n- C (74, 63) - far wide, top of pitch, isolated\n- D (87, 39) - advanced, near the box edge but with O (red at 89, 38) right next to him and N (red) nearby\n- E (84, 48) - advanced right, but surrounded by defenders M, N nearby\n- F (88, 33) - most advanced, closest to goal at the box edge, but has O and D crowding\n\n**Defensive shape:**\nThe red defenders are numerous and clustered in a compact block between the ball and goal: G, H, J, I, L, M, N, O, K. K (red at 79, 28) is the nearest defender to me, slightly ahead and right.\n\n**Evaluating options:**\n- SHOOT: I'm at x=73, about 32m from goal with a wall of defenders (K immediately ahead). Not viable.\n- F is the most advanced and closest to goal, but heavily crowded by O and D with defenders around.\n- D is advanced but has O right beside him - risky.\n- B is a safe short option but marked and doesn't progress.\n\nThe key: F is furthest forward near the penalty area. But the immediate danger is defender K ahead of me. A pass to F must beat K's position. F is at (88,33) - a diagonal through-ball into the space could work, but O (89,38) is close.\n\nGiven the counter-attack momentum, driving toward D/F space is best. **D** is well-positioned at the box edge with a clearer angle than F, and I can slip him in before O closes. However, O is adjacent to both D and F.\n\n**E** is the safest progressive option - advanced, on the right, and less immediately marked than the crowded D/O/F cluster, keeping the attack alive while pulling defenders.\n\nGiven the crowding around D/F, E offers the best balance of progression and retention.\n\nANSWER: E"
+}

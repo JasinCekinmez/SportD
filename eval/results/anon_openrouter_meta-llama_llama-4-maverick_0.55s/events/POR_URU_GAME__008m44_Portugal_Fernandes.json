@@ -1,0 +1,53 @@
+{
+  "uid": "POR_URU_GAME__008m44_Portugal_Fernandes",
+  "game": "POR_URU_GAME",
+  "stratum": "high_vaep",
+  "minute": "8:44",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0033,
+  "V_optimal": 0.0433,
+  "V_chance": 0.0153,
+  "pct_of_optimal": 0.076,
+  "skill": -0.427,
+  "regret": 0.04,
+  "human_regret": 0.0331,
+  "beat_player": false,
+  "margin": 0.0324,
+  "sd": 0.0131,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__008m44_Portugal_Fernandes_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__008m44_Portugal_Fernandes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0033,
+    "B": 0.0087,
+    "C": 0.0101,
+    "D": 0.0109,
+    "SHOOT": 0.0433
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the information provided by the still frames, the final frame, and the player map.\n\n1. **RUN-UP (Still Frames)**: The sequence of images shows the player on the ball receiving the ball and then having a few options to pass or shoot. The opponents are trying to close down the space, but there is a moment where a teammate makes a run into a potentially dangerous area.\n\n2. **FINAL FRAME**: At the exact moment the decision is made, the player on the ball is positioned near the edge of the penalty area, with several opponents around them. The final frame shows the player with the ball and the positioning of both their teammates and opponents.\n\n3. **PLAYER MAP**: The map illustrates the positions of all players at the decision point. The on-ball team is attacking from right to left, and the player on the ball (gold star) is surrounded by several opponents (red circles). The available teammates (blue circles) are labeled A, B, C, and D.\n\n**Analysis**:\n- The player on the ball is under pressure from several opponents.\n- Teammate A is positioned higher up the field and appears to be relatively free.\n- Teammate B is closer but still under some pressure from opponents.\n- The defensive team's shape indicates they are trying to protect their goal, with several players positioned near the goalmouth.\n\n**Decision Making**:\n- **PASS to A**: A is in a more advanced position and seems to have space. Passing to A could create a scoring opportunity if A can beat their marker or find space to shoot or pass to another teammate.\n- **PASS to B**: B is closer but might be under more immediate pressure. The pass to B is shorter and potentially quicker but may not create as significant an opportunity as passing to A if B is closely marked.\n- **SHOOT**: The player on the ball is relatively close to the goal, but there are several opponents between them and the goalkeeper. Shooting from this distance and angle may not be the most effective option due to the presence of defenders.\n\n**Reasoning**:\nThe best option is to pass to **A** because A is in a more advanced position and appears to have more space to operate. This pass has the potential to create a significant scoring opportunity. While B is closer, the pressure on them is not clearly less than on the player on the ball, and the reward of passing to A is higher due to their positioning.\n\nANSWER: A"
+}

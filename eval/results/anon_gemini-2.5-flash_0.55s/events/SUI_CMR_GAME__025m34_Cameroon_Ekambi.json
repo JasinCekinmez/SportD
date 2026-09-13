@@ -1,0 +1,43 @@
+{
+  "uid": "SUI_CMR_GAME__025m34_Cameroon_Ekambi",
+  "game": "SUI_CMR_GAME",
+  "stratum": "high_vaep",
+  "minute": "25:34",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.017,
+  "V_optimal": 0.0578,
+  "V_chance": 0.033,
+  "pct_of_optimal": 0.294,
+  "skill": -0.648,
+  "regret": 0.0408,
+  "human_regret": 0.0379,
+  "beat_player": false,
+  "margin": 0.0031,
+  "sd": 0.0189,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/SUI_CMR_GAME__025m34_Cameroon_Ekambi_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__025m34_Cameroon_Ekambi_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__025m34_Cameroon_Ekambi_anon_map.png"
+  },
+  "options": {
+    "D": 0.0083,
+    "C": 0.0273,
+    "B": 0.017,
+    "A": 0.0548,
+    "SHOOT": 0.0578
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is just inside the penalty box, under immediate pressure from opponent K who is closing down quickly.\n\nLet's evaluate the options:\n\n*   **PASS to A:** Teammate A is tightly marked by opponent H. Even if the pass gets through the congested central area, A would have little space or time to control the ball and make a meaningful play towards goal.\n*   **PASS to C:** Teammate C is behind the player on the ball and the passing lane is directly blocked by opponent J. This pass carries a very high risk of interception.\n*   **PASS to D:** Teammate D is further back and to the right, outside the penalty box, and is loosely marked by opponent L. Passing to D would move the ball away from the goal and decrease the immediate scoring threat, essentially resetting the attack from a less dangerous position. It's a safe pass for possession but not for scoring soon.\n*   **SHOOT:** The player on the ball is under heavy pressure from K, making a clean shot difficult. The goalkeeper appears well-positioned, and there are multiple defenders between the ball and the goal. While in the box, a shot from this position with a defender so close is a low-percentage option for scoring.\n*   **PASS to B:** Teammate B is wide open on the left wing, high up the pitch, just outside the penalty box. B is completely unmarked and has significant space to receive the ball. A diagonal pass to B, while long, is not directly in the path of any opponent who could easily intercept it. Once B receives the ball, they would have time and space to control it, drive towards the byline, or deliver a cross into the box for teammates (including the gold star after passing) to attack. This option moves the ball to a player in space, creating a new, promising attacking angle.\n\nConsidering the immediate pressure on the player with the ball and the lack of space for central teammates, a pass to the wide-open B offers the best chance to quickly generate a high-quality scoring opportunity by exploiting the available space and width.\n\nANSWER: B"
+}

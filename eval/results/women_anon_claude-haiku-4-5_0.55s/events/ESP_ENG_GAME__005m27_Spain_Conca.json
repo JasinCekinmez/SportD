@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_ENG_GAME__005m27_Spain_Conca",
+  "game": "ESP_ENG_GAME",
+  "stratum": "low_vaep",
+  "minute": "5:27",
+  "answer": "B",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.141,
+  "V_optimal": 0.141,
+  "V_chance": 0.0266,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0975,
+  "sd": 0.0469,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_ENG_GAME__005m27_Spain_Conca/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__005m27_Spain_Conca/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__005m27_Spain_Conca/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__005m27_Spain_Conca/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__005m27_Spain_Conca/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__005m27_Spain_Conca/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__005m27_Spain_Conca/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__005m27_Spain_Conca/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__005m27_Spain_Conca/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_ENG_GAME__005m27_Spain_Conca_masked.png",
+    "player_map": "eval/prepped_women/ESP_ENG_GAME__005m27_Spain_Conca_anon_map.png"
+  },
+  "options": {
+    "A": 0.0176,
+    "B": 0.0434,
+    "C": 0.0312,
+    "SHOOT": 0.0142
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Run-Up\nFrom the sequence of frames, I can see:\n- The red team (opponents) is defending with a relatively compact shape\n- Player E (on the ball) is advancing into the attacking third with the ball\n- Blue teammates are positioning themselves in support\n- The red defense is organized but E has space to make a decision\n\n## Current Situation (Final Frame & Map)\n\n**Position of E (ball carrier):**\n- Located at approximately x=75, y=23\n- Deep in the attacking third, right side of the field\n- Has just received/controlled the ball with space ahead\n\n**Defensive shape:**\n- Red players (D, H, I, G, F) are clustered around the box\n- The defense is compact but spread across the width\n- There's a goalkeeper position to protect\n\n**Passing options:**\n- **A** (x≈60, y≈14): Deep midfielder, more withdrawn, not in an advanced attacking position\n- **B** (x≈85, y≈10): Right side, relatively deep but closer to goal area\n- **C**: Not visible on the map in an advanced position\n\n**Shooting option:**\n- E is at roughly 30m from goal (x=75, goal line at x=105)\n- Angle is from the right flank\n- Several defenders between E and goal\n- Not an ideal shooting geometry or distance\n\n## Tactical Assessment\n\nLooking at the field position and defensive setup:\n- E has advanced into space on the right flank\n- B is positioned in a supporting role closer to the goal\n- The defense is organized but B appears to have slightly more advantageous positioning for a shot attempt\n- A pass to **B** would advance the ball closer to goal with better shooting angles\n- B is not clearly marked by a defender in this frame\n\nA direct shot from E's current position is low-percentage with multiple defenders in blocking positions. B is the most dangerous receiving option, closer to goal with potential to create or shoot immediately.\n\nANSWER: B"
+}

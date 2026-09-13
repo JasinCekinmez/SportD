@@ -1,0 +1,43 @@
+{
+  "uid": "USA_VIE_GAME__065m42_UnitedStates_Fox",
+  "game": "USA_VIE_GAME",
+  "stratum": "high_vaep",
+  "minute": "65:42",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.2101,
+  "V_optimal": 0.3964,
+  "V_chance": 0.317,
+  "pct_of_optimal": 0.53,
+  "skill": -1.347,
+  "regret": 0.1863,
+  "human_regret": 0.1863,
+  "beat_player": false,
+  "margin": 0.0119,
+  "sd": 0.0884,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/USA_VIE_GAME__065m42_UnitedStates_Fox_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/USA_VIE_GAME__065m42_UnitedStates_Fox_masked.png",
+    "player_map": "eval/prepped_women/USA_VIE_GAME__065m42_UnitedStates_Fox_anon_map.png"
+  },
+  "options": {
+    "A": 0.3846,
+    "B": 0.3964,
+    "C": 0.3816,
+    "D": 0.2124,
+    "SHOOT": 0.2101
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a prime scoring position, just inside the 18-yard box, slightly to the left of the goal's center. The on-ball team is attacking left to right.\n\nLet's evaluate the options:\n\n1.  **SHOOT:**\n    *   **Advantage:** The player is centrally located within the box, approximately 6-7 meters from the goal line. Crucially, the goalkeeper (yellow jersey) is on the ground and appears to be recovering from a previous action, potentially out of position or off-balance. Looking at the final frame and clip, the goalkeeper has lunged to their right (the shooter's left), leaving the far side of the goal (shooter's right) relatively open. A quick shot could catch the recovering goalkeeper off guard and beat the defenders who are not forming a solid wall directly in front of the ball, but rather are slightly spread out. This is a direct, high-percentage opportunity.\n\n2.  **PASS to A:**\n    *   **Analysis:** Teammate A is very close to the goal, practically on the goal line at (97, 34). According to the map, A is not offside (A is level with the second-to-last opponent, G, at x=97, and ahead of the ball, x=96, but not \"nearer to the goal line\" than G). However, defender G is right next to A and directly in the passing lane from the player on the ball to A. A pass to A would be very risky, highly likely to be intercepted or blocked by G.\n\n3.  **PASS to B:**\n    *   **Analysis:** Teammate B is wide open on the right wing, outside the penalty box at (93, 46). This is a safe pass that would retain possession and allow the team to reset the attack from a wider position.\n    *   **Disadvantage:** Passing to B would move the ball away from the immediate goal-scoring threat. B would then need to cross the ball or take a shot from a less advantageous angle, adding another step to the attack and giving the defense more time to regroup. This is a good option for maintaining possession but not the most direct path to goal in this specific moment.\n\n4.  **PASS to C:**\n    *   **Analysis:** Teammate C is further back and wide on the left at (89, 26). This pass would move the ball away from the goal and involve a longer, riskier diagonal pass across the crowded penalty area. This is not a strong option for scoring.\n\n5.  **PASS to D:**\n    *   **Analysis:** Teammate D is behind the ball carrier and outside the box at (90, 22). This pass would move the ball significantly away from the goal, serving as a complete reset. It does not generate any immediate scoring threat.\n\n**Conclusion:**\nConsidering the player's central position inside the box, the goalkeeper's compromised state (recovering on the ground), and the relatively open target area in the goal, a shot is the most direct and highest-percentage option for scoring. The pass to A is too risky due to the defender in the passing lane, and passes to B, C, or D, while potentially safer for possession, move the ball away from an immediate goal-scoring chance.\n\nANSWER: SHOOT"
+}

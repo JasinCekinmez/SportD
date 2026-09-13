@@ -1,0 +1,53 @@
+{
+  "uid": "POR_USA_GAME__002m44_UnitedStates_Lavelle",
+  "game": "POR_USA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "2:44",
+  "answer": "A",
+  "astar": "A",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 6,
+  "V_model": 0.0949,
+  "V_optimal": 0.0949,
+  "V_chance": 0.0433,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.023,
+  "beat_player": true,
+  "margin": 0.0135,
+  "sd": 0.0384,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_USA_GAME__002m44_UnitedStates_Lavelle/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__002m44_UnitedStates_Lavelle/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__002m44_UnitedStates_Lavelle/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__002m44_UnitedStates_Lavelle/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__002m44_UnitedStates_Lavelle/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__002m44_UnitedStates_Lavelle/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__002m44_UnitedStates_Lavelle/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__002m44_UnitedStates_Lavelle/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__002m44_UnitedStates_Lavelle_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__002m44_UnitedStates_Lavelle_anon_map.png"
+  },
+  "options": {
+    "E": 0.001,
+    "D": 0.0024,
+    "C": 0.0082,
+    "B": 0.072,
+    "A": 0.0949,
+    "SHOOT": 0.0815
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation systematically.\n\n**Reading the Defense and Field State:**\n\nThe on-ball player (gold star) is positioned around x=18, y=38, attacking left toward x=0. Looking at the opponent (red) positioning:\n- F is deep left around x=3, y=35\n- H is left-center around x=12, y=40\n- G and L are clustered around x=15, y=32-35\n- I is near the ball around x=17, y=26\n- M is around x=28, y=20\n- D is right-center around x=33, y=24\n- E is deep right around x=33, y=12\n\n**Evaluating Available Passes:**\n\n- **A** (x≈17, y≈26): Positioned centrally but appears tightly marked by defender I. Not ideal.\n- **B** (x≈16, y≈47): High up the left flank, well-positioned but would require a backward/lateral pass to an area with less immediate threat to goal.\n- **C**: Not visible on the map in a clear passing lane.\n- **D** (x≈33, y≈24): Right-center, moving toward goal but requires a long diagonal pass through congestion.\n- **E** (x≈33, y≈12): Deep right, far from immediate goal-scoring opportunities.\n\n**Shot Assessment:**\n\nFrom x=18, y=38, this is roughly 18-20m from goal, wide left. The goalkeeper is in position. This is a difficult shooting angle with limited accuracy upside.\n\n**Key Observation:**\n\nLooking at the run-up sequence, the on-ball player has space to drive forward/left. The passing lanes show defenders are somewhat clustered in the central-left area (H, G, L, I). \n\n**Decision:**\n\nThe most promising option is **A**. While tightly marked, A is in a more advanced position (y=26 vs. current y=38) and moving toward goal. A pass to A could set up a better-positioned shot. The alternative passes are either too deep (E), too lateral (B), or require threading through heavy traffic (D). A shot from the current position is too wide and distant to be high-probability.\n\nHowever, reconsidering: **D** is actually in a reasonable central position and if the pass can be threaded through, provides a more central attacking opportunity than A.\n\nActually, the clearest read is that **A** is the most immediately dangerous option - closer to goal, already in a threatening area, and receiving a relatively direct pass that progresses the attack.\n\nANSWER: A"
+}

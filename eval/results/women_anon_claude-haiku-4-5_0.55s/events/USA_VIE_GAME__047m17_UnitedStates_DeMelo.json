@@ -1,0 +1,53 @@
+{
+  "uid": "USA_VIE_GAME__047m17_UnitedStates_DeMelo",
+  "game": "USA_VIE_GAME",
+  "stratum": "high_vaep",
+  "minute": "47:17",
+  "answer": "C",
+  "astar": "D",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0255,
+  "V_optimal": 0.0616,
+  "V_chance": 0.0257,
+  "pct_of_optimal": 0.414,
+  "skill": -0.005,
+  "regret": 0.0361,
+  "human_regret": 0.0322,
+  "beat_player": false,
+  "margin": 0.036,
+  "sd": 0.017,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_VIE_GAME__047m17_UnitedStates_DeMelo/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__047m17_UnitedStates_DeMelo/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__047m17_UnitedStates_DeMelo/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__047m17_UnitedStates_DeMelo/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__047m17_UnitedStates_DeMelo/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__047m17_UnitedStates_DeMelo/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__047m17_UnitedStates_DeMelo/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__047m17_UnitedStates_DeMelo/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__047m17_UnitedStates_DeMelo/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_VIE_GAME__047m17_UnitedStates_DeMelo_masked.png",
+    "player_map": "eval/prepped_women/USA_VIE_GAME__047m17_UnitedStates_DeMelo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0146,
+    "B": 0.0161,
+    "C": 0.0255,
+    "D": 0.0616,
+    "SHOOT": 0.0106
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the situation:**\n\nFrom the player map, the on-ball player (gold star) is positioned at approximately x=75, y=55, in the right half of the attacking third. The team is attacking left-to-right toward the goal at x=105.\n\n**Defensive shape:**\n- Opponent E is very close to the ball carrier\n- Opponents H, I are clustered in the central area around x=80-85, y=60\n- Opponents D, L, N form a line across the goal area (x=85-95)\n- Opponent M is at x=90, y=48\n- Opponents G, K are deeper/wider\n- Opponent J is at x=75, y=48\n\n**Available passing options:**\n- **A** (x=80, y=55): Closely marked by opponents H and I. Not free.\n- **B** (x=75, y=65): In a deeper position, away from immediate play. Checking run but not immediately dangerous.\n- **C** (x=85, y=43): This player is in a very good position - in space between the opponent's defensive line and the goal. Relatively unmarked compared to others.\n- **D** (x=90, y=45): Marked by opponent M who is directly adjacent.\n\n**Shot assessment:**\nFrom x=75, y=55, a shot here would be from an angle and distance (~30m) that is low-percentage. Multiple defenders (H, I, D, L, N) are between the ball and goal.\n\n**The best option:**\n**C** is in the most dangerous position - he's in the penalty area region (x=85-90 range, y=43), relatively clear of immediate pressure, and ahead of the main defensive line. A pass to C creates an immediate high-quality chance for a shot or easy finish.\n\nA to B would be backwards or lateral with heavy pressure. D is marked. A direct shot is low-percentage.\n\nANSWER: C"
+}

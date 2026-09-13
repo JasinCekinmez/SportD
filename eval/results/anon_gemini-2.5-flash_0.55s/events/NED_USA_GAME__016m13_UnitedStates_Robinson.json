@@ -1,0 +1,43 @@
+{
+  "uid": "NED_USA_GAME__016m13_UnitedStates_Robinson",
+  "game": "NED_USA_GAME",
+  "stratum": "high_vaep",
+  "minute": "16:13",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.112,
+  "V_optimal": 0.112,
+  "V_chance": 0.045,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0699,
+  "beat_player": true,
+  "margin": 0.0699,
+  "sd": 0.0313,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/NED_USA_GAME__016m13_UnitedStates_Robinson_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/NED_USA_GAME__016m13_UnitedStates_Robinson_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__016m13_UnitedStates_Robinson_anon_map.png"
+  },
+  "options": {
+    "D": 0.027,
+    "C": 0.0421,
+    "B": 0.0228,
+    "A": 0.0211,
+    "SHOOT": 0.112
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (K) is in a central position, just inside the penalty area, approximately 14 meters from the goal. He has momentum and is facing the goal.\n\nLet's analyze the options:\n\n1.  **PASS to A:** Player A is in a prime goal-scoring position, very close to the goal. However, upon checking the offside rule, A (x=9m) is clearly closer to the opponents' goal line (x=0) than the ball (K, x=14m) and also closer than the second-to-last opponent (defender F is at x=11m, J at x=12m, G at x=13m, L at x=19m). Therefore, A is in an offside position, and a pass to A would result in an offside call, nullifying the attack. This is not a viable option.\n\n2.  **PASS to B:** Player B is wide on the left, outside the penalty area, and quite deep. A pass to B would take the ball away from a dangerous central area and would not create an immediate scoring opportunity. Defender E is also close to B.\n\n3.  **PASS to C:** Player C is in a central position, inside the box, and is onside (x=12m, which is not closer to the goal line than the ball at x=14m). However, C is tightly marked by two defenders, F (x=11m) and J (x=12m), making a successful pass very difficult and highly prone to interception.\n\n4.  **PASS to D:** Player D is wide right, outside the penalty area, and very far from goal. Like B, passing to D would move the ball away from a scoring position and is not an immediate threat.\n\n5.  **SHOOT:** Player K is in a good central shooting position within the penalty area. While defender G is directly in front, attempting to block, K has the ball at his feet and is facing the goal. A powerful and accurate shot could still beat the goalkeeper or potentially be deflected, leading to a rebound or a corner kick. Given that the best passing options are either offside (A) or tightly marked (C), and the other options (B, D) take the ball away from goal, shooting is the most direct and highest-percentage action to create an immediate scoring chance.\n\nConsidering the immediate pressure from defender G, and the lack of a clear, onside passing option that offers a better scoring chance, shooting is the most effective choice.\n\nANSWER: SHOOT"
+}

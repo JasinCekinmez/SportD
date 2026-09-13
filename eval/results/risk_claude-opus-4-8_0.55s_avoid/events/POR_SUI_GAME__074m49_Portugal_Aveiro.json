@@ -1,0 +1,51 @@
+{
+  "uid": "POR_SUI_GAME__074m49_Portugal_Aveiro",
+  "game": "POR_SUI_GAME",
+  "stratum": "low_vaep",
+  "minute": "74:49",
+  "answer": "B",
+  "astar": "F",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 7,
+  "V_model": 0.0051,
+  "V_optimal": 0.0331,
+  "V_chance": 0.0083,
+  "pct_of_optimal": 0.154,
+  "skill": -0.127,
+  "regret": 0.028,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0071,
+  "sd": 0.0108,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__074m49_Portugal_Aveiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__074m49_Portugal_Aveiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__074m49_Portugal_Aveiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__074m49_Portugal_Aveiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__074m49_Portugal_Aveiro/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__074m49_Portugal_Aveiro_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__074m49_Portugal_Aveiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.0023,
+    "B": 0.0051,
+    "C": 0.0068,
+    "D": 0.0065,
+    "E": 0.0079,
+    "F": 0.026,
+    "SHOOT": 0.0032
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze the situation on the map at the decision point.\n\n**Position of the ball:** The gold star is at roughly x=57, y=33, near the center circle in a transition/build-up moment.\n\n**Teammates (blue):**\n- A: ~x=42, y=13 (deep left, near opponent G)\n- B: ~x=44, y=24 (left side, some space)\n- C: ~x=47, y=38 (left, marked area with H nearby)\n- E: ~x=51, y=46 (upper left, some space)\n- F: ~x=61, y=31 (just ahead/right of ball, but surrounded by L, M, N reds)\n\n**Opponents (red):** K, N, M, L, H, I, J, G surround the central and forward areas. F is closely pressured by L (x=59, y=27), M (x=66, y=26), and N (x=68, y=39). Passing forward to F is dangerous — he's crowded.\n\n**Assessment:**\n- Forward pass to F is risky: three red defenders are near him, high chance of turnover in a central area — a cheap giveaway that could spring a counter.\n- The ball is under some pressure from I (x=54, y=39) and L nearby.\n- B is a safe, secure option to the left, with space and no immediate red pressure right on him, allowing the team to keep possession and switch or recycle.\n- C is closer to H marking, slightly less clean.\n- E is open in the upper-left but a longer diagonal that turns play backward slightly.\n\nThe most secure ball that retains possession without inviting the counter is **B** — open on the left with room to receive and progress.\n\nANSWER: B"
+}

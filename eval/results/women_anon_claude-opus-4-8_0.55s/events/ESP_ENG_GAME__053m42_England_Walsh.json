@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_ENG_GAME__053m42_England_Walsh",
+  "game": "ESP_ENG_GAME",
+  "stratum": "high_vaep",
+  "minute": "53:42",
+  "answer": "B",
+  "astar": "A",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0293,
+  "V_optimal": 0.0824,
+  "V_chance": 0.0248,
+  "pct_of_optimal": 0.356,
+  "skill": 0.079,
+  "regret": 0.0531,
+  "human_regret": 0.0753,
+  "beat_player": true,
+  "margin": 0.0531,
+  "sd": 0.0256,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_ENG_GAME__053m42_England_Walsh/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__053m42_England_Walsh/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__053m42_England_Walsh/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__053m42_England_Walsh/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__053m42_England_Walsh/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__053m42_England_Walsh/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__053m42_England_Walsh/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__053m42_England_Walsh/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_ENG_GAME__053m42_England_Walsh_masked.png",
+    "player_map": "eval/prepped_women/ESP_ENG_GAME__053m42_England_Walsh_anon_map.png"
+  },
+  "options": {
+    "E": 0.0133,
+    "D": 0.0089,
+    "C": 0.0078,
+    "B": 0.0293,
+    "A": 0.0824,
+    "SHOOT": 0.0069
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is under immediate pressure. Looking at the map, the star is surrounded by red defenders J, M, and L nearby, with a heavy cluster of opponents in the central area (I, G, F, L, J, M).\n\nLet me assess the passing options:\n\n- **A** (~x22, y34): On the left, but tightly marked by defender F right next to her. A pass there would be into pressure near the touchline.\n- **B** (~x34, y26): Below and slightly behind, in space. Defender H is nearby (~x28, y28) but B has some separation. This is a safer, cleaner option to relieve pressure and switch play.\n- **E** (~x45, y56): This is behind the play (to the right, toward own half given the attack direction). Passing backward, not progressive.\n\nThe star is attacking right-to-left. B is roughly level and to the left-down, offering a lane away from the congested center. A is more advanced (closer to goal) but is being marked closely by F.\n\nGiven the swarm of defenders around the ball, forcing it forward into the F-marked A risks a turnover in a dangerous area. B is open with space to receive and continue building, keeping possession while the crowded central block is bypassed.\n\nThe shot is not on — the star is far from goal (~x40) with defenders everywhere and no clear lane.\n\nB is the best combination of safe and forward-facing to reset the attack.\n\nANSWER: B"
+}

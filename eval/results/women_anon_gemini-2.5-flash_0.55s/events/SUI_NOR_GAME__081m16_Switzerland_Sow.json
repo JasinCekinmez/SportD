@@ -1,0 +1,43 @@
+{
+  "uid": "SUI_NOR_GAME__081m16_Switzerland_Sow",
+  "game": "SUI_NOR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "81:16",
+  "answer": "SHOOT",
+  "astar": "D",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0936,
+  "V_optimal": 0.1003,
+  "V_chance": 0.0794,
+  "pct_of_optimal": 0.933,
+  "skill": 0.68,
+  "regret": 0.0067,
+  "human_regret": 0.0082,
+  "beat_player": true,
+  "margin": 0.0039,
+  "sd": 0.0202,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/SUI_NOR_GAME__081m16_Switzerland_Sow_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/SUI_NOR_GAME__081m16_Switzerland_Sow_masked.png",
+    "player_map": "eval/prepped_women/SUI_NOR_GAME__081m16_Switzerland_Sow_anon_map.png"
+  },
+  "options": {
+    "A": 0.0504,
+    "B": 0.0964,
+    "C": 0.0561,
+    "D": 0.1003,
+    "SHOOT": 0.0936
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very good position, inside the penalty area and relatively central. Opponent K is closing in to block, but the player has the ball at their feet and a direct shot on goal is available.\n\nLet's evaluate the passing options:\n*   **PASS to A:** A is behind the ball player and to the left, and is being closely marked by opponent F. A pass here would take the ball further from the goal and require A to turn or pass again.\n*   **PASS to B:** B is ahead of the ball player but is very tightly marked by opponent H, making a pass to B risky and unlikely to result in a clean shot.\n*   **PASS to C:** C is outside the box, wider to the right. A pass to C would move the ball away from the central attacking zone and require C to take multiple touches or cross, delaying the attack. Opponent F is also nearby.\n*   **PASS to D:** D is in an advanced position near the 6-yard box, which would be ideal, but opponent L is directly in the passing lane and marking D. A pass to D would be very difficult and likely intercepted.\n\nGiven the congested passing lanes and the tight marking on teammates in dangerous positions, the player on the ball has the best immediate scoring opportunity. They are already in a prime shooting position, and while opponent K is closing, a quick, powerful shot could beat the block and the goalkeeper. The alternative passes do not offer a clearly better chance to score and carry a higher risk of losing possession or moving the ball to a less threatening area.\n\nANSWER: SHOOT"
+}

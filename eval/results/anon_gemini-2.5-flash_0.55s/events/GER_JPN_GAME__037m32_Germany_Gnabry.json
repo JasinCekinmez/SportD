@@ -1,0 +1,43 @@
+{
+  "uid": "GER_JPN_GAME__037m32_Germany_Gnabry",
+  "game": "GER_JPN_GAME",
+  "stratum": "high_vaep",
+  "minute": "37:32",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0381,
+  "V_optimal": 0.0381,
+  "V_chance": 0.0165,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0171,
+  "sd": 0.0138,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/GER_JPN_GAME__037m32_Germany_Gnabry_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/GER_JPN_GAME__037m32_Germany_Gnabry_masked.png",
+    "player_map": "eval/prepped/GER_JPN_GAME__037m32_Germany_Gnabry_anon_map.png"
+  },
+  "options": {
+    "A": 0.0028,
+    "B": 0.0211,
+    "C": 0.0105,
+    "D": 0.0101,
+    "SHOOT": 0.0381
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold Star, G) is in a central-left position, approximately 20 meters from the goal, with a reasonable angle for a shot. However, G is under immediate pressure from two opponents (H and I) who are closing down the space and blocking direct shooting lanes.\n\nLet's evaluate the passing options:\n*   **PASS to A:** Player A is wide on the right flank and deeper, around 35 meters from the goal. A pass to A would be a long, backward pass, effectively slowing down the attack and moving the ball away from the goal. While A is relatively open, receiving the ball here would require A to still beat defenders to create a scoring chance, significantly delaying any potential shot on goal. This option reduces the chance of scoring *soon*.\n*   **PASS to B:** Player B is inside the penalty area, closer to the left post, but is very tightly marked by at least two opponents (F and another unlettered opponent). The passing lane to B is also heavily congested and blocked by F and I. Attempting this pass carries a very high risk of immediate interception and a *cheap giveaway*.\n*   **PASS to C:** Player C is deeper inside the box, near the right corner of the 6-yard box, in a dangerous area. However, C is also tightly marked by an opponent (K), and the passing lane from G to C is completely blocked by opponents I and K. This pass is extremely risky and likely to result in a *cheap giveaway*.\n\nNow let's consider **SHOOT**:\n*   G is facing the goal, and while defenders H and I are close, their proximity means a quick shot could potentially deflect off them or be powered through.\n*   The angle and distance are suitable for an opportunistic shot, especially from a player in an advanced position (often designated to take such chances).\n*   Given the lack of clear, safe, and effective passing options to teammates in a more advantageous scoring position, a shot is the most direct way to threaten the goal and avoid a *cheap giveaway* compared to forcing a pass into a heavily marked area. Even if blocked, a shot can lead to a deflection, a rebound, or a corner, maintaining attacking pressure.\n\nConsidering the immediate pressure on G and the heavily marked passing lanes to B and C, a shot is the best option to create a scoring opportunity *soon* without risking a *cheap giveaway* by attempting a low-percentage pass. Passing to A would be safe but would significantly diminish the immediate threat.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "POR_URU_GAME__035m08_Uruguay_Colmán",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "35:08",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0379,
+  "V_optimal": 0.1249,
+  "V_chance": 0.0511,
+  "pct_of_optimal": 0.303,
+  "skill": -0.179,
+  "regret": 0.087,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0787,
+  "sd": 0.0443,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__035m08_Uruguay_Colman/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__035m08_Uruguay_Colman_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__035m08_Uruguay_Colmán_anon_map.png"
+  },
+  "options": {
+    "D": 0.0179,
+    "C": 0.0379,
+    "B": 0.0287,
+    "A": 0.0462,
+    "SHOOT": 0.1249
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this moment carefully.\n\n**Reading the situation:**\n- The gold star (on-ball player) is at approximately x=10, y=25, near the edge of the penalty area on the left (attacking goal is at x=0).\n- The player is surrounded by defenders: H (red) is right next to him, E and F are to his left, L and K are close by, I is up-front.\n- This is a crowded area near the top of the penalty box.\n\n**Assessing the shot:**\n- The star is at roughly 10m from goal but with multiple red defenders (H, E, F, K) between him and the goal. A shot would likely be blocked. This is a congested area - not a clean shooting lane.\n\n**Assessing the passes:**\n- **A** (blue): at x~7, y~29, but surrounded by reds E, F, H - heavily marked and in traffic. Risky.\n- **B** (blue): at x~10, y~12, deeper and wider to the left, but fairly open with only G (red) nearby. However, it's a lateral/backward-ish pass.\n- **C** (blue): at x~10, y~41, higher up near the penalty spot area, but marked by I nearby. Could be tight.\n- **D** (blue): at x~14, y~27, just behind/beside the star, marked by K and L closely. Covered.\n\n**Reasoning through:**\nLooking at the run-up frames, the attack is developing into the box with runners arriving. The final frames show a white player making a run toward the goal on the far side. \n\nPlayer C is positioned advanced (y~41) near the penalty area, closer to goal in a dangerous central position. Though I (red) is nearby, C is ahead of the defensive line and in a scoring zone. \n\nHowever, C is quite tightly positioned with defender I. Player B is the safest, most open option to retain possession and recycle, but it's backward and doesn't threaten immediately.\n\nGiven the danger and that C is the most advanced attacking option in a scoring position, but tightly marked - a threaded pass to C could create a chance. Given the congestion around the star, playing to C who is closest to goal and can turn/shoot offers the best \"score soon\" outcome without the block risk of shooting through bodies.\n\nANSWER: C"
+}

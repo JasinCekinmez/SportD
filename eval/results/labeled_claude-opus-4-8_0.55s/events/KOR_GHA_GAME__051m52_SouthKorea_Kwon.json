@@ -1,0 +1,51 @@
+{
+  "uid": "KOR_GHA_GAME__051m52_SouthKorea_Kwon",
+  "game": "KOR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "51:52",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.007,
+  "V_optimal": 0.0309,
+  "V_chance": 0.0152,
+  "pct_of_optimal": 0.227,
+  "skill": -0.519,
+  "regret": 0.0239,
+  "human_regret": 0.0233,
+  "beat_player": false,
+  "margin": 0.0233,
+  "sd": 0.0102,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/KOR_GHA_GAME/medium_vaep/labeled_image/051m52_SouthKorea_Kwon.png",
+    "player_map": "annotation_videos/KOR_GHA_GAME/medium_vaep/labeled_image/051m52_SouthKorea_Kwon.png"
+  },
+  "options": {
+    "A": 0.007,
+    "B": 0.0076,
+    "SHOOT": 0.0309
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this decision point in the Korea vs Ghana match.\n\n**Reading the situation:**\n- The gold-dot player is a Korean defender/midfielder on the left side, in his own half around the edge of the box area.\n- Player B is a Korean teammate positioned centrally, ahead of the ball, but closely marked by Ghana defenders E and C nearby.\n- Player A is a Korean teammate positioned wide right, in significant open space, unmarked, with room to run forward.\n- Ghana defenders (C, D, E) are compact centrally, and the goalkeeper F is on his line.\n\n**Evaluating the options:**\n\n- **SHOOT:** Not viable. The ball carrier is far from goal, at an angle, with defenders C and E between him and the goal. A shot here would be blocked or easily saved — very low value.\n\n- **PASS to B:** B is central but tightly congested — E is right beside him and C is close by. Playing into B risks losing the ball in a dangerous central area near his own half, inviting a Ghana counter. High turnover risk, low reward.\n\n- **PASS to A:** A is completely free on the right, with acres of space to advance the ball into the attacking third. This switches the play away from the congested left side, relieves pressure, and progresses the attack cleanly toward goal. It's a safe, progressive ball that keeps possession and opens the field.\n\n**Conclusion:** Passing to A best balances safety and forward progress. It avoids the crowded central zone (where B sits) and sets up an attacking move down the open right flank, rather than a hopeless shot.\n\nANSWER: A"
+}

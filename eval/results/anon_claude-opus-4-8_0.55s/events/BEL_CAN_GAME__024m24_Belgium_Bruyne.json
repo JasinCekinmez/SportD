@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_CAN_GAME__024m24_Belgium_Bruyne",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "24:24",
+  "answer": "C",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0633,
+  "V_optimal": 0.0633,
+  "V_chance": 0.0183,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0275,
+  "sd": 0.0191,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__024m24_Belgium_Bruyne/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__024m24_Belgium_Bruyne_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__024m24_Belgium_Bruyne_anon_map.png"
+  },
+  "options": {
+    "A": 0.012,
+    "B": 0.0169,
+    "C": 0.0358,
+    "D": 0.0203,
+    "SHOOT": 0.0065
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this counter-attack situation for the on-ball player (De Bruyne, the gold star) around midfield.\n\n**Reading the situation:**\n\nThe player on the ball (star) is at roughly x=65, y=30, just past the halfway line, driving into an open counter-attack. This is clearly a fast break (the run-up frames show him sprinting with the ball).\n\n**Teammates:**\n- A: at x=65, y=12 - to the right/wide, behind the play, being tracked by defenders E and F\n- B: at x=67, y=56 - wide left, ahead but marked area with G nearby\n- C: at x=78, y=42 - ahead of the ball, but surrounded by red defenders G and I\n- D: not clearly present on the map\n\n**Defenders:**\n- H and J are right next to teammate C's area, closing the central space\n- K is deep near the goal (x=102) - the last defender/keeper area\n- E, F tracking back on the left\n\n**Analysis:**\n\nThe player on the ball has open space directly ahead of him (x=65 to 90 is largely empty grass). Player C is ahead but has defenders I, H, J clustered around that zone - a pass there is risky and would run into traffic.\n\nThe run-up frames show De Bruyne carrying the ball into open field with a defender chasing but not ahead of him. The most dangerous option is to keep driving into the wide-open space ahead, but since that's not an option (only pass or shoot), I must evaluate passes.\n\nA shot from x=65 (~40 meters out) is far too ambitious and low-percentage.\n\nAmong passes: C is the most advanced but tightly congested. A and B are lateral/behind. C is making the forward run into the box area and is the option that continues the attack toward goal, but the defenders are very close.\n\nGiven the counter is developing and C is the furthest forward advancing toward goal despite pressure, C offers the best progression. However, the congestion is real. Still, it beats a hopeless long shot and beats passing backward/sideways to A or B which kills the break.\n\nANSWER: C"
+}

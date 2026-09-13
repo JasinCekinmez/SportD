@@ -1,0 +1,53 @@
+{
+  "uid": "POR_SUI_GAME__054m55_Portugal_Guerreiro",
+  "game": "POR_SUI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "54:55",
+  "answer": "B",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.1512,
+  "V_optimal": 0.1719,
+  "V_chance": 0.134,
+  "pct_of_optimal": 0.88,
+  "skill": 0.454,
+  "regret": 0.0207,
+  "human_regret": 0.0167,
+  "beat_player": false,
+  "margin": 0.0167,
+  "sd": 0.0312,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__054m55_Portugal_Guerreiro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__054m55_Portugal_Guerreiro_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__054m55_Portugal_Guerreiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.082,
+    "B": 0.1512,
+    "C": 0.1719,
+    "D": 0.1097,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Positioning & Shape\n\n**On the ball (G):** Located around x=90, y=28 - high up the right wing, relatively close to the goal line at x=105.\n\n**Teammates:**\n- **A** (x≈75, y≈23): Deep/back, not in advanced attacking position\n- **B** (x≈93, y≈32): Centrally positioned, just ahead and slightly left of G\n- **C** (x≈92, y≈30): Central, very close to G\n- **D** (x≈95, y≈26): Not clearly visible on map\n\n**Opponents:** Multiple reds clustered in and around the box, particularly:\n- **F** (x≈100, y≈36)\n- **I** (x≈100, y≈34)\n- **J** (x≈100, y≈36)\n- Goalkeeper in goal\n\n## Space & Shooting Assessment\n\nFrom the video frames (particularly the final frames), G is on the right wing near the byline. A direct shot from this wide angle (x=90, y=28 trying to score at x=105, y=36-44) would be:\n- Very acute angle to goal\n- Heavily crowded box with multiple defenders\n- Low probability of a clean finish\n\n## Pass Options\n\n**Pass to B or C:** Both are central and ahead, in better positions to either:\n1. Take a shot from a more favorable angle (closer to the goal line center)\n2. Create space in the box with a touch/movement\n\nB and C are in the main danger zone where defenders are already compressed - making them difficult passing targets with high turnover risk.\n\n**Pass to A:** Deeper, away from the action - this loses attacking momentum.\n\n## The Decision\n\nFrom a wide angle with a congested box, a shot is low-probability. However, the passes available (B, C) are heavily marked. This is a tight situation.\n\nLooking at the most recent video frames more carefully: there is slight space between defenders for a cut-back or a low pass across goal to an arriving teammate. **B** appears most favorably positioned to either receive and shoot, or to act as a pivot.\n\nGiven the crowded nature of the box and the acute shooting angle, **a pass to B** (the most centrally advanced option) offers the best chance to either create a clearer shooting opportunity or draw defenders to create space for another teammate.\n\nANSWER: B"
+}

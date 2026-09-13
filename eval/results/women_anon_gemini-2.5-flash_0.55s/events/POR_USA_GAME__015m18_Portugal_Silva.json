@@ -1,0 +1,40 @@
+{
+  "uid": "POR_USA_GAME__015m18_Portugal_Silva",
+  "game": "POR_USA_GAME",
+  "stratum": "low_vaep",
+  "minute": "15:18",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 2,
+  "V_model": 0.0455,
+  "V_optimal": 0.0455,
+  "V_chance": 0.0261,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0388,
+  "sd": 0.0183,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/POR_USA_GAME__015m18_Portugal_Silva_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__015m18_Portugal_Silva_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__015m18_Portugal_Silva_anon_map.png"
+  },
+  "options": {
+    "A": 0.0067,
+    "SHOOT": 0.0455
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in possession inside the penalty area, around 18-20 yards from goal, with a decent angle to shoot. They are under immediate pressure from two defenders (B and C) who are closing in from behind and to the left. The player has dribbled to create a small pocket of space.\n\nConsidering the options:\n\n1.  **PASS to A:** Teammate A is positioned wider and slightly deeper than the player on the ball. Crucially, A is tightly marked by opponent E, with opponent D also in a position to react. A pass to A would likely put A under immediate pressure with little space to create a scoring opportunity, thus not fulfilling the \"score soon\" objective and carrying a high risk of losing possession cheaply.\n\n2.  **SHOOT:** While the player on the ball is under pressure, they have just carried the ball into a shooting position within the penalty box. A quick shot, even a difficult one, is the most direct way to try and score. The angle is decent, and despite the defenders closing, a well-placed, quick release could still beat the goalkeeper (F). Given that passing to A does not offer a clear improvement in scoring potential due to A's marking and position, taking a shot from this advanced position is the best option to \"score soon.\" It's a low-percentage chance due to pressure, but the best available direct attempt.\n\nTherefore, the player should attempt to shoot.\n\nANSWER: SHOOT"
+}

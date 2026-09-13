@@ -1,0 +1,52 @@
+{
+  "uid": "AUS_FRA_GAME__027m30_France_Sommer",
+  "game": "AUS_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "27:30",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0176,
+  "V_optimal": 0.0543,
+  "V_chance": 0.0216,
+  "pct_of_optimal": 0.324,
+  "skill": -0.122,
+  "regret": 0.0367,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0366,
+  "sd": 0.0217,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__027m30_France_Sommer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__027m30_France_Sommer_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__027m30_France_Sommer_anon_map.png"
+  },
+  "options": {
+    "C": 0.0052,
+    "B": 0.0093,
+    "A": 0.0176,
+    "SHOOT": 0.0543
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, we need to analyze the given information and the situation on the field.\n\n1. **Understanding the Situation**: The player on the ball is represented by a gold star on the player map and is part of the team in blue (T), attacking from right to left. The opponents are in red (O).\n\n2. **Analyzing the Player Map**: Looking at the player map, we see the positions of all players relative to each other at the decision point. The gold star (player on the ball) is positioned near the edge of the opponent's defensive area, with several opponents (red circles) around them. The blue circles represent the teammates.\n\n3. **Identifying Teammates and Opponents**: The teammates available for a pass are labeled A, B, and C. We need to assess their positions relative to the player on the ball and the opponents.\n\n4. **Assessing the Positions**:\n   - **Teammate A** is relatively close to the player on the ball and appears to be in a somewhat dangerous position near the opponent's goal, but we need to check if they are offside or not. Upon closer inspection of the run-up frames, it seems teammate A is making a run towards the goal.\n   - **Teammate B** is further back and not as centrally positioned towards the goal, making them less of an immediate scoring threat.\n   - **Teammate C** is positioned more towards the side and slightly behind the player on the ball, not directly in a scoring position.\n\n5. **Evaluating the Options**:\n   - **PASS**: To decide whether to pass to A, B, or C, we need to consider their positions, the likelihood of them being marked by opponents, and their potential to score or create a scoring opportunity.\n   - **SHOOT**: The decision to shoot depends on the player's distance from the goal, the angle of the shot, and the presence of opponents between them and the goalkeeper.\n\n6. **Detailed Analysis**:\n   - From the run-up frames, we observe that the player on the ball receives the ball in a relatively open area and has time to assess their options. \n   - The player map shows that teammate A is closer to the goal and potentially in a better position to score if they receive the pass.\n   - The frames suggest that teammate A is making a run into a dangerous area, indicating they might be creating space or exploiting a weakness in the opponent's defense.\n\n7. **Decision Making**:\n   - Given the proximity of teammate A to the goal and their apparent run into a dangerous area, passing to A seems like a viable option if they are not offside.\n   - Teammate B is further away and less directly involved in the immediate attacking play.\n   - Teammate C is not as centrally positioned as A.\n\n8. **Conclusion**: The best option appears to be passing to teammate A, as they are in a more advanced position and potentially creating a scoring opportunity. However, it's crucial to verify if A is offside, which isn't directly indicated on the map but can be inferred from the sequence of frames. The run-up frames suggest A is making a run and might be in an advantageous position.\n\nGiven the information and focusing on the instant the decision is made, the most appropriate action is to pass to teammate A, assuming they are not offside.\n\nANSWER: A"
+}

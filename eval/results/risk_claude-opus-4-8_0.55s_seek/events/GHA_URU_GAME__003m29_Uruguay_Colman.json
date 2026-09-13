@@ -1,0 +1,53 @@
+{
+  "uid": "GHA_URU_GAME__003m29_Uruguay_Colmán",
+  "game": "GHA_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "3:29",
+  "answer": "D",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0074,
+  "V_optimal": 0.0516,
+  "V_chance": 0.0085,
+  "pct_of_optimal": 0.143,
+  "skill": -0.026,
+  "regret": 0.0442,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0377,
+  "sd": 0.0163,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__003m29_Uruguay_Colman/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/GHA_URU_GAME__003m29_Uruguay_Colman_masked.png",
+    "player_map": "eval/prepped/GHA_URU_GAME__003m29_Uruguay_Colmán_anon_map.png"
+  },
+  "options": {
+    "D": 0.0074,
+    "C": 0.0073,
+    "B": 0.0079,
+    "A": 0.014,
+    "SHOOT": 0.0059
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this counterattack situation carefully.\n\n**Reading the situation:**\n- The gold star (T player) is on the ball in his own half, attacking right to left, being pressed by opponent I directly ahead/behind.\n- This is a fast transition/counterattack moment.\n- Teammates: A (at x~35, y~36, marked by E), B (deep behind at x~40, y~14), C (high up at x~42, y~56), D (ahead at x~42, y~38).\n\n**Assessing the options:**\n\n- **A** is closely marked by opponent E right next to him. Passing there is contested and could get cut out.\n- **B** is behind the play (deeper, defensively positioned). A backward/lateral safe pass — low value.\n- **C** is high and wide left, but surrounded by opponent H nearby and quite far. Risky long ball.\n- **D** is the most advanced teammate in a central-left position, ahead of the ball carrier and past several opponents. Opponent K is near D but D is positioned to run in behind toward goal.\n\n**The key insight:** This is a counterattack. The greatest upside is playing the ball forward to a runner who can attack the space behind the defense. D is furthest forward, centrally placed, and the opponents (E, F, I, G, H) are largely behind or level. Playing D releases him toward goal in transition where numbers can be exploited.\n\nThe star is under pressure from I, so holding or turning risks losing it. A pass to D breaks the opponent's midblock and springs the attack into the open half beyond the halfway line, where D has room to drive at the defense.\n\nWhile K is close to D, D has a step of separation and is facing goal. This penetrating forward pass carries far more attacking value than the safe lateral ball to marked A or the backward option B.\n\nANSWER: D"
+}

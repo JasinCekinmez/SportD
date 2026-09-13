@@ -1,0 +1,53 @@
+{
+  "uid": "AUS_FRA_GAME__108m12_France_Becho",
+  "game": "AUS_FRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "108:12",
+  "answer": "A",
+  "astar": "A",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0502,
+  "V_optimal": 0.0502,
+  "V_chance": 0.0206,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.021,
+  "beat_player": true,
+  "margin": 0.0332,
+  "sd": 0.0146,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__108m12_France_Becho/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__108m12_France_Becho/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__108m12_France_Becho/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__108m12_France_Becho/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__108m12_France_Becho/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__108m12_France_Becho/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__108m12_France_Becho/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__108m12_France_Becho/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__108m12_France_Becho/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__108m12_France_Becho_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__108m12_France_Becho_anon_map.png"
+  },
+  "options": {
+    "D": 0.017,
+    "C": 0.0163,
+    "B": 0.016,
+    "A": 0.0502,
+    "SHOOT": 0.0036
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me read the situation.\n\nThe gold star (J) is deep in the attacking half on the right flank (top of map, y≈64), attacking right-to-left toward x=0. The team is on the counter/transition.\n\nTeammates:\n- A: x≈23, y≈47 — advanced, near the box edge, fairly central-left. Behind the ball carrier in terms of goal? A is at x=23, closer to the opponent goal (x=0). This is the most advanced attacker.\n- B: x≈34, y≈54 — surrounded by red H right on top and E nearby. Heavily marked.\n- C: x≈47, y≈54 — level, marked closely by K/M cluster. Behind and covered.\n- D: x≈46, y≈42 — near center circle, marked by L nearby, more of a trailing/support option.\n\nThe defense: reds are stacked centrally (E, H, K, M, B-area) forming a wall between the ball and goal, plus F, I, G, L deeper. A at x=23 is the furthest forward and sits in space — the reds nearest goal are E (x≈18) and F (x≈26). A is at (23,47), in a pocket ahead of most defenders.\n\nShooting is out of the question — J is around x=40, roughly 40m from goal at a wide angle. No shot.\n\nB is instantly pressured (H right next to him). C is marked and level/behind. D is a safe sideways/back option that kills the counter.\n\nA is the line-breaking option: he's the most advanced, in space between defensive lines, driving toward goal. A pass to A springs the attack. The risk is threading past E/F, but A has separation and it's a forward, penetrating ball that keeps the counter alive rather than recycling to a marked player.\n\nThe forward ball to A beats the obvious safe pass to B/C (both marked) and D (backward). It advances play toward goal with the numbers still in transition.\n\nANSWER: A"
+}

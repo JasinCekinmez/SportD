@@ -1,0 +1,42 @@
+{
+  "uid": "NED_USA_GAME__017m02_Netherlands_Gakpo",
+  "game": "NED_USA_GAME",
+  "stratum": "low_vaep",
+  "minute": "17:02",
+  "answer": "A",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": -0.0,
+  "V_optimal": 0.1443,
+  "V_chance": 0.0338,
+  "pct_of_optimal": -0.0,
+  "skill": -0.305,
+  "regret": 0.1443,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0631,
+  "sd": 0.0542,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/NED_USA_GAME__017m02_Netherlands_Gakpo_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/NED_USA_GAME__017m02_Netherlands_Gakpo_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__017m02_Netherlands_Gakpo_anon_map.png"
+  },
+  "options": {
+    "A": -0.0,
+    "B": -0.0,
+    "C": 0.0812,
+    "SHOOT": 0.0538
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To find the best option for the player on the ball, we can analyze the defensive shape of the opponent and the positioning of the attackers:\n\n1. **Analyze the space and options**: \n   - The player on the ball (Cody Gakpo) is driving forward down the center.\n   - **Player B** (on the left wing, top of the map) is open, but the defensive cover on that side is shifting to cover him.\n   - **Player C** is heavily marked inside the box by multiple defenders (G, H, I), making a direct pass there extremely high-risk.\n   - **SHOOT** is a poor option because there are several defenders directly blockading the path to goal, and the shot would likely be blocked or easily saved.\n   - **Player A** (Denzel Dumfries, on the right wing) has acres of space to run into along the right flank, with the nearest defender (D) caught too narrow and unable to close down the wing quickly enough. \n\n2. **The play**:\n   Passing wide to **Player A** allows him to exploit the vacant space on the right flank and deliver a low cross into the penalty area for an oncoming runner to finish.\n\nANSWER: A"
+}

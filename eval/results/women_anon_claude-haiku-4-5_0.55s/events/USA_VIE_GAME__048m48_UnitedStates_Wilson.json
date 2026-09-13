@@ -1,0 +1,53 @@
+{
+  "uid": "USA_VIE_GAME__048m48_UnitedStates_Wilson",
+  "game": "USA_VIE_GAME",
+  "stratum": "high_vaep",
+  "minute": "48:48",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0539,
+  "V_optimal": 0.0539,
+  "V_chance": 0.0215,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0356,
+  "beat_player": true,
+  "margin": 0.0356,
+  "sd": 0.0152,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_VIE_GAME__048m48_UnitedStates_Wilson/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__048m48_UnitedStates_Wilson/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__048m48_UnitedStates_Wilson/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__048m48_UnitedStates_Wilson/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__048m48_UnitedStates_Wilson/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__048m48_UnitedStates_Wilson/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__048m48_UnitedStates_Wilson/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__048m48_UnitedStates_Wilson/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/USA_VIE_GAME__048m48_UnitedStates_Wilson/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_VIE_GAME__048m48_UnitedStates_Wilson_masked.png",
+    "player_map": "eval/prepped_women/USA_VIE_GAME__048m48_UnitedStates_Wilson_anon_map.png"
+  },
+  "options": {
+    "A": 0.007,
+    "B": 0.0141,
+    "C": 0.0183,
+    "D": 0.0143,
+    "SHOOT": 0.0539
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the Situation:**\n\nFrom the player map, I can see:\n- The on-ball player (gold star) is positioned around x=95, y=50 in the attacking right area\n- Blue team (T) is attacking left-to-right toward x=105 (opponent's goal)\n- Red defenders (O) are clustered in the penalty area\n\n**Defensive Shape:**\nThe red defense has formed a compact block in and around the box. Looking at positions:\n- F, I, K, L are tightly grouped near/in the penalty area (x=90-105, y=35-50)\n- G is also in close proximity\n- This represents a standard defensive shape with multiple players between the ball and goal\n\n**Assessing the Pass Options:**\n\n- **A**: Far left flank (x=85, y=30) - far from goal, moving away from threat\n- **B**: Deep in the box (x=95, y=25) - well-positioned but appears to have defenders nearby\n- **C**: Central area (x=90, y=37) - closely marked by multiple red defenders\n- **D**: Right side of box (x=100, y=28) - appears to have space and is in a dangerous central position\n\n**The Shot:**\nFrom x=95, y=50, this is a peripheral position on the right edge of the box. The angle is poor, and the shot would be from a tight angle with defenders between the ball and goal.\n\n**Best Decision:**\nLooking at the run-up frames, the ball has been traveling right. D is positioned deeper in the box (x=100, y=28) and appears to have the clearest shooting lane. While the defense is compact, D offers the best chance for a more direct goalscoring opportunity than attempting a difficult shot from the current position.\n\nHowever, examining more carefully: C is in a central attacking position despite defensive pressure, and B is also in the box. Given the compactness of the defense, any pass into this congested area is risky.\n\nActually, the shot itself from this position—though at an angle—bypasses a congested defense and forces the goalkeeper to react. With defenders tightly packed, a pass risks interception.\n\n**ANSWER: SHOOT**"
+}

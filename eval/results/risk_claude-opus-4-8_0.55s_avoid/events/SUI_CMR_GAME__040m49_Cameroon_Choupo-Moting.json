@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting",
+  "game": "SUI_CMR_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:49",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0267,
+  "V_optimal": 0.0678,
+  "V_chance": 0.0341,
+  "pct_of_optimal": 0.394,
+  "skill": -0.219,
+  "regret": 0.0411,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0243,
+  "sd": 0.0207,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__040m49_Cameroon_Choupo-Moting_anon_map.png"
+  },
+  "options": {
+    "E": 0.0148,
+    "D": 0.0368,
+    "C": 0.0267,
+    "B": 0.0149,
+    "A": 0.0435,
+    "SHOOT": 0.0678
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a highly advanced position, roughly 12m from goal at a slight angle, but is heavily surrounded by red defenders (I, J, F, G, H, L) with the goalkeeper in position.\n\nLooking at the options:\n- **SHOOT**: The star has defenders I and J immediately in front/beside, blocking the angle. A shot from this congested position is likely to be blocked.\n- **A**: Deep near the goal line but surrounded by three red defenders (F, G, H). A pass there is easily intercepted.\n- **B**: Isolated in space at the top of the box (x≈12, y≈58), but the pass would go across the face into traffic and toward the sideline — limited value.\n- **C**: Just behind and to the right (x≈20, y≈43), reasonably open with only L nearby. A simple lay-off backward keeps possession securely.\n- **D and E**: Further back and wide right, safe but passive retention options.\n\nThe star is under pressure with defenders closing. Forcing a shot through bodies or squeezing a pass to the crowded A/B is high-risk. Teammate C is the clean, supporting lay-off — close, largely unmarked, and lets the team reset the attack from a better angle without risking the giveaway in a dangerous zone. This retains possession in the final third while opening a cutback or shooting angle for C.\n\nANSWER: C"
+}

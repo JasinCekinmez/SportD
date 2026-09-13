@@ -1,0 +1,52 @@
+{
+  "uid": "JAM_BRA_GAME__015m37_Brazil_Paixão",
+  "game": "JAM_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "15:37",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0283,
+  "V_optimal": 0.0869,
+  "V_chance": 0.0421,
+  "pct_of_optimal": 0.326,
+  "skill": -0.308,
+  "regret": 0.0586,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0576,
+  "sd": 0.0293,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/JAM_BRA_GAME__015m37_Brazil_Paixao_masked.png",
+    "player_map": "eval/prepped_women/JAM_BRA_GAME__015m37_Brazil_Paixão_anon_map.png"
+  },
+  "options": {
+    "C": 0.0293,
+    "B": 0.0239,
+    "A": 0.0283,
+    "SHOOT": 0.0869
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation step by step.\n\n**Reading the Setup:**\n- The on-ball player (gold star, marked as K on the map) is positioned around x=15m, y=28m\n- Team is attacking left (toward x=0)\n- The opponent's goal is on the left side of the field\n\n**Analyzing Teammate Positions:**\n- **A**: Far left, deep in attacking area around x=8m, y=28m - appears to be in a good advanced position\n- **B**: Central, around x=10m, y=30m - relatively close, slightly ahead\n- **C**: Right side around x=18m, y=35m - wide, less advanced\n- Also visible: E (far left), F (central), G (central-left), and others further back\n\n**Defensive Shape:**\n- Red defenders are clustered around the left side (E, G, F positions suggest defenders D, A are marking there)\n- The goalkeeper is visible in the left goal frame\n- There appears to be congestion in the immediate attacking area with several defenders\n\n**Key Observations:**\n1. **Player A** is in the most advanced dangerous position on the left flank, relatively free from immediate defenders\n2. **Player B** is also well-positioned centrally but appears slightly more congested\n3. **Player C** on the right is less advanced and further from goal\n4. The **space on the left wing** appears to be the clearest attacking avenue\n5. A direct shot from K's current position (around 15m out, wide angle) would be low probability - not a quality shooting position\n\n**Decision Logic:**\nA pass to **A** in the advanced left position gives the best chance to:\n- Quickly advance the ball closer to goal\n- Exploit what appears to be space on that flank\n- Create a more dangerous shooting opportunity from a better angle\n- A is the furthest advanced and most dangerous receiver\n\nA shot from here would be from too wide an angle with defenders nearby - a rushed, low-percentage attempt.\n\nANSWER: A"
+}

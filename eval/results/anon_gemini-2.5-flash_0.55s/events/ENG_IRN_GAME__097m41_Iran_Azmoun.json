@@ -1,0 +1,40 @@
+{
+  "uid": "ENG_IRN_GAME__097m41_Iran_Azmoun",
+  "game": "ENG_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "97:41",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 2,
+  "V_model": 0.0073,
+  "V_optimal": 0.1536,
+  "V_chance": 0.0804,
+  "pct_of_optimal": 0.048,
+  "skill": -1.0,
+  "regret": 0.1463,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1464,
+  "sd": 0.069,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_IRN_GAME__097m41_Iran_Azmoun_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_IRN_GAME__097m41_Iran_Azmoun_masked.png",
+    "player_map": "eval/prepped/ENG_IRN_GAME__097m41_Iran_Azmoun_anon_map.png"
+  },
+  "options": {
+    "A": 0.0073,
+    "SHOOT": 0.1536
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in an extremely tight situation. He is centrally located just inside the penalty area, but two red defenders (C and D) are directly in front of him, almost touching him, and are perfectly positioned to block any shot attempt. There is virtually no space for him to wind up for a shot or even get a clean strike on goal. A shot from this position is highly likely to be blocked immediately, resulting in a cheap turnover or, at best, a deflection that goes out of play without creating a significant threat.\n\nTeammate A is also inside the penalty area, to the left of the player on the ball, and is marked by opponent E. While A is marked, the passing lane from the gold star to A appears to be relatively open, not directly obstructed by C, D, or E. Passing to A would move the ball from the gold star's completely stifled position, shifting the immediate pressure to A. Although A is marked by E, A is deeper in the box, and a quick, well-weighted pass might allow A a fraction of a second to shield the ball, turn E, or lay it off to another player (even if no other players are lettered). This action, while still challenging, attempts to create a new problem for the defense and dislodge their current tight marking around the gold star, which is otherwise an impossible situation for a shot.\n\nTherefore, given the gold star's complete lack of space to shoot effectively, passing to A, even if A is marked, is the option that offers a slightly better chance of continuing the attack and potentially creating a new, albeit difficult, scoring opportunity, rather than a near-certain blocked shot and turnover.\n\nANSWER: A"
+}

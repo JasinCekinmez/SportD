@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_NOR_GAME__042m21_Switzerland_Crnogorčević",
+  "game": "SUI_NOR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "42:21",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0383,
+  "V_optimal": 0.0383,
+  "V_chance": 0.0166,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0231,
+  "beat_player": true,
+  "margin": 0.024,
+  "sd": 0.0102,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic_masked.png",
+    "player_map": "eval/prepped_women/SUI_NOR_GAME__042m21_Switzerland_Crnogorčević_anon_map.png"
+  },
+  "options": {
+    "A": 0.0142,
+    "B": 0.0089,
+    "C": 0.0074,
+    "D": 0.0143,
+    "SHOOT": 0.0383
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me read the situation.\n\nThe gold star is near the top of the box, roughly x=87, y=21, right at the edge of the penalty area. The red team is defending in numbers around the box, and the goalkeeper (O off to the right, and the keeper visible in the broadcast frame) is set.\n\nLooking at the options:\n- **A** is at x=75, y=23 — behind the ball carrier and marked by E nearby. Backward pass, no threat.\n- **B** is at x=79, y=15 — also slightly behind and central, surrounded by reds J, I, K. Congested.\n- **C** is at x=83, y=5 — wide low, near the byline area, marked by K nearby but has some space out wide. Could be a cutback option but the angle is tight.\n- **D** is at x=88, y=17 — just to the inside/right of the ball carrier, essentially level and inside the box, but with N (red) right next to him at x=90, y=19.\n\nNow a **shot**: the star is at the edge of the box, y=21 (fairly central-left of goal). The broadcast frames show the keeper is off her line and the defenders are collapsing but there's a lane. From the final frames, the ball carrier is arriving at the top corner of the box with a decent angle. However, red defenders N, L, and D's marker are tightly clustered in front.\n\nLooking at the run-up frames, the attack is a fast break and the runner has driven into the box. In the last two frames the ball is played across/into the danger area. D is essentially the trailing runner in a great central position just inside the box at x=88, but N is tight to him.\n\nGiven how crowded it is directly in front for a shot (multiple red bodies between star and goal), and that D is level in a central shooting position but marked, the cleanest immediate goal threat is actually the shot — the star is inside/at the edge of the box with the keeper not fully covering the near angle, and passing sideways into that congestion risks a block or turnover.\n\nBut D is in a slightly better central line to goal with only N contesting. Still, N is right on him. A pass there is risky and D isn't clearly free.\n\nGiven the star is already in a shooting position at the top of the box with a live angle, and every pass runs into red bodies, the best value is to shoot before the closing defenders block the lane.\n\nANSWER: SHOOT"
+}

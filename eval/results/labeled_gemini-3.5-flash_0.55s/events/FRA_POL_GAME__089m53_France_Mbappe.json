@@ -1,0 +1,42 @@
+{
+  "uid": "FRA_POL_GAME__089m53_France_Mbappé",
+  "game": "FRA_POL_GAME",
+  "stratum": "low_vaep",
+  "minute": "89:53",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.009,
+  "V_optimal": 0.0406,
+  "V_chance": 0.0181,
+  "pct_of_optimal": 0.222,
+  "skill": -0.403,
+  "regret": 0.0316,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.01,
+  "sd": 0.0115,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/FRA_POL_GAME__089m53_France_Mbappe_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/FRA_POL_GAME/low_vaep/labeled_image/089m53_France_Mbappé.png",
+    "player_map": "annotation_videos/FRA_POL_GAME/low_vaep/labeled_image/089m53_France_Mbappé.png"
+  },
+  "options": {
+    "A": 0.0306,
+    "B": 0.0142,
+    "C": 0.0185,
+    "SHOOT": 0.009
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for Mbappe (the player with the gold dot), let's analyze the positioning of both the attack and defense:\n\n1. **Analysis of Passing Options:**\n   - **Teammate B** (wide left) is in space, but passing to him moves the ball further away from the goal and slows down a highly promising counter-attack, allowing the Polish defense to reorganize.\n   - **Teammate A** is running centrally but is heavily covered by defenders **F** and **I**, who are blocking the central passing lane. Attempting this pass carries a high risk of interception.\n   - **Teammate C** is too far away on the right flank to be a viable immediate option.\n\n2. **Analysis of the Defense:**\n   - The Polish defenders (**H**, **F**, and **I**) are dropping deep towards their own six-yard box rather than stepping up to challenge the ball. This hesitation gives Mbappe a valuable pocket of space right at the edge of the penalty area.\n\n3. **Analysis of the Shot:**\n   - Mbappe is in his signature position: cutting inside from the left onto his stronger right foot. With the defenders backing off and goalkeeper **J** expecting a cross or pass, Mbappe has a clear sight of goal and the perfect angle to curl a shot into either corner. Given his world-class finishing ability from this exact zone, shooting is the highest-probability path to a goal.\n\nANSWER: SHOOT"
+}

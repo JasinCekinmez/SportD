@@ -1,0 +1,42 @@
+{
+  "uid": "ESP_GER_GAME__086m49_Germany_Hofmann",
+  "game": "ESP_GER_GAME",
+  "stratum": "low_vaep",
+  "minute": "86:49",
+  "answer": "A",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0303,
+  "V_optimal": 0.0303,
+  "V_chance": 0.0147,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0183,
+  "sd": 0.0103,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ESP_GER_GAME__086m49_Germany_Hofmann_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ESP_GER_GAME__086m49_Germany_Hofmann_masked.png",
+    "player_map": "eval/prepped/ESP_GER_GAME__086m49_Germany_Hofmann_anon_map.png"
+  },
+  "options": {
+    "C": 0.012,
+    "B": 0.0074,
+    "A": 0.0303,
+    "SHOOT": 0.009
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very tight spot, deep inside the penalty area, almost on the byline.\n\n1.  **SHOOT:** A shot from this acute angle is extremely low percentage. The goal is largely covered by the goalkeeper and immediately in front of the player are opponents D and G, blocking any direct path to goal. Attempting a shot here would likely result in a blocked shot, a save, or the ball going wide/over.\n\n2.  **PASS to B:** Teammate B is to the right of the player on the ball, slightly ahead. However, B is closely marked by opponent J, and passing to B would involve trying to thread the ball through the crowded penalty area, likely leading to a turnover or B being immediately pressured into a difficult shot from a still-tight angle.\n\n3.  **PASS to C:** Teammate C is very far away, wide left, almost at the halfway line. Passing to C would take the ball completely out of a dangerous scoring position, effectively resetting the attack from a non-threatening distance. This does not help the team score soon.\n\n4.  **PASS to A:** Teammate A is positioned behind the player on the ball, slightly to the left, outside the immediate congestion. A pass to A would be a cut-back pass. From A's position, he would have a much more central angle to the goal, more space, and potentially more time to pick out a shot or to deliver a cross to another attacking player. This pass is a safer option and opens up a better scoring opportunity than a direct shot from the current position.\n\nConsidering the acute angle, the defensive congestion, and the positions of teammates, a cut-back pass to A is the most sensible option to create a higher-percentage scoring chance.\n\nANSWER: A"
+}

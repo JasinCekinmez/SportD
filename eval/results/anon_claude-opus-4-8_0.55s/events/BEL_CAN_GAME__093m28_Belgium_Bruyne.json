@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_CAN_GAME__093m28_Belgium_Bruyne",
+  "game": "BEL_CAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "93:28",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0399,
+  "V_optimal": 0.068,
+  "V_chance": 0.0357,
+  "pct_of_optimal": 0.587,
+  "skill": 0.131,
+  "regret": 0.0281,
+  "human_regret": 0.0453,
+  "beat_player": true,
+  "margin": 0.028,
+  "sd": 0.0169,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__093m28_Belgium_Bruyne_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__093m28_Belgium_Bruyne_anon_map.png"
+  },
+  "options": {
+    "A": 0.0182,
+    "B": 0.0219,
+    "C": 0.0304,
+    "D": 0.0399,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation carefully.\n\n**Reading the situation:**\nThe gold star player is on the ball just inside the box, around x=87, y=41, attacking left to right toward the goal at x=105. He's surrounded by red defenders (H right next to him, G/K just behind, J and G red ahead-left).\n\n**Assessing the teammates:**\n- **A** - Far back at x=72, y=48. This is a backward/lateral pass that kills the momentum. Not useful for scoring soon.\n- **B** - At x=82, y=54, wide and behind the play. Also not advancing toward goal.\n- **C** - At x=87, y=32, right next to the on-ball player but marked tightly by red K. Passing there is risky and into congestion.\n- **D** - At x=93, y=43. This is the key one. D is AHEAD of the ball, closer to goal, in the space between the retreating defenders (L is behind/beside, M is deep on the goal line). D is essentially in a pocket at the top-right of the box with a lane toward goal.\n\n**The shot option:**\nFrom x=87, the star is at a tight angle with defender H right on top of him and G/K crowding. A shot here is heavily blocked - multiple bodies between ball and goal. Low percentage.\n\n**Reasoning:**\nD is the most advanced teammate, positioned in space closer to goal with only M (deep) and L to deal with. A pass to D slides the ball into a more central/dangerous shooting position and breaks the line of defenders currently swarming the ball carrier. It beats the shot (blocked, tight angle) and beats the backward options A/B (no progression) and the congested C.\n\nThe through/slide pass to D releases him into a genuine goalscoring position.\n\nANSWER: D"
+}

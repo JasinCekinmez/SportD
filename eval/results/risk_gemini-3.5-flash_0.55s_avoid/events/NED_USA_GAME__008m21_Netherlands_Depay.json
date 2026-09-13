@@ -1,0 +1,43 @@
+{
+  "uid": "NED_USA_GAME__008m21_Netherlands_Depay",
+  "game": "NED_USA_GAME",
+  "stratum": "high_vaep",
+  "minute": "8:21",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0258,
+  "V_optimal": 0.1249,
+  "V_chance": 0.046,
+  "pct_of_optimal": 0.207,
+  "skill": -0.257,
+  "regret": 0.0991,
+  "human_regret": 0.0991,
+  "beat_player": false,
+  "margin": 0.0949,
+  "sd": 0.0368,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/NED_USA_GAME__008m21_Netherlands_Depay_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/NED_USA_GAME__008m21_Netherlands_Depay_masked.png",
+    "player_map": "eval/prepped/NED_USA_GAME__008m21_Netherlands_Depay_anon_map.png"
+  },
+  "options": {
+    "A": 0.03,
+    "B": 0.0265,
+    "C": 0.023,
+    "D": 0.0258,
+    "SHOOT": 0.1249
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Based on the tactical setup, the attacking team has successfully penetrated the right flank and drawn the opponent's defensive line deep towards their own six-yard box. \n\nThis deep retreat by the defenders has created a massive pocket of space around the penalty spot (the \"cutback zone\"). The player on the ball (Dumfries) should exploit this space by pulling a low cross back to **D** (Memphis Depay), who is completely unmarked near the penalty spot and primed to take a first-time shot on goal.\n\nANSWER: D"
+}

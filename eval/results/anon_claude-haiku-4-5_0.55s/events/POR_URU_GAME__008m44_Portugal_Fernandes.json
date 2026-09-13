@@ -1,0 +1,53 @@
+{
+  "uid": "POR_URU_GAME__008m44_Portugal_Fernandes",
+  "game": "POR_URU_GAME",
+  "stratum": "high_vaep",
+  "minute": "8:44",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0433,
+  "V_optimal": 0.0433,
+  "V_chance": 0.0153,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0331,
+  "beat_player": true,
+  "margin": 0.0324,
+  "sd": 0.0131,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__008m44_Portugal_Fernandes/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__008m44_Portugal_Fernandes_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__008m44_Portugal_Fernandes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0033,
+    "B": 0.0087,
+    "C": 0.0101,
+    "D": 0.0109,
+    "SHOOT": 0.0433
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me read the situation systematically.\n\n**The Position:**\n- The on-ball player (gold star) is in the right side of the attacking half, approximately at x=90, y=35\n- Team T is attacking left-to-right toward the goal at x=105\n- The player is about 15m from goal, slightly to the right of center\n\n**Reading the Defence:**\nThe opposing defense (red circles) is clustered in and around the box:\n- L, E, G, K, F, I, J, H are all tightly packed in the danger zone\n- The defense is compressed and reactive, having just dealt with pressure\n- M is the furthest back (around x=105, y=32), likely the goalkeeper\n\n**Available Options:**\n\n**Pass to A:** Located at approximately x=75, y=57 - deep in space on the left wing, but 20m away from goal and further back than the current player. This is a backwards/sideways pass that loses attacking momentum.\n\n**Pass to B:** Around x=80, y=44 - closer to goal than A, but still roughly 25m from the end line. Not in a dangerous shooting position yet.\n\n**Pass to C:** Not clearly visible on the map or is not a viable option in the current frame.\n\n**Pass to D:** Not clearly visible on the map or is not a viable option in the current frame.\n\n**Shooting:** From x=90, y=35, the player is approximately 15m from goal (at an angle). The defense is congested, but there is relatively direct sight line toward the goal.\n\n**The Decision:**\n\nLooking at the shape of play:\n- The on-ball player has penetrated into a dangerous zone on the right side\n- The defense is compressed and disorganized (all red circles in a tight cluster)\n- A and B are both too far from goal and represent backwards movement\n- A shot from this position (15m, tight angle) has reasonable chance given:\n  - Distance is within scoring range\n  - Defense is congested and can block\n  - The goalkeeper (M) is positioned but the attacker has a direct sight line\n\nHowever, **passing to B** offers a clearer opportunity—B is positioned more centrally (x=80, y=44), closer to the goal than A, and could receive and shoot from a better angle. But even B is still 25m out.\n\nThe on-ball player's current position is actually the most dangerous. With defenders so compressed, **a shot** forces an immediate decision from the goalkeeper and defense. The angle is tight but the distance is close enough.\n\n**ANSWER: SHOOT**"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_SWE_GAME__060m24_Spain_Ferrer",
+  "game": "ESP_SWE_GAME",
+  "stratum": "low_vaep",
+  "minute": "60:24",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0282,
+  "V_optimal": 0.1098,
+  "V_chance": 0.022,
+  "pct_of_optimal": 0.257,
+  "skill": 0.07,
+  "regret": 0.0816,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0816,
+  "sd": 0.0357,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__060m24_Spain_Ferrer_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__060m24_Spain_Ferrer_anon_map.png"
+  },
+  "options": {
+    "A": 0.0099,
+    "B": 0.0248,
+    "C": 0.0252,
+    "SHOOT": 0.0282
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Current Situation\n- Player M (on the ball) is at approximately x=90, y=10 - very close to the goal line, in a dangerous attacking position\n- Team attacking left to right toward x=105 (opponent's goal)\n- M is in or very near the penalty area\n\n## Defensive Shape\nLooking at the opponent positions:\n- **D** is high up at x=75, y=43\n- **F** is at x=80, y=36\n- **H** is at x=90, y=40\n- **J** is at x=95, y=34\n- **K** is at x=95, y=28\n- **E** is at x=85, y=18\n- **G** is at x=90, y=17 (very close to M)\n\n## Available Teammates\n- **A**: x=75, y=34 - moderate distance, somewhat deeper\n- **B**: x=87, y=17 - very close to M, near the goal line\n- **C**: x=88, y=30 - central, in a decent position\n\n## Key Observations\n\n1. **M's Position**: At the goal line (y=10), M is in an extremely advanced, dangerous position - likely the best chance to score exists from here\n2. **G's Coverage**: Opponent G is directly marking M at y=17, very close by\n3. **B's Availability**: B is free at x=87, y=17, but would be a lateral/backward pass with diminishing urgency\n4. **Shooting Opportunity**: From this distance (15 yards from goal) with the ball at his feet, M has a high-probability shooting chance. The goalkeeper is likely positioned centrally, and M appears to have space to shoot\n\n## Tactical Assessment\n\nWhile B is technically free, passing here would:\n- Delay the shot\n- Waste a superior attacking position\n- Allow defenders time to reorganize\n- Reduce the chance of scoring\n\n**From this proximity to goal with clear shooting space, a shot is the highest-percentage play.** M should shoot immediately while possessing such an advantageous position.\n\nANSWER: SHOOT"
+}

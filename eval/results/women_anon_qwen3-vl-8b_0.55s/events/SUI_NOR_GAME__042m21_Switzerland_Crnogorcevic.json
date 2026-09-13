@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_NOR_GAME__042m21_Switzerland_Crnogorčević",
+  "game": "SUI_NOR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "42:21",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0143,
+  "V_optimal": 0.0383,
+  "V_chance": 0.0166,
+  "pct_of_optimal": 0.373,
+  "skill": -0.107,
+  "regret": 0.024,
+  "human_regret": 0.0231,
+  "beat_player": false,
+  "margin": 0.024,
+  "sd": 0.0102,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic_masked.png",
+    "player_map": "eval/prepped_women/SUI_NOR_GAME__042m21_Switzerland_Crnogorčević_anon_map.png"
+  },
+  "options": {
+    "A": 0.0142,
+    "B": 0.0089,
+    "C": 0.0074,
+    "D": 0.0143,
+    "SHOOT": 0.0383
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a crowded, high-pressure area just outside the penalty box, with the opposition's defensive line tightly packed. The key to the decision lies in identifying the *only* viable passing option that creates a clear, immediate scoring opportunity without exposing the team to a turnover.\n\nLet's analyze the options:\n\n- **SHOOT:** The shot is a very high-risk, low-reward option. The goalkeeper is positioned well, and the angle is narrow. More importantly, the player is surrounded by defenders, and a shot now would likely be blocked or saved, giving the opposition a quick counter-attack. It doesn't exploit any space or create a clear chance.\n\n- **PASS to A, B, C, or D:**\n  - **A:** This player is positioned centrally, but is heavily marked by a defender (red circle N). Passing to A would likely result in an immediate interception or a turnover.\n  - **B:** This player is also under direct pressure from a defender (red circle N). The pass would be intercepted.\n  - **C:** This player is positioned slightly deeper and is also under pressure. The pass would be risky and unlikely to succeed.\n  - **D:** This player is positioned in a good area, but is also being marked by a defender (red circle N). The pass would be intercepted.\n\nHowever, looking more closely at the player map, we can see that **D** is the *only* player who is not under direct pressure from an opponent at this exact moment. The defender (N) is positioned slightly behind D, and D is in a position to receive the ball and immediately turn and shoot or pass into space.\n\nTherefore, the best option is to **PASS to D**. This pass is the most likely to succeed because D is the only player who is not under direct pressure and is in a position to create a clear scoring opportunity.\n\nANSWER: D"
+}

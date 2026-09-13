@@ -1,0 +1,42 @@
+{
+  "uid": "KOR_GHA_GAME__042m02_SouthKorea_Kwon",
+  "game": "KOR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "42:02",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0336,
+  "V_optimal": 0.0336,
+  "V_chance": 0.0221,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0246,
+  "beat_player": true,
+  "margin": 0.0029,
+  "sd": 0.0106,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/KOR_GHA_GAME__042m02_SouthKorea_Kwon_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__042m02_SouthKorea_Kwon_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__042m02_SouthKorea_Kwon_anon_map.png"
+  },
+  "options": {
+    "A": 0.0153,
+    "B": 0.0089,
+    "C": 0.0307,
+    "SHOOT": 0.0336
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is positioned just inside the penalty area, slightly to the right of the center. He is in a prime shooting zone, approximately 12-15 yards from goal.\n\nLet's analyze the options:\n\n*   **PASS to A:** Teammate A is tightly marked by an opponent, and another opponent is positioned to cut off a direct pass to goal. This pass carries a high risk of interception and is unlikely to lead to a clear scoring opportunity.\n*   **PASS to B:** Teammate B is also very closely guarded by an opponent. Similar to A, a pass to B would be difficult and low percentage.\n*   **PASS to C:** Teammate C is positioned on the right side of the box, deeper than the ball carrier. While opponent D is slightly off to C's left, the path from the ball carrier to C is relatively open. However, C would receive the ball at a wider angle than the current ball carrier, potentially making a direct shot harder or requiring C to take another touch, allowing the defense to regroup.\n*   **SHOOT:** The player on the ball has a clear sight of the goal. Although opponent E is closing in, a quick shot can be taken. The angle is good, slightly off-center, allowing for a shot towards the far post (the goalkeeper's left). This is a dangerous position from which to shoot, and a well-placed shot has a high chance of beating the goalkeeper. Taking a shot now is the most direct way to threaten the goal and does not involve passing through congested areas where the ball could be cheaply given away.\n\nConsidering the immediate proximity to goal, the relatively good shooting angle, and the tight marking on teammates A and B, a direct shot from the player on the ball is the most effective choice to score soon without giving the ball away cheaply.\n\nANSWER: SHOOT"
+}

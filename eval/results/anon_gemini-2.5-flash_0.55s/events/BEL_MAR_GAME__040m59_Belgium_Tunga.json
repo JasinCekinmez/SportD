@@ -1,0 +1,42 @@
+{
+  "uid": "BEL_MAR_GAME__040m59_Belgium_Tunga",
+  "game": "BEL_MAR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "40:59",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.011,
+  "V_optimal": 0.036,
+  "V_chance": 0.0146,
+  "pct_of_optimal": 0.306,
+  "skill": -0.17,
+  "regret": 0.025,
+  "human_regret": 0.025,
+  "beat_player": false,
+  "margin": 0.025,
+  "sd": 0.0113,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_MAR_GAME__040m59_Belgium_Tunga_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__040m59_Belgium_Tunga_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__040m59_Belgium_Tunga_anon_map.png"
+  },
+  "options": {
+    "A": 0.0069,
+    "B": 0.0046,
+    "C": 0.011,
+    "SHOOT": 0.036
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous area, inside the penalty box, but is immediately surrounded by three red defenders (O, D, E). These defenders are very close, blocking any direct path to goal and making a shot extremely difficult and low-probability.\n\nLet's analyze the passing options:\n\n1.  **PASS to A:** Teammate A is also in a very congested area, slightly behind and to the left of the player on the ball. Passing to A would be passing into heavy traffic, and A is not facing the goal, making it difficult to create an immediate threat. This pass is unlikely to lead to a scoring chance and risks losing possession.\n\n2.  **PASS to B:** Teammate B is on the far right wing, significantly further up the pitch. A pass to B would take the ball away from the immediate goal-scoring zone. While B might be able to cross or dribble, it moves the play away from the current central danger and would require another attacking action to create a shot. It's a safe pass for possession but not the best for scoring soon.\n\n3.  **PASS to C:** Teammate C is positioned to the left and slightly deeper in the penalty area than the player on the ball. Critically, C appears to be relatively unmarked. The closest defender, I, is further away and to C's left, not directly blocking C's path to goal. A pass to C would bypass the immediate defenders crowding the player on the ball, allowing C to receive the ball in a more central and open position, with a good angle to shoot. This pass creates a high-probability scoring opportunity for a less-marked player.\n\n**Conclusion:**\nGiven the immediate pressure on the player on the ball and the clear space available to C in a dangerous area, passing to C is the best decision to create a high-quality scoring chance. A shot from the current position is too risky due to the three close defenders.\n\nANSWER: C"
+}

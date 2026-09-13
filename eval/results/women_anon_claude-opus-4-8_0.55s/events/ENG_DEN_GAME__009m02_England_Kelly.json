@@ -1,0 +1,52 @@
+{
+  "uid": "ENG_DEN_GAME__009m02_England_Kelly",
+  "game": "ENG_DEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "9:02",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "G",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 8,
+  "n_options": 9,
+  "V_model": 0.0153,
+  "V_optimal": 0.0552,
+  "V_chance": 0.0243,
+  "pct_of_optimal": 0.277,
+  "skill": -0.29,
+  "regret": 0.0399,
+  "human_regret": 0.0337,
+  "beat_player": false,
+  "margin": 0.0121,
+  "sd": 0.0133,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ENG_DEN_GAME__009m02_England_Kelly/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ENG_DEN_GAME__009m02_England_Kelly/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ENG_DEN_GAME__009m02_England_Kelly/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ENG_DEN_GAME__009m02_England_Kelly/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ENG_DEN_GAME__009m02_England_Kelly_masked.png",
+    "player_map": "eval/prepped_women/ENG_DEN_GAME__009m02_England_Kelly_anon_map.png"
+  },
+  "options": {
+    "A": 0.0431,
+    "B": 0.0163,
+    "C": 0.0153,
+    "D": 0.018,
+    "E": 0.0189,
+    "F": 0.0166,
+    "G": 0.0107,
+    "H": 0.0243,
+    "SHOOT": 0.0552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G, H.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is near the byline at the corner of the six-yard box area, wide right at roughly x=102, y=53. This is a very tight angle to the goal.\n\nLet me read the situation:\n\n- The shooter is deep, essentially on the byline with a near-zero angle to goal. The keeper is at the near post. Shooting from here is very low percentage.\n- There's a cluster of players in the box: teammates H, F, S and others mixed with red defenders (P, N, Q, M, K).\n- Teammate S is at x=103, y=37 - inside the box, near the far post area but heavily marked with reds around.\n- Teammate H is at x=100, y=32 - central in the six-yard box, surrounded by defenders.\n- Teammate C is at x=91, y=31 - arriving at the top of the six-yard box / penalty spot area, appears to have a bit of space with defender I nearby.\n\nThe best options are a cutback or a low delivery into the danger zone. A shot from this angle is poor - the keeper covers the near post and the angle is closed.\n\nLooking at the pull-back option: C is arriving centrally around the penalty spot with space, which is the classic dangerous cutback zone. H is more crowded in the six-yard box. A cutback to C at the penalty spot gives a clean shooting chance facing goal, away from the congested six-yard box.\n\nThe pull-back to C is the highest-value action - it converts a bad-angle situation into a central shooting opportunity for an arriving runner.\n\nANSWER: C"
+}

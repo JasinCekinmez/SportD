@@ -1,0 +1,53 @@
+{
+  "uid": "QAT_ECU_GAME__028m07_Ecuador_Mina",
+  "game": "QAT_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "28:07",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0116,
+  "V_optimal": 0.0539,
+  "V_chance": 0.0291,
+  "pct_of_optimal": 0.215,
+  "skill": -0.707,
+  "regret": 0.0423,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0179,
+  "sd": 0.0163,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__028m07_Ecuador_Mina_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__028m07_Ecuador_Mina_anon_map.png"
+  },
+  "options": {
+    "D": 0.0116,
+    "C": 0.036,
+    "B": 0.0242,
+    "A": 0.0199,
+    "SHOOT": 0.0539
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Reading the situation:\n\nThe gold-star player (H) is in a very congested area just outside the box, surrounded by red opponents (H is boxed in by I, C above, and pressure from behind). The attack is going right to left toward the goal at x=0.\n\nLooking at the teammates:\n- **A** is deep near the top of the box (x≈17, y≈28), tightly marked by E and G on either side — very congested, poor option.\n- **B** is central (x≈18, y≈33), completely surrounded by reds (F, G, E, I nearby) — swarmed, dangerous to give the ball here.\n- **C** is above H (x≈21, y≈42) but has red K right next to him and is fairly deep/wide, marked.\n- **D** is lower-left (x≈23, y≈28), sitting in a pocket. Reds L and J are near but D has a bit more separation, and critically D is in an advanced position toward goal with a passing lane that isn't as densely clogged.\n\nThe player on the ball is under immediate pressure with multiple defenders collapsing. A shot from H's position is heavily blocked — bodies everywhere between him and goal. Passing into the middle (A or B) just feeds the swarm and risks a turnover in a dangerous zone.\n\nD offers the cleaner release: he's slightly separated, positioned to attack the space toward the goal, and the pass to him drags play away from the congestion. It keeps possession and gives a teammate a runway toward the byline/box.\n\nD is the safest progressive option that doesn't cough up the ball in a crowd.\n\nANSWER: D"
+}

@@ -1,0 +1,50 @@
+{
+  "uid": "ARG_RSA_GAME__046m33_SouthAfrica_Kgatlana",
+  "game": "ARG_RSA_GAME",
+  "stratum": "low_vaep",
+  "minute": "46:33",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0166,
+  "V_optimal": 0.3279,
+  "V_chance": 0.1335,
+  "pct_of_optimal": 0.051,
+  "skill": -0.602,
+  "regret": 0.3113,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.2718,
+  "sd": 0.1465,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ARG_RSA_GAME__046m33_SouthAfrica_Kgatlana/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__046m33_SouthAfrica_Kgatlana/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__046m33_SouthAfrica_Kgatlana/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__046m33_SouthAfrica_Kgatlana/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__046m33_SouthAfrica_Kgatlana/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__046m33_SouthAfrica_Kgatlana/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__046m33_SouthAfrica_Kgatlana/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ARG_RSA_GAME__046m33_SouthAfrica_Kgatlana/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ARG_RSA_GAME__046m33_SouthAfrica_Kgatlana_masked.png",
+    "player_map": "eval/prepped_women/ARG_RSA_GAME__046m33_SouthAfrica_Kgatlana_anon_map.png"
+  },
+  "options": {
+    "B": 0.0561,
+    "A": 0.0166,
+    "SHOOT": 0.3279
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Reading the Setup\n\n- **On-ball player (F)**: Positioned around x=37, y=37 (left side of pitch)\n- **Attacking direction**: RIGHT to LEFT (toward x=0, the opponent's goal)\n- **Available teammates**: A (x≈12, y≈50) and B (x≈15, y≈30)\n- **Opponent positioning**: Red defenders (C, E) are very close to F, with E directly adjacent. One opponent (red circle without label visible in the frames) is in the box.\n\n## Defense Shape Analysis\n\nThe immediate area around F is heavily congested:\n- **E (red)** is directly on/very close to F\n- **C (red)** is nearby at x≈5, y≈40\n- The defense has compressed toward the ball in the left attacking zone\n\n## Evaluating the Passes\n\n**PASS TO A**: \n- A is at approximately x=12, y=50 (highest up the pitch)\n- This is a backward/lateral pass to the left flank\n- A appears relatively free (no immediate red marker in that zone)\n- Opens up the attack width and moves away from the congestion\n- Creates a better angle for a subsequent delivery or shot\n\n**PASS TO B**:\n- B is at approximately x=15, y=30 (deeper, closer to goal line)\n- Still quite deep and not in a threatening position\n- Less advanced than A\n- Doesn't improve the attacking position significantly\n\n## Shot Assessment\n\nFrom F's current position (x≈37, y≈37):\n- Too far from goal (55+ meters away)\n- Heavily marked by E and C\n- No clear shooting lane\n- Shot would be speculative and low-probability from this distance and angle\n\n## Conclusion\n\nThe play should move the ball away from the congested left side where two defenders are pressing. **A is free and advanced**, offering an outlet that:\n1. Relieves immediate pressure from E and C\n2. Maintains attacking momentum\n3. Creates width for further play development\n4. Positions a teammate higher up the pitch for better opportunities\n\nThis is a straightforward pass to the free teammate in a better position.\n\nANSWER: A"
+}

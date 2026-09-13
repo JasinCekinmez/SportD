@@ -1,0 +1,53 @@
+{
+  "uid": "KOR_GHA_GAME__027m24_Ghana_Salisu",
+  "game": "KOR_GHA_GAME",
+  "stratum": "high_vaep",
+  "minute": "27:24",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0113,
+  "V_optimal": 0.0944,
+  "V_chance": 0.0582,
+  "pct_of_optimal": 0.12,
+  "skill": -1.293,
+  "regret": 0.0831,
+  "human_regret": 0.0559,
+  "beat_player": false,
+  "margin": 0.0199,
+  "sd": 0.0279,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__027m24_Ghana_Salisu/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__027m24_Ghana_Salisu_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__027m24_Ghana_Salisu_anon_map.png"
+  },
+  "options": {
+    "E": 0.0113,
+    "D": 0.0721,
+    "C": 0.0745,
+    "B": 0.0385,
+    "SHOOT": 0.0944
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "This appears to be a free-kick situation near the edge of the box, with the defensive wall (red players F, G, H clustered) set up between the ball and the goal.\n\nLet me read the situation:\n- The gold star (ball carrier) is in an advanced left-of-center position, very close to goal (~x=5, y=24).\n- The goalkeeper is at the far left post area.\n- There's a dense wall of defenders (F, G, H, K, C, D clustered around x=3-6).\n- Teammate E is out at x=18, y=30, relatively free with space in front.\n- Teammate C is right in the congested area.\n- Teammate B is buried in the crowd near the wall.\n- Teammate D is behind the wall cluster.\n\nThe star is very close to goal but shooting directly means firing into a packed wall/keeper set-up — low percentage and the tight angle from y=24 makes it awkward.\n\nLooking at the map, the ball is at a shallow angle with the wall blocking the direct path. A shot here is speculative given how congested the area is.\n\nTeammate E is the most free player, positioned outside the box with room, offering a secure retention option to reset and switch the attack. Passing to E keeps possession, avoids the crowd, and lets the team reorganize with a player who has time on the ball.\n\nGiven the emphasis on retention over speculation, and that E is clearly the free man with space, this is the high-percentage choice.\n\nANSWER: E"
+}

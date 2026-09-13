@@ -1,0 +1,51 @@
+{
+  "uid": "NED_QAT_GAME__025m15_Netherlands_Depay",
+  "game": "NED_QAT_GAME",
+  "stratum": "low_vaep",
+  "minute": "25:15",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.11,
+  "V_optimal": 0.1611,
+  "V_chance": 0.0974,
+  "pct_of_optimal": 0.683,
+  "skill": 0.198,
+  "regret": 0.0511,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0511,
+  "sd": 0.0572,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_QAT_GAME__025m15_Netherlands_Depay/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_QAT_GAME__025m15_Netherlands_Depay_masked.png",
+    "player_map": "eval/prepped/NED_QAT_GAME__025m15_Netherlands_Depay_anon_map.png"
+  },
+  "options": {
+    "A": 0.0211,
+    "B": 0.11,
+    "SHOOT": 0.1611
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very tight, congested area just outside the penalty box, with multiple defenders (red circles) surrounding him. The key is to assess the immediate options for a pass versus a shot.\n\nLooking at the player map, the player on the ball is positioned at approximately (x=95, y=38). His teammate B is directly beside him at (x=94, y=37), and teammate A is slightly behind and to the left at (x=85, y=28). Both are in very tight spaces, with defenders pressing them.\n\nA shot from this position is highly unlikely to beat the goalkeeper. The goalkeeper is positioned centrally, and the angle is narrow. More importantly, the defenders are in close proximity, and a rushed shot would be easily blocked or intercepted.\n\nThe best option is to pass to a teammate who has space to receive and continue the attack. Teammate B is the most viable option. B is in a slightly better position to receive the ball, with a small amount of space to his right (x=96, y=37) that is not immediately covered by a defender. The defender directly in front of B (red circle F) is positioned to intercept a pass to B, but B is still the closest teammate with the best chance to receive the ball and continue the attack. A pass to A is less effective because A is further away and more surrounded by defenders.\n\nTherefore, the best decision is to pass to B, who is the closest teammate with a reasonable chance to receive the ball and continue the attack.\n\nANSWER: B"
+}

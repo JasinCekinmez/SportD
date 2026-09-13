@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_CAN_GAME__093m28_Belgium_Bruyne",
+  "game": "BEL_CAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "93:28",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0304,
+  "V_optimal": 0.068,
+  "V_chance": 0.0357,
+  "pct_of_optimal": 0.447,
+  "skill": -0.163,
+  "regret": 0.0376,
+  "human_regret": 0.0453,
+  "beat_player": true,
+  "margin": 0.028,
+  "sd": 0.0169,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__093m28_Belgium_Bruyne/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/BEL_CAN_GAME/high_vaep/labeled_image/093m28_Belgium_Bruyne.png",
+    "player_map": "annotation_videos/BEL_CAN_GAME/high_vaep/labeled_image/093m28_Belgium_Bruyne.png"
+  },
+  "options": {
+    "A": 0.0182,
+    "B": 0.0219,
+    "C": 0.0304,
+    "D": 0.0399,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the provided images and the labeled frame.\n\n1. **Understanding the Situation**: The images show a sequence of moments leading up to the decision point. The player with the gold dot is in possession of the ball. The labeled frame gives us a clear view of the positions of all players at the exact moment the decision is made.\n\n2. **Analyzing the Defense**: Looking at the labeled frame, we see that the defending team is somewhat scattered, with players not tightly marking their opponents. This indicates potential opportunities for the attacking team.\n\n3. **Identifying Free Teammates**: The teammates available for a pass are labeled A, B, C, and D. We need to assess their positions relative to the defense and the goal.\n\n4. **Assessing Offside and Coverage**: By examining the run-up images, we can see the movement of players. Notably, the player labeled \"I\" is making a run into the box, but we need to check if they are offside. The images suggest that \"I\" is not offside as they are behind the ball when it is played.\n\n5. **Evaluating Passing Options**:\n   - **A**: Not visible in the labeled frame; their position is unknown.\n   - **B (D in the images)**: The player with the number 2 on their back is relatively close to the player on the ball and appears to be in a reasonable position to receive a pass. However, they are not the closest to the goal among the visible teammates.\n   - **C**: This player is closer to the goal than \"B\" and seems to have some space. They are not tightly marked.\n   - **D**: This is the same player as \"B\" in the labeled frame; they are not the best option due to their distance from the goal compared to \"C\".\n\n6. **Considering a Shot**: The player on the ball has a reasonable distance from the goal, and the goalkeeper is not directly in line with them. However, the angle is not ideal for a shot, and there are defenders between them and the goal.\n\n7. **Decision Making**: Given the positions and movements observed, passing to **C** appears to be the most promising option. \"C\" is closer to the goal and has space to maneuver or shoot. The defense is not tightly packed around \"C\", making them a viable target.\n\n8. **Conclusion**: The best action for the player on the ball is to pass to **C**, as they are in a more advantageous position to potentially score or create a scoring opportunity.\n\nANSWER: C"
+}

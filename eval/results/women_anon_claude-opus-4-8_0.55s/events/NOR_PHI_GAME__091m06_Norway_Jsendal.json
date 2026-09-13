@@ -1,0 +1,52 @@
+{
+  "uid": "NOR_PHI_GAME__091m06_Norway_Jøsendal",
+  "game": "NOR_PHI_GAME",
+  "stratum": "high_vaep",
+  "minute": "91:06",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0384,
+  "V_optimal": 0.0566,
+  "V_chance": 0.0336,
+  "pct_of_optimal": 0.678,
+  "skill": 0.209,
+  "regret": 0.0182,
+  "human_regret": 0.0365,
+  "beat_player": true,
+  "margin": 0.0181,
+  "sd": 0.0147,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/NOR_PHI_GAME__091m06_Norway_Jsendal/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__091m06_Norway_Jsendal/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__091m06_Norway_Jsendal/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__091m06_Norway_Jsendal/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__091m06_Norway_Jsendal/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__091m06_Norway_Jsendal/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__091m06_Norway_Jsendal/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__091m06_Norway_Jsendal/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__091m06_Norway_Jsendal/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/NOR_PHI_GAME__091m06_Norway_Jsendal_masked.png",
+    "player_map": "eval/prepped_women/NOR_PHI_GAME__091m06_Norway_Jøsendal_anon_map.png"
+  },
+  "options": {
+    "A": 0.0384,
+    "B": 0.0194,
+    "C": 0.02,
+    "SHOOT": 0.0566
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation carefully.\n\n**Reading the situation:**\nThe gold star (on-ball player) is deep in the attacking third, near the right edge of the box around x=100, y=18. This appears to be a player who has broken into the penalty area on the byline/near-post side.\n\n**Defensive shape:**\n- The defence is packed heavily in the box (many red circles: D, E, F, G, H, I, J, K).\n- The star has just cut into the area with defenders H and E close by.\n- The goalkeeper (from the video, green shirt) is at the near post.\n\n**Available teammates:**\n- **A** (x≈88, y≈36) - just outside/inside the box, central, but has red defenders F and D nearby.\n- **B** (x≈92, y≈45) - higher up, wider, some space above but marked by G.\n- **C** (x≈97, y≈32) - central in the box, but surrounded by defenders I, J, F - very congested.\n\n**Analysis:**\nFrom the final frame and video, the star has driven into the box along the right side. Shooting from this tight angle (x=100, y=18) near the byline would be a very difficult, tight-angle shot with the keeper covering the near post.\n\nLooking at the map, the most dangerous option is a cutback/pass into the central area where teammates are arriving. **C** is central but heavily surrounded by three defenders. **A** is arriving at the top of the box in a pocket of space, ideal for a cutback where a shooter has time and a better angle at goal.\n\nA cutback to **A** is the classic high-value play: the star is at the byline, defenders and keeper are pulled toward the near post/ball, and a pull-back to the arriving central player A (with space around them at the edge of the box) creates a clean shooting chance facing goal.\n\nShooting from the tight angle is low percentage. Passing to C is too crowded. A cutback to A gives the best clean look.\n\nANSWER: A"
+}

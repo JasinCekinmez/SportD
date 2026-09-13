@@ -1,0 +1,51 @@
+{
+  "uid": "CHN_HAI_GAME__040m52_Haiti_Mondesir",
+  "game": "CHN_HAI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "40:52",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0129,
+  "V_optimal": 0.0496,
+  "V_chance": 0.03,
+  "pct_of_optimal": 0.26,
+  "skill": -0.876,
+  "regret": 0.0367,
+  "human_regret": 0.0221,
+  "beat_player": false,
+  "margin": 0.0221,
+  "sd": 0.0131,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_HAI_GAME__040m52_Haiti_Mondesir/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__040m52_Haiti_Mondesir/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__040m52_Haiti_Mondesir/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__040m52_Haiti_Mondesir/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__040m52_Haiti_Mondesir/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__040m52_Haiti_Mondesir/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__040m52_Haiti_Mondesir/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__040m52_Haiti_Mondesir/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__040m52_Haiti_Mondesir/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_HAI_GAME__040m52_Haiti_Mondesir_masked.png",
+    "player_map": "eval/prepped_women/CHN_HAI_GAME__040m52_Haiti_Mondesir_anon_map.png"
+  },
+  "options": {
+    "B": 0.0129,
+    "A": 0.0276,
+    "SHOOT": 0.0496
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is inside the penalty area, roughly 18-20m from goal, but is surrounded by red defenders. Let me read the situation.\n\nThe star is at about x=20, y=28, attacking toward x=0 (goal on the left). Immediately around them: E, D (blocking the direct path to goal on the near side), H just above, G right next to the ball, F below. This is a congested cluster of defenders directly between the ball and the goal.\n\nTeammate A is at x=19, y=34 - slightly ahead and to the side, but heavily marked by E and D right on top of that spot. A shot lane and a pass to A are both clogged.\n\nTeammate B is at x=27, y=22 - behind the ball carrier and to the right, in more open space. Defender I is near B but B has a bit of separation and B is trailing into space that would let them take a touch and either shoot from the edge of the box or find a better angle. Critically, the ball carrier is being closed down by G/H and driving into traffic - trying to shoot from here means firing through/around multiple defenders and the keeper is set.\n\nA shot: the keeper (bottom-left of frame) is positioned, and there are at least two defenders (E, D) in the immediate line. Low percentage, likely blocked.\n\nPass to A: A is tightly bracketed by two defenders - the pass risks being intercepted and A has no time/space.\n\nPass to B: B is the free option arriving from deeper with a lane, able to strike first-time or drive at the retreating defense. It keeps possession and creates a cleaner shooting chance.\n\nGiven the congestion in front and A being smothered, laying it to B in space is the safest high-value option.\n\nANSWER: B"
+}

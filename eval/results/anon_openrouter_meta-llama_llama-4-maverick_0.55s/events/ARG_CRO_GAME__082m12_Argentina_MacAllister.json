@@ -1,0 +1,47 @@
+{
+  "uid": "ARG_CRO_GAME__082m12_Argentina_MacAllister",
+  "game": "ARG_CRO_GAME",
+  "stratum": "low_vaep",
+  "minute": "82:12",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1541,
+  "V_optimal": 0.1541,
+  "V_chance": 0.0758,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0322,
+  "sd": 0.056,
+  "coinflip": true,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ARG_CRO_GAME__082m12_Argentina_MacAllister/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__082m12_Argentina_MacAllister/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ARG_CRO_GAME__082m12_Argentina_MacAllister/0.55s_masked/f03.jpg"
+    ],
+    "final_frame": "eval/prepped/ARG_CRO_GAME__082m12_Argentina_MacAllister_masked.png",
+    "player_map": "eval/prepped/ARG_CRO_GAME__082m12_Argentina_MacAllister_anon_map.png"
+  },
+  "options": {
+    "A": 0.03,
+    "B": 0.0256,
+    "C": 0.1219,
+    "D": 0.0473,
+    "SHOOT": 0.1541
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 3 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the information provided by the images.\n\n**Step 1: Analyze the Run-Up Frames and Final Frame**\n\nThe three still frames (Images 1-3) show the moments leading up to the decision point. In Image 1, the player on the ball is seen receiving the ball. In Image 2, the player is still in possession of the ball, and the defenders are closing in. In Image 3, the ball is being played forward, and the player on the ball is about to make a decision.\n\n**Step 2: Examine the Player Map**\n\nThe player map (Image 5) provides a top-down view of the players on the field at the decision point. The gold star represents the player on the ball, and the blue circles represent their teammates. The red circles represent the opposing team.\n\nFrom the map, we can see that the player on the ball is positioned near the opponent's goal, with several defenders (red circles) around them. The available teammates are labeled A, B, C, and D.\n\n**Step 3: Assess the Situation**\n\nLooking at the player map, we can observe the following:\n\n*   The player on the ball (gold star) is closely marked by two defenders (K and M).\n*   Teammate B is in a relatively better position but is still under pressure from a defender (L).\n*   Teammate A is far from the action and not in a favorable position to receive a pass.\n*   The goalkeeper is positioned near the goal, and there is a clear shooting lane.\n\n**Step 4: Evaluate the Options**\n\nGiven the situation, let's evaluate the available options:\n\n*   **PASS to A**: A is too far away and not in a good position to receive a pass.\n*   **PASS to B**: B is under pressure from a defender but might have a chance to create something.\n*   **PASS to C or D**: Both C and D are not visible in the final frame or the run-up frames, making it difficult to assess their positions accurately. However, based on the map, they appear to be closely marked or not in advantageous positions.\n*   **SHOOT**: The player on the ball has a relatively clear shooting lane, and the goalkeeper is not directly in front of them.\n\n**Step 5: Choose the Best Option**\n\nConsidering the available information, the best option is to **SHOOT**. The player on the ball has a good opportunity to score, and shooting beats the best available pass in terms of immediacy and potential impact on the game.\n\nThe reasoning behind this choice is that shooting from this position has a higher potential reward than passing to a teammate who is under pressure or not in a favorable position.\n\nANSWER: SHOOT"
+}

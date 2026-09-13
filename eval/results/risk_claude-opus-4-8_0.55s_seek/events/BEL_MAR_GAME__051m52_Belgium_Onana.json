@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_MAR_GAME__051m52_Belgium_Onana",
+  "game": "BEL_MAR_GAME",
+  "stratum": "low_vaep",
+  "minute": "51:52",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0607,
+  "V_optimal": 0.1394,
+  "V_chance": 0.0571,
+  "pct_of_optimal": 0.435,
+  "skill": 0.044,
+  "regret": 0.0787,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0788,
+  "sd": 0.0508,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__051m52_Belgium_Onana_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__051m52_Belgium_Onana_anon_map.png"
+  },
+  "options": {
+    "A": 0.0607,
+    "B": 0.0193,
+    "D": 0.0483,
+    "G": 0.0178,
+    "SHOOT": 0.1394
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, D, G.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "This is a corner/set-piece situation where the on-ball player (gold star) is deep in the box, surrounded by a cluster of red defenders. Let me read the scene.\n\nThe gold star is at roughly x=98, y=32 — right in the heart of the penalty area, but completely swarmed. There are red circles J, O, K, M, P, Q immediately surrounding him. This is a very congested area. Trying to turn and shoot from here is nearly impossible — the ball would be blocked instantly by the wall of bodies (K, M, Q are right on top of him, and the goalkeeper appears to be positioned near the near post).\n\nLet me look at the passing options:\n- **A** is free at around x=83, y=39, at the top of the box with space around him. He's the most open teammate and has time to strike a shot or pick out a cross.\n- **B** is at x=88, y=41, but has red I right next to him — contested.\n- **G** is far away near the byline at x=100, y=2 — too wide and deep, low value.\n- **D** isn't clearly visible as a strong option.\n\nThe key insight: the star is jammed in traffic with no shooting lane. Laying the ball back to **A**, who is unmarked at the top of the box, gives a free player a clean look. A second-ball scenario at the edge of the area for an onrushing shot is high-value and much more likely to produce a clean strike than trying to force something through six defenders.\n\nA is the free man in the pocket with the best combination of space and a dangerous shooting/crossing position.\n\nANSWER: A"
+}

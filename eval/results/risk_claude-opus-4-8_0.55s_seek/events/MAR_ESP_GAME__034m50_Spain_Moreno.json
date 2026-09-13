@@ -1,0 +1,50 @@
+{
+  "uid": "MAR_ESP_GAME__034m50_Spain_Moreno",
+  "game": "MAR_ESP_GAME",
+  "stratum": "high_vaep",
+  "minute": "34:50",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.019,
+  "V_optimal": 0.0443,
+  "V_chance": 0.0179,
+  "pct_of_optimal": 0.429,
+  "skill": 0.042,
+  "regret": 0.0253,
+  "human_regret": 0.0331,
+  "beat_player": true,
+  "margin": 0.0253,
+  "sd": 0.0131,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped/MAR_ESP_GAME__034m50_Spain_Moreno_masked.png",
+    "player_map": "eval/prepped/MAR_ESP_GAME__034m50_Spain_Moreno_anon_map.png"
+  },
+  "options": {
+    "D": 0.0037,
+    "C": 0.019,
+    "B": 0.0092,
+    "A": 0.0132,
+    "SHOOT": 0.0443
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Looking at this moment:\n\nThe gold star player is on the right side, near the edge of the box, with the ball. He's attacking right-to-left toward the goal (x=0).\n\n**Reading the defence:**\n- The player is being closed down by a red defender (K/near the \"6\") to his left.\n- Teammate A is near the penalty spot but surrounded by red defenders (F, G, I, J) — heavily congested, a difficult pass to complete.\n- Teammate C is central at around (23, 38), fairly close but with red players (M, K) nearby.\n- Teammate D is the furthest advanced blue at (35, 46), but he's deeper/wider and behind the play, not a penetrating option.\n\n**The key opportunity:**\nThe star is in a shooting/attacking position, but the angle is tight and there are bodies between him and goal. A shot from here would likely be blocked by the cluster of defenders (I, J, F, G) in front of goal.\n\nTeammate C is central, in the \"pocket\" ahead of the ball carrier, in a dangerous zone just outside the six-yard area's approach. A pass to C puts a player facing goal centrally with the defence scrambling. C is the runner arriving into the most dangerous central space, and this ball breaks the defensive line's shape.\n\nA to the penalty spot is tempting but too crowded — high turnover risk with red bodies all around him.\n\nC offers the best combination of penetration and completion: central, facing goal, in a finishing zone.\n\nANSWER: C"
+}

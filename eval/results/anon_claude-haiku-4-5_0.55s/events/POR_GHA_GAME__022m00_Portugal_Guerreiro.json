@@ -1,0 +1,53 @@
+{
+  "uid": "POR_GHA_GAME__022m00_Portugal_Guerreiro",
+  "game": "POR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "22:00",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 7,
+  "V_model": 0.0227,
+  "V_optimal": 0.0546,
+  "V_chance": 0.0305,
+  "pct_of_optimal": 0.416,
+  "skill": -0.325,
+  "regret": 0.0319,
+  "human_regret": 0.0292,
+  "beat_player": false,
+  "margin": 0.0139,
+  "sd": 0.0123,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__022m00_Portugal_Guerreiro_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__022m00_Portugal_Guerreiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.019,
+    "B": 0.0182,
+    "C": 0.0203,
+    "D": 0.0227,
+    "E": 0.0382,
+    "F": 0.0407,
+    "SHOOT": 0.0546
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense and Space:**\n\nFrom the player map, the on-ball player (gold star, marked as player with the ball) is in a central attacking position around x=90, y=48. The opponent's goal is to the right (x=105).\n\n**Opponent Positioning:**\n- Red defenders are clustered around the box\n- Key blockers: I, M, L, O are positioned across the defensive line\n- K and J are also tightly marking in the box\n- The goalkeeper (green figure) is in position\n\n**Team Positioning (Blue):**\n- **A** at x=65, y=20 - far from play, deep\n- **B** at x=80, y=42 - slightly deeper, left of the ball\n- **C** at x=85, y=48 - roughly level with the ball, left side\n- **D** at x=90, y=55 - running high and forward, most advanced\n- **E** at x=90, y=40 - central, slightly back\n- **F** at x=88, y=38 - nearby, central position\n\n**Analysis of Each Option:**\n\n**PASS to D:** He's the most advanced player (y=55), having made a forward run. However, looking at the run-up frames, D appears to be making an attacking run but the defensive line (I, M positioned around y=46-48) means D may be slightly offside or tightly marked. The pass would need to be precise.\n\n**PASS to C:** At similar depth to the ball-carrier, positioned to the left. Not creating an obvious scoring opportunity from this angle.\n\n**PASS to E or F:** Both are central and nearby but deeper than the current position. These would be sideways or backwards passes that lose the momentum of the attack.\n\n**PASS to B:** Deep and left—clearly a backwards pass losing attacking intent.\n\n**PASS to A:** Far too deep, completely out of the play.\n\n**SHOOT:** The player is at approximately x=90, y=48, which is within striking distance (about 15m from goal). However, with defenders I, M, L clustered in the box and K, J also defending, the shot would likely be blocked. The angle isn't ideal either.\n\n**Key Observation from the Run-up:** Player D has made a clear forward run into space in the final frames, moving upfield aggressively. He's the most advanced attacking option and is creating separation from defenders through his movement.\n\n**Decision:**\nD is the most advanced player with forward momentum. While tightly contested, a pass to D exploits the space he's created and puts the ball to a teammate in a better scoring position than a blocked shot from the current location. D can then shoot or create from closer range.\n\nANSWER: D"
+}

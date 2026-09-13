@@ -1,0 +1,52 @@
+{
+  "uid": "SUI_CMR_GAME__014m38_Switzerland_Embolo",
+  "game": "SUI_CMR_GAME",
+  "stratum": "high_vaep",
+  "minute": "14:38",
+  "answer": "B",
+  "astar": "B",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0529,
+  "V_optimal": 0.0529,
+  "V_chance": 0.0284,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0337,
+  "beat_player": true,
+  "margin": 0.0137,
+  "sd": 0.0154,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__014m38_Switzerland_Embolo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__014m38_Switzerland_Embolo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__014m38_Switzerland_Embolo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__014m38_Switzerland_Embolo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__014m38_Switzerland_Embolo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__014m38_Switzerland_Embolo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__014m38_Switzerland_Embolo/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__014m38_Switzerland_Embolo/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__014m38_Switzerland_Embolo_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__014m38_Switzerland_Embolo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0067,
+    "B": 0.0529,
+    "C": 0.0156,
+    "D": 0.0275,
+    "SHOOT": 0.0392
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star player is in a very congested area near the edge of the box, surrounded by opponents H, I, D, M, and L. This is a dangerous position where holding the ball or dribbling risks losing it cheaply.\n\nLet me assess the options:\n\n- **SHOOT**: The player is around x=83, y=28, still fairly wide and with defenders I and H immediately on him. A shot from here is off-angle and blocked. Poor choice.\n\n- **A**: Far back near the halfway line (x=62, y=36). This is a safe backward/lateral option but doesn't advance the attack.\n\n- **B**: At x=78, y=38, fairly central and slightly ahead. He's marked-ish but relatively open, in a good position to attack the box. However there's traffic between.\n\n- **C**: Deep at x=82, y=61 — wide on the right wing, and appears to be in an advanced but isolated position, possibly offside line concern. Distance is far.\n\n- **D**: At x=85, y=25, just ahead of the ball toward the byline/box, but D is tightly surrounded by opponents M and L. Passing there walks into a trap.\n\nThe best option is **B**. He's the most usefully positioned teammate — central, ahead of the play, and offers a way to relieve the pressure while keeping the attack moving toward goal. A quick pass to B lets the team recirculate and attack a set defence rather than forcing it in a crowded corner where the ball will likely be won back.\n\nANSWER: B"
+}

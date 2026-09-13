@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_BRA_GAME__104m57_Brazil_Militão",
+  "game": "CRO_BRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "104:57",
+  "answer": "C",
+  "astar": "A",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0285,
+  "V_optimal": 0.0408,
+  "V_chance": 0.0252,
+  "pct_of_optimal": 0.699,
+  "skill": 0.213,
+  "regret": 0.0123,
+  "human_regret": 0.0147,
+  "beat_player": true,
+  "margin": 0.0123,
+  "sd": 0.0102,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__104m57_Brazil_Militao_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__104m57_Brazil_Militão_anon_map.png"
+  },
+  "options": {
+    "C": 0.0285,
+    "B": 0.0224,
+    "A": 0.0408,
+    "SHOOT": 0.009
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Reading the situation:\n\nThe gold star (I) is on the ball just left of center circle, being pressured tightly by red defenders E and I sitting right on top of him. This is a broken-play transition — the star has just won/received the ball in a congested central area with three red opponents very close (E, plus the marker, and D nearby).\n\nLet me evaluate the passing options:\n\n- **A** (blue, ~28,26): Behind and slightly to the left, but surrounded by reds — D, G, and H are all clustered around that zone. A pass there goes straight into traffic with H and G able to intercept or immediately close down. Too risky given how packed the area is.\n\n- **B** (blue, ~32,60): Behind the play, wide on the right touchline area, with red E between the star and B. This is a lateral/backward safety option — it retains possession but does nothing to progress toward goal (goal is at x=0, to the left).\n\n- **C** (blue, ~44,43): This is the key option. C is ahead of the ball in the direction of attack (lower x than... actually C is at x=44, star at x=31, so C is BEHIND relative to the goal at x=0). Wait — attacking right-to-left means lower x = toward goal. C at x=44 is behind the ball carrier. However, C is in clear space — no red defender is tight to him, and he's positioned to receive, turn, and carry into the open left side where the attack has numbers.\n\nGiven the star is under immediate double pressure and about to lose the ball, the priority is a clean, safe escape to a teammate in space who can then progress. C is the only teammate genuinely free (A and the goal-side channel are congested; B is covered by E). A quick lay-off to C relieves the press and keeps possession alive in a controllable area.\n\nA shot is impossible — far from goal, no angle, bodies everywhere.\n\nANSWER: C"
+}

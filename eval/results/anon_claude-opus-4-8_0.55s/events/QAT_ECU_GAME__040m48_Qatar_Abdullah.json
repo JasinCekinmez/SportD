@@ -1,0 +1,51 @@
+{
+  "uid": "QAT_ECU_GAME__040m48_Qatar_Abdullah",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "40:48",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0117,
+  "V_optimal": 0.0437,
+  "V_chance": 0.0184,
+  "pct_of_optimal": 0.268,
+  "skill": -0.264,
+  "regret": 0.032,
+  "human_regret": 0.0324,
+  "beat_player": true,
+  "margin": 0.032,
+  "sd": 0.0135,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__040m48_Qatar_Abdullah/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__040m48_Qatar_Abdullah_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__040m48_Qatar_Abdullah_anon_map.png"
+  },
+  "options": {
+    "A": 0.0068,
+    "B": 0.0113,
+    "C": 0.0117,
+    "SHOOT": 0.0437
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, ~x=87, y=43) is in a very congested area, surrounded by red opponents (E, F, G, H, I, K all clustered tightly around him). This is a crowded central zone just outside/inside the box.\n\nLet me assess the options:\n\n- **Shoot**: The star is around x=87, meaning ~18m from goal, but there are multiple defenders (H, I, K) directly between him and goal, plus he appears to be under immediate pressure with F right next to him. A shot would almost certainly be blocked. Not viable.\n\n- **Pass to A**: A is back and wide-left (x=80, y=50), behind the play with E defender nearby. This is a safe recycle but goes backward/sideways away from goal - doesn't create a scoring chance.\n\n- **Pass to B**: B is essentially right next to the star (x=88, y=46), in the same congested cluster surrounded by defenders. Passing into that traffic risks an immediate turnover in a dangerous area.\n\n- **Pass to C**: C is advanced (x=88, y=27), lower on the right side, near the edge of the box. There's a defender J nearby (x=88, y=30), but C is in a wider, more open channel toward the byline/box on the right. This opens the attack to a less crowded zone where C could get a shot or cutback.\n\nGiven the star is being swarmed, keeping the ball in this cluster (B) is dangerous, and shooting is blocked. Passing to C shifts the ball to a more open flank where the attack can continue in the final third, and C is in an advanced, threatening position. The concern is J's proximity, but C has separation to receive and drive toward the box.\n\nThe safest progressive option that keeps a scoring threat alive is C.\n\nANSWER: C"
+}

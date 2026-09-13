@@ -1,0 +1,43 @@
+{
+  "uid": "POR_VIE_GAME__003m46_Portugal_Silva",
+  "game": "POR_VIE_GAME",
+  "stratum": "low_vaep",
+  "minute": "3:46",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0224,
+  "V_optimal": 0.1667,
+  "V_chance": 0.0472,
+  "pct_of_optimal": 0.134,
+  "skill": -0.208,
+  "regret": 0.1443,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1442,
+  "sd": 0.0706,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/POR_VIE_GAME__003m46_Portugal_Silva_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/POR_VIE_GAME__003m46_Portugal_Silva_masked.png",
+    "player_map": "eval/prepped_women/POR_VIE_GAME__003m46_Portugal_Silva_anon_map.png"
+  },
+  "options": {
+    "A": 0.0191,
+    "B": 0.0067,
+    "C": 0.0213,
+    "D": 0.0224,
+    "SHOOT": 0.1667
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a good attacking position just inside the penalty area, but faces immediate pressure from several red defenders (E, I, J, L, M) who are positioned to block a direct shot on goal. A shot from this position is likely to be blocked.\n\nLet's evaluate the passing options:\n*   **PASS to A:** Teammate A is far out wide and slightly behind the play. A pass to A would move the ball away from the goal and allow the defense to regroup, delaying a scoring opportunity.\n*   **PASS to B:** Teammate B is even further back and behind the player on the ball. This pass would be regressive and not help score soon.\n*   **PASS to C:** Teammate C is very close to the player on the ball and is also tightly marked by opponent E. A pass to C would likely lead to immediate pressure and a difficult situation, similar to the player on the ball's current predicament.\n*   **PASS to D:** Teammate D is making a fantastic run towards the far post, inside the penalty area, and is ahead of opponent K. While opponent M is somewhat in the vicinity, D's run puts them in a strong position to receive a through pass or a cross. A well-timed and accurate pass to D would bypass the cluster of defenders around the ball, leaving D with a much clearer, closer-range scoring opportunity, potentially a tap-in or a one-on-one with the goalkeeper. This pass significantly increases the probability of scoring soon by getting the ball into a prime attacking zone with a player in motion.\n\nConsidering the defensive congestion around the ball and the movement of teammate D, a pass to D offers the highest chance of creating a clear and immediate scoring opportunity.\n\nANSWER: D"
+}

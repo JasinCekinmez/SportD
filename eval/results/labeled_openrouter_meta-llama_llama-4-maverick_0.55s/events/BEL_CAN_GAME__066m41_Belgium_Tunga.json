@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_CAN_GAME__066m41_Belgium_Tunga",
+  "game": "BEL_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "66:41",
+  "answer": "C",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.146,
+  "V_optimal": 0.146,
+  "V_chance": 0.1074,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0136,
+  "beat_player": true,
+  "margin": 0.0136,
+  "sd": 0.033,
+  "coinflip": true,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__066m41_Belgium_Tunga/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/BEL_CAN_GAME/medium_vaep/labeled_image/066m41_Belgium_Tunga.png",
+    "player_map": "annotation_videos/BEL_CAN_GAME/medium_vaep/labeled_image/066m41_Belgium_Tunga.png"
+  },
+  "options": {
+    "A": 0.0958,
+    "B": 0.0556,
+    "C": 0.146,
+    "SHOOT": 0.1324
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the situation based on the provided images and the labeled frame.\n\n1. **Understanding the Situation**: The player with the gold dot is in possession of the ball. We need to assess the positions of the teammates and opponents to decide the best action.\n\n2. **Analyzing the RUN-UP Images**: The sequence of images shows the player with the gold dot receiving the ball and having a few seconds to decide on the next action. The images indicate that the player is moving towards the opponent's goal.\n\n3. **Labeled Frame Analysis**: In the labeled frame, the player with the gold dot (let's call him the \"player\") is marked. The teammates are labeled A, B, and C. \n   - The player is near the edge of the penalty area.\n   - Teammate A is not visible in the labeled frame.\n   - Teammate B is far from the player and appears to be on the far side of the defense, not in an immediately advantageous position for a pass.\n   - Teammate C is closer to the goal and appears to be making a run towards the goal, potentially creating a scoring opportunity.\n\n4. **Assessing Options**:\n   - **PASS to A**: Not possible as A is not visible.\n   - **PASS to B**: B is quite far and the pass might be risky given the distance and the defensive positioning.\n   - **PASS to C**: C is making a run towards the goal and is in a relatively better position to receive a pass and potentially score or create a scoring chance.\n   - **SHOOT**: The player is near the edge of the penalty area. Shooting from this distance can be risky but could also be a viable option if there's a clear path to the goal and the shot is well-placed.\n\n5. **Decision Making**: \n   - The defense is somewhat scattered, with players not tightly marking the white team's attackers.\n   - C is making a run into a potentially dangerous area and is closer to the goal than the player on the ball.\n\nGiven these observations, passing to C appears to be the most viable option as it creates a potential scoring opportunity by getting the ball to a teammate who is making a run towards the goal.\n\nANSWER: C"
+}

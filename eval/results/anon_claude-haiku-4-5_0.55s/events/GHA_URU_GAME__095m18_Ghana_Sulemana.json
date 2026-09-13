@@ -1,0 +1,53 @@
+{
+  "uid": "GHA_URU_GAME__095m18_Ghana_Sulemana",
+  "game": "GHA_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "95:18",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0076,
+  "V_optimal": 0.0562,
+  "V_chance": 0.0265,
+  "pct_of_optimal": 0.135,
+  "skill": -0.634,
+  "regret": 0.0486,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0308,
+  "sd": 0.0184,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/GHA_URU_GAME__095m18_Ghana_Sulemana/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__095m18_Ghana_Sulemana/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__095m18_Ghana_Sulemana/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__095m18_Ghana_Sulemana/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__095m18_Ghana_Sulemana/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__095m18_Ghana_Sulemana/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__095m18_Ghana_Sulemana/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__095m18_Ghana_Sulemana/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/GHA_URU_GAME__095m18_Ghana_Sulemana/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/GHA_URU_GAME__095m18_Ghana_Sulemana_masked.png",
+    "player_map": "eval/prepped/GHA_URU_GAME__095m18_Ghana_Sulemana_anon_map.png"
+  },
+  "options": {
+    "A": 0.0076,
+    "B": 0.0237,
+    "C": 0.0194,
+    "D": 0.0254,
+    "SHOOT": 0.0562
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n## Reading the Moment\n\n**Current Position of Player on Ball (gold star):**\nThe ball-carrier is at approximately x=85, y=25 (right side of the pitch, just outside the box).\n\n**Offensive Shape:**\n- **D** (x≈90, y≈40): High and wide on the right flank, relatively open space above\n- **E** (x≈70, y≈30): Deeper, central-left area, appears to have some space\n- **A** (x≈65, y≈30): Similar depth to E, left of E\n- **C** (x≈85, y≈25): Appears to be at or very near the ball-carrier's position\n- **B** (not clearly visible on map or off-screen)\n\n**Defensive Setup:**\n- **H, G, F, L** (red circles): Clustered tightly around x=85-90, y=20-35—directly between the ball-carrier and goal\n- **J** (x≈95, y≈33): Covering space to the right\n- Red goalkeeper positioned left of goal line\n\n## Key Observations\n\n1. **Dense defensive cluster ahead**: The red defenders are packed in the box/penalty area. Any forward pass to C would face immediate pressure.\n\n2. **Space on the wings**: D is relatively free on the right flank (though not in an immediately dangerous position), and there is theoretical space wider.\n\n3. **Shot assessment from current position**: The ball-carrier is at x≈85, roughly 20m from goal (x=105). At this angle and distance, with defenders H, G, F, L blocking sightlines and the goalkeeper set, a shot would likely be blocked or weak.\n\n4. **Deeper passing lanes**: E and A have some separation from the immediate defensive block and are positioned to receive and either shoot or create from better angles. However, they are moving away from goal.\n\n5. **The immediate danger**: Passing backward or sideways to E/A loses attacking momentum and invites a turnover in a dangerous area.\n\n6. **D's positioning**: D is free but wide and deeper—not in a position to finish immediately.\n\n## Decision Logic\n\nThe most dangerous option is to find **E or A** in a position where they can play a quick return pass or cut-back, or to play **D** if he's genuinely free to run into space. However, looking at the defensive cluster and the geometry, the best option appears to be **D** on the far right, who has space to operate and could either cut back or create from a wider angle.\n\nBut actually, reviewing the map more carefully: **E** appears to be in a decent position to receive and has passing options. However, the tightest, most dangerous option is **A**, who if played into space left-footed, could work a combination.\n\nGiven the defensive shape is congested centrally and the space is wider, **D** appears most free to receive and drive.\n\nHowever, the most clinical read is that **E** is positioned to receive a lateral pass and immediately play a cut-back or low cross before the defense resets.\n\n**ANSWER: E**"
+}

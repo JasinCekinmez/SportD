@@ -1,0 +1,53 @@
+{
+  "uid": "POR_URU_GAME__069m27_Portugal_Leão",
+  "game": "POR_URU_GAME",
+  "stratum": "high_vaep",
+  "minute": "69:27",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0169,
+  "V_optimal": 0.0493,
+  "V_chance": 0.0292,
+  "pct_of_optimal": 0.343,
+  "skill": -0.609,
+  "regret": 0.0324,
+  "human_regret": 0.039,
+  "beat_player": true,
+  "margin": 0.009,
+  "sd": 0.0149,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__069m27_Portugal_Leao/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__069m27_Portugal_Leao/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__069m27_Portugal_Leao/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__069m27_Portugal_Leao/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__069m27_Portugal_Leao/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__069m27_Portugal_Leao/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__069m27_Portugal_Leao/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__069m27_Portugal_Leao/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__069m27_Portugal_Leao/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__069m27_Portugal_Leao_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__069m27_Portugal_Leão_anon_map.png"
+  },
+  "options": {
+    "A": 0.0291,
+    "B": 0.0102,
+    "C": 0.0403,
+    "D": 0.0169,
+    "SHOOT": 0.0493
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Reading the Situation\n\n**On-ball player (J)**: Currently positioned near the right side of the attacking half, roughly at x=100, y=48. Has just received the ball.\n\n**Defensive shape**: The opponents (red) have:\n- E and K positioned high and wide on the right\n- F, H, G clustered in the center/box area\n- One opponent deep\n\n**Teammate positions**:\n- **A** (x≈88, y≈40): Left side, deeper, in a supporting position\n- **B** (x≈90, y≈54): High and wide on the left\n- **C** (x≈88, y≈26): Far left/deeper\n- **D** (x≈95, y≈32): Central, slightly deeper than J\n\n## Space Assessment\n\nJ is currently very close to the right touchline in advanced territory (x=100). From this map view:\n\n1. **Direct shot**: J is quite far from goal (x=100, goal line at x=105). The angle is narrow and defenders F, H, G are positioned in the box. A shot here is low-probability—tight angle, difficult finish.\n\n2. **Pass to B**: B is high and wide left (x≈90, y≈54), but E and K are marking that flank tightly. B appears well-covered. This pass would likely be intercepted or heavily pressured.\n\n3. **Pass to A**: A is in a more central-left position (x≈88, y≈40), pulling away from immediate defensive pressure. More space here than on the wing.\n\n4. **Pass to D**: D is central (x≈95, y≈32), in the second line but with clearer sightlines toward the goal.\n\n5. **Pass to C**: C is deep left (x≈88, y≈26)—this moves the ball backward and sideways, away from the attacking phase.\n\n## Best Option\n\n**Pass to D** is optimal here. D is:\n- Positioned centrally with a direct line toward goal\n- Not immediately marked by the tight cluster in the box\n- In a position to receive and immediately threaten or deliver a final ball\n- Better placed than J for an incisive final pass or shot\n\nA is the second-best option (more space than B), but D's central position and proximity to goal makes it the primary choice.\n\nANSWER: D"
+}

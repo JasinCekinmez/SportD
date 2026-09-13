@@ -1,0 +1,53 @@
+{
+  "uid": "NED_ARG_GAME__034m04_Argentina_Molina",
+  "game": "NED_ARG_GAME",
+  "stratum": "low_vaep",
+  "minute": "34:04",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0467,
+  "V_optimal": 0.1773,
+  "V_chance": 0.0702,
+  "pct_of_optimal": 0.263,
+  "skill": -0.22,
+  "regret": 0.1306,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0812,
+  "sd": 0.0686,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__034m04_Argentina_Molina/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ARG_GAME__034m04_Argentina_Molina_masked.png",
+    "player_map": "eval/prepped/NED_ARG_GAME__034m04_Argentina_Molina_anon_map.png"
+  },
+  "options": {
+    "D": 0.0467,
+    "C": 0.0186,
+    "B": 0.0125,
+    "A": 0.0961,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=10, y=35, very close to the goal on the left side, having just broken into the box. The keeper (E) is right in front, closing the angle.\n\nLet me read the situation:\n\n- The star is at a tight angle near the goal line area, with the keeper (E) coming out to narrow the angle and defenders (H, G, A) clustered right around him.\n- A shot from here is heavily crowded — the keeper is set and defenders are packed in the immediate space. Low percentage.\n- Teammate A is right beside the star but tightly marked by red defenders.\n- Teammate C (x=18, y=33) is central at the top of the six-yard area but surrounded by reds (K, L).\n- Teammate D (x=27, y=26) is arriving unmarked in space, but further back.\n- Teammate B (x=19, y=21) is deeper and wider, with a red (I) nearby.\n\nThe key insight: the star has drawn the keeper and multiple defenders toward the near post/goal line. This is a classic cutback situation. Pulling the ball back to a teammate arriving centrally with space is the highest-value play because the keeper is committed near the post and cannot recover.\n\nD is arriving into space unmarked, in a good central position for a first-time finish, with the keeper already committed to the near side. C is closer to goal but more tightly surrounded. Given the keeper is drawn out, the cutback to the unmarked runner D offers the cleanest strike at an open net.\n\nA shot beats nothing here — the angle is terrible and bodies are in the way. The cutback exploits the committed keeper.\n\nANSWER: D"
+}

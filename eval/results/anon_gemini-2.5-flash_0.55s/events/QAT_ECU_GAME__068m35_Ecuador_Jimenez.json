@@ -1,0 +1,41 @@
+{
+  "uid": "QAT_ECU_GAME__068m35_Ecuador_Jiménez",
+  "game": "QAT_ECU_GAME",
+  "stratum": "high_vaep",
+  "minute": "68:35",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0159,
+  "V_optimal": 0.054,
+  "V_chance": 0.028,
+  "pct_of_optimal": 0.294,
+  "skill": -0.467,
+  "regret": 0.0381,
+  "human_regret": 0.0376,
+  "beat_player": false,
+  "margin": 0.0381,
+  "sd": 0.0167,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/QAT_ECU_GAME__068m35_Ecuador_Jimenez_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__068m35_Ecuador_Jimenez_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__068m35_Ecuador_Jiménez_anon_map.png"
+  },
+  "options": {
+    "B": 0.0159,
+    "A": 0.0142,
+    "SHOOT": 0.054
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very tight position, deep in the penalty area and very close to the byline. His angle to the goal is extremely narrow, making a direct shot a very low-percentage opportunity. Opponent D is also closing him down quickly, blocking any potential shooting lane.\n\n*   **SHOOT:** A shot from this position is highly unlikely to result in a goal. The angle is too acute, and Opponent D is closing fast. The shot would most likely be blocked, saved by the goalkeeper from a narrow angle, or go wide of the far post or into the side netting.\n\n*   **PASS to A:** Teammate A is also in a tight position, further up the field but still at a narrow angle to goal. He is also being tracked by Opponent G. A pass to A would not significantly improve the team's scoring chances and might be difficult to execute accurately with the current defensive pressure.\n\n*   **PASS to B:** Teammate B is positioned slightly behind and more centrally than the player on the ball. He has a much better angle to the goal and appears to have a bit more space, especially if the pass is quick. While Opponent E is in the general vicinity, B would receive the ball in a more dangerous area. A short, quick pass to B would put him in a prime position to take a shot or make a further play to open up the defense. This option maximizes the chance of a shot from a better angle while maintaining possession in a dangerous area.\n\nTherefore, the best decision is to pass to B.\n\nANSWER: B"
+}

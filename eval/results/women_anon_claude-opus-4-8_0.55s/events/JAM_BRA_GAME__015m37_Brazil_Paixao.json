@@ -1,0 +1,52 @@
+{
+  "uid": "JAM_BRA_GAME__015m37_Brazil_Paixão",
+  "game": "JAM_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "15:37",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0293,
+  "V_optimal": 0.0869,
+  "V_chance": 0.0421,
+  "pct_of_optimal": 0.337,
+  "skill": -0.286,
+  "regret": 0.0576,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0576,
+  "sd": 0.0293,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/JAM_BRA_GAME__015m37_Brazil_Paixao/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/JAM_BRA_GAME__015m37_Brazil_Paixao_masked.png",
+    "player_map": "eval/prepped_women/JAM_BRA_GAME__015m37_Brazil_Paixão_anon_map.png"
+  },
+  "options": {
+    "C": 0.0293,
+    "B": 0.0239,
+    "A": 0.0283,
+    "SHOOT": 0.0869
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this moment carefully.\n\n**Reading the situation:**\n- The gold star (on-ball player) is a Jamaica player (yellow), but wait - the map says Blue is the on-ball team attacking right-to-left. Let me re-read the map.\n\nLooking at the map: the star is at approximately (10, 37), surrounded heavily by RED opponents (H, I, G, E, F). The blue teammates are C (at ~15, 33), B (at ~12, 27), and A is off-screen/not shown clearly. D is a red at (2, 10).\n\n**The context from frames:**\nThis is a corner/cross situation in the box. The ball has come into a crowded penalty area. The star player is deep in the box, very close to goal (x≈10, goal at x=0), but completely surrounded by red defenders (H, I directly on top, G and E to the side, F below).\n\n**Assessing options:**\n- **SHOOT:** The star is only ~10m from goal, a great location. But there are at least 3-4 red defenders immediately around/in front (H, I, G), plus the keeper. A shot would likely be blocked immediately given the congestion right at the player's feet.\n- **PASS to C:** C is at (15, 33), slightly behind and to the side, in a pocket of space away from the densest cluster. This looks like the cleaner option.\n- **PASS to B:** B is at (12, 27), also nearby but has red K right next to it and F close by - more congested.\n- **PASS to A:** A isn't clearly positioned on the map.\n\n**Decision:**\nThe player is swarmed by defenders. A shot is tempting given proximity to goal, but with H and I bodies directly in front, it gets blocked. C is in a relatively cleaner pocket with a better angle to work a shot or continue the attack. However, given how close to goal the star is and that in these scrambles the shot must be taken quickly before defenders close, sometimes a snap shot is best - but here the block risk is too high with I and H right on the ball.\n\nC offers a slightly freer teammate with space to strike.\n\nANSWER: C"
+}

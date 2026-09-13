@@ -1,0 +1,52 @@
+{
+  "uid": "NED_ARG_GAME__118m36_Argentina_Lautaro",
+  "game": "NED_ARG_GAME",
+  "stratum": "low_vaep",
+  "minute": "118:36",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0082,
+  "V_optimal": 0.0811,
+  "V_chance": 0.0238,
+  "pct_of_optimal": 0.101,
+  "skill": -0.271,
+  "regret": 0.0729,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0724,
+  "sd": 0.0377,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_ARG_GAME__118m36_Argentina_Lautaro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ARG_GAME__118m36_Argentina_Lautaro_masked.png",
+    "player_map": "eval/prepped/NED_ARG_GAME__118m36_Argentina_Lautaro_anon_map.png"
+  },
+  "options": {
+    "C": -0.003,
+    "B": 0.0082,
+    "A": 0.0087,
+    "SHOOT": 0.0811
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, E) is in a tight, congested area near the opponent’s penalty area. The key is to assess the defensive shape and identify the most viable option to break the line without giving away possession cheaply.\n\nFirst, let’s analyze the defensive setup. The opponents (red circles) are tightly packed, with players D, F, G, and J all within a small area near the goal line. Player I is slightly further back but still in a strong position to close down. This indicates a compact and well-organized defensive line, making it very difficult to shoot from this position. A shot here would likely be blocked or saved, as the goalkeeper is positioned to cover the goal, and the defenders are close enough to intercept or block any attempt.\n\nNow, let’s look at the passing options. The player on the ball (E) is surrounded by opponents, but there are a few teammates nearby who could potentially receive the ball. Player B is directly in front of E, slightly to the left, and appears to be in a good position to receive a pass. Player C is further out, but still within range. Player A is further back and not in a direct line of attack.\n\nThe best option is to pass to Player B. Player B is in a good position to receive the ball and continue the attack. The pass to B would allow the team to maintain possession and create a better scoring opportunity. Player B is not directly covered by a defender, and the pass would be relatively easy to execute. This is a better option than shooting, as the shot would likely be blocked or saved.\n\nTherefore, the best decision is to pass to Player B.\n\nANSWER: B"
+}

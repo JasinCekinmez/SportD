@@ -1,0 +1,52 @@
+{
+  "uid": "WAL_IRN_GAME__054m21_Iran_Taremi",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "54:21",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 6,
+  "V_model": 0.0083,
+  "V_optimal": 0.0401,
+  "V_chance": 0.0264,
+  "pct_of_optimal": 0.207,
+  "skill": -1.327,
+  "regret": 0.0318,
+  "human_regret": 0.0014,
+  "beat_player": false,
+  "margin": 0.0014,
+  "sd": 0.0128,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__054m21_Iran_Taremi/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__054m21_Iran_Taremi/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__054m21_Iran_Taremi/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__054m21_Iran_Taremi/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__054m21_Iran_Taremi/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__054m21_Iran_Taremi/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__054m21_Iran_Taremi/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__054m21_Iran_Taremi_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__054m21_Iran_Taremi_anon_map.png"
+  },
+  "options": {
+    "E": 0.0083,
+    "D": 0.0156,
+    "C": 0.0387,
+    "B": 0.0386,
+    "A": 0.0173,
+    "SHOOT": 0.0401
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (star) is at roughly x=24, y=40, surrounded by several red defenders (M, K, H, J all very close). This is a congested central area just outside the box.\n\nLet me assess the options:\n\n- **A**: Wide left at x=17, y=57, near the byline. Marked closely by L. A pass there would be into traffic near the touchline with limited angle.\n- **B**: At x=17, y=22, an overlapping/underlapping run into space on the far side. There's open space around B — no red defender immediately tight. This could open a shooting/cutback angle.\n- **C**: At x=27, y=33, but K (red) is right beside him and the star. Tightly marked, risky.\n- **D**: Deep at x=27, y=56, marked by L nearby. Backward and wide.\n- **E**: At x=39, y=45, in central midfield space, completely unmarked. This is a safe, secure retention option, though it's a backward/sideways pass away from goal.\n\nThe star is heavily pressured by M, K, H, J — losing the ball here is dangerous near the box. A shot is blocked (M and others in the lane). C is too tightly covered.\n\nB is making a run into open space toward the box on the left — attractive, but it's a longer diagonal ball through/past defenders (I is near). There's some risk of interception.\n\nE is completely free and secure. Given the congestion, the priority is keeping the ball. However, E is backward, giving up the advanced position. B offers penetration with acceptable risk since the space around him is genuinely open.\n\nWeighing retention vs. penetration: with four defenders swarming, the safest high-value ball that keeps the attack alive is to the unmarked man. B's run is promising but threading it through the packed box invites a turnover. E guarantees possession and lets the team reset with numbers.\n\nANSWER: E"
+}

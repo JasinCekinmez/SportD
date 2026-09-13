@@ -1,0 +1,51 @@
+{
+  "uid": "KOR_GHA_GAME__051m52_SouthKorea_Kwon",
+  "game": "KOR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "51:52",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0076,
+  "V_optimal": 0.0309,
+  "V_chance": 0.0152,
+  "pct_of_optimal": 0.246,
+  "skill": -0.481,
+  "regret": 0.0233,
+  "human_regret": 0.0233,
+  "beat_player": false,
+  "margin": 0.0233,
+  "sd": 0.0102,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__051m52_SouthKorea_Kwon_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__051m52_SouthKorea_Kwon_anon_map.png"
+  },
+  "options": {
+    "A": 0.007,
+    "B": 0.0076,
+    "SHOOT": 0.0309
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment carefully.\n\n**Position of the ball carrier:** The gold star is near the right byline/corner of the attacking third, around x=100, y=58 — very close to the goal line but at a tight angle. Defender E (red) is right next to him.\n\n**The shooting option:** From this position, the angle to goal is extremely tight — the star is almost on the byline. The goalkeeper (F, red at x=104, y=32) is well-positioned near his near post. A shot from this angle would be very low-percentage and likely blocked or saved. Not worth it.\n\n**Teammate A:** Located at roughly x=90, y=54, at the edge of the box, but has defender C (red) immediately marking him, right on top of him. A pass there is contested and risky — the defender is between/beside him.\n\n**Teammate B:** Located higher and slightly deeper at x=97, y=64, in space. B appears to be free — no red defender is immediately marking him. He is in a central/pull-back position with room to receive and either shoot or play a further ball.\n\n**Reading the defence:** The red block (C, D, E) is compact around the near side and edge of the box. E is pressuring the ball. The cutback/pull-back to B is the classic high-value, secure option from this byline position — B is unmarked and arriving into a dangerous area, and the pass takes multiple defenders out of the play since they're all facing the ball carrier.\n\nThe pull-back to B is both the safer retention option (B is free) and the higher-payoff one (unmarked shot/attack central). A is too tightly covered by C, and a shot from the byline is speculative.\n\nANSWER: B"
+}

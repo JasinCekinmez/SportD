@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_CAN_GAME__006m07_Croatia_Kramarić",
+  "game": "CRO_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "6:07",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.02,
+  "V_optimal": 0.0482,
+  "V_chance": 0.0246,
+  "pct_of_optimal": 0.415,
+  "skill": -0.195,
+  "regret": 0.0282,
+  "human_regret": 0.0348,
+  "beat_player": true,
+  "margin": 0.0282,
+  "sd": 0.0131,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__006m07_Croatia_Kramaric/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__006m07_Croatia_Kramaric_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__006m07_Croatia_Kramarić_anon_map.png"
+  },
+  "options": {
+    "A": 0.0134,
+    "B": 0.0168,
+    "C": 0.02,
+    "SHOOT": 0.0482
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (G) is at the byline/edge of the box on the right side, deep in the attacking third. Let me read the situation.\n\nShooting: G is at a very tight angle near the byline, with the goalkeeper (L, red) positioned to cover the near post. A shot from this acute angle is low percentage and easily saved. Not the best option.\n\nTeammate options:\n- A is far away, back near the top of the box on the left side (x≈92, y≈20), well behind play and covered by defender D. Passing there kills the momentum.\n- B is at the far post area (x≈89, y≈39), surrounded by defenders K, E, J — heavily congested.\n- C is centrally in the box (x≈94, y≈32), positioned between defenders J and I but in a dangerous central pocket in front of goal.\n\nThe classic cutback situation: G is on the byline and the highest-value option is a low pull-back to the penetrating runner arriving centrally. C is centrally located in the six-yard/penalty area zone, facing an open goal angle if the ball is cut back behind the defenders. Cutting the ball back to C gives a much better shooting angle than G currently has, and it exploits the defenders being ball-watching/goal-side.\n\nC is the cutback target in the prime central zone — that's the highest xG play here, far better than a tight-angle shot or a backward pass to A/congested B.\n\nANSWER: C"
+}

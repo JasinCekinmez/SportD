@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_CAN_GAME__031m33_Belgium_Castagne",
+  "game": "BEL_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "31:33",
+  "answer": "C",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0374,
+  "V_optimal": 0.0374,
+  "V_chance": 0.0128,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.015,
+  "beat_player": true,
+  "margin": 0.0266,
+  "sd": 0.0137,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__031m33_Belgium_Castagne/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__031m33_Belgium_Castagne/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__031m33_Belgium_Castagne/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__031m33_Belgium_Castagne/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__031m33_Belgium_Castagne/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__031m33_Belgium_Castagne/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__031m33_Belgium_Castagne/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__031m33_Belgium_Castagne/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__031m33_Belgium_Castagne/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__031m33_Belgium_Castagne_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__031m33_Belgium_Castagne_anon_map.png"
+  },
+  "options": {
+    "A": 0.0005,
+    "B": 0.0023,
+    "C": 0.0374,
+    "SHOOT": 0.0108
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this counter-attacking situation carefully.\n\n**The situation:** The gold star player (T) has the ball at roughly x=78, y=16, attacking left to right toward the goal at x=105. This is a fast-breaking counter-attack based on the run-up frames showing players sprinting forward.\n\n**Reading the map:**\n- **Teammate A** is at ~(58, 26) — behind the play, near the halfway line. A backward/lateral pass, no attacking value.\n- **Teammate B** is at ~(66, 68) — far back on the left flank, deep and wide. Backward option, no value.\n- **Teammate C** is at ~(80, 31) — advanced, ahead and central, at x=80. This is the most forward teammate, running into the attacking third.\n- Opponents: K is the last defender at ~(100, 37), I at (78, 36), J at (82, 25) near the ball carrier.\n\n**Assessing the options:**\n- Passing to A or B means going backward on a promising counter — wasteful when the team has numbers pushing forward.\n- **Shooting** from x=78 is far too distant (~27m out, tight angle), not viable.\n- **Passing to C** is the penetrating option. C is at (80, 31), slightly ahead of the ball, and there is space in behind toward the goal. C is between defenders I and J but has a running lane toward the box. The last defender K is on the far side. A ball to C advances the attack into the final third with C in a central, dangerous position.\n\n**Decision:** On a counter-attack, the priority is to feed the runner who can attack the space behind the defense. C is the advanced central option carrying the attack forward, while A and B are backward escapes. The upside of finding C — a central player breaking toward goal with only the last line to beat — far outweighs recycling possession backward.\n\nANSWER: C"
+}

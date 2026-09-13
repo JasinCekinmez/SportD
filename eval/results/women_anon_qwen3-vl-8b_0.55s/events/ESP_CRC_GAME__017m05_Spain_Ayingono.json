@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_CRC_GAME__017m05_Spain_Ayingono",
+  "game": "ESP_CRC_GAME",
+  "stratum": "medium_vaep",
+  "minute": "17:05",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0157,
+  "V_optimal": 0.0379,
+  "V_chance": 0.0138,
+  "pct_of_optimal": 0.414,
+  "skill": 0.08,
+  "regret": 0.0222,
+  "human_regret": 0.0285,
+  "beat_player": true,
+  "margin": 0.0222,
+  "sd": 0.0106,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_CRC_GAME__017m05_Spain_Ayingono/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__017m05_Spain_Ayingono/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__017m05_Spain_Ayingono/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__017m05_Spain_Ayingono/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__017m05_Spain_Ayingono/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__017m05_Spain_Ayingono/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__017m05_Spain_Ayingono/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__017m05_Spain_Ayingono/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_CRC_GAME__017m05_Spain_Ayingono_masked.png",
+    "player_map": "eval/prepped_women/ESP_CRC_GAME__017m05_Spain_Ayingono_anon_map.png"
+  },
+  "options": {
+    "A": 0.0058,
+    "B": 0.0061,
+    "C": 0.006,
+    "D": 0.0111,
+    "E": 0.0157,
+    "SHOOT": 0.0379
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a high-pressing, crowded area near the penalty box. The defensive shape is compact and well-organized, with multiple red circles (opponents) tightly marking the blue circles (teammates) and closing down the space. The key is to identify the *only* free player who can receive the ball in a position to immediately threaten the goal.\n\nLooking at the player map, the options are:\n- A: Positioned very close to the goal line, but is being marked by two opponents (H and I) who are in a tight, low defensive stance. He is not free.\n- B: Positioned slightly further back, but is under heavy pressure from multiple opponents (H, I, and J). He is not a viable option.\n- C: Is positioned centrally, but is being tightly marked by opponent L. He is not free.\n- D: Is positioned wide on the left, but is under pressure from opponent M. He is not free.\n- E: Is positioned centrally and is the *only* player who is not immediately marked by an opponent. He is in a good position to receive a pass and immediately turn to shoot or pass into the space.\n\nThe shot from this position is a long-range attempt into a crowded penalty area. The goalkeeper is positioned centrally, and there are multiple defenders in front of the goal. The shot would be difficult to score and would likely be easily saved.\n\nThe best option is to pass to E. He is the only free player in the immediate vicinity. He can receive the ball and immediately turn to shoot or pass into the space. This is the best way to create a scoring opportunity without giving the ball away cheaply.\n\nANSWER: E"
+}

@@ -1,0 +1,50 @@
+{
+  "uid": "ENG_IRN_GAME__097m41_Iran_Azmoun",
+  "game": "ENG_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "97:41",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 2,
+  "V_model": 0.0073,
+  "V_optimal": 0.1536,
+  "V_chance": 0.0804,
+  "pct_of_optimal": 0.048,
+  "skill": -1.0,
+  "regret": 0.1463,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1464,
+  "sd": 0.069,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_IRN_GAME__097m41_Iran_Azmoun_masked.png",
+    "player_map": "eval/prepped/ENG_IRN_GAME__097m41_Iran_Azmoun_anon_map.png"
+  },
+  "options": {
+    "A": 0.0073,
+    "SHOOT": 0.1536
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Run-up (9 frames):**\nThe on-ball player (gold star) is moving forward with the ball in the left half-space. I can see defenders (red circles) positioning themselves, and teammates (blue circles) are making runs. The player appears to be building momentum toward goal.\n\n**Reading the Final Frame and Player Map:**\n- The on-ball player (gold star) is at approximately x=10m, y=25m (left side of the field, deep in the opponent's half)\n- Teammate A is at approximately x=30m, y=30m - positioned higher and further toward the goal line, in a more advanced position\n- Defenders B, C, D, E are clustered around the ball carrier and the left side\n- The goal is at x=0m (attacking left)\n\n**Analyzing the Situation:**\n\n1. **Current shooting position:** The on-ball player is roughly 50 meters from goal (x≈10m), wide left, with defenders (B, C, D, E) immediately surrounding him. A shot from this distance and angle would be low-percentage - too far out, wide angle, and defenders are tight.\n\n2. **Teammate A's position:** A is in a much more dangerous position - closer to goal (x≈30m means closer to the goal line) and at y≈30m, roughly in line with the ball. A appears to be in a more central/advanced area with better shooting geometry.\n\n3. **Space and pressing:** The defenders are compressed on the left side where the ball is. A, being in a more advanced position, likely has more space to receive and shoot or continue an attacking move.\n\n4. **Risk assessment:** \n   - SHOOT from here: Low-probability, difficult angle, easily blocked by surrounding defenders\n   - PASS to A: Advances the ball into a more dangerous area with better geometry and more space\n\n**Conclusion:**\nPassing to A gives the team a much better chance to score. A is in a more advanced, dangerous position with clearer shooting opportunities. The current position is too congested with defenders for an effective shot, whereas A can receive in space and create a higher-quality chance.\n\nANSWER: A"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "WAL_ENG_GAME__038m12_Wales_Allen",
+  "game": "WAL_ENG_GAME",
+  "stratum": "high_vaep",
+  "minute": "38:12",
+  "answer": "SHOOT",
+  "astar": "G",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 8,
+  "V_model": 0.0411,
+  "V_optimal": 0.0909,
+  "V_chance": 0.0349,
+  "pct_of_optimal": 0.452,
+  "skill": 0.111,
+  "regret": 0.0498,
+  "human_regret": 0.0497,
+  "beat_player": false,
+  "margin": 0.0497,
+  "sd": 0.0221,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_ENG_GAME__038m12_Wales_Allen/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__038m12_Wales_Allen/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__038m12_Wales_Allen/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__038m12_Wales_Allen/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_ENG_GAME__038m12_Wales_Allen_masked.png",
+    "player_map": "eval/prepped/WAL_ENG_GAME__038m12_Wales_Allen_anon_map.png"
+  },
+  "options": {
+    "A": 0.0081,
+    "B": 0.0381,
+    "C": 0.0168,
+    "D": 0.0279,
+    "E": 0.0303,
+    "F": 0.0261,
+    "G": 0.0909,
+    "SHOOT": 0.0411
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm the gold star on the ball at about x=83, y=28 — a red player. Wait, the star is a Wales attacker (red team is opponents per legend), but the star belongs to the on-ball team T.\n\nLet me re-read: Blue = on-ball team, Red = opponents, gold star = player on ball. The star sits right next to red J and among red defenders, near x=83 y=28. This is a shot from the edge of the box.\n\nLet me assess my passing options (blue teammates):\n- A: way back at x=71, y=21 — safe but negative, kills the attack.\n- B: x=82, y=37 — nearby but surrounded by reds (M, K).\n- D: x=88, y=36 — congested, reds around.\n- E: x=94, y=41 — deep, tightly marked.\n- F: x=97, y=25 — near goal line but marked by Q/O.\n- G: x=95, y=32 — inside the box but surrounded by reds N, R (keeper area).\n\nLooking at the final frame, the ball is loose/being struck from the edge of the box with a cluster of defenders. This matches a shooting position — the red player (this is Wales attacking, the video shows a shot on goal from around the D).\n\nThe keeper (R) is on his line, and there's a lane toward goal. The defenders are compact but the shooter has a clear strike from ~22m. Every pass goes into congestion or backward. A shot here — the classic edge-of-box strike with bodies to screen the keeper — is the highest-value option and matches what the footage shows (a curling effort toward the far post).\n\nThe passing lanes are all cluttered with red defenders, and no blue teammate is genuinely free in a better shooting position. The shot beats them all.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "HAI_DEN_GAME__008m41_Haiti_Dumornay",
+  "game": "HAI_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "8:41",
+  "answer": "C",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0424,
+  "V_optimal": 0.0424,
+  "V_chance": 0.0054,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0347,
+  "sd": 0.0149,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__008m41_Haiti_Dumornay/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__008m41_Haiti_Dumornay/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__008m41_Haiti_Dumornay/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__008m41_Haiti_Dumornay/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__008m41_Haiti_Dumornay/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__008m41_Haiti_Dumornay/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__008m41_Haiti_Dumornay/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__008m41_Haiti_Dumornay/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__008m41_Haiti_Dumornay_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__008m41_Haiti_Dumornay_anon_map.png"
+  },
+  "options": {
+    "A": 0.0022,
+    "B": 0.006,
+    "C": 0.0076,
+    "SHOOT": 0.0058
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Current Situation\n- Ball carrier (gold star) is at approximately x=60, y=50\n- Team attacking left-to-right toward x=105\n- Approximately 50m from goal line\n\n## Defensive Shape\nThe opponent (red) has:\n- **E & F**: Tight around the ball carrier, very close\n- **H**: Upper right area\n- **J**: Far upper right\n- **G**: Lower center-right\n- **C & I**: Right side, somewhat deep\n\n## Teammate Positioning (Blue)\n- **A**: Left side, approximately x=53, y=53 (nearby)\n- **B**: Upper left, approximately x=63, y=60 (deeper, wider)\n- **C**: Right side, approximately x=78, y=41 (advancing into space)\n- **D**: Upper center, approximately x=62, y=55 (nearby)\n\n## Space Analysis\n- **C is in dangerous attacking space** on the right flank at x=78, with clear daylight between him and the nearest defender\n- **No immediate clear shooting lane** - the ball carrier is still ~45m from goal with defenders E and F pressing tightly\n- A or D are available but in tighter, more congested areas\n- **Right flank is open** with C having penetrative depth\n\n## Evaluation\n\n**SHOOT?** No - from 45m+ with defenders pressing and no clear sight line, this is a low-probability attempt that invites a turnover.\n\n**PASS to A or D?** Sideways or backward passes in this advanced position with tight defensive pressure risk losing possession without advancing the attack.\n\n**PASS to C?** Yes - C is **already in advanced attacking space on the right wing**, has depth toward goal, with minimal defensive coverage. This is a direct transition to a more dangerous area with a teammate who can receive in stride and create a scoring opportunity.\n\nThe key principle: **move the ball to the open player in advanced space** rather than forcing a contested action.\n\nANSWER: C"
+}

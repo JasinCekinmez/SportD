@@ -1,0 +1,51 @@
+{
+  "uid": "WAL_IRN_GAME__041m08_Wales_Moore",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "41:08",
+  "answer": "H",
+  "astar": "SHOOT",
+  "human": "H",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 9,
+  "V_model": 0.0148,
+  "V_optimal": 0.068,
+  "V_chance": 0.0167,
+  "pct_of_optimal": 0.218,
+  "skill": -0.036,
+  "regret": 0.0532,
+  "human_regret": 0.0284,
+  "beat_player": false,
+  "margin": 0.0477,
+  "sd": 0.0194,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__041m08_Wales_Moore/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__041m08_Wales_Moore/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__041m08_Wales_Moore/0.55s_masked/f03.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__041m08_Wales_Moore_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__041m08_Wales_Moore_anon_map.png"
+  },
+  "options": {
+    "A": 0.0084,
+    "B": 0.0026,
+    "C": 0.0064,
+    "D": 0.0035,
+    "E": 0.0196,
+    "F": 0.0063,
+    "G": 0.0203,
+    "H": 0.0148,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 3 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G, H.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball, marked by a gold star, is part of the team attacking from right to left on the player map. The team is denoted by blue circles (T), and their opponents are represented by red circles (O).\n\n2. **Analyzing the Player Map**: The map shows the positions of all players at the moment the decision is made. The gold star (player on the ball) is positioned near the opponent's goal, indicating a potentially scoring opportunity.\n\n3. **Identifying Teammates and Opponents**: The teammates (blue circles) are labeled A, B, C, D, E, F, G, and H. The opponents (red circles) are labeled I, J, K, L, M, N, O, P, and Q.\n\n4. **Assessing the Position of the Player on the Ball**: The gold star is near the opponent's penalty area, with several opponents between them and the goal. The player is slightly to the right of the center, with the goalkeeper positioned near the left post.\n\n5. **Evaluating Passing Options**:\n   - **Teammate A** is far from the action and not in a scoring position.\n   - **Teammate B and C** are relatively close to the player on the ball but are closely marked by opponents.\n   - **Teammate D** is also closely marked.\n   - **Teammate E** is in a relatively better position but is still under pressure from opponents.\n   - **Teammate F** is in a good position but is offside, making them an invalid passing option.\n   - **Teammate G** is far from the action.\n   - **Teammate H** is closer to the goal than the player on the ball and appears to have some space.\n\n6. **Considering the Shot**: The player on the ball has a clear sight of the goal, but there are several defenders between them and the goal, including the goalkeeper.\n\n7. **Decision Making**: Given the positions and the pressure on the player on the ball, the best option is to pass to **Teammate H**, who is in a more advanced position and has a better chance of scoring. Passing to H is preferable to shooting because H is closer to the goal and has a clearer path to score after receiving the pass.\n\n8. **Conclusion**: The player on the ball should pass to **H** as they are in a better position to score.\n\nANSWER: H"
+}

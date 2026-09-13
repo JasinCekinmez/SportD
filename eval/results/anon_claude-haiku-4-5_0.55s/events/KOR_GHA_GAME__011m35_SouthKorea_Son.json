@@ -1,0 +1,53 @@
+{
+  "uid": "KOR_GHA_GAME__011m35_SouthKorea_Son",
+  "game": "KOR_GHA_GAME",
+  "stratum": "high_vaep",
+  "minute": "11:35",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0215,
+  "V_optimal": 0.0602,
+  "V_chance": 0.0294,
+  "pct_of_optimal": 0.357,
+  "skill": -0.257,
+  "regret": 0.0387,
+  "human_regret": 0.033,
+  "beat_player": false,
+  "margin": 0.033,
+  "sd": 0.0151,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__011m35_SouthKorea_Son_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__011m35_SouthKorea_Son_anon_map.png"
+  },
+  "options": {
+    "A": 0.0273,
+    "B": 0.0109,
+    "C": 0.0272,
+    "D": 0.0215,
+    "SHOOT": 0.0602
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense and Space:**\n\nFrom the player map, the on-ball player (gold star, appears to be player H or nearby) is in the right attacking third of the field, roughly 90-95m from goal. \n\n**Evaluating Available Passes:**\n\n- **Player A**: Located very deep (around y=20), well behind the ball. This is not a productive forward option.\n- **Player B**: Positioned at approximately (90, 40) - roughly level with or slightly behind the ball carrier. Marked relatively closely by opponents.\n- **Player C**: Not clearly visible on the map in an advantageous position.\n- **Player D**: Located at approximately (95, 28) - very close to the ball carrier, in the right area but tightly marked.\n\n**Defensive Shape:**\n\nThe opponent's defense (red circles) is compressed in the penalty area and around the right side. Players E, F, G, I, J, K, M are clustered, indicating a congested box. The goalkeeper is clearly visible.\n\n**Shot Assessment:**\n\nFrom approximately 95m out (near the goal line extended), a shot would be:\n- Extremely long range\n- Low probability of finding the target\n- Not the standard play in this situation\n- The player appears to be in a wide position, not ideal shooting geometry\n\n**The Real Issue:**\n\nLooking at the run-up sequence, the attacking team has progressed the ball to a wide right position but hasn't created clear penetration into the box. The congested defense suggests direct shooting is poor value.\n\n**Best Option - Pass to D:**\n\nPlayer D at (95, 28) is the closest teammate and in the best position to receive the ball and either:\n1. Cut it back across the box for a closer-range shot\n2. Create a shooting opportunity from a better angle\n3. Pull the defense slightly and create space\n\nD is the most dangerous next pass because it maintains attacking momentum in a dangerous area, even if tightly marked. This is better than a speculative long-range shot or passing backward to A.\n\n**ANSWER: D**"
+}

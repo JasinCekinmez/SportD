@@ -1,0 +1,53 @@
+{
+  "uid": "NGA_CAN_GAME__091m47_Nigeria_Payne",
+  "game": "NGA_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "91:47",
+  "answer": "A",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0205,
+  "V_optimal": 0.0654,
+  "V_chance": 0.029,
+  "pct_of_optimal": 0.313,
+  "skill": -0.234,
+  "regret": 0.0449,
+  "human_regret": 0.0273,
+  "beat_player": false,
+  "margin": 0.0314,
+  "sd": 0.0188,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/NGA_CAN_GAME__091m47_Nigeria_Payne/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/NGA_CAN_GAME__091m47_Nigeria_Payne_masked.png",
+    "player_map": "eval/prepped_women/NGA_CAN_GAME__091m47_Nigeria_Payne_anon_map.png"
+  },
+  "options": {
+    "A": 0.0205,
+    "B": 0.0192,
+    "C": 0.0654,
+    "D": 0.034,
+    "SHOOT": 0.006
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze the situation at the decision point.\n\n**Position of the ball carrier (gold star):** Around x=73, y=5, deep in the attacking half but very close to the touchline on the near side, roughly 30m from goal at a wide angle.\n\n**Defensive shape:** The opponents (red) are numerous and packed centrally between the ball and goal. Key defenders: G (x=68, y=11) is right next to the star, I (x=78, y=14), J (x=83, y=7), M (x=85, y=12), D-area is covered by red L (x=85, y=20) and M.\n\n**Teammates available:**\n- **A** (x=62, y=10) - behind the ball, safe backward/lateral option. No progression.\n- **B** (x=63, y=4) - behind and to the side, deep near the line. Safe but purely retaining, no threat.\n- **C** (x=80, y=22) - advanced, higher up but surrounded by reds (K, L, I nearby). Tight but progressive.\n- **D** (x=82, y=10) - advanced near the box, but tightly bracketed by J, M, L. Dangerous to thread with reds between.\n\n**Assessment:**\n- Shooting from x=73, y=5 at this narrow angle with multiple defenders (G, I, J) between me and goal is a poor choice. No clear sight of goal.\n- Passing to D is tempting for progression, but D is heavily marked by J and M with a red between - high turnover risk in a dangerous zone.\n- C is also surrounded and the pass lane is cluttered by I and L.\n- A is a clean, safe, supported pass. It keeps possession, lets the team recirculate and switch, and A has time/space (nearest red E is at x=61,y=20, several meters away).\n\nGiven the congestion centrally and forward, forcing a pass into the packed box risks cheap loss. The safest ball that keeps the attack alive without giving it away is to A, who is open and can then switch or recycle.\n\nANSWER: A"
+}

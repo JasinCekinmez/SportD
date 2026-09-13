@@ -1,0 +1,53 @@
+{
+  "uid": "POR_URU_GAME__015m28_Portugal_Silva",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "15:28",
+  "answer": "D",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0992,
+  "V_optimal": 0.0992,
+  "V_chance": 0.0314,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0345,
+  "sd": 0.0318,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__015m28_Portugal_Silva/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__015m28_Portugal_Silva_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__015m28_Portugal_Silva_anon_map.png"
+  },
+  "options": {
+    "A": 0.0144,
+    "B": 0.0178,
+    "C": 0.0647,
+    "D": 0.0482,
+    "SHOOT": 0.0119
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze the situation at the decision point.\n\n**The shape:**\n- The ball carrier (gold star) is at roughly x=73, y=33, in the attacking half moving right toward goal (x=105).\n- Teammate D is at x=79, y=46 — advanced, high on the right side, ahead of the ball.\n- Teammate C is at x=80, y=28 — advanced but closely marked by K (red) at x=82, y=26.\n- Teammate A is at x=57, y=39 — behind the ball, deep in midfield.\n- No teammate B visible.\n\n**Reading the defence:**\n- The ball carrier is surrounded: F (x=64, y=38), G (x=68, y=31), M (x=82, y=34), L (x=84, y=40) all nearby. Dribbling forward alone into M and L is risky.\n- C is tightly marked by K — a pass there is contested and likely gives it away.\n- A is a safe backward/sideways ball but kills the momentum of a fast counter.\n\n**D is the key:**\n- D sits at x=79, y=46, high and wide on the right. Looking at the run-up frames, the attack is breaking quickly through the middle with space opening ahead. D is the most advanced teammate in a good pocket, with L the nearest defender but slightly inside/behind him.\n- A ball to D releases him into space on the right flank/half-space, breaking the last line and letting him attack toward goal. This is the penetrating, upside option — it turns a crowded central situation into a threatening advance.\n\nC is too marked, A is a retreat, and shooting from ~30m through traffic is wasteful. D is the ambitious ball that carries the counter forward into dangerous territory.\n\nANSWER: D"
+}

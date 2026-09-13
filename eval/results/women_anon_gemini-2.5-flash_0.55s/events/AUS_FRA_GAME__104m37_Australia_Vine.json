@@ -1,0 +1,42 @@
+{
+  "uid": "AUS_FRA_GAME__104m37_Australia_Vine",
+  "game": "AUS_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "104:37",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.3468,
+  "V_optimal": 0.3468,
+  "V_chance": 0.1226,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.2844,
+  "sd": 0.1469,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/AUS_FRA_GAME__104m37_Australia_Vine_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__104m37_Australia_Vine_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__104m37_Australia_Vine_anon_map.png"
+  },
+  "options": {
+    "A": 0.0529,
+    "B": 0.0624,
+    "C": 0.0283,
+    "SHOOT": 0.3468
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a dangerous position, deep inside the penalty area and close to the goal. However, the angle to the goal is tight, and two opponents (F and H) are closing in rapidly to block a shot or put pressure on the player.\n\nLet's analyze the options:\n\n1.  **Pass to A:** Teammate A is positioned deeper in the box, but he is heavily marked by opponent D, and opponent F is also in a position to intercept a pass. The passing lane is congested, and A would not be in an immediate shooting position.\n2.  **Pass to B:** Teammate B is centrally located, but he is also very tightly marked by opponent G, with K also nearby. Opponents F and H are directly obstructing the passing lane to B. A pass here is extremely risky and unlikely to reach B, or if it does, B would be under immediate pressure with no space to shoot.\n3.  **Pass to C:** Teammate C is wider and further from goal. A pass to C would involve playing the ball backward and wide, away from the most dangerous area. While C might have slightly more space, this action would move the attack away from the goal, requiring C to either dribble into traffic or attempt a cross, delaying or reducing the immediate goal threat. Opponents E and K are also close to C.\n4.  **Shoot:** Despite the tight angle and the presence of defenders F and H, the player on the ball is very close to goal. All passing options present significant challenges due to tight marking and blocked lanes, or they move the ball away from goal. A quick, powerful shot, aimed at the near post or across the goalkeeper to the far post, could still beat the defenders and the goalkeeper. The element of surprise and the POB's proximity to goal make a shot a viable, albeit difficult, option when no clear passing lane to a teammate in a superior position exists. Given the lack of better alternatives, a direct attempt on goal offers the most immediate chance of scoring.\n\nConsidering the immediate goal threat and the difficulty in making a successful pass to a teammate who could then easily score, a quick shot is the most decisive action.\n\nANSWER: SHOOT"
+}

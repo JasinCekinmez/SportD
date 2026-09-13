@@ -1,0 +1,50 @@
+{
+  "uid": "POR_SUI_GAME__070m07_Switzerland_Embolo",
+  "game": "POR_SUI_GAME",
+  "stratum": "high_vaep",
+  "minute": "70:07",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "F",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 8,
+  "V_model": 0.0051,
+  "V_optimal": 0.0374,
+  "V_chance": 0.0065,
+  "pct_of_optimal": 0.136,
+  "skill": -0.045,
+  "regret": 0.0323,
+  "human_regret": 0.0343,
+  "beat_player": true,
+  "margin": 0.0323,
+  "sd": 0.0112,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__070m07_Switzerland_Embolo/0.55s_masked/f03.jpg"
+    ],
+    "final_frame": "annotation_videos/POR_SUI_GAME/high_vaep/labeled_image/070m07_Switzerland_Embolo.png",
+    "player_map": "annotation_videos/POR_SUI_GAME/high_vaep/labeled_image/070m07_Switzerland_Embolo.png"
+  },
+  "options": {
+    "G": -0.0005,
+    "F": 0.0005,
+    "E": 0.0005,
+    "D": 0.0033,
+    "C": 0.0051,
+    "B": 0.0017,
+    "A": 0.004,
+    "SHOOT": 0.0374
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 3 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E, F, G. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (marked with the gold dot, currently near player O) is in a crowded central area of the pitch, surrounded by both teammates and opponents. The key is to assess the immediate defensive shape and identify the most dangerous and realistic option for his team to score without giving the ball away cheaply.\n\nFirst, let's analyze the defensive structure. The Swiss defenders (in white) are well-positioned, with players D, F, and G forming a compact line in the middle of the pitch. The Portuguese midfield (in red) is trying to press, but the Swiss backline is not in immediate panic. The most dangerous area for a shot is the goal, but the goalkeeper (H) is positioned centrally, and the Swiss defenders are covering the near post and the center.\n\nNow, let's evaluate the options:\n\n- **SHOOT**: A shot from this position is highly unlikely to beat the goalkeeper. The angle is too narrow, and the goalkeeper is well-positioned. The defenders are also in good shape to block a shot. This option is not viable.\n\n- **PASS to a teammate**: The best options are to pass to a teammate who is in space and can create a scoring opportunity. Looking at the labeled frame, player C is positioned in the middle of the pitch, near the center circle, and is relatively unmarked. Player D is slightly further back and is covered by a Swiss defender. Player F is also covered. Player G is too far away. Player E is also too far away. Player B is in the defensive third and is not a viable option. Player A is too far away. The best option is to pass to player C, who is in a central position and can receive the ball and potentially create a scoring opportunity.\n\nTherefore, the best option is to pass to player C, who is in a central position and can receive the ball and potentially create a scoring opportunity.\n\nANSWER: C"
+}

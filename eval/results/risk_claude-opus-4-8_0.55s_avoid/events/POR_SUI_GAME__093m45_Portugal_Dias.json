@@ -1,0 +1,53 @@
+{
+  "uid": "POR_SUI_GAME__093m45_Portugal_Dias",
+  "game": "POR_SUI_GAME",
+  "stratum": "high_vaep",
+  "minute": "93:45",
+  "answer": "SHOOT",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.1059,
+  "V_optimal": 0.3472,
+  "V_chance": 0.2256,
+  "pct_of_optimal": 0.305,
+  "skill": -0.984,
+  "regret": 0.2413,
+  "human_regret": 0.2412,
+  "beat_player": false,
+  "margin": 0.0621,
+  "sd": 0.0979,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__093m45_Portugal_Dias/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__093m45_Portugal_Dias_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__093m45_Portugal_Dias_anon_map.png"
+  },
+  "options": {
+    "B": 0.164,
+    "C": 0.2851,
+    "D": 0.3472,
+    "SHOOT": 0.1059
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "This is a corner kick situation that has been delivered into the box. Looking at the final frames, the ball has come into a crowded penalty area with a cluster of players around the near-post/central area.\n\nLet me read the map. The gold star (on-ball player) is right in the middle of a scrum of red defenders (H, K, I, L, M, N) at roughly x=95, y=32 — essentially right in front of goal, about 10 meters out. Teammate B is virtually on top of the star's position (also in the melee). Teammates C and D are wider/deeper, out toward the penalty spot area (x=99-102, y=38-40), marked by no one immediately and drifting.\n\nThe player on the ball is in a shooting position — central, close to goal, having just won the header/ball off the corner. This is exactly the kind of chaotic six-yard-box moment where the ball has fallen and the priority is to get a shot away before defenders reclose. Trying to pass to C or D would mean playing backward/sideways into a congested area with defenders (O at x=104) nearby, and risks losing the moment entirely.\n\nGiven the position — dead central, roughly 8-10m from goal, ball at feet/head in the box off a corner — the highest-value action is to hit the target immediately. Passing here surrenders a golden scoring chance and invites a turnover in traffic.\n\nANSWER: SHOOT"
+}

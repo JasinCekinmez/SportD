@@ -1,0 +1,52 @@
+{
+  "uid": "AUS_DEN_GAME__006m01_Denmark_Harder",
+  "game": "AUS_DEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "6:01",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0107,
+  "V_optimal": 0.0453,
+  "V_chance": 0.0191,
+  "pct_of_optimal": 0.236,
+  "skill": -0.321,
+  "regret": 0.0346,
+  "human_regret": 0.0346,
+  "beat_player": false,
+  "margin": 0.0323,
+  "sd": 0.0141,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_DEN_GAME__006m01_Denmark_Harder/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_DEN_GAME__006m01_Denmark_Harder_masked.png",
+    "player_map": "eval/prepped_women/AUS_DEN_GAME__006m01_Denmark_Harder_anon_map.png"
+  },
+  "options": {
+    "C": 0.0107,
+    "B": 0.0073,
+    "A": 0.0131,
+    "SHOOT": 0.0453
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the situation:**\n\nFrom the player map, the on-ball team (blue, attacking left toward x=0) has the ball with a player marked with a gold star at approximately (20, 23). The defending team (red) is positioned between the attacker and goal.\n\n**Defensive shape analysis:**\n- Defender D is directly between the ball carrier and the goal, roughly 5-7m away\n- Defenders H and I are positioned higher up the field around (35, 35)\n- The goal is at x=0\n\n**Teammate positioning:**\n- **Player A** (around 43, 43): Positioned wide left and quite advanced, but appears to be at similar depth or deeper than the ball carrier - potentially onside but very wide\n- **Player B** (around 43, 36): Also advanced and wide, similar positioning to A\n- **Player C** (around 17, 17): Positioned slightly deeper and more central, between the ball and the goal line\n\n**Space analysis:**\nThe central lane is congested with defenders D, H, and I. The wide areas on the left (toward the attacking direction) have some space, but A and B are quite far from goal and the passing lane to them goes through congested areas with defenders nearby.\n\n**Shot viability:**\nFrom 20m out with defenders blocking the central lane, a shot here would have to navigate through or around defender D and the other defenders. The angle is poor (quite far from goal, slightly wide) and the shooting lane is congested. This is not a high-percentage shot.\n\n**Pass assessment:**\n- **To A or B**: Both are wide and advanced but likely offside or very close to it given the defensive line around x=35. Even if onside, they're quite far from goal with poor shooting angles.\n- **To C**: C is in a deeper, more central position. This allows the team to maintain possession in a safer area and potentially build play constructively. C appears to have some space and can progress the ball more safely.\n\n**Conclusion:**\nThe defensive block is too tight for a shot. Passes to the wide players (A, B) appear risky due to offside concerns and distance from goal. The best option is to pass to C, who is in a safer, more central position that allows the team to maintain possession and look to progress play with better support and positioning.\n\nANSWER: C"
+}

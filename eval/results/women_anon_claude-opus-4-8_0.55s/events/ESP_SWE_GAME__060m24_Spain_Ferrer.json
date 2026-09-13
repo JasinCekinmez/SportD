@@ -1,0 +1,52 @@
+{
+  "uid": "ESP_SWE_GAME__060m24_Spain_Ferrer",
+  "game": "ESP_SWE_GAME",
+  "stratum": "low_vaep",
+  "minute": "60:24",
+  "answer": "B",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1098,
+  "V_optimal": 0.1098,
+  "V_chance": 0.022,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0816,
+  "sd": 0.0357,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__060m24_Spain_Ferrer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__060m24_Spain_Ferrer_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__060m24_Spain_Ferrer_anon_map.png"
+  },
+  "options": {
+    "A": 0.0099,
+    "B": 0.0248,
+    "C": 0.0252,
+    "SHOOT": 0.0282
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation for the blue team (Spain) advancing left to right.\n\n**Reading the situation:**\n\nThe gold star player is on the ball at approximately x=91, y=13 - very deep, near the right edge of the penalty area (attacking toward x=105). This is a wide/deep position near the byline.\n\n**Teammates available:**\n- A: x=78, y=33 - back near the top of the box, well-covered by red F and near red A defenders\n- B: x=90, y=19 - just ahead/central of the ball carrier, at the edge of box, but red G is right beside her (x=90, y=21)\n- C: x=91, y=31 - central in the penalty area, but surrounded by red H, J, K - heavily marked\n\n**Defensive shape:**\nThe red defenders are clustered heavily: H (91,40), J (95,34), K (96,28), G (90,21), I (91,13) all pack the central and right area of the box. The ball carrier is essentially at the byline with defender I right next to her.\n\n**Evaluating options:**\n\n- **SHOOT:** From x=91, y=13, this is a very tight angle near the byline, with defender I right there. A shot from here is low-percentage and likely blocked.\n- **C:** Central in the box but completely surrounded by three red defenders (H, J, K). A pass there would likely be intercepted or immediately smothered.\n- **A:** Too far back and covered - this is a retreat, not a scoring threat.\n- **B:** At x=90, y=19, closer and marked by G, but a cutback/short pass to a teammate arriving centrally at the edge of the box is the classic dangerous option. B is positioned for a shot at the edge of the area.\n\nLooking at the final frames, the ball carrier has beaten defenders down the right and B is arriving centrally. The cutback to B at the top of the box, where she can strike toward goal, beats the tight-angle shot and the crowded central pass to C.\n\nThe cutback to B is the highest-value option - it pulls the ball back to a teammate facing goal with a shooting opportunity, exploiting the space just outside the packed six-yard area.\n\nANSWER: B"
+}

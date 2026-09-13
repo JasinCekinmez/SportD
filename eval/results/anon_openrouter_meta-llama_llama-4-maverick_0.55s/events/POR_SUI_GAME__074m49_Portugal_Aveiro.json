@@ -1,0 +1,51 @@
+{
+  "uid": "POR_SUI_GAME__074m49_Portugal_Aveiro",
+  "game": "POR_SUI_GAME",
+  "stratum": "low_vaep",
+  "minute": "74:49",
+  "answer": "F",
+  "astar": "F",
+  "human": "F",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 7,
+  "V_model": 0.0331,
+  "V_optimal": 0.0331,
+  "V_chance": 0.0083,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0071,
+  "sd": 0.0108,
+  "coinflip": true,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__074m49_Portugal_Aveiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__074m49_Portugal_Aveiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__074m49_Portugal_Aveiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__074m49_Portugal_Aveiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__074m49_Portugal_Aveiro/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_SUI_GAME__074m49_Portugal_Aveiro_masked.png",
+    "player_map": "eval/prepped/POR_SUI_GAME__074m49_Portugal_Aveiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.0023,
+    "B": 0.0051,
+    "C": 0.0068,
+    "D": 0.0065,
+    "E": 0.0079,
+    "F": 0.026,
+    "SHOOT": 0.0032
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, we need to analyze the given information from the three sources: the run-up frames, the final frame, and the player map.\n\n1. **Run-up Frames**: These frames show the movement leading up to the moment the decision is made. By examining them, we can see how the players are positioning themselves and the dynamics of the play. The player on the ball (gold star) is seen dribbling forward, and the opposing team's defense is adjusting accordingly.\n\n2. **Final Frame**: This is the exact moment the decision is made. It shows the player on the ball surrounded by opponents and teammates. The final frame indicates that the player is in a central position, relatively close to the opponent's goal, and has several opponents around them.\n\n3. **Player Map**: The map provides a clear, top-down view of the players' positions at the decision point. The gold star (player on the ball) is positioned near the center circle, slightly towards the right half of the field, with several red circles (opponents) around them. The blue circles (teammates) are positioned in various locations, some closer to the opponent's goal.\n\n**Analysis**:\n- The player on the ball is marked closely by an opponent (I).\n- Teammate F is relatively close and in a better position to receive a pass, potentially creating a scoring opportunity.\n- Other teammates are either too far or not in advantageous positions compared to F.\n\n**Decision Making**:\n- **PASS**: The most viable option seems to be passing to F, who is in a relatively better position and closer to the goal. F is not as closely marked as the player on the ball and has space to maneuver or potentially shoot.\n- **SHOOT**: Shooting from this distance might not be the best option due to the presence of defenders and the goalkeeper.\n\n**Reasoning**:\n- Passing to F is the best option because F is in a more advanced position and has the potential to create a scoring chance either by shooting or by drawing defenders and creating space for other teammates.\n- The other teammates (A, B, C, D, E) are either not in as advantageous positions or are further away, making the pass to F the most effective choice.\n\n**Conclusion**:\nGiven the information and analysis, the best action for the player on the ball is to pass to F, as this presents the most viable scoring opportunity without giving the ball away cheaply.\n\nANSWER: F"
+}

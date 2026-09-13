@@ -1,0 +1,51 @@
+{
+  "uid": "WAL_IRN_GAME__041m08_Wales_Moore",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "41:08",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "H",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 9,
+  "V_model": 0.0196,
+  "V_optimal": 0.068,
+  "V_chance": 0.0167,
+  "pct_of_optimal": 0.288,
+  "skill": 0.057,
+  "regret": 0.0484,
+  "human_regret": 0.0284,
+  "beat_player": false,
+  "margin": 0.0477,
+  "sd": 0.0194,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__041m08_Wales_Moore/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__041m08_Wales_Moore/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__041m08_Wales_Moore/0.55s_masked/f03.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__041m08_Wales_Moore_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__041m08_Wales_Moore_anon_map.png"
+  },
+  "options": {
+    "A": 0.0084,
+    "B": 0.0026,
+    "C": 0.0064,
+    "D": 0.0035,
+    "E": 0.0196,
+    "F": 0.0063,
+    "G": 0.0203,
+    "H": 0.0148,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 3 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G, H.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star player is at approximately x=88, y=42, very close to the goal line but at a tight angle on the right side of the box. The keeper (S) is positioned at x=104, y=36, covering the near post.\n\nLet me assess the situation:\n\n**Shooting:** From this position, the angle is extremely tight - the player is almost on the byline. The keeper is well-positioned near his post. A shot from here would be very low percentage.\n\n**The pass options:**\n- **H** (x=80, y=49) - a teammate just behind and to the left, but surrounded by red defenders (O, Q nearby).\n- **D** (x=75, y=44) - central, but has red M and K around him.\n- **E** (x=80, y=27) - in space to the lower-central area, arriving into the box unmarked. Red P is near but E is running into a dangerous central pocket.\n\nLooking at the final frame and run-up: the ball carrier is by the byline with the keeper committed to the near post. The classic and highest-value play here is the cutback/pull-back to a teammate arriving in the central area where defenders are facing the wrong way.\n\n**E** is the best target - positioned centrally around the penalty spot area with space, and defenders (whites/reds) are ball-watching and facing toward the byline. A cutback to E gives a clean shooting chance against a keeper caught at the near post. H is too crowded, D is marked, and shooting from this angle is poor.\n\nThe cutback to E beats the shot (bad angle, keeper set) and beats H (crowded by O/Q). E arrives into the highest-value central zone.\n\nANSWER: E"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "POR_USA_GAME__046m36_UnitedStates_Girma",
+  "game": "POR_USA_GAME",
+  "stratum": "low_vaep",
+  "minute": "46:36",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.01,
+  "V_optimal": 0.1487,
+  "V_chance": 0.0281,
+  "pct_of_optimal": 0.067,
+  "skill": -0.15,
+  "regret": 0.1387,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0972,
+  "sd": 0.0471,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_USA_GAME__046m36_UnitedStates_Girma/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__046m36_UnitedStates_Girma/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__046m36_UnitedStates_Girma/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__046m36_UnitedStates_Girma/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__046m36_UnitedStates_Girma/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__046m36_UnitedStates_Girma/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__046m36_UnitedStates_Girma/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__046m36_UnitedStates_Girma/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__046m36_UnitedStates_Girma_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__046m36_UnitedStates_Girma_anon_map.png"
+  },
+  "options": {
+    "D": 0.0204,
+    "C": 0.0411,
+    "B": 0.0178,
+    "A": 0.0514,
+    "SHOOT": 0.01
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (M) is in a crowded, high-pressure area just outside the penalty box, with multiple opponents (red circles) tightly marking his teammates and creating a wall of pressure. His immediate options are limited. Passing to A, B, C, or D would require him to either play a risky, long ball over the top (to A) or a short, risky pass into a congested area (to B, C, or D), where the receiving player would be immediately under pressure from multiple defenders and likely unable to control the ball or find space to shoot. \n\nThe most viable option is to shoot. The defenders are not in a position to block a shot from this angle; they are positioned to close down passes, not to intercept a shot. The goalkeeper is positioned centrally, but the angle of the shot is wide open. The player on the ball has a clear path to the goal, and the defenders are not in a position to block the shot. \n\nThe obvious alternative is to pass, but this would likely result in a turnover, as the receiving player would be under immediate pressure from multiple defenders. The shot is the only option that offers a realistic chance of scoring without giving the ball away cheaply.\n\nANSWER: SHOOT"
+}

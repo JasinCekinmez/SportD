@@ -1,0 +1,52 @@
+{
+  "uid": "SUI_ESP_GAME__052m43_Spain_Pascual",
+  "game": "SUI_ESP_GAME",
+  "stratum": "high_vaep",
+  "minute": "52:43",
+  "answer": "H",
+  "astar": "A",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 9,
+  "V_model": 0.0761,
+  "V_optimal": 0.1785,
+  "V_chance": 0.0849,
+  "pct_of_optimal": 0.426,
+  "skill": -0.094,
+  "regret": 0.1024,
+  "human_regret": 0.0777,
+  "beat_player": false,
+  "margin": 0.0192,
+  "sd": 0.0523,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_ESP_GAME__052m43_Spain_Pascual/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__052m43_Spain_Pascual/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__052m43_Spain_Pascual/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_ESP_GAME__052m43_Spain_Pascual/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_ESP_GAME__052m43_Spain_Pascual_masked.png",
+    "player_map": "eval/prepped_women/SUI_ESP_GAME__052m43_Spain_Pascual_anon_map.png"
+  },
+  "options": {
+    "H": 0.0761,
+    "G": 0.0614,
+    "F": 0.0627,
+    "E": 0.1594,
+    "D": 0.0511,
+    "C": 0.0328,
+    "B": 0.1319,
+    "A": 0.1785,
+    "SHOOT": 0.0102
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G, H.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Situation:**\n\nThe on-ball player (R) is in a dangerous attacking position around 40m from goal, having received the ball on the right side of the field. Blue is attacking left (toward x=0).\n\n**Defensive Shape Analysis:**\n- The red defense is heavily concentrated on the left side, where multiple opponents (I, L, D, M, N, O, Q) are clustered\n- There's a goalkeeper (visible in previous frames) protecting the goal\n- Opponents H and P are positioned more centrally but not immediately threatening the ball carrier\n\n**Teammate Positioning (the Free Players):**\n\nLooking at the map:\n- **E** - Far left wing, high up the pitch (x≈15, y≈48), relatively isolated but advanced\n- **F** - Central area (x≈30, y≈33), somewhat covered by defensive shape\n- **G** - Central (x≈30, y≈24), in a decent position\n- **H** - Right side (x≈30, y≈38), between R and the goal\n- **A, B, C, D** - Left side congestion, heavily marked\n\n**The Key Issue:**\nR is in a wide right position with the ball. The immediate question is whether to:\n1. Shoot from this angle (roughly 40m out, wide) - very low probability shot\n2. Find a teammate in a better position\n\n**Analyzing Pass Options:**\n\n**E** (far left wing) - Advanced but would require a dangerous cross-field pass that could be intercepted. High risk.\n\n**H** (x≈30, y≈38) - Interior right position, closer to goal than R, fewer immediate defenders nearby. This creates a better chance for a shot or cutback pass.\n\n**G** (x≈30, y≈24) - Central, but relatively deep and in the defensive congestion.\n\n**The Best Option:**\n\n**H** is the optimal target. H is:\n- Positioned more centrally/interiorly than R\n- Closer to goal\n- Not in the heavy defensive congestion on the far left\n- Can receive and either shoot or create a cutback to E who is advanced on the wing\n- The pass is short and manageable with low interception risk\n\nA direct shot from R's position (40m out, wide angle) has minimal goal-scoring probability compared to playing H into a more dangerous position.\n\nANSWER: H"
+}

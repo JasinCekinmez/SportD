@@ -1,0 +1,42 @@
+{
+  "uid": "WAL_ENG_GAME__039m38_England_Kane",
+  "game": "WAL_ENG_GAME",
+  "stratum": "medium_vaep",
+  "minute": "39:38",
+  "answer": "C",
+  "astar": "B",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0144,
+  "V_optimal": 0.0565,
+  "V_chance": 0.0301,
+  "pct_of_optimal": 0.255,
+  "skill": -0.595,
+  "regret": 0.0421,
+  "human_regret": 0.0241,
+  "beat_player": false,
+  "margin": 0.0215,
+  "sd": 0.0156,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/WAL_ENG_GAME__039m38_England_Kane_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/WAL_ENG_GAME__039m38_England_Kane_masked.png",
+    "player_map": "eval/prepped/WAL_ENG_GAME__039m38_England_Kane_anon_map.png"
+  },
+  "options": {
+    "C": 0.0144,
+    "B": 0.0565,
+    "A": 0.0145,
+    "SHOOT": 0.035
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central position just outside the opponent's penalty area.\n\n1.  **Shooting:** There are several red defenders (E, F, G, H, I, J) directly in the shooting lane. A shot from this position is likely to be blocked, or the keeper would have a good chance to save it due to the crowded penalty area. The probability of scoring from a shot here is low.\n\n2.  **Pass to A:** Teammate A is wide on the left and behind the current play. A pass to A would be backward and wide, taking the momentum out of the attack and moving further from the goal. This is not a high-threat option.\n\n3.  **Pass to B:** Teammate B is to the left and slightly ahead, but is being closely marked by red player G, and red player F is also nearby. A pass to B would be into a very congested area, making it difficult for B to control or turn, and increasing the risk of losing possession.\n\n4.  **Pass to C:** Teammate C is to the right and slightly ahead, making a run towards the edge of the six-yard box. Critically, C appears to be relatively free of tight marking from red defenders. Red player I is behind C and tracking back, while H is further away. A precise through pass to C would put him in a fantastic position, in space, inside the penalty area, likely with a clear sight of goal or an opportunity to go one-on-one with the goalkeeper. This is the most dangerous option and creates the highest probability of a goal-scoring chance.\n\nConsidering the defensive setup and the space created by C's run, a well-weighted pass to C offers the best immediate opportunity to score.\n\nANSWER: C"
+}

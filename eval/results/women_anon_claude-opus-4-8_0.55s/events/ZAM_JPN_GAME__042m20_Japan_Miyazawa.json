@@ -1,0 +1,52 @@
+{
+  "uid": "ZAM_JPN_GAME__042m20_Japan_Miyazawa",
+  "game": "ZAM_JPN_GAME",
+  "stratum": "low_vaep",
+  "minute": "42:20",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1622,
+  "V_optimal": 0.1622,
+  "V_chance": 0.0525,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1323,
+  "sd": 0.072,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ZAM_JPN_GAME__042m20_Japan_Miyazawa/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__042m20_Japan_Miyazawa/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__042m20_Japan_Miyazawa/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__042m20_Japan_Miyazawa/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__042m20_Japan_Miyazawa/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__042m20_Japan_Miyazawa/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__042m20_Japan_Miyazawa/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__042m20_Japan_Miyazawa/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ZAM_JPN_GAME__042m20_Japan_Miyazawa/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ZAM_JPN_GAME__042m20_Japan_Miyazawa_masked.png",
+    "player_map": "eval/prepped_women/ZAM_JPN_GAME__042m20_Japan_Miyazawa_anon_map.png"
+  },
+  "options": {
+    "C": 0.0089,
+    "B": 0.0299,
+    "A": 0.0091,
+    "SHOOT": 0.1622
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is right in front of goal, roughly 11-12m out, slightly to the side. The goalkeeper (D) is out of the frame to the left but the keeper is committed near the near post area based on the final frames.\n\nLet me read the situation. The player on the ball is at about (12, 38), just inside the box near the penalty spot area. There's a cluster of defenders (F, E, H) right around them, plus the keeper.\n\nLooking at teammates:\n- A is deep at (12, 62), well behind the play up near the top - a backward/lateral option, not dangerous.\n- B is at (21, 24), further from goal and behind, near the edge of the box on the other side.\n- C is essentially overlapping the ball carrier at (21, 47), tightly marked by J (red) right on top.\n\nThe final frames show the player has broken through into a shooting position with the keeper committed. From the run-up sequence, this is a fast counter/breakthrough and the ball carrier is arriving at the near-post channel with the keeper caught.\n\nGiven the position - very close to goal, keeper displaced, and all passing options either behind the play (A, B) or tightly marked (C) - the clear high-value action is to shoot. Any pass here risks giving the ball back to the crowd of red defenders. The shot from ~11m with the keeper out of position is the best chance to score soon.\n\nANSWER: SHOOT"
+}

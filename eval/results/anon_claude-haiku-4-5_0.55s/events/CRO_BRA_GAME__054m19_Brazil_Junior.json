@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_BRA_GAME__054m19_Brazil_Junior",
+  "game": "CRO_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "54:19",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0473,
+  "V_optimal": 0.1278,
+  "V_chance": 0.0627,
+  "pct_of_optimal": 0.37,
+  "skill": -0.237,
+  "regret": 0.0805,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0624,
+  "sd": 0.046,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__054m19_Brazil_Junior/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__054m19_Brazil_Junior/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__054m19_Brazil_Junior/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__054m19_Brazil_Junior/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__054m19_Brazil_Junior/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__054m19_Brazil_Junior/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__054m19_Brazil_Junior/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__054m19_Brazil_Junior/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__054m19_Brazil_Junior/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__054m19_Brazil_Junior_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__054m19_Brazil_Junior_anon_map.png"
+  },
+  "options": {
+    "C": 0.0104,
+    "B": 0.0473,
+    "A": 0.0654,
+    "SHOOT": 0.1278
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the situation from the map:**\n\nThe on-ball player (gold star) is positioned at approximately (25m, 25m), deep in their own half near the left flank. They are attacking RIGHT to LEFT toward x=0 (the opponent's goal).\n\n**Defensive shape:**\n- Red opponents (O) are scattered but with several clustered around the ball area: D, F, H, I, G, L are all tightly packed in the left side of the field\n- The opponents have reasonable defensive coverage in the immediate vicinity\n\n**Teammate positions and options:**\n\n1. **Player A** - Located at approximately (15m, 33m) - this is behind and slightly higher up the pitch. This is NOT a good option as it's a backward pass.\n\n2. **Player B** - Located at approximately (12m, 45m) - well advanced on the left flank, higher up the field. This is ahead and offers a passing lane into space.\n\n3. **Player C** - Located at approximately (18m, 20m) - relatively close to the ball, but appears to be in a congested area with multiple defenders nearby (H, I, G, L).\n\n**Space analysis:**\n- B is clearly the most advanced and free option, positioned higher up the pitch on the left wing\n- The defenders are concentrated around the center-left, so B has space to receive\n- A would be a sideways/backward pass (poor choice)\n- C is in traffic and would likely result in a turnover\n\n**Shot option:**\nFrom 25m away on the flank in their own half, a shot is clearly not a viable option - it's far too early and from a poor angle.\n\n**Conclusion:**\nThe clear choice is **B** - the advanced left winger who has space and is in a position to drive forward toward the opponent's goal. This maintains possession while creating attacking momentum.\n\nANSWER: B"
+}

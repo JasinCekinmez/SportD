@@ -1,0 +1,53 @@
+{
+  "uid": "USA_NED_GAME__057m02_UnitedStates_Carrasco",
+  "game": "USA_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "57:02",
+  "answer": "E",
+  "astar": "E",
+  "human": "E",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 6,
+  "V_model": 0.0591,
+  "V_optimal": 0.0591,
+  "V_chance": 0.0272,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0157,
+  "sd": 0.0156,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__057m02_UnitedStates_Carrasco/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__057m02_UnitedStates_Carrasco/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__057m02_UnitedStates_Carrasco/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__057m02_UnitedStates_Carrasco/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__057m02_UnitedStates_Carrasco/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__057m02_UnitedStates_Carrasco/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__057m02_UnitedStates_Carrasco/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__057m02_UnitedStates_Carrasco/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__057m02_UnitedStates_Carrasco_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__057m02_UnitedStates_Carrasco_anon_map.png"
+  },
+  "options": {
+    "A": 0.0102,
+    "B": 0.0368,
+    "C": 0.0434,
+    "D": 0.0141,
+    "E": 0.0297,
+    "SHOOT": 0.0292
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is at roughly x=95, y=15, deep in the attacking third near the right edge of the penalty area, surrounded by red opponents (K, L, and one directly adjacent).\n\nLet me assess the situation:\n\n- The star is heavily pressured — opponent L is just ahead, K is right beside/behind, and another red is essentially on top of the ball. Holding or dribbling here risks losing possession cheaply.\n- SHOOT: From y=15 and x=95, the angle to goal is tight and there are multiple defenders between the ball and the goal (J is near the goal, and the keeper is deep). Low percentage.\n- Teammate C (x=92, y=41): near the top of the box, but marked area and further from goal — a cross-field option, risky through traffic.\n- Teammate B (x=90, y=31): central, in the box, but red G and J are close to that zone.\n- Teammate D (x=99, y=3) and A (x=85, y=5): both wide/low, out near the byline. D is very deep near the corner.\n- Teammate E (x=100, y=11): right beside the star, slightly ahead toward the byline on the right — this is the closest, most reachable outlet and can relieve the immediate pressure while keeping the ball in a dangerous wide-forward position to then cross or cut back.\n\nGiven the star is swarmed by defenders and a shot is heavily blocked, the safest value-preserving option that keeps the attack alive is the short pass to E, who is right there and slightly advanced, from where a cutback into the central runners (B) becomes available.\n\nANSWER: E"
+}

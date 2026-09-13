@@ -1,0 +1,51 @@
+{
+  "uid": "WAL_IRN_GAME__046m08_Iran_Gholizadeh",
+  "game": "WAL_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "46:08",
+  "answer": "C",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0076,
+  "V_optimal": 0.0712,
+  "V_chance": 0.0075,
+  "pct_of_optimal": 0.107,
+  "skill": 0.002,
+  "regret": 0.0636,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0584,
+  "sd": 0.0257,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__046m08_Iran_Gholizadeh/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__046m08_Iran_Gholizadeh_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__046m08_Iran_Gholizadeh_anon_map.png"
+  },
+  "options": {
+    "C": 0.0076,
+    "B": 0.0044,
+    "A": 0.0128,
+    "SHOOT": 0.0051
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the defensive shape:**\n\nLooking at the player map and final frame:\n- The on-ball player (gold star) is in the attacking half, roughly at the top of the box area (around x=47m, y=47m)\n- Red defenders are positioned around the center circle and back toward their goal\n- Key defenders: Red J is deep centrally, Red I is high and central, Red B/H are near the center\n\n**Assessing the available options:**\n\n**Player A (left side, x≈25m):** Positioned deep on the left wing, far from goal. Passing backward loses momentum and attacking intent. Not optimal.\n\n**Player B (central, x≈35m, y≈33m):** In the middle of the park, relatively central. This is a deeper, sideways pass that doesn't advance the attack effectively. Red defenders (especially I, E, F) are well-positioned to intercept or press.\n\n**Player C (right side, x≈60m, y≈16m):** This is the most advanced teammate and is in a dangerous area on the right side, deeper into the attacking third. However, he appears to be making a run into space down the right flank.\n\n**The shot option:** From this position (around 47m from goal, slightly off-center), the player is outside the box at a tight angle. The goalkeeper appears to have good positioning. A shot from here is low-probability and likely to be saved or blocked.\n\n**Key observation:** Player C is making a forward run into the right side of the box area with space ahead. Looking at the defensive positioning, the right flank appears less congested than the center. A pass to C would play him into dangerous attacking space where he can either shoot or create further opportunities.\n\nThis is a classic situation where the advanced, moving teammate in space is the best option—better than a low-probability shot from distance, and far better than backward/sideways passes that kill momentum.\n\nANSWER: C"
+}

@@ -1,0 +1,42 @@
+{
+  "uid": "POR_URU_GAME__063m36_Portugal_Sequeira",
+  "game": "POR_URU_GAME",
+  "stratum": "high_vaep",
+  "minute": "63:36",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0175,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0567,
+  "pct_of_optimal": 0.113,
+  "skill": -0.398,
+  "regret": 0.1377,
+  "human_regret": 0.1436,
+  "beat_player": true,
+  "margin": 0.1126,
+  "sd": 0.055,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_URU_GAME__063m36_Portugal_Sequeira_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_URU_GAME__063m36_Portugal_Sequeira_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__063m36_Portugal_Sequeira_anon_map.png"
+  },
+  "options": {
+    "A": 0.0116,
+    "B": 0.0175,
+    "C": 0.0426,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very congested area, just inside the penalty box. Two defenders (I and H) are directly in front of him, blocking any clear shooting lane. A shot from this position is highly likely to be blocked, as confirmed by the video where the attempted shot is indeed blocked by defender I.\n\nLet's evaluate the passing options:\n*   **Teammate C:** Is clearly in an offside position, behind the last defender H when the ball is at the gold star's feet. A pass to C would result in an offside call.\n*   **Teammate A:** Is too far wide and deep to be involved in an immediate scoring opportunity. Passing to A would require a wide, potentially backward pass, slowing down the attack significantly.\n*   **Teammate B:** Is inside the box, to the left of the gold star, moving towards the goal. Although defender D is closing in, B is currently less marked than the gold star and is onside. A quick, incisive pass to B, threading it through the defenders I and H, could put B in a position to take a shot on goal or make a further play. While the pass itself is challenging, it offers a higher potential reward than a blocked shot or a pass to the unviable teammates A or C. The gold star is too surrounded to make a shot effective, but a precise pass to B could create a better opportunity for his teammate.\n\nTherefore, despite the difficulty of the pass, setting up teammate B presents the best chance of scoring soon, given the heavily marked position of the player on the ball and the unsuitability of other options.\n\nANSWER: B"
+}

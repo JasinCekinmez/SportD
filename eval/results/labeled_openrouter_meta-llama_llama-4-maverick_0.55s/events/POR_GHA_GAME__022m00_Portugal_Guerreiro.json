@@ -1,0 +1,53 @@
+{
+  "uid": "POR_GHA_GAME__022m00_Portugal_Guerreiro",
+  "game": "POR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "22:00",
+  "answer": "F",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 7,
+  "V_model": 0.0407,
+  "V_optimal": 0.0546,
+  "V_chance": 0.0305,
+  "pct_of_optimal": 0.745,
+  "skill": 0.423,
+  "regret": 0.0139,
+  "human_regret": 0.0292,
+  "beat_player": true,
+  "margin": 0.0139,
+  "sd": 0.0123,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__022m00_Portugal_Guerreiro/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "annotation_videos/POR_GHA_GAME/medium_vaep/labeled_image/022m00_Portugal_Guerreiro.png",
+    "player_map": "annotation_videos/POR_GHA_GAME/medium_vaep/labeled_image/022m00_Portugal_Guerreiro.png"
+  },
+  "options": {
+    "A": 0.019,
+    "B": 0.0182,
+    "C": 0.0203,
+    "D": 0.0227,
+    "E": 0.0382,
+    "F": 0.0407,
+    "SHOOT": 0.0546
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E, F. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information.\n\nFirst, we examine the sequence of still frames (RUN-UP) to understand the dynamics leading up to the moment the decision is made. The frames show the player on the ball (marked with a gold dot in the LABELED FRAME) receiving the ball and having several teammates around him. The opposing team is defending, with players positioned to block potential passes and shots.\n\nIn the LABELED FRAME, the player on the ball (M) is identified. We see that M has several teammates nearby: D, E, and F are the closest options. The defense is relatively well-organized, with players covering the most dangerous areas.\n\nLet's assess the options:\n\n- **PASS to A**: A is far from the ball and appears to be in a less advantageous position due to the distance and the defensive setup.\n- **PASS to B**: B is closer but is being closely marked by an opponent.\n- **PASS to C**: C is also being closely marked.\n- **PASS to D**: D is relatively free and has space to move forward.\n- **PASS to E**: E is in a good position, having received the ball previously and now being in a potentially advantageous spot to receive it again or create a passing opportunity.\n- **PASS to F**: F is closer to the goal and appears to have some space, potentially creating a scoring opportunity.\n\nGiven the positions and the defensive setup, the best option is to pass to someone who is relatively free and can create a scoring opportunity. \n\nUpon closer inspection, **F** is in a promising position near the goal, with some space to maneuver. Passing to F could potentially create a scoring chance as F is closer to the goal than other teammates and has a clearer path.\n\nThe other options either involve passing to teammates who are more tightly marked or are not as directly involved in a potential scoring play at this moment.\n\nTherefore, considering the positions and the dynamics observed in the RUN-UP and the LABELED FRAME, the most appropriate action for the player on the ball is to pass to F.\n\nANSWER: F"
+}

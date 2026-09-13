@@ -1,0 +1,43 @@
+{
+  "uid": "ZAM_JPN_GAME__065m56_Japan_Ishikawa",
+  "game": "ZAM_JPN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "65:56",
+  "answer": "A",
+  "astar": "B",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0414,
+  "V_optimal": 0.0653,
+  "V_chance": 0.0442,
+  "pct_of_optimal": 0.634,
+  "skill": -0.131,
+  "regret": 0.0239,
+  "human_regret": 0.0172,
+  "beat_player": false,
+  "margin": 0.0017,
+  "sd": 0.0209,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ZAM_JPN_GAME__065m56_Japan_Ishikawa_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ZAM_JPN_GAME__065m56_Japan_Ishikawa_masked.png",
+    "player_map": "eval/prepped_women/ZAM_JPN_GAME__065m56_Japan_Ishikawa_anon_map.png"
+  },
+  "options": {
+    "D": 0.0482,
+    "C": 0.0636,
+    "B": 0.0653,
+    "A": 0.0414,
+    "SHOOT": 0.0023
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central position, just inside the attacking half. He has a few teammates ahead and around him, and the opponent's defense is reasonably well-organized, with several players in midfield.\n\nLet's evaluate the options:\n\n*   **SHOOT:** The player is very far from the goal, essentially at midfield. A shot from this distance would have an extremely low probability of scoring and would likely result in a turnover. This is not a sensible option.\n\n*   **PASS to C or D:** Both C and D are behind or level with the player on the ball. Passing to them would mean playing backward or sideways, reducing the attacking momentum and moving the ball further from the opponent's goal. These are safe passes but do not help in \"scoring soon.\"\n\n*   **PASS to B:** B is positioned more centrally and slightly ahead, but he appears to be marked by opponent F and is in a congested area. A pass to B might put him under immediate pressure, making it difficult to progress the attack effectively.\n\n*   **PASS to A:** Player A is making a strong run down the left wing, well into the attacking half. While there's an opponent (F) nearby, a well-weighted through ball could bypass F and send A into significant space behind the defense. This pass is ambitious and requires good execution, but if successful, it would put A in a dangerous position to either cross or drive towards the goal, directly threatening the opponent's defense. This option offers the highest potential for creating a scoring opportunity.\n\nConsidering the objective of scoring soon without giving the ball away cheaply, the long, penetrating pass to A is the best choice. It breaks lines and utilizes the space being created by A's run, offering the most direct path to a goal-scoring situation.\n\nANSWER: A"
+}

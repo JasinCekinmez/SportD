@@ -1,0 +1,53 @@
+{
+  "uid": "CHN_ENG_GAME__030m04_England_Daly",
+  "game": "CHN_ENG_GAME",
+  "stratum": "low_vaep",
+  "minute": "30:04",
+  "answer": "E",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0076,
+  "V_optimal": 0.059,
+  "V_chance": 0.0102,
+  "pct_of_optimal": 0.129,
+  "skill": -0.054,
+  "regret": 0.0514,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0379,
+  "sd": 0.0177,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_ENG_GAME__030m04_England_Daly/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__030m04_England_Daly/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__030m04_England_Daly/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__030m04_England_Daly/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__030m04_England_Daly/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__030m04_England_Daly/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__030m04_England_Daly/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__030m04_England_Daly/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_ENG_GAME__030m04_England_Daly_masked.png",
+    "player_map": "eval/prepped_women/CHN_ENG_GAME__030m04_England_Daly_anon_map.png"
+  },
+  "options": {
+    "E": 0.0076,
+    "D": 0.0066,
+    "C": 0.0086,
+    "B": 0.0063,
+    "A": 0.0211,
+    "SHOOT": 0.0112
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation carefully.\n\n**Reading the situation:**\nThe on-ball player (gold star) is deep on the left flank, around x=22, y=8, in an advanced attacking position near the byline area. The team is attacking right-to-left, so the goal is at x=0.\n\n**Defensive shape:**\nThe red defenders are clustered heavily in the central and left-central zones. There's a dense pack around the penalty area edge (H, G, J, B, K, F protecting near goal). F is the deepest defender near the goal.\n\n**Available teammates (blue):**\n- **A** (x≈21, y≈25): Central, but tightly marked by G right next to him, and surrounded by red bodies (H, J nearby). Congested.\n- **B** (x≈20, y≈42): Higher up, but marked by K and near J. Also crowded.\n- **C** (x≈24, y≈34): Central area but has H and M/L nearby - contested.\n- **E** (x≈27, y≈45): The most open teammate. Positioned wider/higher with only O nearby but appears to have space. E is on the far side with room to receive and drive.\n\n**Analysis:**\nA shot is not viable - the star is at a tight angle near the byline with the keeper (F) covering the near post and multiple defenders in the way. No shot.\n\nThe central options (A, C) are heavily congested with defenders swarming - passing there risks an immediate turnover in a dangerous area.\n\n**E** is the standout choice: positioned in space at the top of the box on the opposite side, less surrounded. A cutback or diagonal pass to E gives a cleaner receiving opportunity with time to shoot or combine, exploiting the defense that has collapsed toward the ball-side.\n\nGiven the defenders have all shifted ball-side/low, the cutback to a supporting runner (E) arriving into space is the classic high-value play and avoids the crowded near zone.\n\nANSWER: E"
+}

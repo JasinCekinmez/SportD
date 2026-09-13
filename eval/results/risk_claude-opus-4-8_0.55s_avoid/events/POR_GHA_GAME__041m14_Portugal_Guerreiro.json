@@ -1,0 +1,52 @@
+{
+  "uid": "POR_GHA_GAME__041m14_Portugal_Guerreiro",
+  "game": "POR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "41:14",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0169,
+  "V_optimal": 0.0551,
+  "V_chance": 0.0319,
+  "pct_of_optimal": 0.307,
+  "skill": -0.643,
+  "regret": 0.0382,
+  "human_regret": 0.0132,
+  "beat_player": false,
+  "margin": 0.0258,
+  "sd": 0.0133,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__041m14_Portugal_Guerreiro/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__041m14_Portugal_Guerreiro_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__041m14_Portugal_Guerreiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.0169,
+    "B": 0.0261,
+    "C": 0.0293,
+    "SHOOT": 0.0551
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation carefully.\n\n**The situation:** The gold star player (T) is at the top of the penalty area, roughly at x=88, y=42, with the ball. He's surrounded by a dense cluster of red opponents. Ghana has flooded numbers back to defend near their own goal.\n\n**Reading the defense:**\n- The area around the ball is extremely congested - multiple red circles (E, F, I, H) are immediately around the ball carrier.\n- The goalkeeper (L) is on his line at the far right.\n- Teammates: B is central (~90, 32), just ahead and to the right, but surrounded by reds (H, K nearby). C is deeper right (~96, 27) with red J right next to him. A is far left off-screen edge.\n\n**Evaluating options:**\n- **SHOOT:** The player is in a decent central position but has bodies directly in front (E, and several reds packed between him and goal). A shot would likely be blocked immediately by the wall of defenders. Low percentage.\n- **PASS to B:** B is central and slightly forward in a dangerous position, but is tightly marked by H and K. A pass into that traffic risks being intercepted.\n- **PASS to C:** C is deeper and wider right, with red J right on him - contested.\n- **PASS to A:** A is back and to the left, the safest retention option, recycling possession away from the congestion.\n\nGiven the extreme congestion, forcing a ball into B or C risks a cheap turnover in a dangerous area. However, B is in the most threatening central pocket. The problem is he's marked closely.\n\nThe most secure choice that keeps the ball while still being progressive is to lay it back to a supporting player. A is the safe retention outlet, but B is the higher-value option if the lane is clean. Looking at the map, B has reds H and K very close - risky. A pass back to A resets and keeps possession securely.\n\nGiven the priority on retention over ambition in this crowded box, the secure ball back to A is the highest-percentage play.\n\nANSWER: A"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "NOR_PHI_GAME__094m41_Norway_Haug",
+  "game": "NOR_PHI_GAME",
+  "stratum": "high_vaep",
+  "minute": "94:41",
+  "answer": "SHOOT",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.1137,
+  "V_optimal": 0.1946,
+  "V_chance": 0.1342,
+  "pct_of_optimal": 0.584,
+  "skill": -0.34,
+  "regret": 0.0809,
+  "human_regret": 0.0809,
+  "beat_player": false,
+  "margin": 0.0272,
+  "sd": 0.0466,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/NOR_PHI_GAME__094m41_Norway_Haug/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__094m41_Norway_Haug/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__094m41_Norway_Haug/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__094m41_Norway_Haug/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__094m41_Norway_Haug/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__094m41_Norway_Haug/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__094m41_Norway_Haug/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__094m41_Norway_Haug/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/NOR_PHI_GAME__094m41_Norway_Haug/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/NOR_PHI_GAME__094m41_Norway_Haug_masked.png",
+    "player_map": "eval/prepped_women/NOR_PHI_GAME__094m41_Norway_Haug_anon_map.png"
+  },
+  "options": {
+    "A": 0.1946,
+    "C": 0.0612,
+    "D": 0.1674,
+    "SHOOT": 0.1137
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n## Reading the Situation\n\n**On-ball player (gold star):** Player A is in possession on the right side of the box, roughly 6-8 yards from goal.\n\n**Shape of the defense:**\n- The goalkeeper is positioned in the goal\n- Red defenders (O) are clustered tightly around the ball carrier and immediate passing lanes\n- Defenders E, F, G, H form a compact defensive shape around the penalty area\n\n**Available passing options:**\n- **Player C**: Located to the left and deeper (appears to be around the edge of the box, x≈95, y≈43). Not in an immediately dangerous position.\n- **Player D**: Located further back and to the left. Even less advanced than C.\n- **Player A** (on ball): Currently at approximately x≈100, y≈35—very close to goal, in the penalty area.\n\n## Evaluating Passing vs. Shooting\n\n**The pass options:**\n- C and D are both deeper/further from goal than the current position\n- Neither would result in a more threatening chance than what exists now\n- Passing backwards loses the attacking momentum and brings the ball further from goal\n\n**The shot:**\n- Player A is inside the penalty area, 6-8 yards from goal\n- The shot angle is reasonable (not from an extreme side angle)\n- While defenders are nearby, they haven't completely blocked the shooting lane\n- This is a high-probability chance location\n- The goalkeeper will have to react\n\n## Conclusion\n\nAt this range and position, with defenders tightly packed and no teammate in a more advanced, unmarked position, the optimal decision is to **shoot immediately**. This is the classic principle: when you're in the box with space to shoot and no free teammate in a better position, take the shot. Passing back surrenders the attacking opportunity and allows the defense to reset.\n\nANSWER: SHOOT"
+}

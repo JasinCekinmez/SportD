@@ -1,0 +1,53 @@
+{
+  "uid": "CMR_SRB_GAME__059m26_Serbia_Kostić",
+  "game": "CMR_SRB_GAME",
+  "stratum": "medium_vaep",
+  "minute": "59:26",
+  "answer": "SHOOT",
+  "astar": "C",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0478,
+  "V_optimal": 0.0568,
+  "V_chance": 0.0424,
+  "pct_of_optimal": 0.842,
+  "skill": 0.374,
+  "regret": 0.009,
+  "human_regret": 0.0188,
+  "beat_player": true,
+  "margin": 0.0091,
+  "sd": 0.0101,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/CMR_SRB_GAME__059m26_Serbia_Kostic_masked.png",
+    "player_map": "eval/prepped/CMR_SRB_GAME__059m26_Serbia_Kostić_anon_map.png"
+  },
+  "options": {
+    "C": 0.0568,
+    "B": 0.0271,
+    "A": 0.038,
+    "SHOOT": 0.0478
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation where the on-ball team is attacking right to left toward the goal on the left side (x=0).\n\n**Reading the situation:**\n\nFrom the run-up frames, I can see a #17 white-shirted player breaking through with the ball, chased by a Cameroon #19 defender. The attack is developing into the box, with the ball carrier approaching the penalty area on a fast counter/break.\n\n**The Player Map:**\n- The gold star (ball carrier) is at approximately x=9, y=16 - very close to the goal (x=0), inside/near the penalty area.\n- The goal is at x=0. The star is only about 9 meters from the goal line, near the left edge of the box.\n- Teammates: A (x=17, y=24), B (x=17, y=37), C (x=21, y=30) - all behind/further from goal than the star.\n- Red defenders: D (goalkeeper area, x=1, y=34), E, F, G, H clustered around the box, I and J further out.\n\n**Analysis:**\n- The star is in an extremely dangerous position - close to goal, near the byline/box edge.\n- The goalkeeper (D) is at x=1, y=34, positioned toward the center-left.\n- The star at y=16 has an angle on goal. The keeper is off toward y=34, meaning the near-post/close area may be exposed.\n- Passing options A, B, C are all further from goal (higher x values) and would move the ball backward/sideways, away from the immediate scoring chance.\n\n**Decision:**\nThe final frames show the ball carrier surging into the box with the goal open ahead. From the last frame, the shooter is bearing down on goal with the keeper coming out. This is a high-value shooting position - close range, decent angle, keeper not perfectly set. Passing backward to A, B, or C would waste a prime chance and let defenders recover.\n\nGiven the proximity to goal (~9m), the angle, and that the keeper is displaced toward the far side, shooting is the highest-value action here. The teammates are all behind the play and defenders (E, G) are closing, so a lay-off risks losing the momentum of the break.\n\nANSWER: SHOOT"
+}

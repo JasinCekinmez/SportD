@@ -1,0 +1,41 @@
+{
+  "uid": "QAT_ECU_GAME__049m51_Qatar_Abdulla",
+  "game": "QAT_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "49:51",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1491,
+  "V_optimal": 0.1491,
+  "V_chance": 0.0843,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0804,
+  "sd": 0.0501,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/QAT_ECU_GAME__049m51_Qatar_Abdulla_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__049m51_Qatar_Abdulla_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__049m51_Qatar_Abdulla_anon_map.png"
+  },
+  "options": {
+    "A": 0.035,
+    "B": 0.0687,
+    "SHOOT": 0.1491
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball, E (gold star), is in an extremely dangerous position, practically in the 6-yard box, directly in front of the goal. While he is heavily pressured by three opponents (F, I, and J) who are closing him down, and he appears to be sliding or lunging for the ball, his proximity to the goal makes a direct shot the most potent option for scoring *soon*.\n\nLet's evaluate the options:\n\n1.  **SHOOT:**\n    *   **Pros:** E is extremely close to the goal, making any clean contact a high-threat situation. Even a quick poke, scuffed shot, or shot that gets a slight deflection could go in or lead to a rebound from the goalkeeper. This is the most direct path to \"score soon.\" The goalkeeper is in position, but a shot from this range and speed can be very difficult to react to.\n    *   **Cons:** He is under immediate, intense pressure from three defenders (F, I, J). His body position (lunging/sliding) suggests he might not get a powerful or accurate shot away. There's a high risk of the shot being blocked.\n\n2.  **PASS to A:**\n    *   **Pros:** A is a teammate inside the penalty area, to E's left. It's a relatively short pass.\n    *   **Cons:** A is not clearly open. Opponent I is very close to A, and opponent D is also in the vicinity, ready to close down. Passing to A would likely lead to A being immediately pressured and still needing to find a shot from a slightly wider angle than E's current position. It doesn't significantly improve the scoring opportunity and carries the risk of the pass being intercepted by the surrounding defenders.\n\n3.  **PASS to B:**\n    *   **Pros:** B is relatively unmarked on the far left wing.\n    *   **Cons:** B is very far from the goal and at a very wide angle. Passing to B would take the ball away from the immediate goal threat and require rebuilding the attack from a less dangerous position. This does not help the team \"score soon\" and is a difficult pass across a crowded area, increasing the chance of a turnover.\n\n**Conclusion:**\nGiven the player's extremely central and close position to the goal, attempting a shot is the option that \"best helps his team score soon.\" While the pressure is high, the reward of a goal from this location is immense. Any pass, especially to A, would still lead to a pressured situation for the recipient, or in the case of B, move the ball away from the immediate threat. In such a congested, last-ditch situation right in front of goal, putting the ball towards the net, even if it's not a clean strike, offers the highest probability of an immediate scoring outcome, whether directly, via a deflection, or a rebound.\n\nANSWER: SHOOT"
+}

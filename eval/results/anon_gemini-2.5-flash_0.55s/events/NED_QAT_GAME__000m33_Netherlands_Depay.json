@@ -1,0 +1,42 @@
+{
+  "uid": "NED_QAT_GAME__000m33_Netherlands_Depay",
+  "game": "NED_QAT_GAME",
+  "stratum": "low_vaep",
+  "minute": "0:33",
+  "answer": null,
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0091,
+  "V_optimal": 0.0944,
+  "V_chance": 0.032,
+  "pct_of_optimal": 0.096,
+  "skill": -0.367,
+  "regret": 0.0853,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0803,
+  "sd": 0.0408,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/NED_QAT_GAME__000m33_Netherlands_Depay_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/NED_QAT_GAME__000m33_Netherlands_Depay_masked.png",
+    "player_map": "eval/prepped/NED_QAT_GAME__000m33_Netherlands_Depay_anon_map.png"
+  },
+  "options": {
+    "A": 0.0104,
+    "B": 0.0091,
+    "C": 0.0141,
+    "SHOOT": 0.0944
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (J, gold star) is in a very advanced position, just inside the penalty area, slightly to the right of the center of the goal. He has just received the ball or is about to control it. The team is attacking from left to right.\n\nLet's analyze the options:\n\n1.  **SHOOT:** J is approximately 8-10 yards from the goal. This is a prime scoring position. However, there are multiple defenders in the vicinity:\n    *   H (red) is positioned to J's left and slightly in front (closer to the goal line), making a direct shot towards the left side of the goal difficult.\n    *   I (red) and K (red) are on the goal line, acting as last-ditch defenders.\n    *   Despite the defenders, a quick, powerful shot towards the right side of the goal, past H, or a shot through a small gap could still be effective. The goalkeeper is the main obstacle. From this range, a shot is a high-reward, though high-risk, option.\n\n2.  **PASS to A (blue):** Teammate A is very wide on the left wing, well outside the penalty box. A pass to A would take the ball away from the dangerous area and allow the defense to regroup, making it highly unlikely to lead to a goal soon.\n\n3.  **PASS to B (blue):** Teammate B is to J's left, inside the box, but defender E (red) is very close to B, effectively marking him. The passing lane to B is also partially obstructed, and B would be under immediate pressure upon receiving the ball.\n\n4.  **PASS to C (blue):** Teammate C is to J's left, further into a central position within the box. However, defender H (red) is positioned between J and C, directly obstructing a pass between them. Additionally, defender F (red) is also relatively close to C, ready to close him down. A pass to C would be risky due to H's position and C's marking.\n\n**Conclusion:**\n\nGiven the tight marking and obstructed passing lanes to all viable teammates (B and C), J's best option is to take a shot. While defender H is nearby, J is still in a very dangerous scoring position, very close to goal. A quick, decisive shot, possibly aiming for the right side of the goal where there might be a narrower path, or a powerful shot that beats the keeper and potential blocks, represents the most direct and highest-probability route to scoring *soon* without giving the ball away cheaply through an intercepted pass in a congested area. The other passing options carry significant risk of interception and are unlikely to create a better scoring opportunity than J's current position.\n\nThe final answer is $\\boxed{\\text{SHOOT}}$"
+}

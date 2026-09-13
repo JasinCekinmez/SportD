@@ -1,0 +1,51 @@
+{
+  "uid": "AUS_FRA_GAME__028m13_France_Sommer",
+  "game": "AUS_FRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "28:13",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.004,
+  "V_optimal": 0.0285,
+  "V_chance": 0.0117,
+  "pct_of_optimal": 0.14,
+  "skill": -0.461,
+  "regret": 0.0245,
+  "human_regret": 0.0231,
+  "beat_player": false,
+  "margin": 0.0245,
+  "sd": 0.0106,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__028m13_France_Sommer/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__028m13_France_Sommer_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__028m13_France_Sommer_anon_map.png"
+  },
+  "options": {
+    "B": 0.004,
+    "A": 0.0027,
+    "SHOOT": 0.0285
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this deep corner/byline situation carefully.\n\n**Reading the situation:**\n- The gold star player is deep in the attacking corner area, near the byline at roughly x=3, y=6 (bottom-left).\n- The player is attacking right-to-left, so the goal is to their left (x=0 side).\n- There's a swarm of red defenders (C, F, G, H, I, D) clustered around the box and near the ball.\n- Defender D is right next to the on-ball player at x=3, y=10 - very close pressure.\n\n**Evaluating the options:**\n\n**SHOOT:** The player is essentially on the byline in the corner. The angle to goal is virtually nonexistent - shooting from here (x≈3, y≈6, with the goal centered around y=34) would mean shooting across an extremely tight angle with defenders and the keeper. This is not a viable shot; the geometry is terrible.\n\n**PASS to A:** Teammate A is behind/beside at roughly x=8, y=1 - even deeper in the corner, tighter to the byline. Passing there retreats into an even worse position with no attacking value, and A is isolated.\n\n**PASS to B:** Teammate B is at x=10, y=10, slightly infield and back from the goal line. This is a supporting position pulling the ball away from the crowded corner. Defender D and I are near, but B offers a passing outlet to recycle possession, keep the ball, and reset the attack to find a better crossing/shooting angle rather than losing it cheaply in the corner.\n\n**Decision:** The shot is off the table (no angle). Passing to A goes backward into a dead corner. Passing to B keeps possession, moves the ball slightly infield to a teammate who can face the goal and open up a proper cross or combination. B is the safest and most productive option to sustain the attack without giving it away.\n\nANSWER: B"
+}

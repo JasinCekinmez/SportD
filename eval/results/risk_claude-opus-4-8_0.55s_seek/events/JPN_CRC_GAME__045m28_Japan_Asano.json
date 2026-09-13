@@ -1,0 +1,53 @@
+{
+  "uid": "JPN_CRC_GAME__045m28_Japan_Asano",
+  "game": "JPN_CRC_GAME",
+  "stratum": "medium_vaep",
+  "minute": "45:28",
+  "answer": "C",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0577,
+  "V_optimal": 0.1092,
+  "V_chance": 0.0629,
+  "pct_of_optimal": 0.528,
+  "skill": -0.111,
+  "regret": 0.0515,
+  "human_regret": 0.0197,
+  "beat_player": false,
+  "margin": 0.0197,
+  "sd": 0.0297,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/JPN_CRC_GAME__045m28_Japan_Asano/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/JPN_CRC_GAME__045m28_Japan_Asano_masked.png",
+    "player_map": "eval/prepped/JPN_CRC_GAME__045m28_Japan_Asano_anon_map.png"
+  },
+  "options": {
+    "A": 0.0225,
+    "B": 0.0675,
+    "C": 0.0577,
+    "D": 0.1092,
+    "E": 0.0307,
+    "SHOOT": 0.0895
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is inside the box, near the penalty spot area at roughly (90, 25), tightly surrounded by red defenders (J right on him, D just ahead, plus a wall of red between him and goal).\n\nLet me read the situation. The player is in a very congested central zone. Shooting from here is not viable — there's a cluster of defenders (K, L, N, O, M) directly between him and the goal, and the keeper is set. A shot would be blocked immediately.\n\nLooking at the teammates:\n- B is just behind/beside him near the byline, deep and marked — a recycle option, low value.\n- C is the key one: he's out wide right at about (90, 50), in space with no red defender tightly on him. From the run-up frames, Japan's players are arriving into the box and the ball has come from a cutback situation.\n- D is just ahead but immediately with defenders.\n\nThe whole defensive block has collapsed centrally toward the ball. C on the far side is the free man arriving at the top/side of the box with a clear angle. A pass out to C opens up a shooting or crossing chance from a better position, since the defenders are all ball-side and would have to scramble across.\n\nGiven the congestion, forcing a shot or a central pass loses the ball cheaply. The ambitious-but-correct ball is switching to the free supporting runner C, who has time and space to attack the box while the defence is unbalanced.\n\nANSWER: C"
+}

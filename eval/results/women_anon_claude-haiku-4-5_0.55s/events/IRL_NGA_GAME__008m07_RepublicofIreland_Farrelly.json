@@ -1,0 +1,52 @@
+{
+  "uid": "IRL_NGA_GAME__008m07_RepublicofIreland_Farrelly",
+  "game": "IRL_NGA_GAME",
+  "stratum": "high_vaep",
+  "minute": "8:07",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0147,
+  "V_optimal": 0.0527,
+  "V_chance": 0.024,
+  "pct_of_optimal": 0.279,
+  "skill": -0.325,
+  "regret": 0.038,
+  "human_regret": 0.0307,
+  "beat_player": false,
+  "margin": 0.0307,
+  "sd": 0.0156,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/IRL_NGA_GAME__008m07_RepublicofIreland_Farrelly/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__008m07_RepublicofIreland_Farrelly/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__008m07_RepublicofIreland_Farrelly/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__008m07_RepublicofIreland_Farrelly/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__008m07_RepublicofIreland_Farrelly/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__008m07_RepublicofIreland_Farrelly/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__008m07_RepublicofIreland_Farrelly/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__008m07_RepublicofIreland_Farrelly/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__008m07_RepublicofIreland_Farrelly/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/IRL_NGA_GAME__008m07_RepublicofIreland_Farrelly_masked.png",
+    "player_map": "eval/prepped_women/IRL_NGA_GAME__008m07_RepublicofIreland_Farrelly_anon_map.png"
+  },
+  "options": {
+    "A": 0.0067,
+    "B": 0.0147,
+    "C": 0.022,
+    "SHOOT": 0.0527
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Situation\n\nLet me map out the positioning from the final frame and player map:\n\n**On-ball player (gold star):** Position around (95, 50) - the right flank, deep but advancing into the attacking third.\n\n**Teammates available:**\n- **A** (95, 18) - Deep, central, well behind the ball\n- **B** (88, 38) - Central, relatively deep\n- **C** (92, 36) - Central, relatively deep, close to B\n\n**Opponents (red):**\n- **E** (90, 52) - Left side, high up\n- **I** (92, 42) - Central, pressing\n- **F** (88, 34) - Central\n- **H** (90, 30) - Central\n- **D** (90, 22) - Central, deep\n- **K** (95, 36) - Right side, very close to the ball\n- **P** (88, 38) - Central\n\n## Defensive Shape Assessment\n\nThe opponent has compact central coverage with players I, F, H forming a tight block in the middle third. Player K is marking very tightly on the ball carrier's right shoulder. The defense is oriented centrally - this is a deliberate shape to block the interior.\n\n## Space Analysis\n\n- **Passing to A:** Long diagonal backward pass - no support, no forward momentum. A is isolated and deep. This wastes possession and kills attacking momentum.\n\n- **Passing to B or C:** Both are tightly marked by opponent defenders (F, P, I nearby). The passing lanes are compressed. A pass here invites immediate pressure and turnover risk.\n\n- **Shooting:** The ball carrier is on the flank at approximately (95, 50), roughly 10m from goal line. This is not a natural shooting position - too wide, too deep. The angle is extremely poor. Goalkeeper is set. No support runners. A shot from here is low-probability and unlikely to trouble the keeper meaningfully.\n\n## Critical Issue\n\nAll three passing options lead to backward or lateral movement with no clear forward progression. The on-ball player is in a relatively isolated attacking position on the flank, but has limited passing options due to defensive compactness.\n\nHowever, **looking at the run-up frames**, the ball carrier appears to have some space to advance or dribble slightly wider/forward before deciding. The immediate tactical choice is whether to commit now or create more space.\n\nGiven the options presented and the current frame, **PASS to B** is the least bad option - it's the highest pass in the attacking third that at least maintains possession in a more dangerous area than passing backward to A.\n\nANSWER: B"
+}

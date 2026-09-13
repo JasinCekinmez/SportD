@@ -1,0 +1,51 @@
+{
+  "uid": "WAL_IRN_GAME__041m08_Wales_Moore",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "41:08",
+  "answer": "F",
+  "astar": "SHOOT",
+  "human": "H",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 7,
+  "n_options": 9,
+  "V_model": 0.0063,
+  "V_optimal": 0.068,
+  "V_chance": 0.0167,
+  "pct_of_optimal": 0.093,
+  "skill": -0.202,
+  "regret": 0.0617,
+  "human_regret": 0.0284,
+  "beat_player": false,
+  "margin": 0.0477,
+  "sd": 0.0194,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__041m08_Wales_Moore/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__041m08_Wales_Moore/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__041m08_Wales_Moore/0.55s_masked/f03.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__041m08_Wales_Moore_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__041m08_Wales_Moore_anon_map.png"
+  },
+  "options": {
+    "A": 0.0084,
+    "B": 0.0026,
+    "C": 0.0064,
+    "D": 0.0035,
+    "E": 0.0196,
+    "F": 0.0063,
+    "G": 0.0203,
+    "H": 0.0148,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 3 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F, G, H.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the Defense and Space:**\n\nThe player on the ball (Q) is positioned on the right wing at approximately (90, 44). Looking at the opponent positions:\n- Defender O is very close to Q, pressing tightly\n- Defender S is on the far right flank\n- Defenders are clustered around the right side of the field\n- The left side of the field (away from the ball) has significantly more space\n\n**Analyzing Passing Options:**\n\nLooking at the blue teammates:\n- **H** (around 85, 48): Too close to Q and heavily marked by O\n- **E** (around 75, 26): In midfield but relatively open\n- **D** (around 80, 42): Marked by defender K\n- **C** (around 70, 45): Relatively open in midfield\n- **B** (around 55, 54): Not visible in this frame\n- **A** (around 60, 20): Deep in midfield, far from goal\n- **F** (around 90, 65): Very advanced, but checking the position - appears to be in space at the top of the box\n- **G** (around 90, 9): Too far down the line, not well-positioned\n\n**The Optimal Play:**\n\nThe key observation from the run-up frames is that defenders have shifted right to mark Q. This creates a dangerous pocket of space:\n\n**F** at approximately (90, 65) is the most advanced blue player and appears to be in a dangerous attacking position near the top of the opponent's box. More importantly, looking at the defensive shape, F appears relatively unmarked compared to other options.\n\nHowever, examining more carefully: **E** at (75, 26) is in a central position with space around him, having shifted away from immediate marking.\n\nBut the most dangerous option is actually **F** - the most advanced player in striking position. A pass to F gets the ball to the most dangerous area quickly while Q has the ball and can execute it before pressure closes down.\n\n**Why not shoot?** Q is on the wing at an angle with a defender pressing; a shot from here is low-probability and poor positioning.\n\n**Why not other passes?** H, D are marked. A is too deep. C and E are in midfield but not in dangerous positions.\n\nANSWER: F"
+}

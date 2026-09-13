@@ -1,0 +1,50 @@
+{
+  "uid": "SUI_CMR_GAME__057m40_Switzerland_Embolo",
+  "game": "SUI_CMR_GAME",
+  "stratum": "low_vaep",
+  "minute": "57:40",
+  "answer": "C",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.308,
+  "V_optimal": 0.308,
+  "V_chance": 0.053,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1963,
+  "sd": 0.1081,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__057m40_Switzerland_Embolo/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__057m40_Switzerland_Embolo/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__057m40_Switzerland_Embolo/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__057m40_Switzerland_Embolo/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__057m40_Switzerland_Embolo/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__057m40_Switzerland_Embolo/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__057m40_Switzerland_Embolo/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__057m40_Switzerland_Embolo_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__057m40_Switzerland_Embolo_anon_map.png"
+  },
+  "options": {
+    "A": 0.0235,
+    "B": 0.1117,
+    "C": 0.0677,
+    "SHOOT": 0.0093
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star player is on the ball in a fast counter-attack, having just crossed midfield in space, attacking left to right toward the goal at x=105.\n\nLet me read the situation:\n\n**The ball carrier's position:** Around x=70, y=25, with open space ahead toward the right (attacking direction).\n\n**Teammates available:**\n- **A**: Deep and wide, at x=65, y=4 - behind the play, near his own half. Passing here goes backward and sideways, killing the counter.\n- **B**: At x=73, y=41 - slightly ahead and to the left flank. But B is fairly isolated with red defender E and H nearby to intercept.\n- **C**: At x=79, y=29 - ahead of the ball carrier, closest to goal, but tightly marked by red G (x=77, y=24) right beside him and H (x=79, y=33) nearby.\n\n**Defensive shape:** The opponents (D, E, F, G, H) are clustered centrally and recovering. G is right next to the ball carrier, C is covered, and the defense is scrambling backward.\n\n**Key observation:** In the run-up frames, the ball carrier is driving forward into open green space with defenders backpedaling. The final frame confirms there's significant open turf ahead of him toward the box. A shot is far too early - he's around the halfway line/center circle, way out of range.\n\nPassing to C is tempting (most advanced), but C is sandwiched between G and H and a pass there could be cut out. B is wide and covered. A is backward.\n\nThe best immediate action given the space directly ahead is to keep driving, but among the pass options, C is the most progressive and keeps the counter alive toward goal. However, C is genuinely marked tightly by G.\n\nReconsidering: B is actually the safer forward option with more space on the flank, but it slows the attack. C offers penetration despite the marking - and the ball carrier can slip it into C's path as he runs beyond. Given the counter's momentum, feeding the most advanced runner C is the choice that most threatens goal.\n\nANSWER: C"
+}

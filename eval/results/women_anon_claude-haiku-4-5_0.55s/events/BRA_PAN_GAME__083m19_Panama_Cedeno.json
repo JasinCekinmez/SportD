@@ -1,0 +1,49 @@
+{
+  "uid": "BRA_PAN_GAME__083m19_Panama_Cedeno",
+  "game": "BRA_PAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "83:19",
+  "answer": "E",
+  "astar": "A",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0234,
+  "V_optimal": 0.0603,
+  "V_chance": 0.0326,
+  "pct_of_optimal": 0.388,
+  "skill": -0.33,
+  "regret": 0.0369,
+  "human_regret": 0.0331,
+  "beat_player": false,
+  "margin": 0.0098,
+  "sd": 0.0158,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/BRA_PAN_GAME__083m19_Panama_Cedeno/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__083m19_Panama_Cedeno/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__083m19_Panama_Cedeno/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/BRA_PAN_GAME__083m19_Panama_Cedeno/0.55s_masked/f04.jpg"
+    ],
+    "final_frame": "eval/prepped_women/BRA_PAN_GAME__083m19_Panama_Cedeno_masked.png",
+    "player_map": "eval/prepped_women/BRA_PAN_GAME__083m19_Panama_Cedeno_anon_map.png"
+  },
+  "options": {
+    "E": 0.0234,
+    "D": 0.0139,
+    "C": 0.0505,
+    "B": 0.02,
+    "A": 0.0603,
+    "SHOOT": 0.0272
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 4 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Current Situation\n- Red (Panama) is defending, Blue (Brazil) attacking left toward goal at x=0\n- The ball carrier is in a dangerous attacking position in the penalty area (around x=15, y=50)\n- This is late in the match (83:20) with Brazil leading 4-0\n\n## Defensive Shape\nThe Panama defense is clustered on the left side:\n- Players F, I, J are deep in the left pocket of the box\n- Players H, K are in the middle-left area\n- The defense is relatively compact and organized despite being 4 goals down\n\n## Available Teammates\nLooking at the map:\n- **A**: Far left, deep position - not in frame/not relevant\n- **B**: Upper left area, around x=5, y=60 - deep, away from goal\n- **C**: Central, around x=20, y=45 - close to the ball carrier\n- **D**: Right side, around x=25, y=65 - advanced but wide\n- **E**: Right side, around x=30, y=45 - most advanced on right\n\n## Space Analysis\n- The penalty area is crowded with defenders (F, H, I, J, K)\n- **E is the most dangerous option** - he's advanced, relatively isolated, and positioned on the right flank where there appears to be space\n- C is close but would require a simple pass in congested space\n- D is advanced but very high up the pitch\n- B is too deep\n\n## Shot Assessment\nFrom this angle (x=15, y=50), with defenders clustered in the box and the goalkeeper positioned to cover, a shot here:\n- Has multiple defenders potentially blocking\n- Is not a clear-cut chance\n- Risks losing possession in transition\n\n## Decision\n**E** is the clear choice. He's the most advanced, relatively free from immediate defensive pressure, and positioned to receive with space to either shoot or create. A pass to E maintains attacking momentum with a more favorable shooting opportunity than taking this shot with defenders in close proximity.\n\nANSWER: E"
+}

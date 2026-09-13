@@ -1,0 +1,42 @@
+{
+  "uid": "ZAM_JPN_GAME__034m47_Japan_Fujino",
+  "game": "ZAM_JPN_GAME",
+  "stratum": "low_vaep",
+  "minute": "34:47",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0986,
+  "V_optimal": 0.0986,
+  "V_chance": 0.0514,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0334,
+  "sd": 0.0353,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ZAM_JPN_GAME__034m47_Japan_Fujino_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ZAM_JPN_GAME__034m47_Japan_Fujino_masked.png",
+    "player_map": "eval/prepped_women/ZAM_JPN_GAME__034m47_Japan_Fujino_anon_map.png"
+  },
+  "options": {
+    "C": 0.0305,
+    "B": 0.0114,
+    "A": 0.0652,
+    "SHOOT": 0.0986
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a highly dangerous position, just outside the 6-yard box, on the left side of the goal. The team is attacking left.\n\nLet's evaluate the options:\n\n*   **PASS to A:** Teammate A is behind the ball-carrier and heavily marked by opponent F and partially by H. A pass to A would be backward, requiring A to turn and shoot through traffic, or pass again, slowing down the attack.\n*   **PASS to B:** Teammate B is further back, outside the penalty area, and tightly marked by opponent G. This pass would move the ball away from the goal and would not generate an immediate scoring opportunity.\n*   **PASS to C:** Teammate C is far out wide on the touchline and also marked by opponent I. This pass would remove any immediate goal threat and shift the attack to a less dangerous area.\n\n*   **SHOOT:** The player on the ball has a direct line of sight to the goal, even if the angle is somewhat narrow. While the goalkeeper and defender D are present, there isn't an immediate defender directly in front of the player on the ball to block a shot at the moment of the decision. Given the proximity to goal and the lack of clearly superior passing options that would result in a higher percentage scoring chance, taking a shot from this position is the most direct and dangerous action. Any pass would either go backwards or to a marked player, decreasing the immediate threat.\n\nTherefore, the best option is to take the shot.\n\nANSWER: SHOOT"
+}

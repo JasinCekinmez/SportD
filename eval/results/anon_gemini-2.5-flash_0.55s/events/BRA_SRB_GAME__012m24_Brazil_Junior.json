@@ -1,0 +1,43 @@
+{
+  "uid": "BRA_SRB_GAME__012m24_Brazil_Júnior",
+  "game": "BRA_SRB_GAME",
+  "stratum": "high_vaep",
+  "minute": "12:24",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0747,
+  "V_optimal": 0.0914,
+  "V_chance": 0.0487,
+  "pct_of_optimal": 0.817,
+  "skill": 0.609,
+  "regret": 0.0167,
+  "human_regret": 0.0612,
+  "beat_player": true,
+  "margin": 0.0166,
+  "sd": 0.0272,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BRA_SRB_GAME__012m24_Brazil_Junior_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BRA_SRB_GAME__012m24_Brazil_Junior_masked.png",
+    "player_map": "eval/prepped/BRA_SRB_GAME__012m24_Brazil_Júnior_anon_map.png"
+  },
+  "options": {
+    "A": 0.0189,
+    "B": 0.0747,
+    "C": 0.0284,
+    "D": 0.0302,
+    "SHOOT": 0.0914
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold Star) is extremely deep on the left side of the penalty area, almost on the goal line. The angle to shoot directly at the goal is exceptionally tight, and the goalkeeper (J) is well-positioned to cover the near post. A shot from this position has a very low probability of scoring directly.\n\nLet's evaluate the passing options:\n\n*   **PASS to A:** Player A is very far back and wide on the left wing. A pass to A would pull the ball out of a dangerous attacking position and significantly delay any potential scoring opportunity. This is not an option for scoring \"soon.\"\n*   **PASS to C or D:** Both C and D are centrally located inside the box, but they are surrounded by red defenders (I, H, K, M). The passing lanes to C and D are congested and risky. Even if the ball reached them, they would likely be immediately closed down or their shot blocked.\n*   **PASS to B:** Player B is positioned just outside the 6-yard box, slightly to the right of the center. While there are red players (E, F) between the Gold Star and B, B has more space than C or D. A precise cut-back pass from the Gold Star to B, aimed low, could bypass the immediate defenders. If the pass reaches B, he would have a good, relatively clear shooting angle from just inside the box, a much higher-percentage opportunity than the Gold Star's current position. This pass, though requiring accuracy, offers the best chance to create a high-quality scoring opportunity soon.\n\nConsidering the extremely tight angle for a shot, the low probability of scoring directly from that position, and the congested central areas for C and D, the most effective action to create a scoring opportunity is a cut-back pass to B. B is in a position to take a first-time shot or set up another teammate if the defense collapses.\n\nANSWER: B"
+}

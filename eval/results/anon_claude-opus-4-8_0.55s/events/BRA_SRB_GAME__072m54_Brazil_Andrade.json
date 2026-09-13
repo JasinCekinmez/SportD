@@ -1,0 +1,53 @@
+{
+  "uid": "BRA_SRB_GAME__072m54_Brazil_Andrade",
+  "game": "BRA_SRB_GAME",
+  "stratum": "low_vaep",
+  "minute": "72:54",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0474,
+  "V_optimal": 0.165,
+  "V_chance": 0.0506,
+  "pct_of_optimal": 0.287,
+  "skill": -0.028,
+  "regret": 0.1176,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1176,
+  "sd": 0.0685,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BRA_SRB_GAME__072m54_Brazil_Andrade/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__072m54_Brazil_Andrade/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__072m54_Brazil_Andrade/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__072m54_Brazil_Andrade/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__072m54_Brazil_Andrade/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__072m54_Brazil_Andrade/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__072m54_Brazil_Andrade/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__072m54_Brazil_Andrade/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BRA_SRB_GAME__072m54_Brazil_Andrade/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BRA_SRB_GAME__072m54_Brazil_Andrade_masked.png",
+    "player_map": "eval/prepped/BRA_SRB_GAME__072m54_Brazil_Andrade_anon_map.png"
+  },
+  "options": {
+    "A": 0.0086,
+    "B": 0.0156,
+    "C": 0.0162,
+    "D": 0.0474,
+    "SHOOT": 0.165
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment carefully.\n\n**Reading the situation:**\nThe gold star player is inside the penalty box, roughly at the penalty spot area (x≈95, y≈33), surrounded by red defenders. This is Vinícius/Brazil attacking toward the Serbian goal on the left of the top-down map (goal at x=105).\n\n**The defensive shape:**\n- The player on the ball has multiple red defenders very close: G (just to his left), I (right next to him), H/K (above), L (upper right), M (behind, near the goal line).\n- He's essentially crowded in the box with tight coverage all around.\n\n**Available teammates:**\n- A: Far back at (x≈78, y≈55) — too far, safe outlet but kills the attack.\n- B: At (x≈82, y≈42) — deeper, out toward the edge of the box, not in a scoring position.\n- C: At (x≈90, y≈47) — near the box edge, but has K/H defenders right there.\n- D: At (x≈95, y≈29) — close by, just below the star, inside the box in a good central position. D appears relatively free with space in front toward goal.\n\n**Shot evaluation:**\nFrom the final frame, the ball looks like it's bouncing/in the air, and the star is heavily surrounded with bodies (G, I) right on top of him and the keeper set. A shot would likely be blocked by the wall of red defenders directly between him and goal.\n\n**Best choice:**\nD is positioned centrally inside the box at a similar attacking depth, and appears to have a lane. Laying the ball to D, who has a cleaner angle and slightly less immediate pressure, opens a shooting chance. A pass to D is a short, low-risk ball to a teammate in the box with a better shooting position, beating a crowded, blocked shot.\n\nANSWER: D"
+}

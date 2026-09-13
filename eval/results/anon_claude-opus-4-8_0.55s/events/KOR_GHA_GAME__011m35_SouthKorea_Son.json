@@ -1,0 +1,53 @@
+{
+  "uid": "KOR_GHA_GAME__011m35_SouthKorea_Son",
+  "game": "KOR_GHA_GAME",
+  "stratum": "high_vaep",
+  "minute": "11:35",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0272,
+  "V_optimal": 0.0602,
+  "V_chance": 0.0294,
+  "pct_of_optimal": 0.452,
+  "skill": -0.072,
+  "regret": 0.033,
+  "human_regret": 0.033,
+  "beat_player": false,
+  "margin": 0.033,
+  "sd": 0.0151,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__011m35_SouthKorea_Son/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__011m35_SouthKorea_Son_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__011m35_SouthKorea_Son_anon_map.png"
+  },
+  "options": {
+    "A": 0.0273,
+    "B": 0.0109,
+    "C": 0.0272,
+    "D": 0.0215,
+    "SHOOT": 0.0602
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is deep in the right corner of the box, right on the byline near x=104, y=48. This is a wide position with a very tight angle to goal.\n\nLet me read the situation:\n\n- The star is essentially on the goal line in the corner. A shot from this angle is nearly impossible - the goalkeeper covers the near post and there's no shooting lane.\n- Opponents (red) swarm the box: K, H, J, M, I, D area is crowded.\n- Blue teammates: A is far back near midfield (x=87, y=22), not a scoring option. B is out near the arc (x=90, y=40), covered by E. C is central (x=98, y=39), in the danger zone. D is inside the six-yard box area (x=103, y=26) on the far side.\n\nThe star has cut back / crossing options. From this byline position, the classic and correct play is a cutback to a central runner. \n\nLooking at the options:\n- **C** is positioned centrally around the penalty spot area (x=98, y=39), which is prime shooting territory. A pull-back to C gives a clean look at goal.\n- **D** is on the far post/six-yard area but surrounded by red (I, D cluster), tightly marked.\n- **B** is further out and marked by E.\n\nA shot is clearly wrong from this angle. The cutback to C in the central pocket is the highest-value play - C is in the best shooting position and the ball just needs to be pulled back into the space in front of goal, away from the goalkeeper.\n\nANSWER: C"
+}

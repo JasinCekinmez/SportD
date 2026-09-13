@@ -1,0 +1,51 @@
+{
+  "uid": "KSA_MEX_GAME__094m40_SaudiArabia_Dawsari",
+  "game": "KSA_MEX_GAME",
+  "stratum": "medium_vaep",
+  "minute": "94:40",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.1773,
+  "V_optimal": 0.1776,
+  "V_chance": 0.1345,
+  "pct_of_optimal": 0.998,
+  "skill": 0.993,
+  "regret": 0.0003,
+  "human_regret": 0.0003,
+  "beat_player": false,
+  "margin": 0.0003,
+  "sd": 0.0557,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KSA_MEX_GAME__094m40_SaudiArabia_Dawsari/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__094m40_SaudiArabia_Dawsari/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__094m40_SaudiArabia_Dawsari/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__094m40_SaudiArabia_Dawsari/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__094m40_SaudiArabia_Dawsari/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__094m40_SaudiArabia_Dawsari/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__094m40_SaudiArabia_Dawsari/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__094m40_SaudiArabia_Dawsari/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__094m40_SaudiArabia_Dawsari/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KSA_MEX_GAME__094m40_SaudiArabia_Dawsari_masked.png",
+    "player_map": "eval/prepped/KSA_MEX_GAME__094m40_SaudiArabia_Dawsari_anon_map.png"
+  },
+  "options": {
+    "A": 0.0487,
+    "B": 0.1776,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**READING THE DEFENSE AND POSITIONING:**\n\nFrom the map, the on-ball player (gold star, marked as I) is in the right-side penalty area at approximately (95, 32).\n\n**Blue (attacking) players visible:**\n- A: Left side, approximately (90, 15) - deep and wide\n- B: Central-right, approximately (90, 35) - close to goal\n- H: Central, approximately (93, 35)\n- G: Central, approximately (92, 30)\n- E: Central-left, approximately (90, 27)\n- C: Left side, approximately (88, 35)\n\n**Red (defending) players:**\n- Multiple defenders marked D (20, 20), E (88, 27), C (88, 35), and others clustered around the box\n\n**SPACE ANALYSIS:**\n\n1. **Pass to B** (approximately 90, 35): B is positioned centrally-right, very close to the goal line. However, looking at the spacing, B appears to be at a similar depth or slightly deeper than the ball carrier. The defensive shape shows red defenders (C, E, D) tightly clustered in this central area - B would likely be marked or in an offside position.\n\n2. **Pass to A** (approximately 90, 15): A is significantly deeper and wider (left side). This would be a backward/lateral pass into space, but it moves away from goal and would require another move to create a scoring chance.\n\n3. **SHOOT**: The ball carrier is in the right penalty area, approximately 10 meters from goal, with the ball at their feet. While there are defenders nearby, a shot from this position is direct and poses immediate goal threat. The keeper is visible on the far post.\n\n**DECISION REASONING:**\n\nThe player is already in an advanced scoring position in the right penalty area. While there are defenders around, a shot here is the most direct path to goal. Passing to B would likely result in offside or interception given the defensive clustering. Passing to A moves backward away from the immediate threat.\n\nAt this distance and position, a shot has the highest probability of creating an immediate scoring opportunity without unnecessary risk.\n\nANSWER: SHOOT"
+}

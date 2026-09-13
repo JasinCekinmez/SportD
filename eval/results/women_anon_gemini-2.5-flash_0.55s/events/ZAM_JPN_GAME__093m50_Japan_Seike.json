@@ -1,0 +1,42 @@
+{
+  "uid": "ZAM_JPN_GAME__093m50_Japan_Seike",
+  "game": "ZAM_JPN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "93:50",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0668,
+  "V_optimal": 0.096,
+  "V_chance": 0.0594,
+  "pct_of_optimal": 0.696,
+  "skill": 0.203,
+  "regret": 0.0292,
+  "human_regret": 0.0292,
+  "beat_player": false,
+  "margin": 0.0292,
+  "sd": 0.022,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ZAM_JPN_GAME__093m50_Japan_Seike_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ZAM_JPN_GAME__093m50_Japan_Seike_masked.png",
+    "player_map": "eval/prepped_women/ZAM_JPN_GAME__093m50_Japan_Seike_anon_map.png"
+  },
+  "options": {
+    "C": 0.0344,
+    "B": 0.096,
+    "A": 0.0403,
+    "SHOOT": 0.0668
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in an extremely acute angle position, deep inside the penalty area and very close to the goal line. Opponent F is applying immediate pressure from behind, and opponent E is positioned to block a direct path to goal.\n\nLet's evaluate the options:\n\n1.  **SHOOT:**\n    *   **Pros:** It's a direct attempt on goal. Even from a tight angle, a powerful shot across the face of goal can be dangerous, potentially leading to a deflection, a rebound, or a goalkeeping error. It forces the defense (goalkeeper and any blocking defenders) to react instantly. If blocked, it could result in a corner kick.\n    *   **Cons:** The angle is very acute, making it a low-percentage shot for a goal. It could easily be blocked, saved, or go wide/into the side netting, resulting in a goal kick and a cheap loss of possession.\n\n2.  **PASS to A:**\n    *   **Pros:** Teammate A is in a slightly more central position compared to the player on the ball.\n    *   **Cons:** Teammate A is very tightly marked by opponent H, who is goal-side, and opponent G is also in close proximity. A pass here would be difficult to execute successfully and is highly likely to be intercepted by H or G, or if received, A would be under immediate pressure with no space to turn or shoot. This would be a cheap loss of possession.\n\n3.  **PASS to B:**\n    *   **Pros:** Teammate B is also in a central position, closer to the goal than the player on the ball.\n    *   **Cons:** Teammate B is tightly marked by opponent G, who is goal-side, and opponent H is also nearby. Similar to A, a pass to B is very likely to be intercepted or result in immediate loss of possession due to tight marking in a congested area. This would be a cheap loss of possession.\n\n4.  **PASS to C:**\n    *   **Pros:** C is centrally located.\n    *   **Cons:** Teammate C is surrounded by opponents G and H, and is behind A and B in terms of goal proximity. A pass to C would be almost impossible to complete without interception and would not lead to an immediate goal-scoring opportunity. This would be a cheap loss of possession.\n\n**Conclusion:**\nAll options present significant risks. The passes to A, B, and C are through extremely congested areas where teammates are tightly marked by goal-side defenders. The probability of a clean interception by opponents G or H is very high, leading to a cheap loss of possession for the attacking team.\n\nWhile the shooting angle for the player on the ball is extremely acute, a shot from such close range, even if low-percentage, still carries the possibility of a powerful effort forcing a save, a deflection, or a rebound that could lead to a goal or a corner kick. Given the dire options, a shot, despite its low probability of directly scoring, forces a direct action from the goalkeeper or defense, which is marginally better than attempting a pass into a near-certain interception.\n\nANSWER: SHOOT"
+}

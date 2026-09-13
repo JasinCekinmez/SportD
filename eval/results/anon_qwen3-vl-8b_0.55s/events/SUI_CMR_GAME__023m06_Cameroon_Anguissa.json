@@ -1,0 +1,52 @@
+{
+  "uid": "SUI_CMR_GAME__023m06_Cameroon_Anguissa",
+  "game": "SUI_CMR_GAME",
+  "stratum": "high_vaep",
+  "minute": "23:06",
+  "answer": "A",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0433,
+  "V_optimal": 0.1122,
+  "V_chance": 0.068,
+  "pct_of_optimal": 0.386,
+  "skill": -0.559,
+  "regret": 0.0689,
+  "human_regret": 0.0456,
+  "beat_player": false,
+  "margin": 0.0443,
+  "sd": 0.0243,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__023m06_Cameroon_Anguissa_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__023m06_Cameroon_Anguissa_anon_map.png"
+  },
+  "options": {
+    "C": 0.0485,
+    "B": 0.1122,
+    "A": 0.0433,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a tight, congested area near the penalty spot, surrounded by multiple defenders (red circles). The on-ball team (blue) is attacking from right to left, meaning the goal is to the left of the frame. The key is to find the most dangerous and immediate option without being intercepted.\n\nLooking at the player map, the player on the ball is positioned in front of a cluster of defenders (H, J, G, I, K). The closest teammate, A, is directly in front of the goal but is being tightly marked by defender I. Teammate B is further back and to the left, but is not in an immediate attacking position. Teammate C is also behind the cluster and not in a clear passing lane.\n\nThe most viable option is to pass to teammate A. A is in a good position to receive the ball and has a clear path to the goal, as defender I is focused on the player on the ball, not A. A is not covered by another defender and is in a position to shoot or make a quick move. The space is tight, but A is the most advanced teammate and the best option to exploit the goal area.\n\nA shot from this position is highly unlikely to beat the goalkeeper, as the goal is heavily defended and the angle is tight. The defenders are in good positions to block a shot, and the player on the ball is surrounded. A pass to A is the best option to create a scoring opportunity.\n\nANSWER: A"
+}

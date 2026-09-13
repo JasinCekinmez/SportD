@@ -1,0 +1,50 @@
+{
+  "uid": "USA_NED_GAME__069m43_UnitedStates_Lavelle",
+  "game": "USA_NED_GAME",
+  "stratum": "low_vaep",
+  "minute": "69:43",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0422,
+  "V_optimal": 0.0576,
+  "V_chance": 0.0411,
+  "pct_of_optimal": 0.733,
+  "skill": 0.069,
+  "regret": 0.0154,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0124,
+  "sd": 0.0141,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/USA_NED_GAME__069m43_UnitedStates_Lavelle/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__069m43_UnitedStates_Lavelle/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__069m43_UnitedStates_Lavelle/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__069m43_UnitedStates_Lavelle/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__069m43_UnitedStates_Lavelle/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__069m43_UnitedStates_Lavelle/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/USA_NED_GAME__069m43_UnitedStates_Lavelle/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped_women/USA_NED_GAME__069m43_UnitedStates_Lavelle_masked.png",
+    "player_map": "eval/prepped_women/USA_NED_GAME__069m43_UnitedStates_Lavelle_anon_map.png"
+  },
+  "options": {
+    "A": 0.0192,
+    "B": 0.0576,
+    "C": 0.0452,
+    "SHOOT": 0.0422
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to identify who's on the ball and what options exist.\n\nLooking at the map: the gold star (player on ball) is at roughly x=90, y=47, deep in the attacking third near the penalty area edge. Wait - but the star appears to be an ORANGE player in the images, and I need to check the map carefully.\n\nThe map shows the star at position with red G right next to it. But the star is the on-ball player of the BLUE team (T). Let me reconsider - the teammates I can pass to are A, B, C, all blue.\n\nBlue players visible: A (x=82, y=46), and there appear to be blue circles overlapping with F and H (defenders clustered near x=91).\n\nFrom the final frame: the orange player has the ball driving into the box, with the goalkeeper (green) out to the left, and defenders trailing. This is a clear scoring chance.\n\nGiven the star is at x=90, y=47 - very close to goal (goal at x=105), with the keeper visible in the frames coming out, this is right at the top of the box in a dangerous central-ish position.\n\nThe nearest teammate A is at x=82, y=46 - behind the play. B and C aren't clearly free in advanced positions. The defenders (E, F, G, H) are clustered around the ball, but the player has beaten several defenders (frame shows a slide tackle missed).\n\nAt x=90, only about 15m from goal with the keeper committed/out and defenders trailing behind, this is a prime shooting position. A pass backward to A loses the momentum, and no teammate is better placed to finish.\n\nThe shot beats the pass because the player has broken into the box with defenders behind them and the keeper exposed - delaying to pass lets defenders recover.\n\nANSWER: SHOOT"
+}

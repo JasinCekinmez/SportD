@@ -1,0 +1,43 @@
+{
+  "uid": "ESP_ENG_GAME__036m30_Spain_Hernandez",
+  "game": "ESP_ENG_GAME",
+  "stratum": "medium_vaep",
+  "minute": "36:30",
+  "answer": "D",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1085,
+  "V_optimal": 0.1085,
+  "V_chance": 0.0868,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0104,
+  "beat_player": true,
+  "margin": 0.0104,
+  "sd": 0.0173,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_ENG_GAME__036m30_Spain_Hernandez_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_ENG_GAME__036m30_Spain_Hernandez_masked.png",
+    "player_map": "eval/prepped_women/ESP_ENG_GAME__036m30_Spain_Hernandez_anon_map.png"
+  },
+  "options": {
+    "A": 0.0541,
+    "B": 0.0903,
+    "C": 0.0829,
+    "D": 0.1085,
+    "SHOOT": 0.098
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Based on the analysis of the play:\n\n1. **Assess the Position of the Ball Carrier**: The player on the ball (gold star) is near the touchline at a very tight angle (wide of the near post) and under immediate defensive pressure from Spain's defenders (G and H). A **SHOOT** option is highly unlikely to succeed from this angle with multiple defenders and the goalkeeper covering the near post.\n2. **Read the Defense and Teammates**: \n   - **A** is positioned behind the ball and is not in an attacking position.\n   - **B** is too wide on the far side to offer an immediate goal-scoring threat.\n   - **C** is heavily congested in the center of the box, closely marked by defenders J, K, and L.\n   - **D** is making a run toward the back post (around $x=101, y=37$). She has managed to separate herself from the defenders, leaving a clear channel to receive a cross across the face of the goal for a tap-in or a high-quality shot.\n\nThe best decision is to play a first-time cross to the back post for **D**.\n\nANSWER: D"
+}

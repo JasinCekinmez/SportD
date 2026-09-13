@@ -1,0 +1,52 @@
+{
+  "uid": "MAR_COL_GAME__036m00_Colombia_Ramírez",
+  "game": "MAR_COL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "36:00",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.034,
+  "V_optimal": 0.0552,
+  "V_chance": 0.0292,
+  "pct_of_optimal": 0.616,
+  "skill": 0.185,
+  "regret": 0.0212,
+  "human_regret": 0.0293,
+  "beat_player": true,
+  "margin": 0.0212,
+  "sd": 0.0136,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/MAR_COL_GAME__036m00_Colombia_Ramirez/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__036m00_Colombia_Ramirez/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__036m00_Colombia_Ramirez/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__036m00_Colombia_Ramirez/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__036m00_Colombia_Ramirez/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__036m00_Colombia_Ramirez/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__036m00_Colombia_Ramirez/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__036m00_Colombia_Ramirez/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__036m00_Colombia_Ramirez_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__036m00_Colombia_Ramírez_anon_map.png"
+  },
+  "options": {
+    "D": 0.0187,
+    "C": 0.0122,
+    "B": 0.034,
+    "A": 0.0259,
+    "SHOOT": 0.0552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Defense\n\nLooking at the player map, I can see:\n- The on-ball player (H, with gold star) is positioned near the left sideline at approximately x=5, y=50\n- The team is attacking LEFT (toward x=0)\n- Red defenders (opponents) are scattered across the left side: I, K, B, and others\n- The opponent's goal line is at x=0\n\n## Positioning of Teammates\n\n- **A**: Far left, x≈2, y≈50 - essentially level with or very near the ball carrier, likely in an offside position or extremely tight\n- **B**: x≈8, y≈53 - slightly deeper and more centrally positioned\n- **C**: x≈5, y≈62 - higher up the pitch (further from goal in attacking direction)\n- **D**: x≈13, y≈52 - even deeper, more central\n\n## Defensive Shape\n\nThe red defenders form a compact cluster around the ball carrier's immediate area. Defenders are tightly packed in the left quadrant, suggesting a defensive formation that hasn't fully retreated or spread.\n\n## Key Observations from the Run-up\n\nThe sequence shows the player receiving the ball on the left flank. The defenders haven't fully cleared the danger area - they're still in a relatively compressed shape.\n\n## Decision Logic\n\n**Why NOT pass to A**: A appears to be in an offside position or so tightly marked that the pass offers no advantage - likely to lose the ball immediately.\n\n**Why NOT pass to C or D**: Both are too deep/away from the goal line. They're moving away from the immediate attacking opportunity rather than toward it.\n\n**Why NOT shoot**: From x=5, y=50, the angle is extremely tight with limited sight of goal, and defenders are blocking passing lanes. A shot here is unlikely to be clean or create a genuine chance.\n\n**Why PASS to B**: B is the only teammate in a position to receive the ball with momentum toward goal. He's at x≈8, y≈53 - close enough to receive in space and positioned to continue the attack with better positioning and angle toward the goal.\n\nThis is a classic situation where the wide player receives, but the defenders have compressed. The short pass to B maintains possession, moves the ball into a more central/dangerous area, and allows your team to progress with better positioning.\n\nANSWER: B"
+}

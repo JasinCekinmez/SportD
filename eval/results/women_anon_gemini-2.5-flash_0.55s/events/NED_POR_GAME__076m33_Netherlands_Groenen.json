@@ -1,0 +1,43 @@
+{
+  "uid": "NED_POR_GAME__076m33_Netherlands_Groenen",
+  "game": "NED_POR_GAME",
+  "stratum": "low_vaep",
+  "minute": "76:33",
+  "answer": "C",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.005,
+  "V_optimal": 0.0411,
+  "V_chance": 0.0084,
+  "pct_of_optimal": 0.122,
+  "skill": -0.103,
+  "regret": 0.0361,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0274,
+  "sd": 0.0125,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/NED_POR_GAME__076m33_Netherlands_Groenen_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/NED_POR_GAME__076m33_Netherlands_Groenen_masked.png",
+    "player_map": "eval/prepped_women/NED_POR_GAME__076m33_Netherlands_Groenen_anon_map.png"
+  },
+  "options": {
+    "A": 0.0055,
+    "B": 0.0074,
+    "C": 0.005,
+    "D": 0.0137,
+    "SHOOT": 0.0103
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is under immediate pressure from opponent I (red), who has just recovered from a challenge. Opponent K (red) is also closing in from the right. The player's immediate options are:\n\n1.  **SHOOT:** The player is too far from the goal for a high-percentage shot, and opponent I is directly in the path, likely to block any attempt. This would be a low-percentage shot and a high risk of losing possession cheaply.\n2.  **PASS to A:** Teammate A (blue) is slightly to the left but is quite tightly marked by opponent I (red), who is between the ball carrier and A. The passing lane is congested.\n3.  **PASS to B:** Teammate B (blue) is further upfield but is heavily marked by opponent F (red) and opponent E (red) is also nearby. A pass to B would be very risky and likely intercepted.\n4.  **PASS to C:** Teammate C (blue) is slightly behind and to the left of the ball carrier. While not in a direct attacking position, C has a bit of space and the passing lane is relatively clear. This would be a safe option to retain possession, draw opponents out, and allow the team to regroup and build another attack. It avoids a cheap turnover in a dangerous area.\n5.  **PASS to D:** Teammate D (blue) is further upfield and to the right, but is tightly marked by opponent J (red). A pass to D would be very risky and likely intercepted.\n\nConsidering the immediate pressure and the lack of clear, high-reward forward passing options, the safest choice that prevents a cheap turnover and allows the team to maintain possession and reset the attack is a pass back to C. This prioritizes not losing the ball cheaply, as per the instruction.\n\nANSWER: C"
+}

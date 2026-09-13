@@ -1,0 +1,42 @@
+{
+  "uid": "FRA_POL_GAME__054m04_France_Dembélé",
+  "game": "FRA_POL_GAME",
+  "stratum": "low_vaep",
+  "minute": "54:04",
+  "answer": "B",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0167,
+  "V_optimal": 0.1303,
+  "V_chance": 0.0129,
+  "pct_of_optimal": 0.128,
+  "skill": 0.032,
+  "regret": 0.1136,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.108,
+  "sd": 0.0474,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/FRA_POL_GAME__054m04_France_Dembele_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/FRA_POL_GAME__054m04_France_Dembele_masked.png",
+    "player_map": "eval/prepped/FRA_POL_GAME__054m04_France_Dembélé_anon_map.png"
+  },
+  "options": {
+    "A": 0.0093,
+    "B": 0.0167,
+    "C": 0.0224,
+    "SHOOT": 0.0034
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is very deep on the right flank, almost in their own half. A shot from this distance and angle is impossible and would be a cheap giveaway.\n\nLet's analyze the passing options:\n\n*   **Pass to C:** Teammate C is very close to the player on the ball but is tightly marked by opponents I and G. Passing to C would be risky and unlikely to lead to any positive progression, as C is in a very congested area.\n*   **Pass to A:** Teammate A is more central and slightly further up the pitch. Opponent J is relatively close to A, and H is also in the vicinity. While A might be able to receive the ball and maintain possession, this pass does not put the team in a significantly better attacking position immediately, as A still faces defensive pressure.\n*   **Pass to B:** Teammate B is positioned high up on the left wing, attacking into open space. Crucially, B appears to be completely unmarked. A long, diagonal pass across the field to B would effectively switch the play, exploit the width of the pitch, and allow the team to advance the ball into a dangerous area. While a longer pass carries a slightly higher risk of error, B's open position makes it a high-reward option for creating a scoring opportunity. The current defensive block is concentrated on the right side of the field (around the player on the ball), so switching the play to the left wing where B is located would stretch the defense and create space to attack.\n\nConsidering the objective to \"score soon without giving the ball away cheaply,\" a pass to B offers the best balance. It's a progressive pass that bypasses the immediate defensive pressure and puts the ball into a player with ample space to run into and create an attack from a wide position, which is a common way to generate scoring chances.\n\nANSWER: B"
+}

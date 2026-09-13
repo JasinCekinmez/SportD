@@ -1,0 +1,42 @@
+{
+  "uid": "WAL_IRN_GAME__006m37_Iran_Azmoun",
+  "game": "WAL_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "6:37",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0232,
+  "V_optimal": 0.0529,
+  "V_chance": 0.0277,
+  "pct_of_optimal": 0.439,
+  "skill": -0.18,
+  "regret": 0.0297,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0213,
+  "sd": 0.0188,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/WAL_IRN_GAME__006m37_Iran_Azmoun_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__006m37_Iran_Azmoun_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__006m37_Iran_Azmoun_anon_map.png"
+  },
+  "options": {
+    "C": 0.0032,
+    "B": 0.0232,
+    "A": 0.0316,
+    "SHOOT": 0.0529
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central position, just inside the penalty area. He has options to shoot or pass to teammates A, B, or C.\n\nLet's analyze the options:\n\n1.  **SHOOT:** The gold star is at a reasonable distance for a shot. However, multiple red defenders (E, F, G) are directly in the shooting lane. Red defender E is very close and appears to be moving to block the shot as the ball is being struck. A shot from this position has a very high probability of being blocked or saved, which would likely result in giving the ball away cheaply (e.g., a blocked shot leading to a counter-attack or a corner, which is less ideal than maintaining possession in a dangerous area).\n\n2.  **PASS to A:** Teammate A is in a prime scoring position, very close to the goal. However, red defenders E and D are tightly marking A, and E is directly in the passing lane from the gold star to A. Attempting this pass would be extremely risky, with a very high chance of interception, thus giving the ball away cheaply.\n\n3.  **PASS to C:** Teammate C is outside the penalty area, to the right. C is relatively open and could receive the ball safely. However, a pass to C would move the ball further away from the goal, reducing the immediate threat and making it less likely to \"score soon.\" While it's a safe option for retaining possession, it doesn't align as well with the \"score soon\" objective from such an advanced position.\n\n4.  **PASS to B:** Teammate B is inside the penalty area, on the right side. Red defender H is marking B, but B is not as tightly covered as A. The passing lane from the gold star to B is relatively clear, allowing for a firm, accurate pass. If B receives the ball, he is in a dangerous position where he could take on defender H, attempt a shot from a tighter angle, or cross the ball back into the crowded box for another teammate. This option offers a good balance: it keeps the ball in a dangerous area, has a reasonable chance of leading to a scoring opportunity \"soon,\" and carries a lower risk of immediately giving the ball away cheaply compared to shooting into traffic or attempting a pass to A.\n\n**Conclusion:**\nThe shot taken by the player (visible in the final frame) is likely to be blocked. Passing to A is too risky due to the dense defense. Passing to C sacrifices the immediate attacking momentum. The best option is to pass to B. This pass is achievable, moves the ball into another dangerous area of the box, and provides a good opportunity for B to create a scoring chance.\n\nANSWER: B"
+}

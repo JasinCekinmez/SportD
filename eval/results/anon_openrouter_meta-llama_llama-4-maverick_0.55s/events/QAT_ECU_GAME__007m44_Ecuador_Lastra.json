@@ -1,0 +1,51 @@
+{
+  "uid": "QAT_ECU_GAME__007m44_Ecuador_Lastra",
+  "game": "QAT_ECU_GAME",
+  "stratum": "high_vaep",
+  "minute": "7:44",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.165,
+  "V_optimal": 0.165,
+  "V_chance": 0.06,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.1525,
+  "beat_player": true,
+  "margin": 0.1525,
+  "sd": 0.0676,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__007m44_Ecuador_Lastra/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__007m44_Ecuador_Lastra_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__007m44_Ecuador_Lastra_anon_map.png"
+  },
+  "options": {
+    "B": 0.0027,
+    "A": 0.0124,
+    "SHOOT": 0.165
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball (gold star), let's analyze the information provided by the still frames, the final frame, and the player map.\n\n1. **RUN-UP (Still Frames)**: The sequence shows the player on the ball receiving the ball and then having time to control it and look for options. The opponent's defense is seen to be adjusting their positions, with some players moving towards the player on the ball and others covering potential passing options.\n\n2. **FINAL FRAME**: At the exact moment of decision, the player on the ball is seen to have control and is positioned near the edge of the opponent's penalty area. The defense is relatively close, but there are visible passing options and potential shooting lanes.\n\n3. **PLAYER MAP**: The top-down view at the decision point shows the player on the ball (E, gold star) is positioned at approximately (5, 32) on the field coordinates, with the goal they're attacking at x = 0. The available teammates are A and B. \n   - **Teammate A** is at around (25, 25), relatively closer to the player on the ball and slightly more advanced towards the goal.\n   - **Teammate B** is at around (30, 3), further away from the goal line but potentially in a better position to receive a pass and drive forward or create a new attacking opportunity.\n\n**Analysis**:\n- The defense is somewhat compact around the player on the ball and teammate A, suggesting a potential passing lane to A could be risky due to the proximity of opponents.\n- Teammate B is further down the field and closer to the sideline, potentially offering a safer passing option to switch the point of attack or maintain possession, but they are not in a more advanced position towards the goal compared to the player on the ball.\n\n**Decision Making**:\n- **PASS to A**: A is relatively close and could potentially create a scoring opportunity if the pass is accurate and timed well. However, the defense is aware of A's position, and there's a risk of interception.\n- **PASS to B**: B is in a deeper position and might offer a safer option to maintain possession and potentially start a new attack from a different angle. However, this doesn't directly lead to a scoring opportunity soon.\n- **SHOOT**: The player on the ball has a relatively good angle and distance to the goal. Shooting could be a viable option if the goalkeeper is out of position or if there's a significant gap between the defenders.\n\n**Conclusion**:\nGiven the positions and the context, the player on the ball (E) has a reasonable shooting distance and angle. The defense is alert, and passing to A might be risky. Passing to B doesn't directly enhance the scoring chance immediately. The most direct way to score is to shoot, considering the distance and the potential for the goalkeeper to be caught off guard or make a save.\n\nANSWER: SHOOT"
+}

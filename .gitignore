@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+
+# Generated caches / artifacts
+_cache_models.pkl
+artifacts.pkl
+*.log
+logs/
+
+# StatsBomb open data: fetched separately, point STATSBOMB_DATA at it
+open-data/
+
+# Full-tournament pipeline outputs (regenerable: valuation/driver.py then valuation/cull.py)
+all_events/
+culled/
+caches_*/
+annotation/
+handoff_batch1/
+
+# Eval media: retimed / HUD-masked clips and sampled frames (regenerable by eval/bench.py)
+eval/prepped/
+eval/prepped_women/
+
+# Generated figures
+eval/figures/*.pdf
+eval/figures/*.png
+eval/paper_numbers.json
+
+# Local archive of superseded artifacts (not part of the release)
+_archive/
+
+# API keys
+.env
+.venv/
+
+# Women's benchmark (SDB_BENCH=women): regenerable intermediates. women_stimuli/ is
+# the curated package and ships with the Hugging Face release, not in git.
+women_all_events/
+women_culled/
+women_annotation/
+women_logs/
+women_stimuli/
+*annotation_template.csv
+
+# Slurm job output (scripts/build_bench.slurm)
+slurm-*.out
+
+# Public HF runner: the downloaded dataset and the run outputs (both regenerable; never
+# commit either --- the dataset comes from Hugging Face, the outputs from eval/run_hf.py).
+sportsd/
+hf_results/
+
+# Staging tree for the Hugging Face release (eval/build_hf_release.py); hardlinks into prepped/
+eval/hf_stage/

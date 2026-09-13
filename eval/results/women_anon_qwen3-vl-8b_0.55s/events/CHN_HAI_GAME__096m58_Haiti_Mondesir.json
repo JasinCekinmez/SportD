@@ -1,0 +1,53 @@
+{
+  "uid": "CHN_HAI_GAME__096m58_Haiti_Mondesir",
+  "game": "CHN_HAI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "96:58",
+  "answer": "C",
+  "astar": "C",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1489,
+  "V_optimal": 0.1489,
+  "V_chance": 0.0898,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0278,
+  "beat_player": true,
+  "margin": 0.0278,
+  "sd": 0.0388,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__096m58_Haiti_Mondesir/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_HAI_GAME__096m58_Haiti_Mondesir_masked.png",
+    "player_map": "eval/prepped_women/CHN_HAI_GAME__096m58_Haiti_Mondesir_anon_map.png"
+  },
+  "options": {
+    "D": 0.0339,
+    "C": 0.1489,
+    "B": 0.0684,
+    "A": 0.0767,
+    "SHOOT": 0.1211
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a crowded, high-pressure area just outside the penalty box, with multiple defenders (red circles) tightly marking him and his immediate teammates. The key to this decision is not just who is nearby, but who is *free* and where the *space* is.\n\nLooking at the player map:\n- The player on the ball (gold star) is surrounded by defenders (red circles G, H, I, J, K, L, M) and is being tightly marked.\n- The closest teammates (blue circles) are A, B, C, D. However, they are all either:\n  - Covered by defenders (e.g., B is marked by M, C is marked by J, D is marked by L).\n  - Not in a position to receive a simple pass and immediately threaten the goal (e.g., A is too far back and out of position).\n  - Positioned in areas where a pass would be intercepted or lead to a turnover.\n\nThe defenders are in a compact, organized shape, with the goalkeeper (in light blue) positioned to react to any shot or low pass. The space to shoot is minimal, and the angle to the goal is obstructed by the defensive wall.\n\nThe most viable option is to pass to **C**. Here's why:\n- C is the only teammate who is not immediately covered by a defender. While J is marking C, C is positioned slightly deeper and more centrally, allowing for a potential diagonal or through-ball.\n- A pass to C would create a 1v1 situation with the nearest defender (J) and open up space for a subsequent shot or a run into the box.\n- A pass to C would be more effective than a shot, which would likely be blocked or saved given the defensive pressure and the lack of space.\n\nA shot from this position is highly unlikely to succeed, as it would be a long-range attempt with minimal chance of beating the goalkeeper, who is positioned to react to any shot.\n\nTherefore, the best decision is to pass to C to create a better scoring opportunity.\n\nANSWER: C"
+}

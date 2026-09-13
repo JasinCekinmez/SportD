@@ -1,0 +1,42 @@
+{
+  "uid": "ESP_SWE_GAME__003m16_Sweden_Blackstenius",
+  "game": "ESP_SWE_GAME",
+  "stratum": "high_vaep",
+  "minute": "3:16",
+  "answer": "A",
+  "astar": "B",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0353,
+  "V_optimal": 0.0719,
+  "V_chance": 0.0411,
+  "pct_of_optimal": 0.491,
+  "skill": -0.188,
+  "regret": 0.0366,
+  "human_regret": 0.0366,
+  "beat_player": false,
+  "margin": 0.0241,
+  "sd": 0.0203,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_SWE_GAME__003m16_Sweden_Blackstenius_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__003m16_Sweden_Blackstenius_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__003m16_Sweden_Blackstenius_anon_map.png"
+  },
+  "options": {
+    "C": 0.0094,
+    "B": 0.0719,
+    "A": 0.0353,
+    "SHOOT": 0.0478
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is under immediate and heavy pressure from opponents O (E) and O (G).\n\nLet's analyze the options:\n\n1.  **SHOOT:** The player is practically being tackled by O (E), who is directly in front. O (G) is also closing in. There is no space to get a powerful or well-placed shot away. Any shot attempt would almost certainly be blocked, likely leading to a cheap turnover in a dangerous area. This does not help to \"score soon\" and carries a high risk of losing possession cheaply.\n\n2.  **PASS to B:** Teammate B is in a promising central attacking position inside the box, but is also tightly marked and surrounded by multiple red players (O (F) is between B and the goal, O (I) is also close). A pass to B would need to penetrate a dense defensive block and is highly likely to be intercepted, leading to a cheap giveaway.\n\n3.  **PASS to C:** Teammate C is outside the box, on the right side, and is marked by O (K). Passing to C would relieve immediate pressure and retain possession, but it would move the ball backward and away from the goal. This option does not align with the goal of \"scoring soon.\"\n\n4.  **PASS to A:** Teammate A is positioned inside the penalty area on the far left wing. While O (D) is behind A and O (F) is centrally located, A has a comparatively larger amount of space than the gold star or B. The pass to A would need to be a precise, possibly lofted, pass over the immediate defenders (O (E), O (G)). This is a difficult pass, but if successful, it puts A in a dangerous position near the goal line, from which A could attempt a shot (albeit from a tight angle), a cut-back pass, or a cross. Given the gold star's dire immediate situation, this difficult pass to A offers the highest potential for creating a scoring opportunity without an almost guaranteed immediate turnover like a shot or a pass to B. It utilizes the width of the pitch where the defense is less concentrated.\n\nConsidering the immediate pressure on the gold star and the defensive congestion in central areas, a difficult but well-executed pass to the wider, slightly freer Teammate A offers the best chance to progress the attack and \"score soon without giving the ball away cheaply.\"\n\nANSWER: A"
+}

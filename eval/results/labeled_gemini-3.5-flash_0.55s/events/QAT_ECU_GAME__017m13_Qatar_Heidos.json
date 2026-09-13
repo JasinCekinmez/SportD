@@ -1,0 +1,41 @@
+{
+  "uid": "QAT_ECU_GAME__017m13_Qatar_Heidos",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "17:13",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0053,
+  "V_optimal": 0.0318,
+  "V_chance": 0.0147,
+  "pct_of_optimal": 0.167,
+  "skill": -0.55,
+  "regret": 0.0265,
+  "human_regret": 0.0243,
+  "beat_player": false,
+  "margin": 0.0248,
+  "sd": 0.011,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/QAT_ECU_GAME__017m13_Qatar_Heidos_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/QAT_ECU_GAME/medium_vaep/labeled_image/017m13_Qatar_Heidos (1).png",
+    "player_map": "annotation_videos/QAT_ECU_GAME/medium_vaep/labeled_image/017m13_Qatar_Heidos (1).png"
+  },
+  "options": {
+    "A": 0.007,
+    "B": 0.0053,
+    "SHOOT": 0.0318
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Based on the position of the players and the ball:\n\n1. **Assess the shot option:** The player on the ball (gold dot) is under close pressure from defender G and is facing away from the goal at a difficult angle. Goalkeeper H is also well-positioned to cover the near post. A shot from here is highly unlikely to succeed.\n2. **Assess the pass to B:** Teammate B is running completely unmarked into the right side of the penalty area. Defender F is trailing behind him, meaning B has plenty of space to receive the pass, control it, and either shoot or cross into the box. \n\nTherefore, passing to B is the superior option to create a clear scoring opportunity.\n\nANSWER: B"
+}

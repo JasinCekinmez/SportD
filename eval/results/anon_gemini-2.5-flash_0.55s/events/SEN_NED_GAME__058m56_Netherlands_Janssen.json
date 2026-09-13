@@ -1,0 +1,42 @@
+{
+  "uid": "SEN_NED_GAME__058m56_Netherlands_Janssen",
+  "game": "SEN_NED_GAME",
+  "stratum": "medium_vaep",
+  "minute": "58:56",
+  "answer": "C",
+  "astar": "A",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.005,
+  "V_optimal": 0.0301,
+  "V_chance": 0.0176,
+  "pct_of_optimal": 0.166,
+  "skill": -1.016,
+  "regret": 0.0251,
+  "human_regret": 0.0228,
+  "beat_player": false,
+  "margin": 0.0024,
+  "sd": 0.0109,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/SEN_NED_GAME__058m56_Netherlands_Janssen_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/SEN_NED_GAME__058m56_Netherlands_Janssen_masked.png",
+    "player_map": "eval/prepped/SEN_NED_GAME__058m56_Netherlands_Janssen_anon_map.png"
+  },
+  "options": {
+    "C": 0.005,
+    "B": 0.0277,
+    "A": 0.0301,
+    "SHOOT": 0.0078
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central position, just outside the penalty box, but is under immediate and intense pressure from opponent G, who is practically on top of him. Opponent F is also positioned to block any direct shot on goal.\n\nLet's analyze the options:\n\n1.  **SHOOT:** While the position is central and a decent shooting distance, the player is under extreme pressure from G and F is in the shooting lane. Attempting a shot here would likely result in a block, a poor shot, or loss of possession, which goes against the objective of scoring soon without giving the ball away cheaply.\n\n2.  **PASS to A:** Teammate A is positioned inside the penalty box, but is clearly offside. Defenders D and E are deeper than A relative to the goal line (x=0). A pass to A would immediately result in an offside call and loss of possession.\n\n3.  **PASS to B:** Teammate B is slightly deeper and central, but is tightly marked by opponent H. A pass to B would simply shift the pressure to B, who would also have limited options upon receiving the ball due to H's close marking. This option does not effectively open up the defense or create a clear scoring opportunity.\n\n4.  **PASS to C:** Teammate C is wide on the left wing, higher up the pitch, and is relatively unmarked. A pass to C would relieve the immediate pressure on the gold star. Although it's a longer pass and moves the ball away from the central goal-scoring area, C would receive the ball with time and space to assess options, such as crossing into the box or driving forward. This option maintains possession, creates space, and allows for a dangerous wide attack, which could lead to a scoring opportunity relatively soon (e.g., a cross leading to a header or a cutback). Given the severe pressure on the gold star, finding an unmarked teammate is crucial to retaining possession and continuing the attack.\n\n**Conclusion:**\nConsidering the intense pressure on the player with the ball, the offside position of A, and the marked status of B, the most effective decision is to pass to C. C is free, allowing the team to maintain possession and build an attack from a less congested area, which offers a better chance of scoring soon without risking a cheap turnover.\n\nANSWER: C"
+}

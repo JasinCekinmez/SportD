@@ -1,0 +1,53 @@
+{
+  "uid": "DEN_TUN_GAME__032m01_Denmark_Kristensen",
+  "game": "DEN_TUN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "32:01",
+  "answer": "F",
+  "astar": "F",
+  "human": "F",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 7,
+  "V_model": 0.0452,
+  "V_optimal": 0.0452,
+  "V_chance": 0.02,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0051,
+  "beat_player": true,
+  "margin": 0.0189,
+  "sd": 0.0131,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/DEN_TUN_GAME__032m01_Denmark_Kristensen/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/DEN_TUN_GAME__032m01_Denmark_Kristensen_masked.png",
+    "player_map": "eval/prepped/DEN_TUN_GAME__032m01_Denmark_Kristensen_anon_map.png"
+  },
+  "options": {
+    "A": 0.0082,
+    "B": 0.0191,
+    "C": 0.008,
+    "D": 0.0263,
+    "E": 0.0211,
+    "F": 0.0452,
+    "SHOOT": 0.012
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Situation\n\n**Ball Position & Attacking Direction:**\nThe player on the ball (gold star) is at approximately x=60, y=25, attacking left-to-right toward x=105. This is deep in the attacking half, roughly 35 meters from goal.\n\n**Defensive Shape:**\nThe opponent (red) has established a compact defensive block:\n- **H, J, K** form a tight central cluster around x=85-90, y=25-40\n- **L, M, N** are positioned higher up at x=85-95, y=50-55\n- **I** is slightly deeper at x=80, y=52\n\nThis is a classic compact, deep defensive setup with no significant gaps.\n\n**Blue Team's Attacking Structure:**\n- **A** (x=70, y=47): Left side, advanced, relatively isolated from the ball carrier\n- **B** (x=75, y=35): Central, slightly deeper\n- **C** (x=70, y=62): Far left wing, highest position\n- **D** (x=90, y=38): Right side, close to goal, *partially free but marked by defenders*\n- **E** (x=90, y=48): Right side, slightly deeper, *appears well-positioned*\n- **F** (x=90, y=33): Right side, deepest, *nearest to goal*\n\n## Key Observations\n\n1. **D, E, F cluster on the right**: Three teammates are bunched on the right flank (x=90), all marked or tightly covered by the defensive block (H, J, K, N).\n\n2. **Central congestion**: The space between the ball carrier and the goal is completely congested. A direct through ball would be intercepted.\n\n3. **No clear passing lane**: None of the forwards have clean separation from defenders. A is isolated on the left; D, E, F are crowded on the right.\n\n4. **Shot attempt**: From x=60, y=25—roughly 45-50 meters from goal—a shot would need to be extremely accurate and powerful to beat the goalkeeper from this distance. The compact defense provides no clear scoring opportunity.\n\n5. **Ball carrier's positioning**: At the midpoint of the field with space behind, the best option is to **maintain possession and recirculate** to reset the attack with better spacing.\n\n## Decision\n\nGiven the extreme congestion in the final third, tight marking on all three right-sided options (D, E, F), and isolation of the left-side option (A), **no forward pass creates a clear, high-percentage chance**. A shot from here is low-probability and takes away possession without proper setup.\n\nThe player should look to recycle the ball to teammates making supporting runs in deeper positions to reset the attack from a different angle and find better spacing.\n\nHowever, if forced to choose among the available forward options: **F** is nearest the goal and potentially the most dangerous target if the ball can reach him despite the congestion, but he is firmly marked by the defensive block.\n\nGiven the impossibility of creating a clear chance, but constrained by the question's options (pass to A-F or shoot):\n\n**F** offers the only realistic finishing option closest to goal, though heavily marked. Alternatively, recognizing that none of these passes are clean solutions to breaking through this defensive block.\n\nANSWER: F"
+}

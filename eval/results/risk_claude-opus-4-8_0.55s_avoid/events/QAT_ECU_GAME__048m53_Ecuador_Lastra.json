@@ -1,0 +1,52 @@
+{
+  "uid": "QAT_ECU_GAME__048m53_Ecuador_Lastra",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "48:53",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 6,
+  "V_model": 0.0025,
+  "V_optimal": 0.0363,
+  "V_chance": 0.0089,
+  "pct_of_optimal": 0.069,
+  "skill": -0.233,
+  "regret": 0.0338,
+  "human_regret": 0.0265,
+  "beat_player": false,
+  "margin": 0.0265,
+  "sd": 0.0117,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__048m53_Ecuador_Lastra/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__048m53_Ecuador_Lastra_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__048m53_Ecuador_Lastra_anon_map.png"
+  },
+  "options": {
+    "E": 0.0001,
+    "D": 0.0025,
+    "C": 0.0021,
+    "B": 0.0026,
+    "A": 0.0097,
+    "SHOOT": 0.0363
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is deep in his own half, near his own penalty area, with an opponent (A) right beside him applying pressure. This is a dangerous area to lose possession.\n\nLet me assess the options:\n\n- **A** is an opponent, not a passing option (it's red).\n- **B** is up ahead and to the right, but there are opponents (J, H) around that zone.\n- **C** is centrally located but surrounded by opponents (K right next to it, M and H nearby). Passing into that congestion is high-risk.\n- **D** is to the right and slightly forward, with opponent L nearby but D appears to have a bit of separation and is in a more open lane.\n- **E** is the most advanced teammate, further up the pitch on the right, and appears relatively free with space around him.\n\nGiven the ball is in a defensive area under immediate pressure, the priority is a secure ball that escapes the press without going into congestion. Playing centrally to C is too dangerous (K is right on him). \n\n**E** is furthest and would be an ambitious ball over/through, but there's some risk of it being read. **D** offers a cleaner, shorter progressive option in the wide channel — it moves the ball away from the pressure on the ball-carrier's side, into a more open lane, and keeps possession while advancing.\n\nGiven the need to relieve pressure and keep the ball securely while still making forward progress, D is the higher-percentage progressive option compared to the congested central pass to C or the longer ball to E.\n\nANSWER: D"
+}

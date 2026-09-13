@@ -1,0 +1,43 @@
+{
+  "uid": "SUI_NOR_GAME__012m45_Norway_Maanum",
+  "game": "SUI_NOR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "12:45",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0552,
+  "V_optimal": 0.0552,
+  "V_chance": 0.0311,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0262,
+  "beat_player": true,
+  "margin": 0.0262,
+  "sd": 0.0115,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/SUI_NOR_GAME__012m45_Norway_Maanum_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/SUI_NOR_GAME__012m45_Norway_Maanum_masked.png",
+    "player_map": "eval/prepped_women/SUI_NOR_GAME__012m45_Norway_Maanum_anon_map.png"
+  },
+  "options": {
+    "D": 0.0203,
+    "C": 0.0287,
+    "B": 0.029,
+    "A": 0.0224,
+    "SHOOT": 0.0552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (G) is in a dangerous position just inside the penalty area, to the left of the goal.\n\nLet's analyze the options:\n\n1.  **SHOOT:** Player G is in a prime scoring area. Although opponent E is sliding in to block, and opponent F is also nearby, G has a direct sight of the goal. The angle is good, and a quick shot before the block is fully effective could result in a goal or a rebound. This option directly aims to \"score soon.\" Given the tight space and the immediate pressure, a rapid shot is often the best choice to capitalize on the attacking position.\n\n2.  **PASS to A:** Teammate A is inside the box but is very tightly marked by opponent I. A pass to A would be difficult to execute without interception, and even if successful, A would be under immediate pressure, making a clean shot or further play challenging.\n\n3.  **PASS to B:** Teammate B is also inside the box, but opponent J is between G and B, and opponent K is also close to B. Similar to A, a pass to B is risky and B would likely be under immediate defensive pressure.\n\n4.  **PASS to C:** Teammate C is wide on the left, outside the penalty area. While C appears to be in space, receiving the ball there would take the attack away from the immediate goal threat. It would require C to cross or try to re-enter the box, significantly reducing the chance of \"scoring soon\" compared to G's current position.\n\n5.  **PASS to D:** Teammate D is very wide on the right, and quite far from the goal. A pass to D would involve switching the play across the field and is not an option for \"scoring soon\" from this immediate attacking situation.\n\n**Conclusion:**\nConsidering G's proximity to the goal and the tight marking of teammates A and B in more central positions, a pass to them carries a high risk of being intercepted or leading to a lost possession. Passing to C or D would move the ball away from the critical scoring area, effectively giving up the immediate scoring opportunity. Although opponent E is attempting a block, G is already in a shooting motion, and taking a shot offers the most direct and highest probability path to \"score soon\" at this moment. The urgency of the situation due to the closing defender also favors a quick shot.\n\nANSWER: SHOOT"
+}

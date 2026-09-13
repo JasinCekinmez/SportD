@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_CAN_GAME__057m24_Canada_Davies",
+  "game": "CRO_CAN_GAME",
+  "stratum": "high_vaep",
+  "minute": "57:24",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0133,
+  "V_optimal": 0.0341,
+  "V_chance": 0.0192,
+  "pct_of_optimal": 0.39,
+  "skill": -0.396,
+  "regret": 0.0208,
+  "human_regret": 0.0207,
+  "beat_player": false,
+  "margin": 0.011,
+  "sd": 0.0081,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_CAN_GAME__057m24_Canada_Davies/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__057m24_Canada_Davies_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__057m24_Canada_Davies_anon_map.png"
+  },
+  "options": {
+    "D": 0.0133,
+    "C": 0.01,
+    "B": 0.0155,
+    "A": 0.0231,
+    "SHOOT": 0.0341
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Defensive Shape\nThe opponent (red) has positioned their defenders in a compact block around the left side of the field, with:\n- L and J in the upper-left area\n- E, K, H, F, A scattered across the left-center zone\n- D positioned deeper and more central\n- The goalkeeper positioned at x≈0\n\n## Attacking Shape & Movement\nThe gold star (player with the ball) is currently positioned in the left attacking area at approximately (20, 54). The teammate positions are:\n- **A**: (~18, 35) - Central-left, relatively close to ball\n- **B**: (~20, 25) - Left-center, deeper/toward goal\n- **C**: (~25, 38) - Right of the ball, slightly deeper\n- **D**: (~28, 47) - Further right, less congested area\n\n## Space Assessment\n\n**The immediate area around the ball is heavily congested.** Multiple opponents (K, H, F, A) are tightly clustered in the left third, making any pass to A extremely risky—that area is a defensive stronghold with high turnover risk.\n\n**Shooting from here** is not viable—the player is too far from goal (x≈20m) with congestion blocking any sight line, and multiple opponents between ball and goal.\n\n**The key opportunity**: **D** is positioned at (~28, 47)—to the RIGHT (toward x=0, the goal being attacked) and has significantly more space around him. This creates a vertical passing lane that breaks the congestion. D can receive the ball in a less crowded area and has more time to decide his next action, either continuing the attack or finding a clearer shooting opportunity.\n\n**B** is deeper but still in a congested zone laterally and doesn't provide the same breakout advantage.\n\n**C** is positioned between the congestion and space but slightly right of D with marginally less clear sight lines.\n\n## Conclusion\n\nThe smart play is to break the oppressive defensive press by shifting the ball RIGHT toward the less crowded space where **D** operates. This relieves pressure, maintains possession in a dangerous area, and gives D the best platform to either advance or create a clearer scoring chance.\n\nANSWER: D"
+}

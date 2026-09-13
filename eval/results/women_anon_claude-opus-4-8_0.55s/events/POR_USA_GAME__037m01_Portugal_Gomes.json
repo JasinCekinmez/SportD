@@ -1,0 +1,52 @@
+{
+  "uid": "POR_USA_GAME__037m01_Portugal_Gomes",
+  "game": "POR_USA_GAME",
+  "stratum": "high_vaep",
+  "minute": "37:01",
+  "answer": "B",
+  "astar": "E",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0334,
+  "V_optimal": 0.0874,
+  "V_chance": 0.0558,
+  "pct_of_optimal": 0.382,
+  "skill": -0.711,
+  "regret": 0.054,
+  "human_regret": 0.059,
+  "beat_player": true,
+  "margin": 0.0053,
+  "sd": 0.0266,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_USA_GAME__037m01_Portugal_Gomes/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__037m01_Portugal_Gomes/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__037m01_Portugal_Gomes/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__037m01_Portugal_Gomes/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__037m01_Portugal_Gomes/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__037m01_Portugal_Gomes/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__037m01_Portugal_Gomes/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_USA_GAME__037m01_Portugal_Gomes/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__037m01_Portugal_Gomes_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__037m01_Portugal_Gomes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0182,
+    "B": 0.0334,
+    "C": 0.0581,
+    "E": 0.0874,
+    "SHOOT": 0.0821
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "This is a corner kick situation - the ball has just been delivered into a crowded penalty area.\n\nLet me read the scene:\n\n- The gold star (on-ball player) is in a very congested area around x=90, y=32, surrounded by red defenders (F, H, O, J, L, M, N all close).\n- The area is packed with bodies from both teams in front of goal.\n- Teammate B is out at the top of the box (x~86, y~46), relatively unmarked, in space.\n- Teammate C is centrally in the crowd (x~91, y~37), heavily marked by reds.\n- Teammate E is deep near the goal line (x~102, y~31), sandwiched by red P right next to him, with the goalkeeper close by - a tight angle and covered.\n- Teammate A is behind/beside the star at x~87, y~32, also with red F right on top.\n\nThe player on the ball is jammed in a scrum of defenders. A shot from here is nearly impossible - too many bodies, no clear sight of goal, surrounded by red shirts.\n\nPassing options:\n- E is in a poor position - marked by P and near the keeper, tight angle, low value.\n- A and C are both smothered by defenders.\n- B is the standout: at the top of the box with space around him. Laying it back to B allows a controlled second-phase attack - B can pick a delivery or shot into the box with defenders facing their own goal.\n\nGiven the star is being closed down in a crowd, the safest and most productive option is to recycle the ball out of the congestion to the free man at the top of the box, keeping possession and setting up a better delivery or shot.\n\nANSWER: B"
+}

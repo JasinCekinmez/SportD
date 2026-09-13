@@ -1,0 +1,43 @@
+{
+  "uid": "GHA_URU_GAME__095m18_Ghana_Sulemana",
+  "game": "GHA_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "95:18",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0254,
+  "V_optimal": 0.0562,
+  "V_chance": 0.0265,
+  "pct_of_optimal": 0.452,
+  "skill": -0.036,
+  "regret": 0.0308,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0308,
+  "sd": 0.0184,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/GHA_URU_GAME__095m18_Ghana_Sulemana_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/GHA_URU_GAME__095m18_Ghana_Sulemana_masked.png",
+    "player_map": "eval/prepped/GHA_URU_GAME__095m18_Ghana_Sulemana_anon_map.png"
+  },
+  "options": {
+    "A": 0.0076,
+    "B": 0.0237,
+    "C": 0.0194,
+    "D": 0.0254,
+    "SHOOT": 0.0562
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (G) is under immediate pressure from opponent H, who is directly in front of him, and F, who is also closing in. Attempting a shot from this position is highly likely to be blocked by these defenders.\n\nLet's evaluate the pass options:\n\n*   **PASS to A:** Player A is wide on the left wing, quite far from the goal. A pass to A would be a long, lateral one and would take the ball away from an immediate goal-scoring threat. It would require A to then dribble or cross, delaying a potential shot.\n*   **PASS to B:** Player B is centrally located in the box but has opponent H directly between him and the ball. Passing to B would be difficult and likely intercepted, or B would receive the ball under heavy pressure.\n*   **PASS to C:** Player C is on the edge of the box, but also has opponents H and F largely covering the passing lane to him. He is not free.\n*   **PASS to D:** Player D is making a run into space inside the penalty area, to the right of the current position of the ball. While there are defenders around, D is not directly marked at this instant. Opponents H and F are committed to pressuring G. A precise pass to D into this channel could put him through on goal with a clear shooting opportunity, or at least draw the goalkeeper and create a cut-back chance. This option offers the highest likelihood of creating a dangerous situation and a clear shot on goal soon, compared to shooting into a block or passing to a less threatening area or marked teammate.\n\nGiven the immediate pressure on G and the clear run by D into a dangerous area, passing to D is the optimal choice.\n\nANSWER: D"
+}

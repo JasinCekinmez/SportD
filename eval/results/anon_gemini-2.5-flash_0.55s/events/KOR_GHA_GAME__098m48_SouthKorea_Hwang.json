@@ -1,0 +1,42 @@
+{
+  "uid": "KOR_GHA_GAME__098m48_SouthKorea_Hwang",
+  "game": "KOR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "98:48",
+  "answer": "A",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0126,
+  "V_optimal": 0.0616,
+  "V_chance": 0.0217,
+  "pct_of_optimal": 0.205,
+  "skill": -0.23,
+  "regret": 0.049,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.016,
+  "sd": 0.0206,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/KOR_GHA_GAME__098m48_SouthKorea_Hwang_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__098m48_SouthKorea_Hwang_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__098m48_SouthKorea_Hwang_anon_map.png"
+  },
+  "options": {
+    "A": 0.0126,
+    "B": 0.0456,
+    "C": 0.0207,
+    "SHOOT": 0.0081
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a tight spot near the byline, with two opponents (E and F) closing him down, making a shot from this acute angle very difficult and likely to be blocked by E.\n\nLet's evaluate the options:\n\n*   **SHOOT:** The angle to the goal is extremely tight. Opponent E is directly in the shooting lane, ready to block. This is a very low-percentage shot and likely to result in a cheap turnover.\n*   **PASS to B:** Teammate B is also in a very tight position near the goal line, and crucially, is tightly marked by an opponent (not lettered, but visible in the final frame). A pass here is risky and even if completed, B would have little room to manoeuvre or shoot.\n*   **PASS to A:** Teammate A is positioned more centrally in the penalty area, in a much more dangerous attacking zone. While opponent D is between the ball-carrier and A, D's body position in the final frame suggests he is slightly drawn towards the ball-carrier (P) rather than completely focused on marking A. A quick, firm pass from P to A could bypass D, giving A a clearer sight of goal or the opportunity to control and set up a better shot or pass. A is in a much more favourable position to create a high-quality scoring chance.\n\nGiven the pressure on the ball-carrier and the advantageous position of A, passing to A offers the best chance to create a scoring opportunity without giving the ball away cheaply.\n\nANSWER: A"
+}

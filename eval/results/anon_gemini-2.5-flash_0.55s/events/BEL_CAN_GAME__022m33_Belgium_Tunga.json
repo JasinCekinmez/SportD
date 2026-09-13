@@ -1,0 +1,43 @@
+{
+  "uid": "BEL_CAN_GAME__022m33_Belgium_Tunga",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "22:33",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1393,
+  "V_optimal": 0.1393,
+  "V_chance": 0.0608,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0435,
+  "sd": 0.0533,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_CAN_GAME__022m33_Belgium_Tunga_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__022m33_Belgium_Tunga_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__022m33_Belgium_Tunga_anon_map.png"
+  },
+  "options": {
+    "A": 0.0113,
+    "B": 0.0324,
+    "C": 0.0958,
+    "D": 0.0254,
+    "SHOOT": 0.1393
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a good central position inside the penalty box, relatively close to the goal.\n\nLet's analyze the options:\n\n*   **PASS to A:** Teammate A is just outside the box, but he is tightly marked by opponent O-H. A pass to A would put him under immediate pressure, likely leading to a lost possession or a forced pass back.\n*   **PASS to B:** Teammate B is in front of the goal but is heavily marked by O-J, O-K, and O-R. A pass to B would be very risky and likely intercepted or quickly dispossessed.\n*   **PASS to C:** Teammate C is also in a central position, but O-I is directly between the ball and C, and O-R is also very close to C. This pass is extremely risky and unlikely to reach C.\n*   **PASS to D:** Teammate D is wide on the right wing, completely unmarked. This would be a safe pass, but D is very far from the goal and would need to dribble a long way or cross, significantly slowing down the attack and moving away from a central scoring position. This option does not align with the objective to \"score soon.\"\n\n*   **SHOOT:** The player on the ball is in a shooting position, inside the box, with a decent angle on goal. While O-L is closing down, and there are defenders in the general vicinity, no defender is directly in the path of a potential shot *at this exact instant*. All immediate passing options to teammates in dangerous areas are blocked or heavily marked. A quick and powerful shot could potentially beat the goalkeeper and the closing defenders. Given the congestion around his teammates in the box, and the distance to the goal, a shot represents the most direct and potentially highest-reward action to score soon, provided it's executed quickly.\n\nConsidering the tight marking on all central teammates and the distance of the wide option, a shot is the most decisive action to attempt to score from this position.\n\nANSWER: SHOOT"
+}

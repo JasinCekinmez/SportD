@@ -1,0 +1,52 @@
+{
+  "uid": "SUI_NOR_GAME__023m27_Norway_Haug",
+  "game": "SUI_NOR_GAME",
+  "stratum": "low_vaep",
+  "minute": "23:27",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.2165,
+  "V_optimal": 0.2165,
+  "V_chance": 0.0823,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1638,
+  "sd": 0.0881,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/SUI_NOR_GAME__023m27_Norway_Haug/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__023m27_Norway_Haug/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__023m27_Norway_Haug/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__023m27_Norway_Haug/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__023m27_Norway_Haug/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__023m27_Norway_Haug/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__023m27_Norway_Haug/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__023m27_Norway_Haug/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/SUI_NOR_GAME__023m27_Norway_Haug/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/SUI_NOR_GAME__023m27_Norway_Haug_masked.png",
+    "player_map": "eval/prepped_women/SUI_NOR_GAME__023m27_Norway_Haug_anon_map.png"
+  },
+  "options": {
+    "C": 0.0277,
+    "B": 0.0324,
+    "A": 0.0527,
+    "SHOOT": 0.2165
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball is right in front of goal, inside the six-yard box area, having received the ball in a chaotic scramble in front of the keeper.\n\nReading the situation:\n- The gold star is at roughly x=7, y=32 — essentially point-blank range, dead center in front of goal.\n- The goalkeeper is at the left (their goal, x=0).\n- Teammates A, B, C are all clustered tightly around the same congested area, marked by red defenders E, H, G, D, I.\n- Passing options: A is behind (toward the near post area, marked by E), B is slightly deeper (marked by G), C is even further back. All are surrounded by red shirts.\n\nAny pass in this zone risks running into a defender's leg because the box is packed. The final frames show the ball has broken loose to the shooter in front of an exposed goal with the keeper caught.\n\nFrom this position — central, a few yards out, with the goal in front — the highest-value action is to shoot immediately. A pass would only invite a block or offside/deflection given how tightly everyone is packed, and delaying lets the defenders (D, E, H, G) close down the ball. The keeper is committed and the angle is open enough to strike first-time.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "WAL_ENG_GAME__047m04_England_Bellingham",
+  "game": "WAL_ENG_GAME",
+  "stratum": "low_vaep",
+  "minute": "47:04",
+  "answer": "C",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 6,
+  "V_model": 0.1264,
+  "V_optimal": 0.1264,
+  "V_chance": 0.0894,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0005,
+  "sd": 0.0276,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_ENG_GAME__047m04_England_Bellingham/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m04_England_Bellingham/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m04_England_Bellingham/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m04_England_Bellingham/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m04_England_Bellingham/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m04_England_Bellingham/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m04_England_Bellingham/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m04_England_Bellingham/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_ENG_GAME__047m04_England_Bellingham_masked.png",
+    "player_map": "eval/prepped/WAL_ENG_GAME__047m04_England_Bellingham_anon_map.png"
+  },
+  "options": {
+    "E": 0.061,
+    "D": 0.1259,
+    "C": 0.1253,
+    "B": 0.0702,
+    "A": 0.0727,
+    "SHOOT": 0.0815
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation carefully.\n\n**Reading the scene:**\nThe on-ball player (gold star) is at roughly x=18, y=29, near the edge of the box, attacking right-to-left toward the goal (x=0). This is a dangerous central position with multiple teammates around.\n\n**Defensive shape:**\nRed defenders are packed around the star — A, G, F, K, M, J, I form a dense cluster. This is a crowded box scenario. The goalkeeper (visible in broadcast frames) is at the near post area.\n\n**Teammate options:**\n- **A** (x=17, y=39): tightly marked, up in the crowded area.\n- **B** (x=15, y=32): surrounded by red (G, K, F nearby), heavily congested.\n- **C** (x=17, y=18): free! Positioned to the left/lower side, in space with no red immediately near. This is a great cutback/pull-back option into the box.\n- **D** (x=25, y=27): behind the star, safe but backward — low value.\n- **E** (x=25, y=46): wide, marked area, further from goal.\n\n**The decision:**\nThe star is being closed down and surrounded. Shooting from a congested angle with defenders blocking is low-percentage. Player C sits in acres of space near the penalty spot/left channel — exactly where a cutback creates a high-quality shooting chance. This matches the classic byline-cutback situation visible in the final broadcast frames where the ball carrier is near the endline with teammates arriving.\n\nC is unmarked and in a prime central shooting position. A pass to C breaks the packed defense and sets up a clean strike on goal — far higher expected value than forcing a shot through bodies or recycling backward to D.\n\nANSWER: C"
+}

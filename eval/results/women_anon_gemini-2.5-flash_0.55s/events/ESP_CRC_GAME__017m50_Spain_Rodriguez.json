@@ -1,0 +1,43 @@
+{
+  "uid": "ESP_CRC_GAME__017m50_Spain_Rodríguez",
+  "game": "ESP_CRC_GAME",
+  "stratum": "high_vaep",
+  "minute": "17:50",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0254,
+  "V_optimal": 0.0917,
+  "V_chance": 0.0418,
+  "pct_of_optimal": 0.277,
+  "skill": -0.329,
+  "regret": 0.0663,
+  "human_regret": 0.0494,
+  "beat_player": false,
+  "margin": 0.053,
+  "sd": 0.0234,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_CRC_GAME__017m50_Spain_Rodriguez_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_CRC_GAME__017m50_Spain_Rodriguez_masked.png",
+    "player_map": "eval/prepped_women/ESP_CRC_GAME__017m50_Spain_Rodríguez_anon_map.png"
+  },
+  "options": {
+    "A": 0.0254,
+    "B": 0.0386,
+    "C": 0.0211,
+    "D": 0.0322,
+    "SHOOT": 0.0917
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very congested area just inside the penalty box. There are at least three red defenders (K, J, L) closely surrounding the player, forming a wall between the ball and the goal. A shot from this position is highly likely to be blocked, making it a low-percentage option.\n\nLet's analyze the passing options:\n\n*   **PASS to B:** Teammate B is very wide and deep on the right flank, outside the penalty box. A pass to B would take the ball away from a dangerous central area and significantly reduce the immediate goal threat. This is not the best option for scoring soon.\n*   **PASS to C:** Teammate C is inside the box but is tightly marked by opponent M. Passing to C would likely lead to immediate pressure and a high chance of losing possession or C being unable to get a shot off.\n*   **PASS to D:** Teammate D is very close to the player on the ball but is completely swarmed by multiple defenders (H, J, K). A pass to D would be extremely risky and almost certainly result in a turnover.\n*   **PASS to A:** Teammate A is high and wide on the left flank, just outside the penalty box. A appears to be in significant space, with no immediate opponent marking her closely. A pass to A would open up the play, shift the point of attack, and allow A time and space to control the ball. From this position, A could deliver a dangerous cross into the box, where other teammates might have found space, or potentially take a shot herself from a wider, less obstructed angle. This pass bypasses the immediate defensive wall and creates a new, less predictable attacking opportunity.\n\nConsidering the defensive congestion around the player on the ball and the lack of space for options B, C, and D, passing to A offers the best chance to maintain possession, create space, and generate a scoring opportunity without giving the ball away cheaply.\n\nANSWER: A"
+}

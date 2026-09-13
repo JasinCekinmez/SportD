@@ -1,0 +1,53 @@
+{
+  "uid": "JPN_CRC_GAME__018m46_Japan_Tanaka",
+  "game": "JPN_CRC_GAME",
+  "stratum": "medium_vaep",
+  "minute": "18:46",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0289,
+  "V_optimal": 0.0367,
+  "V_chance": 0.0168,
+  "pct_of_optimal": 0.787,
+  "skill": 0.607,
+  "regret": 0.0078,
+  "human_regret": 0.026,
+  "beat_player": true,
+  "margin": 0.0077,
+  "sd": 0.0127,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/JPN_CRC_GAME__018m46_Japan_Tanaka/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__018m46_Japan_Tanaka/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__018m46_Japan_Tanaka/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__018m46_Japan_Tanaka/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__018m46_Japan_Tanaka/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__018m46_Japan_Tanaka/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__018m46_Japan_Tanaka/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__018m46_Japan_Tanaka/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__018m46_Japan_Tanaka/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/JPN_CRC_GAME__018m46_Japan_Tanaka_masked.png",
+    "player_map": "eval/prepped_women/JPN_CRC_GAME__018m46_Japan_Tanaka_anon_map.png"
+  },
+  "options": {
+    "A": 0.0007,
+    "B": 0.0112,
+    "C": 0.0067,
+    "D": 0.0289,
+    "SHOOT": 0.0367
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Looking at this moment, I need to assess the defensive shape, identify genuinely free players, and compare shooting versus passing options.\n\n## Reading the Position\n\nThe on-ball player (H, marked with the gold star) is at approximately x=90, y=35, roughly 15 meters from goal with a decent central-ish position. The team is attacking left-to-right toward x=105.\n\n## Defensive Structure\n\nLet me trace the red players:\n- **E** at (65, 17) - advanced forward, blocking central passing lanes\n- **I** at (85, 15) - defending the right side\n- **L** at (105, 30) - likely the goalkeeper or defensive cover\n- **J** at (90, 35) and **K** nearby at (92, 32) - **both extremely close to H**, creating immediate pressure\n\nThe defensive line is compact and well-positioned, with two opponents within touching distance of the ball carrier.\n\n## Evaluating Passing Options\n\n- **A** at (60, 10): Far away and backward. E is already blocking lanes in that direction. Too risky.\n- **B** at (80, 25): Reasonably positioned but still deep relative to the ball carrier. Not in a clear shooting position.\n- **C** at (85, 15): Occupied/pressed by opponent I. No real space to receive safely.\n- **D** at (85, 35): Highest up the field on the near side of the pitch. Has the most advanced position and the best chance to shoot or create immediately.\n\n## The Shot Question\n\nFrom 15 meters out in central areas against a compact defense with heavy pressure close to the ball, a shot here is low-percentage. H is tightly marked and needs space to shoot effectively—space that doesn't currently exist.\n\n## Conclusion\n\n**D** is the only teammate in an advanced, relatively clear position who can receive the ball and create an immediate threat. By playing H to D, the team maintains attacking momentum and shifts the play to the higher attacking player who can make the next decision from a less pressured position.\n\nANSWER: D"
+}

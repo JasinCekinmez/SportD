@@ -1,0 +1,53 @@
+{
+  "uid": "IRL_NGA_GAME__096m11_Nigeria_Ajibade",
+  "game": "IRL_NGA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "96:11",
+  "answer": "B",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0525,
+  "V_optimal": 0.0525,
+  "V_chance": 0.0368,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0058,
+  "beat_player": true,
+  "margin": 0.0048,
+  "sd": 0.0142,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/IRL_NGA_GAME__096m11_Nigeria_Ajibade/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__096m11_Nigeria_Ajibade/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__096m11_Nigeria_Ajibade/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__096m11_Nigeria_Ajibade/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__096m11_Nigeria_Ajibade/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__096m11_Nigeria_Ajibade/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__096m11_Nigeria_Ajibade/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__096m11_Nigeria_Ajibade/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/IRL_NGA_GAME__096m11_Nigeria_Ajibade/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/IRL_NGA_GAME__096m11_Nigeria_Ajibade_masked.png",
+    "player_map": "eval/prepped_women/IRL_NGA_GAME__096m11_Nigeria_Ajibade_anon_map.png"
+  },
+  "options": {
+    "D": 0.0191,
+    "C": 0.0181,
+    "B": 0.0525,
+    "A": 0.0477,
+    "SHOOT": 0.0467
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Defensive Shape\nThe opponents (red) have clustered heavily around the ball in the left half-space, with most defenders (E, G, A, F, I, HJ) compressed in a tight knot near x=15, y=28-40. The goalkeeper is at the far left. However, the attacking team's positioning is problematic: most of the on-ball team (blue) is also caught in this congested area.\n\n## Open Teammates\n\n**Candidate A (B):** Far upfield at x=16, y=50. This is deep in the attacking half, but the run-up frames show B sprinting into space on the wing/flank. B appears to be making a penetrative run into clear space and is **not offside** relative to the last opponent. The path from the ball-carrier to B is relatively clear vertically.\n\n**Candidate D (C):** Moderate forward position around x=20, y=38. Relatively open but less spectacularly so than B, and further from goal.\n\n**Other options (A, D):** Appear to be part of the congestion or less well-positioned.\n\n## Space & Defensive Vulnerability\n- B has exploited a clear gap and is running into dangerous attacking space\n- The red defense is ball-focused and deep; a pass to B in stride would put him in a 1v1 or clearer situation closer to goal\n- B is the furthest advanced and has the most space ahead of him to create or finish\n- A shot from the current position (x≈16, y≈35) is far from goal, crowded by defenders, and unlikely to beat the goalkeeper\n\n## Why This Works\n- B is free and moving forward into space—the highest probability of progressing the attack\n- The congestion in the middle makes short passes risky and low-value\n- Releasing B early maximizes the chance of a high-quality chance before the defense can recover\n\nANSWER: B"
+}

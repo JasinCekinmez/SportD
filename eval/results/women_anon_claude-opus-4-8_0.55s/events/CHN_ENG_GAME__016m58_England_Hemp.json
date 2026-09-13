@@ -1,0 +1,53 @@
+{
+  "uid": "CHN_ENG_GAME__016m58_England_Hemp",
+  "game": "CHN_ENG_GAME",
+  "stratum": "high_vaep",
+  "minute": "16:58",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0085,
+  "V_optimal": 0.1608,
+  "V_chance": 0.0479,
+  "pct_of_optimal": 0.053,
+  "skill": -0.349,
+  "regret": 0.1523,
+  "human_regret": 0.1338,
+  "beat_player": false,
+  "margin": 0.1338,
+  "sd": 0.0524,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_ENG_GAME__016m58_England_Hemp/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__016m58_England_Hemp/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__016m58_England_Hemp/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__016m58_England_Hemp/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__016m58_England_Hemp/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__016m58_England_Hemp/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__016m58_England_Hemp/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__016m58_England_Hemp/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__016m58_England_Hemp/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_ENG_GAME__016m58_England_Hemp_masked.png",
+    "player_map": "eval/prepped_women/CHN_ENG_GAME__016m58_England_Hemp_anon_map.png"
+  },
+  "options": {
+    "E": 0.0085,
+    "D": 0.0218,
+    "C": 0.0216,
+    "B": 0.0269,
+    "SHOOT": 0.1608
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is deep inside the box, roughly on the goal line level near x=12, y=36. Let me read the situation.\n\nThe star is heavily surrounded by red defenders (H, L, K, G) - it's congested right around the ball. The goalkeeper (F) is to the left near the goal. Shooting from this tight angle with multiple defenders in front is a poor option - the ball is essentially on/near the byline with bodies blocking.\n\nLooking at teammates:\n- B is at (16, 25) - just outside the box, lower area, near defender J.\n- D is at (17, 36) - very close, right next to the star, but marked by L and surrounded.\n- C is at (13, 53) - wide, marked by M and G nearby, high position.\n- E is at (27, 38) - further out, in space at the top of the box, with only O nearby.\n\nE stands out. E is positioned at the top of the penalty area with relatively open space around him (only red O near, and O is below/behind). A cutback/pull-back to E gives a teammate a clean look at goal from the penalty spot area with the defense collapsed toward the near post and byline. This is the classic high-value cutback: defenders are ball-watching and drawn to the near-post scramble, leaving the top of the box open.\n\nA shot from the star's position is nearly impossible given the crowd and tight angle. Passes to D, B, or C are into congestion or wide/covered. E is the free man in a dangerous central shooting position.\n\nANSWER: E"
+}

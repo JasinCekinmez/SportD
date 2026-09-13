@@ -1,0 +1,41 @@
+{
+  "uid": "ENG_FRA_GAME__006m26_France_Mbappé",
+  "game": "ENG_FRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "6:26",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.0358,
+  "V_optimal": 0.0358,
+  "V_chance": 0.0197,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0185,
+  "beat_player": true,
+  "margin": 0.0185,
+  "sd": 0.0106,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/ENG_FRA_GAME__006m26_France_Mbappe_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/ENG_FRA_GAME__006m26_France_Mbappe_masked.png",
+    "player_map": "eval/prepped/ENG_FRA_GAME__006m26_France_Mbappé_anon_map.png"
+  },
+  "options": {
+    "B": 0.0062,
+    "A": 0.0172,
+    "SHOOT": 0.0358
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a good position, just inside the penalty area, slightly to the left of the D. He has received the ball and is facing the goal.\n\nLet's analyze the options:\n\n1.  **SHOOT:**\n    *   **Pros:** The player is inside the box, which is a prime shooting location. He has a reasonable angle to goal. He can get a shot off quickly before the very close defenders (G and H) fully close him down.\n    *   **Cons:** Opponent G is very close, and Opponent H is also converging. The shot path might be partially blocked. The goalkeeper is in position.\n\n2.  **PASS to A:**\n    *   **Pros:** Teammate A is more central and also inside the penalty area.\n    *   **Cons:** Teammate A is heavily marked by Opponent D (who is directly between the player on the ball and A) and Opponent F. A pass to A would be very difficult to complete without being intercepted or immediately dispossessing A.\n\n3.  **PASS to B:**\n    *   **Pros:** Teammate B has a bit more space.\n    *   **Cons:** B is further away from goal and to the right, meaning a pass to B would move the ball away from the most dangerous central area and result in a wider angle for a potential shot. It's unlikely to create an immediate, high-probability scoring chance. It's more of a safe, recycling pass.\n\n**Conclusion:**\nThe player on the ball is in the most advanced and dangerous position. While defenders are closing in, he has a window to take a shot. The passing options are either too risky (to A) or move the ball away from the goal-scoring area (to B). Given the immediate threat and his proximity to goal, taking the shot is the best option to try and score or force a save/rebound.\n\nANSWER: SHOOT"
+}

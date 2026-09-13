@@ -1,0 +1,53 @@
+{
+  "uid": "QAT_ECU_GAME__028m07_Ecuador_Mina",
+  "game": "QAT_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "28:07",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.036,
+  "V_optimal": 0.0539,
+  "V_chance": 0.0291,
+  "pct_of_optimal": 0.668,
+  "skill": 0.278,
+  "regret": 0.0179,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0179,
+  "sd": 0.0163,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__028m07_Ecuador_Mina/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__028m07_Ecuador_Mina_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__028m07_Ecuador_Mina_anon_map.png"
+  },
+  "options": {
+    "D": 0.0116,
+    "C": 0.036,
+    "B": 0.0242,
+    "A": 0.0199,
+    "SHOOT": 0.0539
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information step by step.\n\n1. **Understanding the Situation**: The player on the ball is part of the team attacking from right to left. The final frame and the player map provide a snapshot of the situation at the decision point.\n\n2. **Analyzing the Player Map**: The map shows the positions of all players relative to each other at the moment the decision is made. The gold star represents the player on the ball, blue circles are teammates, and red circles are opponents. The player on the ball is positioned near the left edge of the penalty area, with several teammates and opponents nearby.\n\n3. **Identifying Teammates and Opponents**: The teammates available for a pass are labeled A, B, C, and D. We need to assess their positions relative to the opponents and the goal.\n\n4. **Assessing the Options**:\n   - **PASS to A**: A is positioned closer to the goal and appears to be in a relatively good position to receive a pass and potentially shoot or create a scoring opportunity.\n   - **PASS to B**: B is closer to the player on the ball and might be a safer option, but we need to check if B is under pressure or has a clear path to the goal.\n   - **PASS to C**: C is further away and seems to be making a run, potentially creating space or an opportunity.\n   - **PASS to D**: D is also relatively close to the goal and might have a scoring chance if they receive the ball.\n   - **SHOOT**: The player on the ball could choose to shoot directly at the goal.\n\n5. **Evaluating the Defence**: The opponents are positioned in a way that suggests they are trying to protect their goal. The density of red circles near the goal indicates a strong defensive presence.\n\n6. **Making the Decision**: \n   - Looking at the sequence of images (RUN-UP), we see the player on the ball receiving the ball and having several options to distribute it.\n   - The FINAL FRAME and PLAYER MAP show that the player on the ball (H) is closely surrounded by opponents but has teammates making runs into potentially dangerous areas.\n   - **C** is making a run into a relatively open area and is closer to the goal than the player on the ball, making them a potentially dangerous target for a pass.\n\n7. **Choosing the Best Option**: Given the information and the need to favor the ambitious ball that breaks the game open, passing to **C** appears to be the most promising option. C is making a run into a potentially dangerous area, and this pass could create a significant scoring opportunity.\n\nANSWER: C"
+}

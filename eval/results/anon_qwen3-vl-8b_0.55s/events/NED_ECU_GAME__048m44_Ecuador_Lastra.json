@@ -1,0 +1,53 @@
+{
+  "uid": "NED_ECU_GAME__048m44_Ecuador_Lastra",
+  "game": "NED_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "48:44",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0076,
+  "V_optimal": 0.5208,
+  "V_chance": 0.1165,
+  "pct_of_optimal": 0.015,
+  "skill": -0.269,
+  "regret": 0.5132,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.4988,
+  "sd": 0.2383,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/NED_ECU_GAME__048m44_Ecuador_Lastra/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__048m44_Ecuador_Lastra/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__048m44_Ecuador_Lastra/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__048m44_Ecuador_Lastra/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__048m44_Ecuador_Lastra/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__048m44_Ecuador_Lastra/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__048m44_Ecuador_Lastra/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__048m44_Ecuador_Lastra/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/NED_ECU_GAME__048m44_Ecuador_Lastra/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/NED_ECU_GAME__048m44_Ecuador_Lastra_masked.png",
+    "player_map": "eval/prepped/NED_ECU_GAME__048m44_Ecuador_Lastra_anon_map.png"
+  },
+  "options": {
+    "D": 0.0076,
+    "C": 0.0162,
+    "B": 0.0159,
+    "A": 0.0219,
+    "SHOOT": 0.5208
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball, marked by the gold star, is in a tight defensive pocket near the penalty area. The defensive shape is compact and well-organized. Players I, J, and H are positioned to cover the central and left-side passing lanes. Player D is the only teammate in a relatively open position, situated just outside the penalty box on the left flank. Player C is also nearby but is being shadowed by opponent G. Players A and B are further back and less immediately accessible.\n\nA shot from this position is highly unlikely to succeed. The goalkeeper is in a good position, and the defenders are tightly packed, leaving no space for a clean shot. The angle is also poor, with multiple defenders between the player and the goal.\n\nThe best option is to pass to D. D is the only teammate who is not immediately covered by an opponent and is positioned to receive the ball and potentially create a scoring opportunity. Passing to D allows the team to exploit the width of the field and break the defensive line. D can then either shoot or make a cross, creating a more realistic chance than a shot from this position.\n\nPassing to A, B, or C is less effective. A and B are too far back and would require a long, risky pass. C is being closely marked by G, making it a dangerous pass. The only viable option is to pass to D.\n\nANSWER: D"
+}

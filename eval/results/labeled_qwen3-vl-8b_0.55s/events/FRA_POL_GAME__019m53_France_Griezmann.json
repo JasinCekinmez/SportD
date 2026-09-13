@@ -1,0 +1,52 @@
+{
+  "uid": "FRA_POL_GAME__019m53_France_Griezmann",
+  "game": "FRA_POL_GAME",
+  "stratum": "medium_vaep",
+  "minute": "19:53",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0994,
+  "V_optimal": 0.0994,
+  "V_chance": 0.0561,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0325,
+  "beat_player": true,
+  "margin": 0.0325,
+  "sd": 0.0286,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/FRA_POL_GAME__019m53_France_Griezmann/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__019m53_France_Griezmann/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__019m53_France_Griezmann/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__019m53_France_Griezmann/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__019m53_France_Griezmann/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__019m53_France_Griezmann/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__019m53_France_Griezmann/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__019m53_France_Griezmann/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/FRA_POL_GAME__019m53_France_Griezmann/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/FRA_POL_GAME/medium_vaep/labeled_image/019m53_France_Griezmann.png",
+    "player_map": "annotation_videos/FRA_POL_GAME/medium_vaep/labeled_image/019m53_France_Griezmann.png"
+  },
+  "options": {
+    "A": 0.0126,
+    "B": 0.0669,
+    "C": 0.0453,
+    "SHOOT": 0.0994
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (C) is in a dangerous, crowded area just outside the penalty box, surrounded by multiple Polish defenders (B, D, E, F, G). The Polish goalkeeper (K) is positioned centrally, ready to react. The space is tight, and the defenders are in a compact, organized shape, making it difficult to find a clear passing lane to any of the teammates.\n\nLet’s evaluate the options:\n\n1.  **Pass to A**: Player A is positioned very far from the action, near the halfway line. Passing to A would be a long, high-risk ball that would likely be intercepted or cleared by the Polish defense. It offers no immediate threat and would waste valuable time.\n\n2.  **Pass to B**: Player B is the closest teammate to the ball, but he is tightly marked by a Polish defender (D) and is not in a position to receive the ball cleanly. A pass to B would likely result in a turnover.\n\n3.  **Pass to C**: Player C is the player on the ball, so this is not a viable option.\n\n4.  **Pass to D**: Player D is already in a defensive position and is not a viable target.\n\n5.  **Pass to E**: Player E is a defender, not a forward, and is not in a position to create a scoring opportunity.\n\n6.  **Pass to F**: Player F is positioned centrally and is not in a position to receive the ball cleanly.\n\n7.  **Pass to G**: Player G is positioned centrally and is not in a position to receive the ball cleanly.\n\n8.  **SHOOT**: The player on the ball (C) is in a position where a shot is possible, but the goalkeeper (K) is positioned to cover the goal. The shot would likely be blocked or saved. The defenders are also close enough to challenge for the ball if a shot is attempted.\n\nGiven the tight defensive shape and the lack of clear passing options, the best option is to **SHOOT**. A shot from this position is the most direct way to create a scoring opportunity. While the goalkeeper is positioned to cover the goal, the defenders are not in a position to block a shot from this angle. A well-placed shot has a chance to beat the goalkeeper and score.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__019m00_Switzerland_Freuler",
+  "game": "SUI_CMR_GAME",
+  "stratum": "low_vaep",
+  "minute": "19:00",
+  "answer": "D",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.03,
+  "V_optimal": 0.03,
+  "V_chance": 0.0102,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0229,
+  "sd": 0.0117,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__019m00_Switzerland_Freuler/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__019m00_Switzerland_Freuler_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__019m00_Switzerland_Freuler_anon_map.png"
+  },
+  "options": {
+    "A": 0.0031,
+    "B": 0.0071,
+    "C": 0.0055,
+    "D": 0.03,
+    "SHOOT": 0.0052
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to assess the situation on this counter-attack.\n\n**Reading the shape:**\n- The gold star (on-ball player) is around x=63, y=40, at midfield, carrying the ball forward on a counter.\n- Teammate D is the most advanced blue player, at x=83, y=37, ahead and to the right, in open space beyond the red defenders.\n- Teammate B is at x=74, y=53, ahead but marked closely by red J (x=80, y=53) and near red H (x=71, y=47).\n- Teammate A is at x=59, y=51, slightly behind/level and to the left.\n- Teammate C is far advanced at x=80, y=66, wide right and near the touchline, but with no immediate red pressure - however it's a long diagonal.\n- Red defenders E (x=52, y=44), F (x=66, y=30), H, I (x=83, y=43), G, J are scattered.\n\n**Analysis:**\nThis is a clear transition/counter moment. The on-ball player has space in front. Teammate D is advanced and appears to be in behind, but red I (x=83, y=43) is right next to D — that pass could be contested and risks offside/interception.\n\nTeammate B is closely marked by J. Passing there is risky.\n\nTeammate A is a safe, simple ball to retain but it's lateral/slightly backward and kills the counter momentum.\n\nTeammate C is far and wide — a low-percentage long diagonal.\n\nGiven the counter-attack momentum, D is the forward option but I is tight to him. However, D is genuinely ahead of the defensive line and driving into space. The star has time to carry and slip D in. Still, with I adjacent, that's contestable.\n\nThe most secure ball that keeps the attack alive without a cheap giveaway: the carry is possible, but among passing options, A retains possession safely while B and D are contested. Given the counter, D offers the best upside as he's the furthest forward and running into open space; I is close but D has a step. The payoff (breaking the line) justifies it.\n\nANSWER: D"
+}

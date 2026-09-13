@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_MAR_GAME__004m48_Belgium_Tunga",
+  "game": "BEL_MAR_GAME",
+  "stratum": "low_vaep",
+  "minute": "4:48",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0113,
+  "V_optimal": 0.1393,
+  "V_chance": 0.0414,
+  "pct_of_optimal": 0.081,
+  "skill": -0.307,
+  "regret": 0.128,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1281,
+  "sd": 0.064,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_MAR_GAME__004m48_Belgium_Tunga/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__004m48_Belgium_Tunga/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__004m48_Belgium_Tunga/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__004m48_Belgium_Tunga/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__004m48_Belgium_Tunga/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__004m48_Belgium_Tunga/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__004m48_Belgium_Tunga/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__004m48_Belgium_Tunga/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__004m48_Belgium_Tunga/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__004m48_Belgium_Tunga_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__004m48_Belgium_Tunga_anon_map.png"
+  },
+  "options": {
+    "A": 0.0082,
+    "B": 0.0068,
+    "C": 0.0113,
+    "SHOOT": 0.1393
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is in the box, very close to goal (x≈98, y≈42), but tightly surrounded by two red defenders (J right next to him and another red just behind) plus the keeper positioned. A shot from this angle, under pressure from two markers, is a low-percentage effort likely to be blocked.\n\nLooking at the run-up frames, the ball has just been squared across the face of goal. Teammate C is arriving around the edge of the box (x≈83, y≈31), but red G is right on him. Teammate B is wide and high (x≈83, y≈55), well marked by F and offside-ish/deep, no immediate threat. Teammate A is far back (x≈73, y≈23), a safe recycle but kills the attack.\n\nThe key detail from the sequence: the final frames show the ball being cut back low across the six-yard area with a defender sliding. The star is essentially at the moment of a cutback/pull-back. C is the runner attacking that cutback zone centrally. Although G is near, C is arriving with momentum into a central shooting position in front of goal — far better than the star trying to force a shot from a tight angle wedged between two defenders.\n\nA shot here is smothered. A pass to A wastes the golden position. B is too wide and covered. The cutback to C gives a teammate a cleaner central strike.\n\nANSWER: C"
+}

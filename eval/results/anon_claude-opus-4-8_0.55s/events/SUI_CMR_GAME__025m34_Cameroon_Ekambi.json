@@ -1,0 +1,53 @@
+{
+  "uid": "SUI_CMR_GAME__025m34_Cameroon_Ekambi",
+  "game": "SUI_CMR_GAME",
+  "stratum": "high_vaep",
+  "minute": "25:34",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0083,
+  "V_optimal": 0.0578,
+  "V_chance": 0.033,
+  "pct_of_optimal": 0.144,
+  "skill": -0.999,
+  "regret": 0.0495,
+  "human_regret": 0.0379,
+  "beat_player": false,
+  "margin": 0.0031,
+  "sd": 0.0189,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__025m34_Cameroon_Ekambi/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__025m34_Cameroon_Ekambi/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__025m34_Cameroon_Ekambi/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__025m34_Cameroon_Ekambi/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__025m34_Cameroon_Ekambi/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__025m34_Cameroon_Ekambi/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__025m34_Cameroon_Ekambi/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__025m34_Cameroon_Ekambi/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__025m34_Cameroon_Ekambi/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__025m34_Cameroon_Ekambi_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__025m34_Cameroon_Ekambi_anon_map.png"
+  },
+  "options": {
+    "D": 0.0083,
+    "C": 0.0273,
+    "B": 0.017,
+    "A": 0.0548,
+    "SHOOT": 0.0578
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation carefully.\n\n**Reading the situation:**\nThe gold star player is on the ball deep inside the penalty box, very close to goal (around x=15, y=21 on the map). This is Cameroon attacking (green shirts) against Switzerland (red).\n\n**The defensive shape:**\n- The player on the ball is heavily surrounded — defenders I, K, G, H are all clustered right around him near the edge of the six-yard area.\n- The goalkeeper (E) is off to the far side near the near post.\n- Multiple red defenders are between the ball and the goal.\n\n**Evaluating teammates:**\n- **A** (x=15, y=37): In the box but has defender F and H right beside/around him, and he's at a tight angle.\n- **B** (x=17, y=49): Far post area, wider out, marked loosely but at a poor angle and further from goal.\n- **C** (x=22, y=28): Just outside/at the edge of the box, somewhat central, but defender K is near.\n- **D** (x=24, y=15): Trailing runner outside the box, has space — defender L is nearby but D looks the most open, in a central pull-back position.\n\n**The shot option:**\nFrom the star's position, the angle is extremely tight (near the byline/near post), and defenders I, K, G are directly blocking the path to goal. A shot here would almost certainly be blocked.\n\n**Best decision:**\nLooking at the final frames, the classic high-value play here is the cutback/pull-back. Player D is arriving centrally with space in a dangerous position for a first-time shot, and defenders are all committed toward the ball and near post. The cutback to D creates a much better shooting angle than the star currently has, and D is the least covered.\n\nC is more marked and at a worse spot; A is crowded; B is too wide. D offers the clean pull-back into space.\n\nANSWER: D"
+}

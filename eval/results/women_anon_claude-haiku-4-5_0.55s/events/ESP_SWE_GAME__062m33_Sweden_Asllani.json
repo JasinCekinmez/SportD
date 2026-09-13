@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_SWE_GAME__062m33_Sweden_Asllani",
+  "game": "ESP_SWE_GAME",
+  "stratum": "low_vaep",
+  "minute": "62:33",
+  "answer": "H",
+  "astar": "B",
+  "human": "B",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0074,
+  "V_optimal": 0.0567,
+  "V_chance": 0.0151,
+  "pct_of_optimal": 0.131,
+  "skill": -0.185,
+  "regret": 0.0493,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0337,
+  "sd": 0.0166,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__062m33_Sweden_Asllani/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__062m33_Sweden_Asllani/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__062m33_Sweden_Asllani/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__062m33_Sweden_Asllani/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__062m33_Sweden_Asllani/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__062m33_Sweden_Asllani/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__062m33_Sweden_Asllani/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__062m33_Sweden_Asllani/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__062m33_Sweden_Asllani/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__062m33_Sweden_Asllani_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__062m33_Sweden_Asllani_anon_map.png"
+  },
+  "options": {
+    "D": 0.0107,
+    "C": 0.0226,
+    "B": 0.023,
+    "A": 0.0074,
+    "SHOOT": 0.0117
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation systematically.\n\n**Reading the Map and Situation:**\n\nThe on-ball player (gold star) is positioned near the left side of the field, roughly at x=18, y=60 (in the opponent's defensive third). The team is attacking right-to-left toward the goal at x=0.\n\n**Defensive Shape:**\n- Red opponents are clustered heavily on the left side near their goal\n- Players E, G, H, J, K, L, M are all positioned in or near the penalty area\n- The defense is compact and deep, forming a wall\n\n**Available Teammates (Blue circles):**\n- **A**: Far right side, roughly x=5, y=43 - relatively isolated, further from goal\n- **B**: Left side, x=18, y=50 - very close to the on-ball player\n- **C**: Left side, x=22, y=41 - close, but in congested defensive area\n- **D**: Left side, x=18, y=35 - deeper, but still in crowded zone\n- **H**: Deep left, x=18, y=31 - furthest forward into the box area\n\n**Analyzing Each Option:**\n\n1. **PASS to A**: Moves the ball right (away from goal), breaks the attack's momentum. Poor choice - going backward.\n\n2. **PASS to B**: Very close, but both B and the on-ball player are in a tight space with multiple defenders nearby (E, G, H nearby). High interception risk.\n\n3. **PASS to C**: In the congested left side but slightly deeper into the box area. Still very crowded.\n\n4. **PASS to D**: Moving slightly deeper into more congested defending areas. Risky.\n\n5. **SHOOT**: From x=18, y=60, this is a poor shooting angle - far from goal (roughly 18m away), wide of the frame, with heavy defensive traffic blocking any clear line.\n\n**Key Observation:**\nThe most dangerous aspect here is that H appears to be making a forward run into space deeper in the penalty area (visible from the run-up frames showing movement). Looking at the positioning, **H is the most advanced blue player making a dangerous forward movement** into the box area.\n\n**Decision:**\nGiven the congestion around the ball and the risk of a poor-angle shot, and considering H's advanced position creating depth in the attack, a pass to H maintains possession while creating a more dangerous attacking position closer to goal with a better shooting angle.\n\nANSWER: H"
+}

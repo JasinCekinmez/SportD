@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_CAN_GAME__028m39_Canada_Laryea",
+  "game": "BEL_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "28:39",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 6,
+  "V_model": 0.0144,
+  "V_optimal": 0.0546,
+  "V_chance": 0.0296,
+  "pct_of_optimal": 0.264,
+  "skill": -0.611,
+  "regret": 0.0402,
+  "human_regret": 0.0326,
+  "beat_player": false,
+  "margin": 0.0236,
+  "sd": 0.0118,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__028m39_Canada_Laryea/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__028m39_Canada_Laryea/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__028m39_Canada_Laryea/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__028m39_Canada_Laryea/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__028m39_Canada_Laryea/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__028m39_Canada_Laryea/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__028m39_Canada_Laryea/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__028m39_Canada_Laryea_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__028m39_Canada_Laryea_anon_map.png"
+  },
+  "options": {
+    "E": 0.0144,
+    "D": 0.0289,
+    "C": 0.027,
+    "B": 0.022,
+    "A": 0.031,
+    "SHOOT": 0.0546
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a crowded, high-pressure area just outside the penalty box, with multiple defenders (red circles) tightly marking his teammates and closing in. The defensive shape is compact and well-organized, with players like F, G, H, I, J, K, L, M, N, and O forming a wall that blocks direct passing lanes and shooting angles. The only viable options are to pass to a teammate who is in space or to shoot.\n\nLooking at the map, the most promising passing options are:\n\n-   **A, B, C, D, E**: These players are clustered near the goal line, but they are all either tightly marked by defenders or positioned in areas where the pass would be intercepted. For example, player C is in the center of the box, but is being watched by defenders H and I. Player D is on the left side, but is under pressure from defender K. Player E is near the goal line, but is in a position where a pass would be easily blocked.\n\n-   **SHOOT**: The player on the ball is not in a position to shoot with any significant chance of scoring. The goalkeeper is positioned to cover the goal, and the defenders are in a good shape to block any shot. A shot from here would likely be saved or blocked.\n\nThe best option is to pass to one of his teammates. However, the most viable option is to pass to **E**. Player E is positioned near the goal line, and is the only teammate who is not immediately marked by a defender. A pass to E would give the team a chance to score, as E is in a position to either shoot or pass to a teammate who is in space.\n\nANSWER: E"
+}

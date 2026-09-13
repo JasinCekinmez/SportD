@@ -1,0 +1,47 @@
+{
+  "uid": "CRO_BEL_GAME__074m57_Croatia_Petković",
+  "game": "CRO_BEL_GAME",
+  "stratum": "high_vaep",
+  "minute": "74:57",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0124,
+  "V_optimal": 0.0963,
+  "V_chance": 0.0456,
+  "pct_of_optimal": 0.129,
+  "skill": -0.655,
+  "regret": 0.0839,
+  "human_regret": 0.0682,
+  "beat_player": false,
+  "margin": 0.0682,
+  "sd": 0.0324,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__074m57_Croatia_Petkovic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__074m57_Croatia_Petkovic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__074m57_Croatia_Petkovic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__074m57_Croatia_Petkovic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__074m57_Croatia_Petkovic/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__074m57_Croatia_Petkovic_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__074m57_Croatia_Petković_anon_map.png"
+  },
+  "options": {
+    "A": 0.0124,
+    "B": 0.0281,
+    "SHOOT": 0.0963
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this decision carefully.\n\n**The situation:** The gold star player is on the ball near the right edge of the penalty area, around x=100, y=45. He's very close to the byline/goal but surrounded by red opponents (H right beside him, D and G close, F and I nearby). The keeper is positioned near the goal.\n\n**The angle:** From x=100, y=45, the shooting angle is extremely tight - he's almost on the byline with defenders and the keeper covering the near post. A shot from here would be very low percentage, likely blocked by the cluster of red defenders (H, D, G) immediately around him.\n\n**Teammate options:**\n- **A** is at x=85, y=53 - up and behind, near the top of the box on the far side. He's fairly open (no red immediately on him), but passing backward/across loses the advanced position.\n- **B** is at x=92, y=32 - central, in the heart of the penalty area around the penalty spot area. However, B is surrounded by reds (E just below, F nearby, C to the left). \n\nLooking at the run-up frames, this is a cutback situation. The player has driven to the byline and the classic high-value play is the cutback pass into the danger zone. B is central in the box but tightly marked. A is at the top of the box, arriving late and unmarked - a cutback to A gives a cleaner shooting opportunity from a central position with time.\n\nGiven B is crowded by three defenders and a pass there risks a giveaway/block, while A is free at the top of the box in a dangerous central-ish position, the cutback to A is the higher-percentage retention AND creates a shot.\n\nA shot from the star's own position is blocked by the wall of defenders - too risky.\n\n**Decision:** The cutback to A is secure (he's unmarked) and creates a good chance.\n\nANSWER: A"
+}

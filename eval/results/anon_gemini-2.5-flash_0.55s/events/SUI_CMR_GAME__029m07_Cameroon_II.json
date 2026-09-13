@@ -1,0 +1,42 @@
+{
+  "uid": "SUI_CMR_GAME__029m07_Cameroon_II",
+  "game": "SUI_CMR_GAME",
+  "stratum": "low_vaep",
+  "minute": "29:07",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0768,
+  "V_optimal": 0.0768,
+  "V_chance": 0.0313,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0586,
+  "sd": 0.0298,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/SUI_CMR_GAME__029m07_Cameroon_II_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/SUI_CMR_GAME__029m07_Cameroon_II_masked.png",
+    "player_map": "eval/prepped/SUI_CMR_GAME__029m07_Cameroon_II_anon_map.png"
+  },
+  "options": {
+    "C": 0.0178,
+    "B": 0.0183,
+    "A": 0.0122,
+    "SHOOT": 0.0768
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a good central position, approximately 10-12 meters from the goal, which is a prime shooting distance. However, he is under immediate and heavy pressure from two opponents, G and H, who are closing him down rapidly. Opponent I is also nearby.\n\nLet's evaluate the passing options:\n*   **PASS to A:** Teammate A is inside the box but is very tightly marked by opponent F. A pass to A would be difficult and likely result in a turnover or A being immediately tackled.\n*   **PASS to B:** Teammate B is wide on the left wing and in a lot of space, but he is very far from the goal. A long, diagonal pass from a pressured position carries risk, and even if successful, it would take the ball away from the central scoring zone, giving the defense time to regroup. This would not help the team \"score soon.\"\n*   **PASS to C:** Teammate C is deep in midfield, even further back than B. A backward pass to C would completely relieve pressure but would also reset the attack and move the team away from a goal-scoring opportunity. This is not an option for scoring soon.\n\nGiven the immediate pressure, the player has very little time. He is facing the goal, and despite the closing defenders, there is still a window to get a shot off. No other teammate is in a better position to score immediately, and passing options would either be too risky, too far from goal, or lead to a marked player. The best chance to score from this situation, before the defense completely closes down, is to shoot. The shot needs to be powerful and accurate.\n\nANSWER: SHOOT"
+}

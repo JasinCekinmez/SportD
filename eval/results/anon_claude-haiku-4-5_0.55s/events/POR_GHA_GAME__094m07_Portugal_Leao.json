@@ -1,0 +1,52 @@
+{
+  "uid": "POR_GHA_GAME__094m07_Portugal_Leão",
+  "game": "POR_GHA_GAME",
+  "stratum": "high_vaep",
+  "minute": "94:07",
+  "answer": "A",
+  "astar": "B",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0625,
+  "V_optimal": 0.2452,
+  "V_chance": 0.1287,
+  "pct_of_optimal": 0.255,
+  "skill": -0.568,
+  "regret": 0.1827,
+  "human_regret": 0.0978,
+  "beat_player": false,
+  "margin": 0.0978,
+  "sd": 0.0683,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__094m07_Portugal_Leao_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__094m07_Portugal_Leão_anon_map.png"
+  },
+  "options": {
+    "A": 0.0625,
+    "B": 0.2452,
+    "C": 0.1474,
+    "SHOOT": 0.0597
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Run-Up:**\nThe sequence shows the blue team building an attack from the left side. The player on the ball (gold star, marked as H on the map) is progressing toward the opponent's goal. Red defenders are tracking the movement but appear somewhat disorganized in their shape.\n\n**Analyzing the Final Frame & Player Map:**\n\n**Current Position:** Player H (on ball) is at approximately x=90, y=42, in the right half of the pitch, outside the penalty area.\n\n**Opponent Shape:** \n- Red defenders E, F, D, I are clustered in the right portion of the field\n- E is deep (y=24)\n- F and D are more centrally positioned around y=40\n- I is on the far right flank\n\n**Blue Team Options:**\n- **A** (x=85, y=49): Positioned high and to the left, in a deeper/wider area. Not in an immediate scoring position.\n- **B** (x=80, y=30): Positioned centrally and deeper than H. Would require a backward pass.\n- **C** (x=95, y=41): Very close to H, tightly marked by opponents (F and I nearby). Limited separation.\n- **J** (x=100, y=36): Far right, appears isolated\n\n**Space Analysis:**\n- H has some space to operate in the right half\n- The penalty area shows gaps between defenders E and F\n- C is too tightly covered to be a safe outlet\n- A is open but receiving a pass would be lateral/backward momentum\n\n**Shot Assessment:**\nFrom x=90, y=42 (roughly 15-18 yards out, slightly right of center), a shot would require a significant angle. The goalkeeper is positioned in the goal. This is not an ideal shooting position - the angle is tight and the distance is manageable for the keeper.\n\n**Best Option:**\nNeither passing option A nor B offers an immediate high-probability chance. However, **A** is the most forward-positioned teammate in space, offering the chance to shift play and create a crossing or cutting opportunity into the box. While not immediate, it maintains attacking momentum.\n\nThe shot from here is low-percentage given the angle and distance. The pass to C is too risky (marked). B is a regression.\n\n**ANSWER: A**"
+}

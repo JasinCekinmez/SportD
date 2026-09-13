@@ -1,0 +1,52 @@
+{
+  "uid": "POR_GHA_GAME__094m07_Portugal_Leão",
+  "game": "POR_GHA_GAME",
+  "stratum": "high_vaep",
+  "minute": "94:07",
+  "answer": "B",
+  "astar": "B",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.2452,
+  "V_optimal": 0.2452,
+  "V_chance": 0.1287,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0978,
+  "beat_player": true,
+  "margin": 0.0978,
+  "sd": 0.0683,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__094m07_Portugal_Leao/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_GHA_GAME__094m07_Portugal_Leao_masked.png",
+    "player_map": "eval/prepped/POR_GHA_GAME__094m07_Portugal_Leão_anon_map.png"
+  },
+  "options": {
+    "A": 0.0625,
+    "B": 0.2452,
+    "C": 0.1474,
+    "SHOOT": 0.0597
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this decision carefully.\n\n**The situation:** The gold star player is on the ball in the box, around x=91, y=45, close to goal but at a tight angle on the right side. The goalkeeper (J) is at the near post area. There are red defenders (F, H, I) tightly surrounding the ball carrier.\n\n**Reading the defence:**\n- F, H, and I are all clustered right around the star player - he's heavily marked and would struggle to get a clean shot off at a tight angle.\n- A shot from here (x=91, tight angle, defenders draped over him) is low-percentage - the angle is poor and bodies are in the way.\n\n**Teammate options:**\n- **A** is far back at x=81, y=49 - a backward/square pass, safe but not dangerous.\n- **B** is at x=93, y=29 - central, in front of goal, and critically appears LESS marked. He's arriving in a dangerous central position facing the goal with better shooting angle.\n- **C** is at x=92, y=39 - very close to the star but surrounded by the same cluster of red defenders (H, I). Passing there feeds into traffic.\n\n**The best choice:** B is positioned centrally in the box at a much better angle to goal, and the defensive cluster is drawn toward the ball carrier on the right side. A pass to B (a cutback/square ball across the top of the six-yard area) would give a teammate a shot from a prime central location with the keeper committed to the near side.\n\nA shot from the star's current tight angle with three defenders on him is far worse than laying it to B in a central, cleaner position. C is congested. A is negative.\n\nThe cutback to B is the classic high-value play here.\n\nANSWER: B"
+}

@@ -1,0 +1,52 @@
+{
+  "uid": "ENG_FRA_GAME__013m13_England_Kane",
+  "game": "ENG_FRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "13:13",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0237,
+  "V_optimal": 0.0578,
+  "V_chance": 0.0328,
+  "pct_of_optimal": 0.41,
+  "skill": -0.364,
+  "regret": 0.0341,
+  "human_regret": 0.0277,
+  "beat_player": false,
+  "margin": 0.0341,
+  "sd": 0.0156,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__013m13_England_Kane/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "annotation_videos/ENG_FRA_GAME/medium_vaep/labeled_image/013m13_England_Kane.png",
+    "player_map": "annotation_videos/ENG_FRA_GAME/medium_vaep/labeled_image/013m13_England_Kane.png"
+  },
+  "options": {
+    "A": 0.0237,
+    "B": 0.0169,
+    "SHOOT": 0.0578
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this fast break for France attacking toward the goal on the right.\n\n**Reading the run-up:** This is a France counterattack. The player on the ball (gold dot, H) has driven into the penalty area on the right side, with a defender (G) close by. The goalkeeper (I) is positioned near the goal.\n\n**Reading the labeled frame:**\n- H (gold dot) is on the ball just inside the penalty box on the right, being challenged by G (defender in dark).\n- The goalkeeper I is out and positioned to cover the near angle.\n- Teammate A is a France player in a central position, trailing but in space around the top of the box / center.\n- Teammate B is further back and to the left, offering a deeper option.\n\n**Assessing the options:**\n- **SHOOT:** H is at a tight angle on the right side of the box with a defender (G) draped on him and the keeper (I) covering the near post. The angle is poor and the defender is likely to block or force a weak effort. This is not a high-percentage shot.\n- **PASS to A:** A is arriving centrally in a much better shooting position, with space in front of him. The defense has collapsed toward the ball on the right. A cutback/lay-off to A gives a clean central shooting opportunity against a keeper who's committed to the near side. This is the classic high-value cutback.\n- **PASS to B:** B is too deep and to the left, slowing the attack and losing the momentum of the break.\n\nThe cutback to A is the textbook counterattack finish here — the keeper is committed near, defenders are ball-watching, and A arrives with a clear central look.\n\nANSWER: A"
+}

@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_SWE_GAME__061m09_Sweden_Angeldal",
+  "game": "ESP_SWE_GAME",
+  "stratum": "low_vaep",
+  "minute": "61:09",
+  "answer": "D",
+  "astar": "D",
+  "human": "D",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0851,
+  "V_optimal": 0.0851,
+  "V_chance": 0.0369,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0217,
+  "sd": 0.0237,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__061m09_Sweden_Angeldal/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__061m09_Sweden_Angeldal_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__061m09_Sweden_Angeldal_anon_map.png"
+  },
+  "options": {
+    "D": 0.0633,
+    "C": 0.0187,
+    "B": 0.0255,
+    "A": 0.0271,
+    "SHOOT": 0.0497
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Defence\n\nLooking at the player map, the on-ball team (Blue) is attacking left toward x=0. The ball carrier (H, marked with gold star) is positioned around x=16, y=41 in the left side of the pitch, relatively close to the opponent's goal.\n\nThe opposing defence (Red) is clustered around the ball carrier:\n- **E, F, G, I, J, K, M** are tightly packed in the immediate area around H\n- **N, L** are slightly deeper/wider\n- The goalkeeper is positioned at the far left\n\n## Teammate Positioning\n\n- **D**: x≈16, y≈47 - positioned deep and relatively isolated from the action\n- **A, B, C**: Not clearly visible on the map in attacking positions; appear to be in deeper/wider positions away from the immediate play\n\n## Space Analysis\n\nThe opposition has **dense coverage** around the ball carrier with 7 defenders in close proximity. This creates:\n- **Minimal passing lanes** to the immediate support players (A, B, C, D)\n- **High risk of interception** on any pass through the congested middle\n- **Offside danger** - need to check if any forward pass would put teammates in an offside position\n\n## Shot Assessment\n\nFrom x≈16, y≈41, this is:\n- Approximately **16 meters from goal** (the goal line is at x=0)\n- **Wide angle** from the left flank\n- **Heavily defended** - multiple opponents between the shooter and goal\n- **Low probability finish** - not a high-quality shooting opportunity\n\n## Recommendation\n\nGiven the congestion, lack of clear passing lanes, and the poor shooting angle with heavy defensive pressure, the best option is to look for **D**, who appears to be the most advanced teammate in space. However, if no safe pass is available through the traffic, the player should consider a **touch to create space** or maintain possession rather than forcing a low-percentage shot from a difficult angle with dense defensive coverage.\n\nThe shot from this position is low-percentage and heavily marked. The pass options are limited but D is the most advanced option.\n\n**ANSWER: D**"
+}

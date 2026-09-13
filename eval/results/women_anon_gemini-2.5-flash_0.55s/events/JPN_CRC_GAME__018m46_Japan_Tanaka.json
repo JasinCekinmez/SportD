@@ -1,0 +1,43 @@
+{
+  "uid": "JPN_CRC_GAME__018m46_Japan_Tanaka",
+  "game": "JPN_CRC_GAME",
+  "stratum": "medium_vaep",
+  "minute": "18:46",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.0367,
+  "V_optimal": 0.0367,
+  "V_chance": 0.0168,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.026,
+  "beat_player": true,
+  "margin": 0.0077,
+  "sd": 0.0127,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/JPN_CRC_GAME__018m46_Japan_Tanaka_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/JPN_CRC_GAME__018m46_Japan_Tanaka_masked.png",
+    "player_map": "eval/prepped_women/JPN_CRC_GAME__018m46_Japan_Tanaka_anon_map.png"
+  },
+  "options": {
+    "A": 0.0007,
+    "B": 0.0112,
+    "C": 0.0067,
+    "D": 0.0289,
+    "SHOOT": 0.0367
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (H, gold star) is in a dangerous position, deep inside the penalty area on the right side, but is under immediate and intense pressure from opponent K, who is closing down rapidly. Opponent G is also converging on the area.\n\nLet's evaluate the options:\n\n*   **PASS to A:** Player A is far back and wide, marked by opponent F. A pass here would move the ball away from the goal and significantly reduce the immediate attacking threat.\n*   **PASS to C:** Player C is wide right and slightly behind H, marked by opponent I. This pass would also move the ball backward and wide, diminishing the scoring opportunity.\n*   **PASS to D:** Player D is very far wide left, near the halfway line. This would be a very long, low-percentage pass that would take too long to develop into a scoring chance.\n*   **PASS to B:** Player B is in a more central position, just outside the penalty box. However, B is also in a congested area. Opponent K is closing down H and is also positioned to potentially intercept a pass to B or put immediate pressure on B. Opponent G is also closing in from the left, making the space around B very tight. A pass to B would be short, but it would have to navigate through or around K and G, making it a risky proposition that could easily be intercepted or result in B being immediately dispossessed.\n*   **SHOOT:** Player H is inside the penalty box, a prime scoring area. While the angle is acute, H is very close to the goal. Opponent K is closing, but a quick shot taken before K can fully commit to a block could be effective. Given the immediate pressure and the difficulty of making a safe, productive pass to B without risking a turnover, taking a direct shot at goal offers the best chance to score or create a dangerous situation (e.g., a rebound or a corner kick). The opportunity to shoot from this proximity to the goal is valuable and should be seized.\n\nConsidering the rapid defensive pressure and the risk associated with passing to a similarly marked teammate, a quick shot is the most decisive and potentially rewarding action.\n\nANSWER: SHOOT"
+}

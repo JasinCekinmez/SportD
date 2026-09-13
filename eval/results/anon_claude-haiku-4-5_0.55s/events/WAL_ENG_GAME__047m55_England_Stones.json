@@ -1,0 +1,53 @@
+{
+  "uid": "WAL_ENG_GAME__047m55_England_Stones",
+  "game": "WAL_ENG_GAME",
+  "stratum": "high_vaep",
+  "minute": "47:55",
+  "answer": "E",
+  "astar": "E",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 7,
+  "V_model": 0.0994,
+  "V_optimal": 0.0994,
+  "V_chance": 0.0597,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0755,
+  "beat_player": true,
+  "margin": 0.0011,
+  "sd": 0.0298,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_ENG_GAME__047m55_England_Stones/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m55_England_Stones/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m55_England_Stones/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m55_England_Stones/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m55_England_Stones/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m55_England_Stones/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/WAL_ENG_GAME__047m55_England_Stones/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_ENG_GAME__047m55_England_Stones_masked.png",
+    "player_map": "eval/prepped/WAL_ENG_GAME__047m55_England_Stones_anon_map.png"
+  },
+  "options": {
+    "F": 0.0495,
+    "E": 0.0994,
+    "D": 0.0983,
+    "C": 0.0765,
+    "B": 0.0396,
+    "A": 0.0307,
+    "SHOOT": 0.024
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Situation\n\n**The moment:** Ball carrier (gold star) is on the left wing, approximately 15m from goal, with possession at around x=15, y=46. The team is attacking left (toward x=0).\n\n**Defensive shape:** The opposition has a compact, high-pressure block defending the left side near their goal. Multiple red defenders (O) are clustered around the left flank and penalty area—this is a **congested, defensive wall**.\n\n## Evaluating Available Options\n\n**Shooting:** \n- Distance is ~15m from goal at a wide angle\n- At least 4-5 defenders are tightly packed between the ball and goal\n- Shooting from this position with heavy congestion offers minimal chance of a clean strike finding the net\n- Very high risk of blocked shot or poor contact\n\n**Passing options:**\n\nLooking at the map:\n- **A** - High up on the left side, appears to be in a deeper/wider position, not in immediate scoring danger\n- **B** - Positioned in the congested area; likely marked or in the defending cluster\n- **C, D** - Central/slightly deeper, but most of the red defenders are occupying this zone\n- **E** - Far out wide right, in significant space away from the immediate congestion, in a more advanced area\n- **F** - Central midfield, deeper, not an immediate threat\n\n## The Key Insight\n\nThe defense is **over-committed to the left side**. Player **E** on the right wing is completely free of pressure—there is visible space on that flank. This is a classic opportunity to use a **horizontal or slightly diagonal pass** to shift play and create a crossing/attacking opportunity from a less-marked area.\n\nPassing to **E** accomplishes:\n1. Moves the ball away from congestion\n2. Creates space and time\n3. E can drive forward or cross from the right with time and space\n4. Maintains possession safety while generating real attacking threat\n\nThis is far superior to either shooting into a packed defense or playing into the congestion on the left.\n\nANSWER: E"
+}

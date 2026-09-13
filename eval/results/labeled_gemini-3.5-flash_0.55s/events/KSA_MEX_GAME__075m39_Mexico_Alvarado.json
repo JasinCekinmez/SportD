@@ -1,0 +1,42 @@
+{
+  "uid": "KSA_MEX_GAME__075m39_Mexico_Alvarado",
+  "game": "KSA_MEX_GAME",
+  "stratum": "low_vaep",
+  "minute": "75:39",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0429,
+  "V_optimal": 0.0885,
+  "V_chance": 0.0622,
+  "pct_of_optimal": 0.485,
+  "skill": -0.737,
+  "regret": 0.0456,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0294,
+  "sd": 0.0181,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/KSA_MEX_GAME__075m39_Mexico_Alvarado_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "annotation_videos/KSA_MEX_GAME/low_vaep/labeled_image/075m39_Mexico_Alvarado.png",
+    "player_map": "annotation_videos/KSA_MEX_GAME/low_vaep/labeled_image/075m39_Mexico_Alvarado.png"
+  },
+  "options": {
+    "C": 0.0591,
+    "B": 0.0429,
+    "A": 0.0585,
+    "SHOOT": 0.0885
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To find the best option for the player on the ball (marked with the gold dot):\n\n1. **Assess the defensive shape:** The Saudi Arabian defensive line is disorganized as they scramble back. There is a huge central gap between the defenders **E/H** and **F**.\n2. **Evaluate the teammates:** \n   * **A** is on the left side but has a defender close to him and doesn't have as direct a path to the goal.\n   * **B** is making a perfectly timed diagonal run right through the heart of the defense into the open central space. \n   * **SHOOT** is not a viable option from this wide angle and distance.\n\nA perfectly weighted slide-rule pass into the path of **B** splits the defense and puts him one-on-one with the goalkeeper.\n\nANSWER: B"
+}

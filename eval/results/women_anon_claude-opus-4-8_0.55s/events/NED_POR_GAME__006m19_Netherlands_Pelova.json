@@ -1,0 +1,52 @@
+{
+  "uid": "NED_POR_GAME__006m19_Netherlands_Pelova",
+  "game": "NED_POR_GAME",
+  "stratum": "high_vaep",
+  "minute": "6:19",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0472,
+  "V_optimal": 0.082,
+  "V_chance": 0.0435,
+  "pct_of_optimal": 0.576,
+  "skill": 0.097,
+  "regret": 0.0348,
+  "human_regret": 0.0434,
+  "beat_player": true,
+  "margin": 0.0348,
+  "sd": 0.0236,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/NED_POR_GAME__006m19_Netherlands_Pelova/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__006m19_Netherlands_Pelova/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__006m19_Netherlands_Pelova/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__006m19_Netherlands_Pelova/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__006m19_Netherlands_Pelova/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__006m19_Netherlands_Pelova/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__006m19_Netherlands_Pelova/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__006m19_Netherlands_Pelova/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__006m19_Netherlands_Pelova/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/NED_POR_GAME__006m19_Netherlands_Pelova_masked.png",
+    "player_map": "eval/prepped_women/NED_POR_GAME__006m19_Netherlands_Pelova_anon_map.png"
+  },
+  "options": {
+    "A": 0.0086,
+    "B": 0.0472,
+    "C": 0.036,
+    "SHOOT": 0.082
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment carefully.\n\n**Reading the situation:**\nThe gold star (on-ball player) is at roughly x=88, y=25, just at the edge of the penalty area on the left side of the box. They're attacking left to right toward the goal at x=105.\n\n**The defensive shape:**\n- The player is heavily surrounded. Red defenders F, H, J, I, G are all clustered tightly around the ball and in the central lane toward goal.\n- K (red) is deep near the goal line, and the goalkeeper is home.\n- The direct path to goal is crowded with multiple opponents (H, J, I between the ball and goal).\n\n**The teammates:**\n- **A** is up high at x=87, y=44, marked closely by red E. Covered.\n- **B** is right beside the star at x=90, y=22, slightly ahead and toward the byline. There's a red (H) nearby but B is closer to the goal line on the right flank.\n- **C** is at x=90, y=33, but surrounded by reds (I, J, G) - heavily covered in the congested central zone.\n\n**Shooting?**\nFrom x=88, the shooting angle is tight (I'm on the left edge of the box), and there are 3-4 defenders directly blocking the lane to goal. A shot would almost certainly be blocked. Poor option.\n\n**Best choice:**\n- C is swarmed by defenders - risky, likely turnover.\n- A is marked by E and going backward/square, not progressive.\n- B is the closest, in space toward the byline/goal-line area, and represents a chance to get to a dangerous cutback position or continue the attack. B has more space than the congested center.\n\nGiven the congestion centrally and the tight shooting angle, laying it off to B (who is nearer the byline with a bit more room) keeps possession safe and opens a cutback opportunity, rather than forcing a blocked shot or a pass into three defenders.\n\nANSWER: B"
+}

@@ -1,0 +1,42 @@
+{
+  "uid": "FRA_POL_GAME__089m53_France_Mbappé",
+  "game": "FRA_POL_GAME",
+  "stratum": "low_vaep",
+  "minute": "89:53",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.009,
+  "V_optimal": 0.0406,
+  "V_chance": 0.0181,
+  "pct_of_optimal": 0.222,
+  "skill": -0.403,
+  "regret": 0.0316,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.01,
+  "sd": 0.0115,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/FRA_POL_GAME__089m53_France_Mbappe_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/FRA_POL_GAME__089m53_France_Mbappe_masked.png",
+    "player_map": "eval/prepped/FRA_POL_GAME__089m53_France_Mbappé_anon_map.png"
+  },
+  "options": {
+    "A": 0.0306,
+    "B": 0.0142,
+    "C": 0.0185,
+    "SHOOT": 0.009
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central position just outside the penalty area, approximately 18-20 meters from the goal.\n\nLet's evaluate the options:\n\n1.  **PASS to A:** Teammate A is slightly ahead and to the right of the player on the ball. However, A is very tightly marked by two opponents (F and E) who are closing down the space. A pass here would be very risky, likely resulting in an interception or A being dispossessed immediately. This would almost certainly give the ball away cheaply.\n\n2.  **PASS to B:** Teammate B is wide on the right wing, advanced, and in a dangerous area. However, Oppo H is tracking B. A pass to B would be a long, diagonal ball that would need to cut through a couple of defenders. Even if successful, B would still need to beat Oppo H, cross the ball, or take a difficult shot from a tight angle. While B is in an attacking position, the pass is challenging and doesn't offer an immediate, high-percentage scoring chance compared to a direct shot.\n\n3.  **PASS to C:** Teammate C is significantly behind and to the left of the player on the ball, also marked by Oppo G. A pass to C would be a backward pass, relieving pressure but not advancing the attack towards scoring soon. This moves the play away from goal.\n\n4.  **SHOOT:** The player on the ball is in a prime shooting position, centrally located just outside the box. He has taken a touch that gives him a momentary window to shoot. While Oppo A is closing down, the player on the ball can likely get a shot off quickly. A shot from this distance and central location offers the most direct and immediate path to scoring. The defense is compact, but a powerful and accurate shot has a good chance of finding the target or forcing a save, rebound, or deflection. Given the difficulty or lack of immediate scoring threat from the pass options, a direct shot from this position is the best choice to \"score soon without giving the ball away cheaply.\"\n\nConsidering the options, a shot is the most direct and impactful choice at this moment.\n\nANSWER: SHOOT"
+}

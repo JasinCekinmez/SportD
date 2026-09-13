@@ -1,0 +1,42 @@
+{
+  "uid": "IRL_NGA_GAME__040m37_RepublicofIreland_Fahey",
+  "game": "IRL_NGA_GAME",
+  "stratum": "low_vaep",
+  "minute": "40:37",
+  "answer": null,
+  "astar": "A",
+  "human": "A",
+  "valid": false,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0117,
+  "V_optimal": 0.0763,
+  "V_chance": 0.0243,
+  "pct_of_optimal": 0.153,
+  "skill": -0.242,
+  "regret": 0.0646,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0443,
+  "sd": 0.022,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey_masked.png",
+    "player_map": "eval/prepped_women/IRL_NGA_GAME__040m37_RepublicofIreland_Fahey_anon_map.png"
+  },
+  "options": {
+    "A": 0.0301,
+    "B": 0.032,
+    "C": 0.0234,
+    "SHOOT": 0.0117
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a wide position on the right flank, just outside the penalty area. Opponent D is closing in, putting pressure on the player.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The player is too far from the goal and at a very wide angle for a shot to be a high-percentage scoring chance. There are also several defenders between the player and the goal. A shot from this position is highly likely to be blocked, go wide, or be easily saved by the goalkeeper, resulting in a cheap turnover.\n\n2.  **PASS to B:** Teammate B is positioned inside the penalty area, in a potentially dangerous zone. However, B is being very tightly marked by opponent E, with opponents F and H providing additional defensive cover nearby. A pass to B would be high-risk, as it is very likely to be intercepted or lead to B being dispossessed immediately. This would constitute giving the ball away cheaply.\n\n3.  **PASS to C:** Teammate C is also inside the penalty area, slightly more central than B. Similar to B, C is tightly marked by opponent H, with F also providing close cover. A pass to C carries the same high risk of interception or immediate loss of possession as a pass to B, and would likely be a cheap turnover.\n\n4.  **PASS to A:** Teammate A is positioned deeper on the right flank, closer to the touchline. While A is not in an immediate goal-scoring position, they are relatively open compared to B and C. Opponent D is closing on the gold star, but A has some space to receive the ball. A pass to A would be a short, diagonal pass that allows the team to retain possession and recycle the attack. While this option does not directly lead to a goal \"soon,\" it *prevents giving the ball away cheaply* in a congested area. By maintaining possession, the team can regroup, potentially switch the point of attack, or build up a more effective scoring opportunity. Forcing a play into the tightly marked box or attempting a low-percentage shot would be more detrimental to the goal of \"scoring soon without giving the ball away cheaply.\"\n\nConsidering the defensive density in the penalty area and the risk of turning over possession, the most prudent decision is to retain possession and look for a better opportunity. Passing to A allows the team to do this.\n\nThe final answer is $\\boxed{A}$"
+}

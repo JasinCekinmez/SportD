@@ -1,0 +1,43 @@
+{
+  "uid": "MAR_COL_GAME__037m44_Morocco_Tagnaout",
+  "game": "MAR_COL_GAME",
+  "stratum": "low_vaep",
+  "minute": "37:44",
+  "answer": "SHOOT",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0124,
+  "V_optimal": 0.0713,
+  "V_chance": 0.0261,
+  "pct_of_optimal": 0.174,
+  "skill": -0.304,
+  "regret": 0.0589,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0171,
+  "sd": 0.0238,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/MAR_COL_GAME__037m44_Morocco_Tagnaout_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__037m44_Morocco_Tagnaout_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__037m44_Morocco_Tagnaout_anon_map.png"
+  },
+  "options": {
+    "A": 0.0086,
+    "B": 0.0137,
+    "C": 0.0542,
+    "D": 0.0418,
+    "SHOOT": 0.0124
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central-right position just outside the penalty area, approximately 20-22 yards from goal. They have just received the ball and taken a touch, setting it up for a potential shot with their left foot.\n\nLet's analyze the options:\n\n1.  **SHOOT:**\n    *   **Pros:** The player is in a shooting zone. A direct attempt on goal is the most immediate way to \"score soon.\" While there are defenders in front (F and G), a quick, powerful shot could beat the block, find a gap, or create a rebound/corner kick opportunity. The player's body position appears to be set for a shot.\n    *   **Cons:** Defenders F and G are converging quickly, making a clean shot difficult and increasing the likelihood of it being blocked. The goal isn't perfectly central from this position.\n\n2.  **PASS to Teammates (A, B, C, D):**\n    *   **Teammate A:** Is very high and wide on the right wing, far from goal. A pass to A would move the ball away from the scoring zone and reset the attack, not helping the team \"score soon.\"\n    *   **Teammate B:** Is inside the box but is tightly marked by at least two opponents (D and H). A pass here is very risky and has a high probability of being intercepted, which would be \"giving the ball away cheaply.\"\n    *   **Teammate C:** Is also inside the box, closer to the penalty spot, but is tightly marked by opponents J and K. Similar to B, a pass to C is high-risk and likely to be intercepted.\n    *   **Teammate D:** Is inside the box towards the right byline, but is also tightly marked by opponents E and H. A pass here is equally risky and likely to be intercepted.\n\n**Conclusion:**\nAll potential passes to teammates (B, C, D) in threatening positions are severely hampered by tight marking, making them high-risk options that are likely to result in cheap turnovers. A pass to A would be safe but moves the attack away from the goal, failing to meet the \"score soon\" criterion.\n\nWhile a shot from the gold star's position faces immediate pressure, it is the only option that directly pursues a goal-scoring opportunity *soon*. A blocked shot, while not ideal, is less likely to be considered \"giving the ball away cheaply\" than an intercepted pass to a heavily marked teammate, as it could still lead to a rebound or a corner. Given the lack of open passing lanes to advanced teammates, attempting a shot is the most direct and defensible choice to try and score.\n\nThe final answer is $\\boxed{\\text{SHOOT}}$.\nANSWER: SHOOT"
+}

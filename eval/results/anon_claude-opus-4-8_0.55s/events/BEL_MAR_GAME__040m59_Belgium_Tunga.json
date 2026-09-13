@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_MAR_GAME__040m59_Belgium_Tunga",
+  "game": "BEL_MAR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "40:59",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.011,
+  "V_optimal": 0.036,
+  "V_chance": 0.0146,
+  "pct_of_optimal": 0.306,
+  "skill": -0.17,
+  "regret": 0.025,
+  "human_regret": 0.025,
+  "beat_player": false,
+  "margin": 0.025,
+  "sd": 0.0113,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__040m59_Belgium_Tunga/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__040m59_Belgium_Tunga_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__040m59_Belgium_Tunga_anon_map.png"
+  },
+  "options": {
+    "A": 0.0069,
+    "B": 0.0046,
+    "C": 0.011,
+    "SHOOT": 0.036
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation carefully.\n\n**Reading the situation:**\n\nThe gold star (player on the ball) is at roughly x=82, y=46, deep in attacking territory, close to the opponent's penalty area. He's driving forward on a counter-attack (the run-up frames show a fast break developing).\n\n**The defensive shape:**\n- Red defenders are swarming: G (84,54), H (85,47) right next to the ball carrier, I (88,38), J (103,38 - near their goal line), and the trailing D, E, F.\n- The ball carrier is heavily pressured - H is right on top of him, I is nearby, and defenders are converging.\n\n**My teammates:**\n- **A** (76,53) - behind and to the left, surrounded by red defenders (E, D right there). Passing back into pressure.\n- **B** (77,59) - wide left and behind, also near the congestion. A backward/lateral pass that loses momentum.\n- **C** (82,42) - just slightly behind and to the right of the ball carrier, in open space in the center. This teammate is in a good central pocket with room to run at goal.\n\n**The decision:**\n\nA shot from x=82 is too far and too heavily angled with H right on top of me and I/J protecting the goal - low percentage, likely blocked.\n\nA and B are backward passes into a crowd - they kill the counter and risk turnover.\n\n**C is the key option.** C sits in space at (82,42), central, just behind the last line of defenders. The ball carrier is being funneled and pressured; slipping the ball to C - who has a cleaner angle and space to attack the penalty area - keeps the counter alive and gets a teammate running at goal centrally with the defense scrambling. C beats the alternatives because it's the only forward option that exploits the free central space rather than passing backward or forcing a covered shot.\n\nANSWER: C"
+}

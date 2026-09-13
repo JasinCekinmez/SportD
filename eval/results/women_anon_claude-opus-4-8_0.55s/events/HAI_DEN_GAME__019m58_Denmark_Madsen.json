@@ -1,0 +1,51 @@
+{
+  "uid": "HAI_DEN_GAME__019m58_Denmark_Madsen",
+  "game": "HAI_DEN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "19:58",
+  "answer": "B",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0101,
+  "V_optimal": 0.0558,
+  "V_chance": 0.029,
+  "pct_of_optimal": 0.181,
+  "skill": -0.705,
+  "regret": 0.0457,
+  "human_regret": 0.0073,
+  "beat_player": false,
+  "margin": 0.0157,
+  "sd": 0.0193,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__019m58_Denmark_Madsen/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__019m58_Denmark_Madsen/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__019m58_Denmark_Madsen/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__019m58_Denmark_Madsen/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__019m58_Denmark_Madsen/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__019m58_Denmark_Madsen/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__019m58_Denmark_Madsen/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__019m58_Denmark_Madsen/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__019m58_Denmark_Madsen_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__019m58_Denmark_Madsen_anon_map.png"
+  },
+  "options": {
+    "C": 0.01,
+    "B": 0.0101,
+    "A": 0.0558,
+    "SHOOT": 0.0401
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this situation carefully.\n\n**Reading the situation:**\nThe gold star (attacker) is at roughly x=17, y=22, well inside the penalty box area, attacking right-to-left toward the goal at x=0. This is a fast counter-attack that has developed - I can see from the run-up frames a player carrying the ball into the box with defenders scrambling back.\n\n**The defensive shape:**\n- The player on the ball is surrounded by red defenders: F, J, L, G, E, A(covered), I are all clustered nearby.\n- The goalkeeper (D) is at x=3, y=34, positioned on their line.\n- The star is heavily pressured - defenders J, F, G, L are right on top of the ball.\n\n**Teammate options:**\n- **A** (x=14, y=33): Very close to goal, in a great position, but has red E right beside/on him and red I nearby - heavily marked and congested.\n- **B** (x=25, y=12): Trailing behind and wide, out of the immediate danger area, but in space with no red defenders near him. However, he's further from goal and behind play.\n- **C** (x=27, y=34): Wider and further back, no immediate defender but not a threatening position.\n\n**Assessment:**\nThe star is at a tight angle (y=22, close to the box edge) and completely swarmed by defenders. A shot from here is heavily blocked - F, J, G are directly between the ball and goal. Shooting would likely be blocked.\n\nPassing to A is tempting given his proximity to goal, but he's tightly marked by E and I - a risky pass into congestion could be cut out and is a giveaway.\n\n**B is the key option.** From the run-up, this is a counter with numbers arriving. B is arriving in space, unmarked, in a position to receive and either shoot or continue the attack. A pass to B (slightly back and wide into open space) keeps possession safely and lets a supporting runner attack a settling defense.\n\nGiven the congestion around the star and A, and the blocked shooting lane, the safe productive ball is to the free man arriving in space.\n\nANSWER: B"
+}

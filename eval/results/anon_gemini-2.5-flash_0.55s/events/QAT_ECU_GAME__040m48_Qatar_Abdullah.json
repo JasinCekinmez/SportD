@@ -1,0 +1,42 @@
+{
+  "uid": "QAT_ECU_GAME__040m48_Qatar_Abdullah",
+  "game": "QAT_ECU_GAME",
+  "stratum": "medium_vaep",
+  "minute": "40:48",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0068,
+  "V_optimal": 0.0437,
+  "V_chance": 0.0184,
+  "pct_of_optimal": 0.156,
+  "skill": -0.457,
+  "regret": 0.0369,
+  "human_regret": 0.0324,
+  "beat_player": false,
+  "margin": 0.032,
+  "sd": 0.0135,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/QAT_ECU_GAME__040m48_Qatar_Abdullah_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__040m48_Qatar_Abdullah_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__040m48_Qatar_Abdullah_anon_map.png"
+  },
+  "options": {
+    "A": 0.0068,
+    "B": 0.0113,
+    "C": 0.0117,
+    "SHOOT": 0.0437
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a highly congested area, just outside the penalty box, surrounded by multiple opponents (E, F, H, I).\n\n1.  **SHOOT:** A shot from this position is highly unlikely to succeed. There are at least three defenders (E, F, H) directly in the shooting lane, ready to block. This would almost certainly result in the ball being given away cheaply.\n\n2.  **PASS to B:** Teammate B is inside the box but is also very tightly marked by defender E, with F also close by. A pass to B would put him under immediate, intense pressure, giving him no space or time to control or shoot, likely leading to a quick turnover. This is a cheap giveaway.\n\n3.  **PASS to C:** Teammate C is deep inside the box, near the goal line, marked by J. The angle for any shot or meaningful play is extremely narrow. A pass here would be very difficult to execute effectively and is highly likely to result in a turnover or a wasted opportunity. This is a cheap giveaway.\n\n4.  **PASS to A:** Teammate A is positioned wider on the left flank, high up the pitch, and has a significant amount of space around him. While the pass to A is a longer, cross-field pass, it is the only option that releases the ball from the immediate, suffocating pressure and moves it to a player who has time and space to receive it. If the pass is successful, A can then control the ball, assess options, and potentially deliver a cross into the box, or drive forward, thereby maintaining possession in an attacking area and creating a new phase of attack. This option, though not an immediate shot, offers the best chance to avoid giving the ball away cheaply and to build towards a scoring opportunity.\n\nConsidering the defensive congestion around the player on the ball, the priority must be to retain possession and find space. Passing to A achieves this most effectively, even if it delays an immediate shot.\n\nANSWER: A"
+}

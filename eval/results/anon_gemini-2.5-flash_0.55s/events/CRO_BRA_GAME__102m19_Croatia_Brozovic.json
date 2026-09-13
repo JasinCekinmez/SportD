@@ -1,0 +1,41 @@
+{
+  "uid": "CRO_BRA_GAME__102m19_Croatia_Brozović",
+  "game": "CRO_BRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "102:19",
+  "answer": "A",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0756,
+  "V_optimal": 0.1177,
+  "V_chance": 0.1034,
+  "pct_of_optimal": 0.642,
+  "skill": -1.937,
+  "regret": 0.0421,
+  "human_regret": 0.0009,
+  "beat_player": false,
+  "margin": 0.0009,
+  "sd": 0.0179,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_BRA_GAME__102m19_Croatia_Brozovic_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__102m19_Croatia_Brozovic_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__102m19_Croatia_Brozović_anon_map.png"
+  },
+  "options": {
+    "A": 0.0756,
+    "B": 0.1177,
+    "SHOOT": 0.1168
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (F, gold star) is in a very tight position. Opponents C and E are closing him down quickly, making a shot from his acute angle extremely difficult and likely to be blocked. The goalkeeper (H) is well-positioned.\n\n*   **SHOOT:** Given the immediate pressure from C and E, and the tight angle, a shot is a low-percentage option that is highly likely to be blocked or saved. This would waste a promising attacking position.\n\n*   **PASS to B:** Teammate B is in a dangerous central position, but he is very tightly marked by opponent G. A pass to B would be risky, likely intercepted by G, or B would be immediately dispossessed upon receiving it.\n\n*   **PASS to A:** Teammate A is positioned slightly further back and more centrally than F. While opponent D is nearby, A currently has more space than F. A short, diagonal pass to A would move the ball away from the immediate pressure on F and into a more central area of the penalty box. A would then have a slightly better shooting angle and potentially more time to control the ball, take a shot, or make another pass. This option prioritizes maintaining possession in a dangerous area and creating a higher quality chance.\n\nTherefore, the best option is to pass to A, as it alleviates the immediate pressure on F and shifts the ball to a teammate in a more advantageous, central position with a better view of the goal.\n\nANSWER: A"
+}

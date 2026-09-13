@@ -1,0 +1,51 @@
+{
+  "uid": "JPN_CRC_GAME__049m28_Japan_Hasegawa",
+  "game": "JPN_CRC_GAME",
+  "stratum": "medium_vaep",
+  "minute": "49:28",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0582,
+  "V_optimal": 0.0626,
+  "V_chance": 0.0475,
+  "pct_of_optimal": 0.93,
+  "skill": 0.708,
+  "regret": 0.0044,
+  "human_regret": 0.0045,
+  "beat_player": true,
+  "margin": 0.0045,
+  "sd": 0.0165,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/JPN_CRC_GAME__049m28_Japan_Hasegawa/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__049m28_Japan_Hasegawa/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__049m28_Japan_Hasegawa/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__049m28_Japan_Hasegawa/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__049m28_Japan_Hasegawa/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__049m28_Japan_Hasegawa/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__049m28_Japan_Hasegawa/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__049m28_Japan_Hasegawa/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__049m28_Japan_Hasegawa/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/JPN_CRC_GAME__049m28_Japan_Hasegawa_masked.png",
+    "player_map": "eval/prepped_women/JPN_CRC_GAME__049m28_Japan_Hasegawa_anon_map.png"
+  },
+  "options": {
+    "A": 0.0218,
+    "B": 0.0626,
+    "SHOOT": 0.0582
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Looking at this situation, I need to analyze the defensive shape and positioning of both teams.\n\n**Reading the Defense:**\n\nFrom the player map (with B marked with the gold star as the on-ball player):\n- **Player A** is positioned wide left, approximately at x=75, y=43\n- **Player B** (on the ball) is at x=80, y=35 in the attacking area\n- Red defenders F, E, D form a compact cluster immediately around the ball\n- Red defender C is positioned deep and central at approximately y=28\n- Red defender G is slightly deeper\n- Red defender H is on the far right flank at x=90, y=35\n\n**Analyzing Available Options:**\n\n**SHOOT:** The red defense has compressed heavily around B. While B has space to strike, there are multiple red defenders in close proximity (E and D are very tight), and the goalkeeper appears well-positioned. A shot here faces significant obstacles and would be low-percentage.\n\n**PASS to A:** A is free and wide with space to operate at y=43. However, A is deeper in the attacking zone and already committed to an advanced position. A pass would create lateral/backward movement that slows attacking momentum.\n\n**PASS to B's teammates:** C and G are well-covered by red defenders, making other passing lanes dangerous.\n\n**The Key Insight:**\n\nIn the sequence of frames, B is moving forward with momentum and intent. The red defense has compressed reactively to close B down, creating gaps in the defensive shape. B's forward movement indicates space ahead—likely B has an open passing lane or shooting opportunity coming in the next half-second as the defense continues to react.\n\nGiven B's forward momentum and the compressed defensive shape around him, B should **continue forward to beat the press** rather than retreat or slow play with a backward pass. This maintains attacking momentum, puts pressure on the compressed defense, and creates chances either to shoot or to slip a through-pass to an onside teammate in the critical space between the compressed defense and the deeper defenders.\n\nHowever, if immediate options are strictly limited to the two passing choices shown: **A is the only genuinely free teammate**, providing a reliable outlet to maintain possession and reset the attack.\n\nGiven B's advanced position and momentum, shooting appears most aligned with punishing the compressed defensive shape in real time.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "KSA_MEX_GAME__077m12_Mexico_Romero",
+  "game": "KSA_MEX_GAME",
+  "stratum": "low_vaep",
+  "minute": "77:12",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1773,
+  "V_optimal": 0.1773,
+  "V_chance": 0.0891,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1178,
+  "sd": 0.0669,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KSA_MEX_GAME__077m12_Mexico_Romero/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KSA_MEX_GAME__077m12_Mexico_Romero_masked.png",
+    "player_map": "eval/prepped/KSA_MEX_GAME__077m12_Mexico_Romero_anon_map.png"
+  },
+  "options": {
+    "B": 0.0305,
+    "A": 0.0595,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all which option most reliably keeps the ball. A risky ball is not more valuable for being ambitious. Football is lost by the cheap giveaway, so favour the secure ball — the high-percentage pass, the simple lay-off, the retention of possession — even when its upside is modest, and only take on a risky action when its payoff justifies the chance of losing possession. Do not force a low-percentage pass or a speculative shot just because it is ambitious. Be concrete about why the option you pick is worth more than the obvious ambitious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very dangerous position, roughly on the penalty spot area, having beaten his way through. Let me read the situation carefully.\n\nFrom the run-up frames, this is the Saudi Arabia vs Mexico context, and the sequence shows a player breaking into the box after the keeper has come out. In the final frames, the goalkeeper is on the ground/out of position after a scramble.\n\nLooking at the map:\n- The star is at roughly (9, 31), just inside the box near the penalty spot.\n- Teammate A is far left at (2, 25), near the goal line — offering a tap-in position but surrounded by defenders D and C.\n- Teammate B is at (14, 25), further from goal.\n- The goal is to the LEFT (x=0).\n- Defenders E, D, C, F cluster around the left/goal side.\n\nThe key visible fact from the broadcast frames: the goalkeeper has committed and gone to ground, leaving the goal exposed. The star player is very close, with a relatively open angle to goal.\n\nPassing to A is tempting (he's nearest the goal) but A is crowded by defenders C and D right on top of him — that pass could be cut out or A would have no time. Passing to B moves the ball away from goal and backward-ish.\n\nGiven the keeper is beaten/down and the star has a clear sight of the empty or near-empty net from close range, the highest-value AND reasonably secure action is to shoot. The defenders are goal-side but the keeper being out of position makes the shot the highest-percentage way to score immediately, and delaying by passing risks the defenders recovering.\n\nANSWER: SHOOT"
+}

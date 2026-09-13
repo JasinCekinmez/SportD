@@ -1,0 +1,52 @@
+{
+  "uid": "HAI_DEN_GAME__028m29_Haiti_Mondesir",
+  "game": "HAI_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "28:29",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0876,
+  "V_optimal": 0.0876,
+  "V_chance": 0.0302,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0678,
+  "sd": 0.0378,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__028m29_Haiti_Mondesir/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__028m29_Haiti_Mondesir_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__028m29_Haiti_Mondesir_anon_map.png"
+  },
+  "options": {
+    "A": 0.0068,
+    "B": 0.0067,
+    "C": 0.0198,
+    "SHOOT": 0.0876
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this moment systematically.\n\n**Reading the Defense:**\n\nFrom the player map, the on-ball player (H, with the gold star) is positioned near the right side of the attacking third, roughly at x=95, y=45. The opponents' goal is at x=105.\n\nThe defending shape shows:\n- Red players (O) are clustered around and in front of the goal\n- G is very close to H, marking tightly\n- F and E are in the penalty area\n- J is deeper on the right flank\n- C is the deepest defender on the left side\n- D is central\n\n**Evaluating the Passing Options:**\n\n1. **Pass to A** (x=75, y=28): A is unmarked in midfield, but this is a backward pass that moves away from goal. At this advanced position near the box with the ball at H's feet, a backward pass wastes the attacking opportunity.\n\n2. **Pass to B** (unmarked, appears to be wide left): B appears open on the left wing, but passing there requires H to switch play and doesn't create an immediate goalscoring chance. It's a safe option but not progressive.\n\n3. **Pass to C** (x=50, y=52): C is very deep, almost in midfield/defensive territory. Another backward pass away from immediate danger.\n\n**Assessing the Shot:**\n\nH is at approximately x=95, y=45—very close to goal (only 10 meters away horizontally). While G is marking closely, H has the ball at his feet in the penalty area. The shot distance is extremely short and direct. However, G is tight and there are multiple defenders in the box (F, E). The angle is somewhat tight from the right side.\n\n**The Critical Issue:**\n\nLooking at the run-up frames, H appears to be receiving the ball while under pressure from G. The immediate passing options don't advance the attack effectively—A, B, and C are all positioned deeper or wider, not offering clear shooting lanes or advanced attacking positions.\n\nHowever, given H's proximity to goal (nearly in the box, 10m from goal line) and the defenders being somewhat congested and disorganized in their positioning, **shooting immediately is the best option**. It forces the issue, takes advantage of the advanced position, and catches the defense while they're still organizing. A pass to any of the available teammates moves backward or laterally without guaranteeing a better chance.\n\nANSWER: SHOOT"
+}

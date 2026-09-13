@@ -1,0 +1,42 @@
+{
+  "uid": "QAT_ECU_GAME__014m14_Ecuador_Martínez",
+  "game": "QAT_ECU_GAME",
+  "stratum": "low_vaep",
+  "minute": "14:14",
+  "answer": "SHOOT",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.0073,
+  "V_optimal": 0.1694,
+  "V_chance": 0.0091,
+  "pct_of_optimal": 0.043,
+  "skill": -0.011,
+  "regret": 0.1621,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1564,
+  "sd": 0.0642,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/QAT_ECU_GAME__014m14_Ecuador_Martinez_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/QAT_ECU_GAME__014m14_Ecuador_Martinez_masked.png",
+    "player_map": "eval/prepped/QAT_ECU_GAME__014m14_Ecuador_Martínez_anon_map.png"
+  },
+  "options": {
+    "C": 0.013,
+    "B": 0.0055,
+    "A": 0.0106,
+    "SHOOT": 0.0073
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (H, gold star) is in a central position, roughly 30-35 yards from the goal. His team is attacking from right to left.\n\nLet's analyze the options:\n\n1.  **PASS to A:** Teammate A is positioned inside the D, but is tightly marked by red player D, with red player E also in close proximity. The passing lane to A is congested and very risky. An attempted pass here would have a high chance of being intercepted, leading to a cheap turnover in a dangerous area. This would be giving the ball away cheaply.\n\n2.  **PASS to B:** Teammate B is wide on the left, near the edge of the box. Red player I is marking B, and red player J is also nearby. This pass would be longer and would move the ball away from the central attacking zone. If B receives the ball, they would be under immediate pressure and likely forced wide, making an immediate goal-scoring opportunity unlikely. The pass itself carries a medium risk of interception.\n\n3.  **PASS to C:** Teammate C is deeper and to the left of the player on the ball. C is relatively free, and this would be a safe, short pass to retain possession. However, passing back to C would move the ball further away from the goal, sacrificing attacking momentum and delaying any immediate scoring opportunity. It does not help the team \"score soon.\"\n\n4.  **SHOOT:** The player on the ball (H) is in a central position with a direct line of sight to the goal. While red player J is closing down and red player E is positioned to potentially block, they are not yet in a definitive blocking stance at the moment the ball is played. It's a long-range shot, which inherently has a low probability of scoring. However, it is the most direct attempt to score immediately. Given the lack of clear, high-percentage passing options that would put a teammate in a better immediate scoring position (A and B are covered, C is too deep), taking a shot is a reasonable decision. A powerful shot from this position could catch the goalkeeper off guard, force a save leading to a rebound, or even find the back of the net. While the shot might be off target, it's arguably less of a \"cheap\" turnover than a risky pass into a congested area that is easily intercepted.\n\nConsidering the objective to \"score soon without giving the ball away cheaply,\" the shot, despite its low individual probability, is the most direct option for scoring. The alternatives either carry a high risk of a cheap turnover (passes to A or B) or move the ball away from the goal, delaying a scoring opportunity (pass to C).\n\nANSWER: SHOOT"
+}

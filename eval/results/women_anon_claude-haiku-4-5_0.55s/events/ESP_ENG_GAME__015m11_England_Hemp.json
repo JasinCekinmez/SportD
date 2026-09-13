@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_ENG_GAME__015m11_England_Hemp",
+  "game": "ESP_ENG_GAME",
+  "stratum": "low_vaep",
+  "minute": "15:11",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0388,
+  "V_optimal": 0.1207,
+  "V_chance": 0.0568,
+  "pct_of_optimal": 0.321,
+  "skill": -0.282,
+  "regret": 0.0819,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.059,
+  "sd": 0.0391,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_ENG_GAME__015m11_England_Hemp/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__015m11_England_Hemp/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__015m11_England_Hemp/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__015m11_England_Hemp/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__015m11_England_Hemp/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__015m11_England_Hemp/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__015m11_England_Hemp/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__015m11_England_Hemp/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_ENG_GAME__015m11_England_Hemp/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_ENG_GAME__015m11_England_Hemp_masked.png",
+    "player_map": "eval/prepped_women/ESP_ENG_GAME__015m11_England_Hemp_anon_map.png"
+  },
+  "options": {
+    "D": 0.0275,
+    "C": 0.0617,
+    "B": 0.0388,
+    "A": 0.0355,
+    "SHOOT": 0.1207
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Current Position & Attacking Setup\n- On-ball player (gold star) is in the left half of the pitch, roughly at x=15m, y=31m\n- Team attacking RIGHT to LEFT (toward x=0, their opponent's goal on the left)\n- This is deep in the attacking third/penalty area\n\n## Defensive Shape\nLooking at the red (opponent) positions:\n- I, G, F, H cluster densely around the ball and immediate area\n- K, L positioned deeper/more withdrawn\n- The defense is congested and compact in the penalty area\n\n## Teammate Positioning (Blue)\n- **A**: Upper left area (~x=10, y=43m) - relatively isolated, further back\n- **B**: Left side (~x=10, y=47m) - highest up the pitch, well-positioned in attacking space\n- **C**: Mid-left (~x=12, y=36m) - nearby but appears covered\n- **D**: Left-center (~x=10, y=46m) - upper area, adjacent to B\n\n## Shot Assessment\nFrom x=15m, y=31m, the on-ball player is:\n- Still 15m from goal (distance to x=0)\n- At a difficult angle from the left flank\n- With multiple defenders between him and goal\n- High difficulty, low conversion probability\n\n## Pass Analysis\n- **B and D**: Located in the upper portion (y=46-47m). These are higher up the pitch but crucially are in better attacking positions with more space around them than the congested penalty box where the ball currently is\n- **A**: Similar positioning but slightly more withdrawn\n- **C**: Too close to defending players, likely covered\n\n## Key Insight\nThe ball is in a congested area with heavy defensive pressure. **B** is positioned higher up the pitch in a more advanced position with cleaner space to potentially create or shoot. Moving the ball to B (or D) gets it away from defensive congestion into a clearer attacking area, creating a better opportunity than a low-probability shot from this angle.\n\nANSWER: B"
+}

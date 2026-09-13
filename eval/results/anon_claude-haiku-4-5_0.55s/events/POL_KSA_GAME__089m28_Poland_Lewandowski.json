@@ -1,0 +1,51 @@
+{
+  "uid": "POL_KSA_GAME__089m28_Poland_Lewandowski",
+  "game": "POL_KSA_GAME",
+  "stratum": "low_vaep",
+  "minute": "89:28",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0449,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0848,
+  "pct_of_optimal": 0.289,
+  "skill": -0.568,
+  "regret": 0.1103,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1008,
+  "sd": 0.0529,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POL_KSA_GAME__089m28_Poland_Lewandowski_masked.png",
+    "player_map": "eval/prepped/POL_KSA_GAME__089m28_Poland_Lewandowski_anon_map.png"
+  },
+  "options": {
+    "A": 0.0449,
+    "B": 0.0544,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Defensive Shape\nLooking at the player map, the red opponents are clustered heavily in and around the penalty area:\n- Players G, H, C, F, E, D are all tightly grouped near the goal\n- Player B (blue teammate) is also in that congested area at approximately (90, 20)\n- Player A (blue teammate) is higher and wider at approximately (92, 41)\n\n## Current Ball Position\nThe gold star (player on ball) is at roughly (92, 27) - deep in the attacking third, but **not in an ideal shooting position**. He's at a wide angle to goal, making a direct shot:\n- Difficult to execute cleanly\n- Low probability of beating the goalkeeper from this angle\n- The ball would need to travel nearly the full width of the pitch to reach goal\n\n## Available Passing Options\n\n**Pass to B (approximately 90, 20):**\n- B is marked/covered by multiple defenders (F, E, D nearby)\n- B is in the midst of the congestion\n- High turnover risk\n- Not a clear passing lane to an unmarked teammate\n\n**Pass to A (approximately 92, 41):**\n- A is **free and in space** further up the field\n- A is positioned higher on the pitch (y=41 vs current y=27)\n- A has room to receive and either shoot or create further\n- This is a forward pass maintaining attacking momentum\n- Lower risk of turnover\n\n## Why Not Shoot?\nFrom a wide angle near the byline with multiple defenders between the ball and goal, a shot here is low-probability and wasteful. The goalkeeper has a straightforward view and can position accordingly.\n\n## Verdict\n**A is clearly the superior option.** A is the only genuinely free teammate, positioned higher up the pitch with space to operate. This pass maintains attacking pressure without surrendering possession in a dangerous area.\n\nANSWER: A"
+}

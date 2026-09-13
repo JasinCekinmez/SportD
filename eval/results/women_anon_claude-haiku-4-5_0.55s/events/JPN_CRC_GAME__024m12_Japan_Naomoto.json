@@ -1,0 +1,52 @@
+{
+  "uid": "JPN_CRC_GAME__024m12_Japan_Naomoto",
+  "game": "JPN_CRC_GAME",
+  "stratum": "low_vaep",
+  "minute": "24:12",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0336,
+  "V_optimal": 0.0876,
+  "V_chance": 0.038,
+  "pct_of_optimal": 0.384,
+  "skill": -0.089,
+  "regret": 0.054,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.054,
+  "sd": 0.0332,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/JPN_CRC_GAME__024m12_Japan_Naomoto/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__024m12_Japan_Naomoto/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__024m12_Japan_Naomoto/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__024m12_Japan_Naomoto/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__024m12_Japan_Naomoto/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__024m12_Japan_Naomoto/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__024m12_Japan_Naomoto/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__024m12_Japan_Naomoto/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/JPN_CRC_GAME__024m12_Japan_Naomoto/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/JPN_CRC_GAME__024m12_Japan_Naomoto_masked.png",
+    "player_map": "eval/prepped_women/JPN_CRC_GAME__024m12_Japan_Naomoto_anon_map.png"
+  },
+  "options": {
+    "A": 0.0106,
+    "B": 0.0203,
+    "C": 0.0336,
+    "SHOOT": 0.0876
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation systematically.\n\n**Reading the Run-Up:**\nThe sequence shows H (on the ball) moving forward with the ball, receiving it in space in the attacking third. The red defenders are transitioning and adjusting their shape as H advances toward goal.\n\n**Defensive Shape at Decision Point:**\nLooking at the player map:\n- The red defense is spread across the box but relatively disorganized\n- Red defenders E, F, I, J are clustered around the penalty area\n- Red defenders G and D are deeper/wider\n- The goalkeeper is in position\n\n**Evaluating Available Passes:**\n\n**Pass to A:** A is deep in midfield (around x=75, y=15), well behind the ball. This would be backwards/sideways and loses the attacking momentum. The defense would have time to organize. Poor option.\n\n**Pass to B:** B is at approximately (x=85, y=32), to the left and slightly deeper than H. B is relatively unmarked but receives the ball at a wider angle with reduced shooting clarity. Takes another touch to get a shot off.\n\n**Pass to C:** C is at approximately (x=90, y=25), and appears to be in a good position on the right side of the box. C is relatively free compared to other options.\n\n**Shooting:**\nH is at approximately (x=95, y=43) - inside the box on the right wing area. The angle is quite acute from this position. With multiple defenders (E, F, I, J) in the vicinity, a direct shot has a low conversion probability and could easily be blocked or go wide.\n\n**The Key Issue:**\nH is at a very tight angle on the right side. A direct shot from here is low-probability. However, **C at (x=90, y=25)** is in a much more central, shootable position with better goal access. C appears unmarked and in the prime area for a high-quality finish.\n\nThe pass to C creates a better shooting opportunity than H has right now, with C receiving in a position where defenders cannot easily block.\n\nANSWER: C"
+}

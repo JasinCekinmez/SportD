@@ -1,0 +1,50 @@
+{
+  "uid": "HAI_DEN_GAME__032m47_Denmark_Harder",
+  "game": "HAI_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "32:47",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0486,
+  "V_optimal": 0.082,
+  "V_chance": 0.0548,
+  "pct_of_optimal": 0.593,
+  "skill": -0.228,
+  "regret": 0.0334,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0334,
+  "sd": 0.0211,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__032m47_Denmark_Harder/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__032m47_Denmark_Harder/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__032m47_Denmark_Harder/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__032m47_Denmark_Harder/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__032m47_Denmark_Harder/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__032m47_Denmark_Harder/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__032m47_Denmark_Harder/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__032m47_Denmark_Harder/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__032m47_Denmark_Harder_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__032m47_Denmark_Harder_anon_map.png"
+  },
+  "options": {
+    "B": 0.0338,
+    "A": 0.0486,
+    "SHOOT": 0.082
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, player F) is in a high-pressing, narrow channel just outside the penalty area, with the opponent's defense (red circles) tightly packed. The key observation is that the space for a shot is extremely limited and likely to be blocked or intercepted. The only viable options are to pass to a teammate who can exploit space or create a shot opportunity.\n\nLooking at the player map, the two available teammates are A and B. Player A is positioned just inside the penalty box, near the near post, and is unmarked. Player B is further back, near the penalty spot, but is also relatively unmarked. The space between them is narrow, and the opponent's central defender (H) is directly in front of the goal, making a shot from F's position almost impossible to score on.\n\nThe best option is to pass to player A. Player A is in a position to receive the ball and immediately have a clear shot on goal, as the goalkeeper is likely to be committed to the near post. Player B is further back and less immediately threatening, and passing to B would likely result in a longer, more difficult pass that could be intercepted.\n\nTherefore, the best decision is to pass to player A.\n\nANSWER: A"
+}

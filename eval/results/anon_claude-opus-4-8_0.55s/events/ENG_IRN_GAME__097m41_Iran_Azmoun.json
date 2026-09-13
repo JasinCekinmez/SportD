@@ -1,0 +1,50 @@
+{
+  "uid": "ENG_IRN_GAME__097m41_Iran_Azmoun",
+  "game": "ENG_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "97:41",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 2,
+  "V_model": 0.0073,
+  "V_optimal": 0.1536,
+  "V_chance": 0.0804,
+  "pct_of_optimal": 0.048,
+  "skill": -1.0,
+  "regret": 0.1463,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1464,
+  "sd": 0.069,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_IRN_GAME__097m41_Iran_Azmoun/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/ENG_IRN_GAME__097m41_Iran_Azmoun_masked.png",
+    "player_map": "eval/prepped/ENG_IRN_GAME__097m41_Iran_Azmoun_anon_map.png"
+  },
+  "options": {
+    "A": 0.0073,
+    "SHOOT": 0.1536
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star player is in a great position — he's the red-shirted attacker who has broken through on goal in the final frame, running toward the keeper with the ball just ahead of him.\n\nWait — I need to read the colors correctly. On the map, the on-ball team is BLUE, and the star is the on-ball player. But looking at the map, the star is surrounded by red opponents (B, C, D, E) with only teammate A behind him near the halfway-side.\n\nLet me reconsider the map alone: the star is at roughly x=8, y=25, deep in the attacking third near the opponent's goal (x=0). Teammate A (blue) is at x=19, y=28 — behind and to the right. Opponents B, C, D, E swarm around the star between him and the goal.\n\nThe star is heavily surrounded — B, C, D, E form a wall between the ball and the goal. There's no clean shooting lane, and dribbling into four defenders risks losing possession cheaply. Teammate A is the only pass option, positioned behind in space with room to receive and reset or drive at the disorganized defense from a better angle.\n\nA shot from here, with three or four bodies blocking the lane, is low-percentage and easily deflected/gathered. Passing back to A keeps possession, and A has time and space to pick a better final ball.\n\nGiven the star is smothered by defenders with no clear shot, laying it to the free teammate A is the sound choice.\n\nANSWER: A"
+}

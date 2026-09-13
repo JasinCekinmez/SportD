@@ -1,0 +1,53 @@
+{
+  "uid": "POR_URU_GAME__002m59_Portugal_Carvalho",
+  "game": "POR_URU_GAME",
+  "stratum": "low_vaep",
+  "minute": "2:59",
+  "answer": "E",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.023,
+  "V_optimal": 0.1058,
+  "V_chance": 0.0307,
+  "pct_of_optimal": 0.217,
+  "skill": -0.103,
+  "regret": 0.0828,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0828,
+  "sd": 0.0447,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POR_URU_GAME__002m59_Portugal_Carvalho/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/POR_URU_GAME__002m59_Portugal_Carvalho_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__002m59_Portugal_Carvalho_anon_map.png"
+  },
+  "options": {
+    "A": 0.0051,
+    "B": 0.0037,
+    "C": 0.016,
+    "E": 0.023,
+    "SHOOT": 0.1058
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n**Reading the Defense:**\n- The opposing team (red) has clustered defenders around the ball carrier in the penalty area\n- Key defenders: G (top right, covering space), H, L, M, K (all tightly packed around the ball)\n- I and N are deeper, providing cover\n\n**Evaluating the Blue Team's Options:**\n\n**SHOOT:** The ball carrier is roughly 40m from goal in a congested area with multiple defenders (H, L, M, K) within close proximity. The shooting angle is poor, defenders are blocking, and this is a low-probability attempt that risks losing possession in a dangerous area.\n\n**PASS Analysis:**\n\n- **A:** Located around x=75, y=50. This is behind the ball carrier and would be a backward pass into traffic - not helpful for forward momentum.\n\n- **B:** Located around x=80, y=60. This is high and wide on the left side of the pitch. While relatively free, it's away from the immediate goal area and represents lateral/backward movement.\n\n- **C:** Located around x=85, y=50. More central than B, but still not in an immediately threatening position relative to the congestion.\n\n- **E:** Located around x=75, y=43. This player appears to be in space slightly deeper but in a more advanced position than A or B, offering a passing lane into an area with fewer defenders immediately present.\n\n**The Critical Factor:**\nThe defense is tightly bunched around the ball. Rather than forcing a low-percentage shot or lateral pass, the best option is to find an outlet that breaks the immediate pressure and allows the team to reorganize the attack with a player who has space to operate.\n\n**E** offers the best balance—it's a pass that relieves immediate pressure, maintains reasonable attacking position, and gives the recipient space to make the next decision without the chaos of the current pack.\n\nANSWER: E"
+}

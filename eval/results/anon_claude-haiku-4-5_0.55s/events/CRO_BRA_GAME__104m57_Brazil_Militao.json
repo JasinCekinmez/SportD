@@ -1,0 +1,52 @@
+{
+  "uid": "CRO_BRA_GAME__104m57_Brazil_Militão",
+  "game": "CRO_BRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "104:57",
+  "answer": "C",
+  "astar": "A",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0285,
+  "V_optimal": 0.0408,
+  "V_chance": 0.0252,
+  "pct_of_optimal": 0.699,
+  "skill": 0.213,
+  "regret": 0.0123,
+  "human_regret": 0.0147,
+  "beat_player": true,
+  "margin": 0.0123,
+  "sd": 0.0102,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__104m57_Brazil_Militao/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__104m57_Brazil_Militao_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__104m57_Brazil_Militão_anon_map.png"
+  },
+  "options": {
+    "C": 0.0285,
+    "B": 0.0224,
+    "A": 0.0408,
+    "SHOOT": 0.009
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the Situation:**\n\nThe on-ball player (gold star) is positioned around x=30, y=50 in the opponent's half, attacking left (toward x=0). Let me identify the key players:\n\n- **Opponent shape**: Red players E, D, G, J, H are scattered between the ball and the goal. E and A are closest to the ball position (within 5-10m). J is centrally positioned around x=45, y=28.\n- **My team's shape**: \n  - **A** (x≈25, y≈25): Deep, central position, some distance away\n  - **B** (x≈35, y≈60): Wide right, but that's away from goal\n  - **C** (x≈45, y≈42): Central-right, fairly advanced\n\n**Spatial Analysis:**\n\nLooking at the sequence of frames, the attacking player with the ball has advanced into a dangerous zone. The opponent's defense is somewhat disorganized vertically but compact around the ball.\n\n- **Pass to A**: A is deep and central, requiring the ball to go backward or sideways. This would slow momentum and doesn't present an immediate attacking opportunity. A is marked loosely but retreating into a congested area.\n\n- **Pass to B**: B is wide and actually deeper than the ball carrier—passes away from goal entirely. This is away from the action.\n\n- **Pass to C**: C is in a more advanced central position (x≈45, y≈42), slightly to the right. C appears relatively free with space to run into. This is the most advanced option and maintains forward momentum.\n\n**Shot Assessment:**\n\nFrom x=30, y=50, a shot from this wide, high position is at a poor angle and distance from goal (approximately 50-60m away laterally). The shooting angle is poor and accuracy would be very difficult.\n\n**Conclusion:**\n\nThe clearest path forward is **PASS to C**. C is the most advanced teammate in a central position with space ahead, maintaining attacking momentum while finding a teammate in a better shooting position than the current location.\n\nANSWER: C"
+}

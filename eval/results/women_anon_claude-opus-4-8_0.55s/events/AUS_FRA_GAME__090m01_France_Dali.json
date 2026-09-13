@@ -1,0 +1,53 @@
+{
+  "uid": "AUS_FRA_GAME__090m01_France_Dali",
+  "game": "AUS_FRA_GAME",
+  "stratum": "high_vaep",
+  "minute": "90:01",
+  "answer": "C",
+  "astar": "A",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0206,
+  "V_optimal": 0.0554,
+  "V_chance": 0.0279,
+  "pct_of_optimal": 0.372,
+  "skill": -0.265,
+  "regret": 0.0348,
+  "human_regret": 0.0313,
+  "beat_player": false,
+  "margin": 0.0261,
+  "sd": 0.0139,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__090m01_France_Dali/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__090m01_France_Dali/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__090m01_France_Dali/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__090m01_France_Dali/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__090m01_France_Dali/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__090m01_France_Dali/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__090m01_France_Dali/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__090m01_France_Dali/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__090m01_France_Dali/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__090m01_France_Dali_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__090m01_France_Dali_anon_map.png"
+  },
+  "options": {
+    "D": 0.0241,
+    "C": 0.0206,
+    "B": 0.0293,
+    "A": 0.0554,
+    "SHOOT": 0.0101
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation.\n\n**Reading the situation:**\nThe player on the ball (L, gold star) is at roughly x=31, y=52, attacking right to left toward goal (x=0). The team is in the attacking third and has broken through into a promising position.\n\n**Reading the defence:**\n- Red defenders H (x=17, y=51), F (x=17, y=43), G (x=18, y=34), I (x=20, y=28) form a defensive block near the penalty area.\n- E (x=3, y=31) is deep, likely the goalkeeper's area / last defender.\n- J (x=24, y=41) and K (x=27, y=51) are close-in pressers.\n\n**My options:**\n- **A** (x=19, y=39): Positioned between defenders F, G, J — heavily surrounded and marked. Risky.\n- **B** (x=21, y=51): Very close but has defenders H and K right beside/around it. Congested.\n- **C** (x=26, y=38): In a decent pocket, defenders J is near but there's space. Advanced and central-left.\n- **D** (x=27, y=60): Wide and higher up, but has no immediate defender near — relatively free, but the angle is wide and it moves play away from goal.\n\n**Assessment:**\nThe ball carrier L is under pressure from K nearby. A shot from x=31 is too far and the lane to goal is blocked by the mass of red defenders (H, F, K) — low value.\n\nC is the most dangerous option: it's in an advanced central-left pocket, running into space toward goal (x=26, y=38), and a slipped pass there breaks the defensive line and creates a shooting/attacking chance closer to goal. J is nearby but C has momentum going forward.\n\nA and B are too congested; D takes it away from goal.\n\nANSWER: C"
+}

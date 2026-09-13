@@ -1,0 +1,53 @@
+{
+  "uid": "NED_POR_GAME__011m49_Netherlands_Beerensteyn",
+  "game": "NED_POR_GAME",
+  "stratum": "low_vaep",
+  "minute": "11:49",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0497,
+  "V_optimal": 0.1631,
+  "V_chance": 0.0747,
+  "pct_of_optimal": 0.305,
+  "skill": -0.284,
+  "regret": 0.1134,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1134,
+  "sd": 0.0578,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f09.jpg",
+      "eval/prepped_women/frames/NED_POR_GAME__011m49_Netherlands_Beerensteyn/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped_women/NED_POR_GAME__011m49_Netherlands_Beerensteyn_masked.png",
+    "player_map": "eval/prepped_women/NED_POR_GAME__011m49_Netherlands_Beerensteyn_anon_map.png"
+  },
+  "options": {
+    "A": 0.0459,
+    "B": 0.0497,
+    "C": 0.0403,
+    "SHOOT": 0.1631
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, L) is inside the box, around 6 yards out but at a tight angle near the right side, surrounded by red defenders (G, H directly adjacent, D behind).\n\nLet me assess the options:\n\n**SHOOT:** The shooter is very close but at an acute angle with multiple defenders (G, H) crowding immediately around them. The keeper (K) is positioned near the near post. A shot from this congested, tight angle with bodies in the way is low-percentage and likely blocked.\n\n**Pass to A:** A is way back around x=90, y=18 - a safe recycle but takes the ball away from goal, killing this dangerous moment. Not aggressive enough given how close the team is to scoring.\n\n**Pass to B:** B is central, around x=94, y=32, right in front of goal but heavily marked/surrounded by reds (C, H, E all nearby). Congested.\n\n**Pass to C:** C is at roughly x=96, y=36, but tightly covered by red F and near H.\n\nLooking again at the map: the star (L) is very close to goal but jammed. However, the cluster of blue teammates B and C are in central positions in front of the keeper. The keeper K is off the line toward the near post. A cutback/square pass to B in the central pocket gives a better shooting angle facing an exposed goal, even though defenders are near.\n\nGiven the shot angle is poor and blocked, the best chance to score \"soon\" is a quick cutback to a teammate in a more central, higher-value position. B is most central and closest to a clean strike on the exposed far side of goal.\n\nANSWER: B"
+}

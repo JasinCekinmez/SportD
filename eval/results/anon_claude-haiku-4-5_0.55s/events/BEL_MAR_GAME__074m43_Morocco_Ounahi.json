@@ -1,0 +1,52 @@
+{
+  "uid": "BEL_MAR_GAME__074m43_Morocco_Ounahi",
+  "game": "BEL_MAR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "74:43",
+  "answer": "A",
+  "astar": "A",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.0357,
+  "V_optimal": 0.0357,
+  "V_chance": 0.0201,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0051,
+  "beat_player": true,
+  "margin": 0.0051,
+  "sd": 0.0125,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__074m43_Morocco_Ounahi/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__074m43_Morocco_Ounahi_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__074m43_Morocco_Ounahi_anon_map.png"
+  },
+  "options": {
+    "C": 0.0077,
+    "B": 0.0305,
+    "A": 0.0357,
+    "SHOOT": 0.0065
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me read this moment systematically.\n\n## Situation\n- Blue team attacking LEFT (toward x=0), with the ball at approximately (35m, 54m)\n- Player on ball (gold star) is in a dangerous advanced position near the left wing\n- Red defenders are scattered across the left side of their defense\n\n## Defensive Shape\nLooking at the red opponent positions:\n- **I** (60m, 42m) - deep, covering central space\n- **G** (28m, 57m) - near the ball but slightly high\n- **D** (12m, 39m) - far left, out of play\n- **H** (28m, 29m) - covering lower central area\n- **E** (23m, 40m) - near central area\n\n## Teammate Positioning\n- **C** (50m, 75m) - far right, well away from the immediate action\n- **A** (23m, 42m) - central, relatively close but likely marked or in congestion\n- **B** (28m, 29m) - central-left at medium depth, appears relatively open\n\n## Key Observations\n1. The ball carrier is in the left-wing attacking zone, very close to the penalty area\n2. **G** is nearby but the ball carrier has space to operate\n3. **C** is completely isolated on the right side - a pass would be backwards and sideways, losing attacking momentum\n4. **A** appears covered or in a congested area\n5. **B** is in a reasonable position but deeper than ideal\n6. The shot distance is approximately 35m from goal - very far for a high-probability finish\n7. The player has space to operate on the ball immediately and is in an advanced attacking position\n\n## Decision\nFrom this position (left wing, ~35m out), a shot has very low probability of success. The passes available don't offer clear shooting opportunities either—A is congested, B is too deep, and C is too far away and off the attacking flow.\n\nHowever, **looking at the run-up frames**, the player has been carrying the ball forward with space. The most dangerous action here is to **continue driving forward with the ball** into the box where shooting chances materialize naturally, or to **pass to A** if a clear passing lane exists into the congested area.\n\nGiven the available options and that none are ideal, but a pass to **A** in the central area keeps attacking momentum alive better than a long-range shot or a pass to the isolated B:\n\n**ANSWER: A**"
+}

@@ -1,0 +1,51 @@
+{
+  "uid": "ESP_SWE_GAME__038m09_Spain_Conca",
+  "game": "ESP_SWE_GAME",
+  "stratum": "low_vaep",
+  "minute": "38:09",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1163,
+  "V_optimal": 0.1163,
+  "V_chance": 0.0888,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0164,
+  "sd": 0.0271,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_SWE_GAME__038m09_Spain_Conca/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__038m09_Spain_Conca/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__038m09_Spain_Conca/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__038m09_Spain_Conca/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__038m09_Spain_Conca/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__038m09_Spain_Conca/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__038m09_Spain_Conca/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__038m09_Spain_Conca/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/ESP_SWE_GAME__038m09_Spain_Conca/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__038m09_Spain_Conca_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__038m09_Spain_Conca_anon_map.png"
+  },
+  "options": {
+    "A": 0.0501,
+    "B": 0.0999,
+    "SHOOT": 0.1163
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is inside the box, roughly at the penalty spot area, around x=90, y=35. Looking at the situation:\n\nThe star is surrounded by red defenders - C is to the left, F is just above (marking), D is behind, G is below-right, and H is the goalkeeper covering the near post/goal. This is a very congested central position.\n\nTeammate B is behind and to the right of the star (x=90, y=26), slightly deeper but with G nearby. Teammate A isn't visible on the map clearly but is a listed option.\n\nLooking at the run-up frames: the ball is being played into the box with the goalkeeper committed and off her line. In the final broadcast frames, the ball crosses the goalmouth toward the far side where a red-shirted attacker (Spain) is arriving. The goal is essentially open with the keeper caught out.\n\nGiven the star is basically at the penalty spot with the goalkeeper (H) off her line and out of position toward the near post, and multiple defenders converging - a shot here has a real chance since the keeper is not set and the goal is exposed. However, the star is heavily surrounded by defenders (C, F, D all right on top of the player), making a clean shot difficult with bodies to block it.\n\nBut the sequence shows this becoming a golden chance where the ball ends up near an open goal. From this central position with the keeper displaced, taking the shot toward the open far side of the goal beats forcing a pass into equally congested teammates who are marked (B has G on her).\n\nThe keeper is drawn out - the shot is on.\n\nANSWER: SHOOT"
+}

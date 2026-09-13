@@ -1,0 +1,53 @@
+{
+  "uid": "CMR_SRB_GAME__059m26_Serbia_Kostić",
+  "game": "CMR_SRB_GAME",
+  "stratum": "medium_vaep",
+  "minute": "59:26",
+  "answer": "A",
+  "astar": "C",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 4,
+  "V_model": 0.038,
+  "V_optimal": 0.0568,
+  "V_chance": 0.0424,
+  "pct_of_optimal": 0.669,
+  "skill": -0.308,
+  "regret": 0.0188,
+  "human_regret": 0.0188,
+  "beat_player": false,
+  "margin": 0.0091,
+  "sd": 0.0101,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/CMR_SRB_GAME__059m26_Serbia_Kostic/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped/CMR_SRB_GAME__059m26_Serbia_Kostic_masked.png",
+    "player_map": "eval/prepped/CMR_SRB_GAME__059m26_Serbia_Kostić_anon_map.png"
+  },
+  "options": {
+    "C": 0.0568,
+    "B": 0.0271,
+    "A": 0.038,
+    "SHOOT": 0.0478
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Current Situation\n- Ball is with player E (the gold star) on the left wing, around x=10m, y=17m\n- Team T is attacking LEFT (toward x=0, the opponent's goal)\n- This is deep in the attacking third, very close to the goal\n\n## Defensive Shape\nLooking at the opponent positions (Red):\n- **F** is at approximately x=15, y=36 - high and wide left\n- **H** is at x=16, y=44 - even higher up\n- **D** is at x=5, y=33 - left side, somewhat deeper\n- **G** is at x=12, y=22 - central-left area\n- **I** is at x=20, y=17 - right of center\n- **J** is at x=25, y=11 - furthest back right\n- Goalkeeper appears to be in position\n\nThe defense is **high and spread**, with multiple opponents pushed forward.\n\n## Available Passing Options\n\n**Player A** (x≈16, y≈24): \n- Positioned just beyond the center of the box\n- Appears to have some space\n- Would need a pass through/around opponent G\n- Could be an option for a close-range finish\n\n**Player B** (x≈17, y≈38):\n- High up the field on the left\n- Relatively isolated but quite advanced\n- Pass would need to beat pressing defenders\n\n**Player C** (x≈22, y≈30):\n- Right side, deeper than the others\n- Further from goal than A\n- Less immediately dangerous\n\n## Shot Assessment\nFrom E's position at approximately x=10, y=17:\n- This is a very tight angle on the wing, roughly 15-20m from goal at extreme angle\n- The goalkeeper will be well-positioned\n- Very low probability of scoring directly from here\n- This is not a genuine shooting opportunity\n\n## The Key\n**Player A is in the box** with space to receive and finish. This is the critical attacking position. E has a clear line to play A into a far more dangerous situation - essentially a cutback or through-pass to the most advanced teammate in the box.\n\nThe shot is negligible quality; a pass to A creates an immediate high-percentage chance.\n\nANSWER: A"
+}

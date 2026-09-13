@@ -1,0 +1,52 @@
+{
+  "uid": "SUI_CMR_GAME__023m06_Cameroon_Anguissa",
+  "game": "SUI_CMR_GAME",
+  "stratum": "high_vaep",
+  "minute": "23:06",
+  "answer": "B",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1122,
+  "V_optimal": 0.1122,
+  "V_chance": 0.068,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0456,
+  "beat_player": true,
+  "margin": 0.0443,
+  "sd": 0.0243,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/SUI_CMR_GAME__023m06_Cameroon_Anguissa/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/SUI_CMR_GAME/high_vaep/labeled_image/023m06_Cameroon_Anguissa.png",
+    "player_map": "annotation_videos/SUI_CMR_GAME/high_vaep/labeled_image/023m06_Cameroon_Anguissa.png"
+  },
+  "options": {
+    "C": 0.0485,
+    "B": 0.1122,
+    "A": 0.0433,
+    "SHOOT": 0.068
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the given information and images.\n\nThe sequence of still frames (1-9) shows the build-up to the moment when the player with the gold dot receives the ball. We can observe the movement of the players and the unfolding of the play.\n\n1. Initially, the player with the gold dot is seen receiving the ball in a relatively open area.\n2. As the play progresses, we see the defenders (in red) reacting to the movement of the attacking players (in green).\n3. The still frames indicate that the player with the gold dot has several teammates around him, including A, B, and C.\n4. The labeled frame provides a clear view of the positions of all players at the exact moment the decision is made.\n\nUpon examining the labeled frame, we notice that:\n- The player with the gold dot (K) is positioned relatively close to the goal.\n- The defenders are somewhat scattered, with some committing to the center and others covering the sides.\n- Teammate A is in a relatively central position but is closely marked by a defender (F).\n- Teammate B is positioned more towards the left side and appears to have some space.\n- Teammate C is on the right side and is also being closely marked.\n\nConsidering the options:\n- **PASS to A**: A is closely marked by F, making this pass risky as it could be intercepted.\n- **PASS to B**: B has some space and is not as closely marked as A. This could be a viable option if B can receive the pass effectively.\n- **PASS to C**: C is being closely marked, similar to A, which makes this pass less desirable due to the risk of interception.\n- **SHOOT**: The player with the gold dot is relatively close to the goal and has a clear sight of it. The goalkeeper is positioned towards the left side of the goal, which might leave some space on the right side for a shot.\n\nGiven the positions and movements observed, the best option appears to be to **PASS to B**. B is in a relatively better position to receive the pass without being closely marked, and this pass could potentially create a scoring opportunity.\n\nANSWER: B"
+}

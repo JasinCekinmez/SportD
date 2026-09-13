@@ -1,0 +1,53 @@
+{
+  "uid": "QAT_ECU_GAME__094m26_Ecuador_Cortez",
+  "game": "QAT_ECU_GAME",
+  "stratum": "high_vaep",
+  "minute": "94:26",
+  "answer": "E",
+  "astar": "D",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.3008,
+  "V_optimal": 0.3303,
+  "V_chance": 0.2146,
+  "pct_of_optimal": 0.911,
+  "skill": 0.745,
+  "regret": 0.0295,
+  "human_regret": 0.1823,
+  "beat_player": true,
+  "margin": 0.0295,
+  "sd": 0.0726,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/QAT_ECU_GAME__094m26_Ecuador_Cortez/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__094m26_Ecuador_Cortez/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__094m26_Ecuador_Cortez/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__094m26_Ecuador_Cortez/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__094m26_Ecuador_Cortez/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__094m26_Ecuador_Cortez/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__094m26_Ecuador_Cortez/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/QAT_ECU_GAME__094m26_Ecuador_Cortez/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "annotation_videos/QAT_ECU_GAME/high_vaep/labeled_image/094m26_Ecuador_Cortez.png",
+    "player_map": "annotation_videos/QAT_ECU_GAME/high_vaep/labeled_image/094m26_Ecuador_Cortez.png"
+  },
+  "options": {
+    "E": 0.3008,
+    "D": 0.3303,
+    "C": 0.1628,
+    "B": 0.1439,
+    "A": 0.2015,
+    "SHOOT": 0.1481
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (marked with the gold dot) is positioned in a crowded area near the penalty area, surrounded by multiple defenders. His immediate options are limited and risky.\n\nThe most obvious alternative is to shoot. However, the goalkeeper is positioned centrally and appears ready to react, and there are defenders close to the goal line who could block a shot or clear it. The angle is not ideal, and the pressure from the defenders makes a direct shot highly likely to be saved or blocked.\n\nThe alternative is to pass. The key is to find a teammate who is in space and not immediately marked. Looking at the labeled frame:\n\n- Player A is directly in front of the goal, but is heavily marked by a defender (J) and is not in a clear position to receive a pass.\n- Player B is too far away and not in a position to be a safe option.\n- Player C is behind the goal line and is not a viable target.\n- Player D is positioned centrally but is being covered by a defender (I).\n- Player E is the most promising option. He is positioned slightly to the side of the goal, has space between him and the defenders, and is not under immediate pressure. He is also the closest teammate to the goal line, which makes him the best option for a quick, accurate pass that can lead to a shot on goal.\n\nPassing to E is the best choice because it allows the team to maintain possession, exploit a gap in the defense, and create a high-percentage scoring opportunity. A shot from this position is too risky and unlikely to result in a goal.\n\nANSWER: E"
+}

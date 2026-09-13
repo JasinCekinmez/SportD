@@ -1,0 +1,53 @@
+{
+  "uid": "POR_VIE_GAME__011m59_Portugal_Alves",
+  "game": "POR_VIE_GAME",
+  "stratum": "low_vaep",
+  "minute": "11:59",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 4,
+  "V_model": 0.0084,
+  "V_optimal": 0.1424,
+  "V_chance": 0.048,
+  "pct_of_optimal": 0.059,
+  "skill": -0.419,
+  "regret": 0.134,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1176,
+  "sd": 0.0619,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f09.jpg",
+      "eval/prepped_women/frames/POR_VIE_GAME__011m59_Portugal_Alves/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "eval/prepped_women/POR_VIE_GAME__011m59_Portugal_Alves_masked.png",
+    "player_map": "eval/prepped_women/POR_VIE_GAME__011m59_Portugal_Alves_anon_map.png"
+  },
+  "options": {
+    "A": 0.0164,
+    "B": 0.0248,
+    "C": 0.0084,
+    "SHOOT": 0.1424
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I need to analyze this attacking situation carefully.\n\n**Reading the situation:**\n\nThe gold star player is on the ball at approximately x=92, y=40, right at the edge of the penalty area, surrounded by red opponents (H, G, F, J are all very close). This is a congested area near the box.\n\n**Assessing the on-ball player's position:**\n- The player is heavily marked - opponents H (in front), J (right), G (upper-left), F (lower-left) are all crowding around.\n- A shot from here would be difficult: the player is at x=92, but with multiple defenders (H, J) directly between the ball and goal at x=105. The angle is also getting tight, and there's no clean sight of goal.\n\n**Evaluating the passing options:**\n\n- **Teammate A** (x=83, y=34): Behind the ball carrier, lower-left. A safe recycle option but doesn't advance the attack toward goal. Marked loosely near F.\n\n- **Teammate B** (x=88, y=46): Slightly behind and to the upper-left. Positioned centrally but surrounded by reds (E, G nearby). Not clearly free and doesn't threaten goal directly.\n\n- **Teammate C** (x=88, y=55): Wide right, high up near the byline area, at the top of the box. Looking at the final frames, there's a player breaking into space on the right/wide channel. C appears to have separation from the nearest defender (E is at 52, but C is at 55 and higher up).\n\n**Decision reasoning:**\n\nA shot is poorly advised - the star is boxed in by H and J with no clear lane. Passing backward to A wastes the penetration already achieved.\n\nTeammate C is the most advanced and offers the best chance to progress into a dangerous crossing/shooting position on the flank. From the run-up frames, the wide player (C) is arriving with space as the defense collapses centrally onto the ball. Sliding it to C exploits the fact that all the red defenders have converged on the ball carrier, leaving the wide area open.\n\nC is the choice that keeps the attack alive in a dangerous zone without forcing a low-percentage shot or giving the ball away in traffic.\n\nANSWER: C"
+}

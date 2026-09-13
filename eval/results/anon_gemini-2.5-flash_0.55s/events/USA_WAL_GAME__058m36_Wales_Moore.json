@@ -1,0 +1,43 @@
+{
+  "uid": "USA_WAL_GAME__058m36_Wales_Moore",
+  "game": "USA_WAL_GAME",
+  "stratum": "high_vaep",
+  "minute": "58:36",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.1552,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0429,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.1308,
+  "beat_player": true,
+  "margin": 0.1223,
+  "sd": 0.0524,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/USA_WAL_GAME__058m36_Wales_Moore_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/USA_WAL_GAME__058m36_Wales_Moore_masked.png",
+    "player_map": "eval/prepped/USA_WAL_GAME__058m36_Wales_Moore_anon_map.png"
+  },
+  "options": {
+    "D": 0.0068,
+    "C": 0.0095,
+    "B": 0.0099,
+    "A": 0.0329,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (J) is in an extremely dangerous position, just inside the 6-yard box and slightly to the left of the center of the goal. He is facing the goal, with the ball at his feet.\n\nLet's analyze the options:\n\n1.  **SHOOT:**\n    *   **Pros:** The player is very close to the goal, making it a high-probability scoring chance. A quick, well-placed shot (e.g., to the far post) would be very difficult for the goalkeeper to save, even with defenders nearby. The position offers a good angle for a direct strike.\n    *   **Cons:** There are two red defenders (O_B and O_K) very close to the player and the central area. A shot might be blocked if not taken quickly or with sufficient power and accuracy.\n\n2.  **PASS to A (assuming this refers to player H on the map):**\n    *   **Pros:** Player H is even more central, directly in front of the goal.\n    *   **Cons:** Player H is heavily marked by both O_B and O_K, making a pass to him very risky. Even if the pass reaches H, he would have almost no space to control, turn, or shoot, and would immediately be under immense pressure. This pass is likely to be intercepted or result in a cheap giveaway.\n\n3.  **PASS to B (assuming this refers to player E on the map):**\n    *   **Pros:** Player E is wider left, outside the 6-yard box, and has more space around him than H. A pass to E would relieve some immediate pressure and allow E to assess his options.\n    *   **Cons:** Passing to E moves the ball further from the goal and to a wider, less direct shooting angle compared to the current position of the player on the ball (J). It would mean giving up a prime, immediate scoring opportunity for a less potent one.\n\n4.  **PASS to C (player C on the map):**\n    *   **Pros:** Player C is completely unmarked.\n    *   **Cons:** Player C is very wide on the left touchline and well outside the penalty area. A pass to C would move the ball away from a goal-scoring zone and significantly delay any immediate threat to the goal.\n\n5.  **PASS to D (player D on the map):**\n    *   **Pros:** Player D is completely unmarked on the right wing.\n    *   **Cons:** Similar to C, Player D is very wide and outside the penalty area. This pass would also move the ball away from a dangerous central area and delay the attack.\n\n**Decision Rationale:**\nThe player on the ball (J) is in a prime scoring position, very close to the goal. While there are defenders nearby, the immediacy and high expected goals (xG) value of this position outweigh the risk of a block, especially if the shot is taken decisively and accurately. Passing to H (A) is too risky due to congestion. Passing to E (B), C, or D moves the ball to a less dangerous area, sacrificing the immediate and potent scoring chance. To \"score soon without giving the ball away cheaply,\" the most direct and highest-value action from this position is a shot on goal.\n\nANSWER: SHOOT"
+}

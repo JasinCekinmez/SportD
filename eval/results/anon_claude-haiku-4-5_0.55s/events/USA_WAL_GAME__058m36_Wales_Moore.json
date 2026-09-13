@@ -1,0 +1,53 @@
+{
+  "uid": "USA_WAL_GAME__058m36_Wales_Moore",
+  "game": "USA_WAL_GAME",
+  "stratum": "high_vaep",
+  "minute": "58:36",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0095,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0429,
+  "pct_of_optimal": 0.061,
+  "skill": -0.297,
+  "regret": 0.1457,
+  "human_regret": 0.1308,
+  "beat_player": false,
+  "margin": 0.1223,
+  "sd": 0.0524,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/USA_WAL_GAME__058m36_Wales_Moore/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__058m36_Wales_Moore/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__058m36_Wales_Moore/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__058m36_Wales_Moore/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__058m36_Wales_Moore/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__058m36_Wales_Moore/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__058m36_Wales_Moore/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__058m36_Wales_Moore/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/USA_WAL_GAME__058m36_Wales_Moore/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/USA_WAL_GAME__058m36_Wales_Moore_masked.png",
+    "player_map": "eval/prepped/USA_WAL_GAME__058m36_Wales_Moore_anon_map.png"
+  },
+  "options": {
+    "D": 0.0068,
+    "C": 0.0095,
+    "B": 0.0099,
+    "A": 0.0329,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this situation systematically.\n\n**Reading the Defensive Shape:**\n- The on-ball player (H, marked with gold star) is on the left wing around x=15, y=35\n- Red opponents are clustered in the left side of the pitch, particularly around the penalty area\n- The defense appears to be set and organized, with multiple defenders between the ball and goal\n\n**Identifying Passing Options:**\n- **A**: Not visible on map - likely off-camera to far right\n- **B**: Around x=20, y=35 - very close to H, appears to be in a similar advanced position\n- **C**: Around x=20, y=52 - highest up the pitch, in space but deep/wide\n- **D**: Around x=25, y=24 - deeper, more central position\n- **E**: Around x=5, y=35 - far back on the left wing\n\n**Analyzing the Moment:**\nLooking at the run-up frames and final position:\n- H has the ball on the left flank in an advanced position\n- The red defense is heavily concentrated on the left side (I, F, H, K positions cluster around x=15-20, y=18-40)\n- C is making a run into space at the top of the box (around x=20, y=52) - this is excellent positioning\n- D is in a deeper, more central position with space around x=25, y=24\n\n**Shot Assessment:**\nFrom this position (x=15, y=35), H is too far from goal, at a wide angle, with several defenders between him and the goal. A shot here would almost certainly be blocked or go wide.\n\n**Pass Assessment:**\n- **C**: This is the critical option. C is making an overlapping/supporting run into the space above the congestion, creating a high-probability chance closer to goal with a better angle. The pass would find him in space.\n- **D**: More central but deeper, less immediately dangerous\n- **B**: Too close, in the congestion, and not creating separation from defenders\n\n**Decision:**\nC is making an intelligent run into the space vacated by the clustered defense on the left. Passing to C advances the ball to a teammate in space with a clearer sight of goal and better positioning for a shot or further attack. This avoids the congestion and uses the width of the pitch effectively.\n\nANSWER: C"
+}

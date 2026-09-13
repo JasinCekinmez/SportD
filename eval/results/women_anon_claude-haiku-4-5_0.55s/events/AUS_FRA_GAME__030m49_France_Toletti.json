@@ -1,0 +1,53 @@
+{
+  "uid": "AUS_FRA_GAME__030m49_France_Toletti",
+  "game": "AUS_FRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "30:49",
+  "answer": "C",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 5,
+  "V_model": 0.044,
+  "V_optimal": 0.044,
+  "V_chance": 0.0195,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0159,
+  "sd": 0.0108,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/AUS_FRA_GAME__030m49_France_Toletti/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/AUS_FRA_GAME__030m49_France_Toletti_masked.png",
+    "player_map": "eval/prepped_women/AUS_FRA_GAME__030m49_France_Toletti_anon_map.png"
+  },
+  "options": {
+    "D": 0.0112,
+    "C": 0.0136,
+    "B": 0.0236,
+    "A": 0.0209,
+    "SHOOT": 0.0282
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\nLet me work through this systematically.\n\n## Reading the Situation\n\n**Ball position:** The player on the ball (G, with gold star) is at approximately x=18, y=50 - the left wing area, deep in the attacking half but still 30+ meters from goal.\n\n**Team shape:** The on-ball team (blue) is attacking right-to-left toward the goal at x=0. I can see:\n- **A** at approximately (18, 38) - relatively central, withdrawn\n- **B** at approximately (18, 30) - deeper, further back\n- **C** at approximately (18, 57) - higher up the pitch, advanced\n- **D** at approximately (30, 43) - pushed further right, more advanced\n\n**Defensive shape:** The opposing team (red) has:\n- **E** and **F** clustered tightly around positions (15-18, 33-41) - they are marking A closely\n- One opponent (unmarked on map) appears to be deeper\n\n## Space and Freedom Analysis\n\n**G's position:** Currently holding the ball on the left flank, relatively high (y=50). From the video frames, I can see movement toward the goal.\n\n**Key observations:**\n1. **C** is the most advanced player (y=57), positioned high on the left flank - this suggests a wide, attacking outlet\n2. **A** is tightly marked by defenders E and F - passing backward/lateral to A would likely lose the ball\n3. **B** is deep and withdrawn - a regressive pass\n4. **D** is further upfield but more toward the right - currently the second-most advanced option\n\n**The critical question:** Is there a clear shooting opportunity here, or should possession be moved forward?\n\nFrom x=18, a shot would be ~35-40 meters out from goal. This is an extremely difficult, low-probability chance - the goalkeeper would be well-positioned and the angle is poor.\n\n## The Right Play\n\n**C** is in the most dangerous position - advanced on the left flank with space ahead. A pass to C maintains width, keeps the attack alive, and puts a player in a threatening position closer to goal with better angles for either a shot or a cutback.\n\n**D** is secondary but also advanced.\n\n**Pass to C** is the highest-probability way to create an immediate goalscoring opportunity.\n\nANSWER: C"
+}

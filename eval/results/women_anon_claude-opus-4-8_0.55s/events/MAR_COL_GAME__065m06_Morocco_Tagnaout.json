@@ -1,0 +1,53 @@
+{
+  "uid": "MAR_COL_GAME__065m06_Morocco_Tagnaout",
+  "game": "MAR_COL_GAME",
+  "stratum": "low_vaep",
+  "minute": "65:06",
+  "answer": "C",
+  "astar": "E",
+  "human": "E",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0393,
+  "V_optimal": 0.0568,
+  "V_chance": 0.0258,
+  "pct_of_optimal": 0.692,
+  "skill": 0.436,
+  "regret": 0.0175,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0094,
+  "sd": 0.0174,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/MAR_COL_GAME__065m06_Morocco_Tagnaout/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__065m06_Morocco_Tagnaout/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__065m06_Morocco_Tagnaout/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__065m06_Morocco_Tagnaout/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__065m06_Morocco_Tagnaout/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__065m06_Morocco_Tagnaout/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__065m06_Morocco_Tagnaout/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/MAR_COL_GAME__065m06_Morocco_Tagnaout/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/MAR_COL_GAME__065m06_Morocco_Tagnaout_masked.png",
+    "player_map": "eval/prepped_women/MAR_COL_GAME__065m06_Morocco_Tagnaout_anon_map.png"
+  },
+  "options": {
+    "A": 0.0118,
+    "B": 0.0213,
+    "C": 0.0393,
+    "D": 0.0294,
+    "E": 0.0474,
+    "SHOOT": 0.0055
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is around x=58, y=42, near the center circle in transition. Colombia (blue) appears to be breaking with numbers.\n\nLet me read the defensive shape:\n- Red opponents H, G, J, I, K are all clustered around the ball carrier, pressing hard. The carrier is essentially surrounded.\n- G is to the left/back, H above, J ahead-right, I right on top, K wide right ahead.\n- This is a congested area - carrying forward is dangerous.\n\nAvailable teammates:\n- A: behind and left (x=53, y=35) - a safe recycling option, open, no red near.\n- B: wide right/upfield (x=63, y=64) - open on the far side but marked loosely by nobody near; advanced.\n- C: ahead and central-right (x=68, y=20) - open in space, ahead of the ball, no defender close, on the attacking side.\n- D: ahead (x=68, y=48) - but sandwiched between J and E, covered.\n- E: ahead-right (x=71, y=41) - but K is right beside/ahead of E and I nearby, covered.\n\nGiven the carrier is swarmed by reds, the best forward option that keeps possession and advances into space is C. C is unmarked, in acres of space ahead down the right-center channel, and receiving there breaks the pressure and drives the counter forward. D and E are both covered, B is too far and lateral, A goes backwards.\n\nA pass to C releases a runner into open space beyond the press, continuing the attack toward goal. That beats forcing it into the crowded D/E area or going backwards to A.\n\nANSWER: C"
+}

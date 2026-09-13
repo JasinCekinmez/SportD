@@ -1,0 +1,53 @@
+{
+  "uid": "ESP_CRC_GAME__017m05_Spain_Ayingono",
+  "game": "ESP_CRC_GAME",
+  "stratum": "medium_vaep",
+  "minute": "17:05",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 5,
+  "n_options": 6,
+  "V_model": 0.006,
+  "V_optimal": 0.0379,
+  "V_chance": 0.0138,
+  "pct_of_optimal": 0.158,
+  "skill": -0.322,
+  "regret": 0.0319,
+  "human_regret": 0.0285,
+  "beat_player": false,
+  "margin": 0.0222,
+  "sd": 0.0106,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/ESP_CRC_GAME__017m05_Spain_Ayingono/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__017m05_Spain_Ayingono/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__017m05_Spain_Ayingono/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__017m05_Spain_Ayingono/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__017m05_Spain_Ayingono/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__017m05_Spain_Ayingono/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__017m05_Spain_Ayingono/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/ESP_CRC_GAME__017m05_Spain_Ayingono/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/ESP_CRC_GAME__017m05_Spain_Ayingono_masked.png",
+    "player_map": "eval/prepped_women/ESP_CRC_GAME__017m05_Spain_Ayingono_anon_map.png"
+  },
+  "options": {
+    "A": 0.0058,
+    "B": 0.0061,
+    "C": 0.006,
+    "D": 0.0111,
+    "E": 0.0157,
+    "SHOOT": 0.0379
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment systematically.\n\n**Reading the situation:**\n\nLooking at the player map, the on-ball player (gold star, marked as \"J\") is positioned at approximately x=90, y=48 - in the right side of the attacking third, relatively central-right.\n\n**Defensive shape:**\nThe opposing team (red) has defenders positioned:\n- H at approximately (87, 48) - very close to J\n- E at (82, 44) - slightly ahead and left\n- F at (80, 45) - further left\n- G at (80, 36) - deeper and left\n- O at (88, 28) - deep, somewhat covering the middle\n- Other defenders are deeper or wider\n\n**Offensive positioning:**\n- C at (88, 59) - high and wide right, likely ahead of the ball\n- M at (90, 44) - very close to J, likely offside or in a congested area\n- L at (88, 34) - deeper on the right flank\n- D at (85, 20) - deep on the left flank\n- A, B - not visible on this portion of the map\n\n**Critical analysis:**\n\n1. **Shooting option**: From x=90, J is at the edge of the box, with H marking very tightly. The angle and distance are poor for a high-quality shot.\n\n2. **Pass options**:\n   - C is high and wide right - excellent positioning in space, unmarked, ahead of the ball in a dangerous attacking position\n   - M is too close and likely in a congested area\n   - L is deep on the flank - not ideal for a quick attacking move\n   - D is very deep and left - not an immediate threat\n   - H is marking J tightly, so backwards passes are limited\n\n**The clear decision:**\nC is in an excellent position - high, wide right, and completely unmarked. A pass to C creates an immediate one-on-one attacking opportunity or allows a dangerous cross into the box. This is a far better option than attempting a low-percentage shot or passing to the congested central areas.\n\nANSWER: C"
+}

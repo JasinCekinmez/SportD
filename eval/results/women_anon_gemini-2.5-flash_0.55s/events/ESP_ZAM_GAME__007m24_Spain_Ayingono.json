@@ -1,0 +1,42 @@
+{
+  "uid": "ESP_ZAM_GAME__007m24_Spain_Ayingono",
+  "game": "ESP_ZAM_GAME",
+  "stratum": "high_vaep",
+  "minute": "7:24",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0362,
+  "V_optimal": 0.1113,
+  "V_chance": 0.042,
+  "pct_of_optimal": 0.325,
+  "skill": -0.084,
+  "regret": 0.0751,
+  "human_regret": 0.0751,
+  "beat_player": false,
+  "margin": 0.0751,
+  "sd": 0.038,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_ZAM_GAME__007m24_Spain_Ayingono_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_ZAM_GAME__007m24_Spain_Ayingono_masked.png",
+    "player_map": "eval/prepped_women/ESP_ZAM_GAME__007m24_Spain_Ayingono_anon_map.png"
+  },
+  "options": {
+    "A": -0.0026,
+    "B": 0.0232,
+    "C": 0.0362,
+    "SHOOT": 0.1113
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very acute position, deep on the right side of the penalty area, close to the byline.\n\nHere's an analysis of the options:\n\n1.  **SHOOT:** From this angle, a direct shot on goal is highly improbable. The goalkeeper is well-positioned to cover the near post, and opponent F is very close to block any attempt. Any shot would likely be blocked, saved, or go wide, resulting in a cheap turnover (goal kick or corner at best). This option has a very low probability of scoring.\n\n2.  **PASS to A:** Teammate A is very wide on the opposite wing, far from the goal. A pass to A would be a safe option but would effectively reset the attack, moving the ball away from the danger zone. This would not help the team \"score soon.\"\n\n3.  **PASS to C:** Teammate C is positioned centrally, just outside the six-yard box, directly in front of the goal. This is an extremely dangerous scoring position. However, C is heavily marked by opponents G and I, and opponent F is also positioned directly in the passing lane between the player on the ball and C. This pass would be incredibly difficult to complete without interception. If the pass *were* to connect, C would have a very high-percentage scoring opportunity (likely a tap-in or close-range shot).\n\n**Decision:**\nThis is a challenging situation as all immediate options have significant drawbacks.\n\n*   Shooting from such an acute angle is a very low-percentage chance and likely a cheap turnover.\n*   Passing to A is safe but sacrifices the immediate scoring threat.\n*   Passing to C offers the highest *potential* for an immediate goal, as C is in a prime scoring position. The risk of interception (a cheap turnover) is very high due to opponent F blocking the direct path and G and I marking C tightly.\n\nHowever, the prompt asks for the choice that \"best helps his team score soon.\" While the pass to C is risky, it's the *only* option that directly targets a teammate in an excellent central scoring position. If the player on the ball can somehow thread a precise, quick pass past F to C, it would create an almost certain goal. In football, creating such a high-value opportunity, even with a difficult pass, is often preferred over a very low-percentage shot from a bad angle. The probability of scoring if the pass to C is completed is much higher than the probability of scoring from a shot by the player on the ball.\n\nTherefore, despite the high risk of interception, attempting to pass to C offers the best chance of scoring soon.\n\nANSWER: C"
+}

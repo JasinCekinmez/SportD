@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_BRA_GAME__105m32_Brazil_Lima",
+  "game": "CRO_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "105:32",
+  "answer": "D",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0623,
+  "V_optimal": 0.2454,
+  "V_chance": 0.0652,
+  "pct_of_optimal": 0.254,
+  "skill": -0.016,
+  "regret": 0.1831,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1443,
+  "sd": 0.0694,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BRA_GAME__105m32_Brazil_Lima/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__105m32_Brazil_Lima/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__105m32_Brazil_Lima/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__105m32_Brazil_Lima/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__105m32_Brazil_Lima/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__105m32_Brazil_Lima/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__105m32_Brazil_Lima/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__105m32_Brazil_Lima/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BRA_GAME__105m32_Brazil_Lima/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__105m32_Brazil_Lima_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__105m32_Brazil_Lima_anon_map.png"
+  },
+  "options": {
+    "D": 0.0623,
+    "C": 0.0643,
+    "B": 0.046,
+    "A": 0.0525,
+    "SHOOT": 0.1011
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'm looking at a crowded penalty area situation. The gold star player is in a very congested area around x=17, y=32, surrounded by red defenders (H, F, J, L, M nearby).\n\nLet me assess the options:\n\n- **SHOOT**: The star is roughly 17m from goal but heavily surrounded by defenders (H, F, J, L, M all clustered). A shot would likely be blocked immediately. Low value.\n\n- **B**: A teammate up at y=50, near the byline area, tightly marked by I. Congested and toward the corner - low upside.\n\n- **C**: Just below/behind the star at x=18, y=27, but marked closely by G and near N. Tight.\n\n- **D**: Positioned at x=21, y=12 - this is a teammate in space, wider and lower, pulling away from the congested central cluster. Looking at the final frame, there's a Brazilian player arriving on the right side (from the attacker's perspective) with more room.\n\nThe central area is a mess of bodies. Playing to D opens up a cleaner angle from a less crowded zone. However, D is quite deep/wide and lower value for immediate threat.\n\nLooking again at the run-up: the ball has been worked into the box and defenders have collapsed centrally. The best chance to break this open is finding the player with space to strike. C is marked, B is marked in the corner. D has the most separation and a shooting/crossing angle into a packed box where teammates are waiting.\n\nGiven the congestion around the star, forcing a shot gets blocked. The penetrating value lies in shifting the ball to a player who can attack the collapsed defense from a new angle — D has that separation.\n\nANSWER: D"
+}

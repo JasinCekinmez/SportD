@@ -1,0 +1,43 @@
+{
+  "uid": "CRO_BRA_GAME__116m02_Croatia_Petković",
+  "game": "CRO_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "116:02",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0357,
+  "V_optimal": 0.1263,
+  "V_chance": 0.0429,
+  "pct_of_optimal": 0.283,
+  "skill": -0.086,
+  "regret": 0.0906,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0906,
+  "sd": 0.0497,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_BRA_GAME__116m02_Croatia_Petkovic_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__116m02_Croatia_Petkovic_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__116m02_Croatia_Petković_anon_map.png"
+  },
+  "options": {
+    "A": 0.01,
+    "C": 0.0235,
+    "D": 0.0357,
+    "E": 0.0188,
+    "SHOOT": 0.1263
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, C, D, E.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (J) is inside the penalty box, slightly to the right of the center, and about 15 meters from the goal. However, he is under immediate, aggressive pressure from opponent K, who is closing down his shooting lane.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** While J is in the box, the immediate pressure from K means his shot is very likely to be blocked. The angle is also not perfectly central, further reducing the probability of scoring or even getting a clean shot off. Taking a shot here would likely result in a cheap giveaway.\n\n2.  **PASS to A:** Teammate A is very wide on the right wing, outside the penalty box. A pass to A would be a long, cross-field pass that moves the ball away from the goal and resets the attack, rather than helping to score soon.\n\n3.  **PASS to C:** Teammate C is at the top of the box, in a central position. However, C is being marked by opponent F, who is positioned to intercept or immediately challenge if C receives the ball. This pass would not create a clear shooting opportunity.\n\n4.  **PASS to E:** Teammate E is also at the top of the box and is marked by opponent F. Similar to C, this pass does not offer a significant advantage for scoring.\n\n5.  **PASS to D:** Teammate D is positioned slightly behind and to the left of J, making him more central than J. While opponent G is tracking D, D is not under the same intense, immediate pressure as J. A quick, short lay-off pass from J to D would bypass K's immediate challenge and present D with a more central shooting opportunity. D would be about 16 meters from goal, in a better line of sight to the goal than J currently has, and with potentially less direct blocking pressure on his shot, even if G reacts. This pass has the best chance of leading to a good quality shot without giving the ball away cheaply.\n\nConsidering the immediate pressure on J and the more central, albeit still tracked, position of D, a quick lay-off pass to D creates the best opportunity for a high-percentage shot.\n\nANSWER: D"
+}

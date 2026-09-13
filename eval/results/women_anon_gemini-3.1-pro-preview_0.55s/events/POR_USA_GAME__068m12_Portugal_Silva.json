@@ -1,0 +1,42 @@
+{
+  "uid": "POR_USA_GAME__068m12_Portugal_Silva",
+  "game": "POR_USA_GAME",
+  "stratum": "high_vaep",
+  "minute": "68:12",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.0109,
+  "V_optimal": 0.0534,
+  "V_chance": 0.0194,
+  "pct_of_optimal": 0.204,
+  "skill": -0.249,
+  "regret": 0.0425,
+  "human_regret": 0.0426,
+  "beat_player": true,
+  "margin": 0.0426,
+  "sd": 0.018,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-3.1-pro-preview",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/POR_USA_GAME__068m12_Portugal_Silva_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/POR_USA_GAME__068m12_Portugal_Silva_masked.png",
+    "player_map": "eval/prepped_women/POR_USA_GAME__068m12_Portugal_Silva_anon_map.png"
+  },
+  "options": {
+    "A": 0.0044,
+    "B": 0.0109,
+    "C": 0.0088,
+    "SHOOT": 0.0534
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The on-ball player is heavily surrounded in the penalty arc with her back to goal, making a shot impossible. She is currently turning toward the top-right of the broadcast screen (lower *x*, lower *y* on the map). \n\n- **A and C** are located toward the near side (higher *y*), meaning they are outside her current field of vision. Finding them would require a risky, blind turn under intense pressure.\n- **B** is positioned toward the far side (lower *y*) and is directly in her line of sight. B is completely unmarked in the space just outside the defensive cluster. \n\nA simple layoff to B safely breaks the defensive pressure without risking possession, setting up a teammate who is facing the goal with time to shoot or play a penetrating pass.\n\nANSWER: B"
+}

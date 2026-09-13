@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_MAR_GAME__051m52_Belgium_Onana",
+  "game": "BEL_MAR_GAME",
+  "stratum": "low_vaep",
+  "minute": "51:52",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0193,
+  "V_optimal": 0.1394,
+  "V_chance": 0.0571,
+  "pct_of_optimal": 0.138,
+  "skill": -0.459,
+  "regret": 0.1201,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0788,
+  "sd": 0.0508,
+  "coinflip": false,
+  "errored": false,
+  "model": "openrouter/meta-llama/llama-4-maverick",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_MAR_GAME__051m52_Belgium_Onana/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_MAR_GAME__051m52_Belgium_Onana_masked.png",
+    "player_map": "eval/prepped/BEL_MAR_GAME__051m52_Belgium_Onana_anon_map.png"
+  },
+  "options": {
+    "A": 0.0607,
+    "B": 0.0193,
+    "D": 0.0483,
+    "G": 0.0178,
+    "SHOOT": 0.1394
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, D, G.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To determine the best course of action for the player on the ball, let's analyze the information provided by the run-up, final frame, and player map.\n\n1. **Run-Up Analysis**: The sequence of images shows a corner kick being taken by the team in white, with the opposing team (in red and black) defending. The player on the ball, marked as the gold star on the map, is seen receiving the ball in the box. The images indicate a chaotic situation with players from both teams jostling for position.\n\n2. **Final Frame Analysis**: The final frame shows the player on the ball (gold star, labeled \"Q\") in a crowded penalty area. The image suggests that the player is in a challenging position to shoot directly due to the presence of several defenders.\n\n3. **Player Map Analysis**: The map illustrates the positions of the players at the moment the decision is made. The gold star (Q) is positioned near the goal, surrounded by several red circles (opponents) and a few blue circles (teammates). Notably, teammate \"B\" is relatively closer to the goal and appears to have some space.\n\n**Decision Making**:\n- The player on the ball (Q) is in a congested area with multiple opponents nearby.\n- Teammate \"B\" is positioned closer to the goal and has some space, making them a potential passing option.\n- Teammate \"A\" is also visible and appears to be in a relatively better position than \"Q\" to potentially shoot or pass again.\n- \"D\" is not visible on the map, so we cannot consider them for a pass.\n- \"G\" is the goalkeeper and is not a valid passing option.\n\nGiven these observations, the key is to identify the most viable option that allows the team to score without giving away the ball cheaply.\n\n- **SHOOT**: The player on the ball is in a crowded area, and shooting might not be the best option due to the presence of defenders and the goalkeeper.\n- **PASS to A**: \"A\" is positioned outside the immediate congestion and could potentially receive a pass. However, \"A\" is not as close to the goal as \"B\".\n- **PASS to B**: \"B\" is closer to the goal and has some space, making them an attractive option for a pass.\n\nConsidering the positions and the context, passing to \"B\" appears to be the most viable option as they are closer to the goal and have some space, potentially creating a better scoring opportunity.\n\nANSWER: B"
+}

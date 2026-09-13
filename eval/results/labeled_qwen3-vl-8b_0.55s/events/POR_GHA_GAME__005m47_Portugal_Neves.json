@@ -1,0 +1,53 @@
+{
+  "uid": "POR_GHA_GAME__005m47_Portugal_Neves",
+  "game": "POR_GHA_GAME",
+  "stratum": "low_vaep",
+  "minute": "5:47",
+  "answer": "F",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 6,
+  "V_model": 0.0296,
+  "V_optimal": 0.0811,
+  "V_chance": 0.0286,
+  "pct_of_optimal": 0.365,
+  "skill": 0.019,
+  "regret": 0.0515,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0515,
+  "sd": 0.0292,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_GHA_GAME__005m47_Portugal_Neves/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "annotation_videos/POR_GHA_GAME/low_vaep/labeled_image/005m47_Portugal_Neves.png",
+    "player_map": "annotation_videos/POR_GHA_GAME/low_vaep/labeled_image/005m47_Portugal_Neves.png"
+  },
+  "options": {
+    "A": 0.0113,
+    "B": 0.0093,
+    "C": 0.0249,
+    "D": 0.0155,
+    "F": 0.0296,
+    "SHOOT": 0.0811
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, F. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (C) is in a crowded central area, surrounded by multiple defenders (E, J, L, and others). His immediate options are limited. Passing to A, B, or D seems unwise because they are either too far away or not in a position to receive the ball under pressure. F is a viable option, but he is also being marked closely by a defender (J) and is not in a clear channel.\n\nThe best option is to pass to F. F is the only teammate who is positioned in a relatively open space, just outside the defensive line, and is not immediately under pressure from the closest defender. This pass would create an immediate opportunity for F to either shoot or make a quick, dangerous pass into the box. It is a more direct and effective way to break the defensive line than attempting a shot from this position, which would be blocked or saved with high probability.\n\nANSWER: F"
+}

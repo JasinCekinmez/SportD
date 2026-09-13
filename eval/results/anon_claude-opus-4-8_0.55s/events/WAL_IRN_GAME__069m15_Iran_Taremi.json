@@ -1,0 +1,49 @@
+{
+  "uid": "WAL_IRN_GAME__069m15_Iran_Taremi",
+  "game": "WAL_IRN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "69:15",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0187,
+  "V_optimal": 0.0388,
+  "V_chance": 0.0171,
+  "pct_of_optimal": 0.482,
+  "skill": 0.072,
+  "regret": 0.0201,
+  "human_regret": 0.0201,
+  "beat_player": false,
+  "margin": 0.0201,
+  "sd": 0.0107,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__069m15_Iran_Taremi/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__069m15_Iran_Taremi/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__069m15_Iran_Taremi/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__069m15_Iran_Taremi/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__069m15_Iran_Taremi/0.55s_masked/f05.jpg"
+    ],
+    "final_frame": "eval/prepped/WAL_IRN_GAME__069m15_Iran_Taremi_masked.png",
+    "player_map": "eval/prepped/WAL_IRN_GAME__069m15_Iran_Taremi_anon_map.png"
+  },
+  "options": {
+    "D": 0.0066,
+    "C": 0.0078,
+    "B": 0.0138,
+    "A": 0.0187,
+    "SHOOT": 0.0388
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 5 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me read the situation.\n\nThe gold-star player is at roughly x=25, y=35, attacking right-to-left toward the goal at x=0. He's in a congested area with several red defenders around him (I, J, F, H, G nearby).\n\nOptions:\n- **A** (~x=17, y=32): very close to the ball but surrounded by defenders F, H, E right on top of him — a pass there is instantly under pressure inside a crowd. Risky.\n- **B** (~x=22, y=54): out wide/high, but red G is nearby and the angle is poor. Not a scoring threat.\n- **C** (~x=30, y=22): behind the play, deeper, safe outlet but goes away from goal — not progressive.\n- **D** (~x=32, y=38): behind the ball, back toward midfield, no advantage.\n\nLooking at the frames: the ball-carrier has broken into the box area with defenders converging. The goalkeeper is on his line. There's no clean shooting lane — I and J are right in front of him blocking the path to goal, and he's at a tight angle at ~25m out.\n\nThe most dangerous option is the runner making the overlapping/underlapping run. Player A is closest to goal but heavily crowded. However, A is the teammate furthest advanced toward goal on the left, and in these clips the goal comes from a low finish across the keeper. A is inside the box area near the six-yard region with a chance to receive and finish.\n\nA shot from the star's position is blocked by two defenders directly ahead. C and D are backward passes. B is a poor wide angle.\n\nThreading it to **A**, who is closest to goal, is the play that creates the immediate scoring chance — the defenders are goal-side but A is in the finishing position.\n\nANSWER: A"
+}

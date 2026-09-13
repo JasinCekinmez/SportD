@@ -1,0 +1,52 @@
+{
+  "uid": "ENG_FRA_GAME__006m26_France_Mbappé",
+  "game": "ENG_FRA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "6:26",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.0358,
+  "V_optimal": 0.0358,
+  "V_chance": 0.0197,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0185,
+  "beat_player": true,
+  "margin": 0.0185,
+  "sd": 0.0106,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f09.jpg",
+      "eval/prepped/frames/ENG_FRA_GAME__006m26_France_Mbappe/0.55s_masked/f10.jpg"
+    ],
+    "final_frame": "annotation_videos/ENG_FRA_GAME/medium_vaep/labeled_image/006m26_France_Mbappé.png",
+    "player_map": "annotation_videos/ENG_FRA_GAME/medium_vaep/labeled_image/006m26_France_Mbappé.png"
+  },
+  "options": {
+    "B": 0.0062,
+    "A": 0.0172,
+    "SHOOT": 0.0358
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 10 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (E) is in a dangerous position, deep in the opponent’s half, with the goal in sight. The immediate threat is the goalkeeper (C) and the defensive line. The space is tight, and the only viable options are to pass to a teammate or shoot.\n\nLet’s analyze the situation:\n\n- **Passing Options**: The only teammates in a position to receive a pass are A and B. \n    - **A** is positioned centrally, slightly behind the ball, and appears to be moving towards the goal. He is not in a direct line of sight with E, and his position is not ideal for a quick, accurate pass. He is also surrounded by defenders (F and G), making it difficult for him to receive the ball cleanly without being challenged.\n    - **B** is positioned further out on the right flank, but is moving towards the center. He is also under pressure from defenders (H and I), and his position is not ideal for receiving a pass from E. A pass to B would likely be intercepted or result in a turnover.\n\n- **Shooting**: E is positioned in a good shooting position, with the goal in sight. The goalkeeper (C) is positioned centrally, but is not in a position to easily block a shot from E. The defenders are positioned in a way that makes it difficult for them to intercept a shot from E. A shot from E would be a high-percentage chance of scoring.\n\nTherefore, the best option for E is to shoot. This is the most direct and efficient way to score a goal, and it is the best option given the current situation.\n\nANSWER: SHOOT"
+}

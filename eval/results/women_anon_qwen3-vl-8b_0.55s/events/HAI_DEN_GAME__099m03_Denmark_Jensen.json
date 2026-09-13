@@ -1,0 +1,50 @@
+{
+  "uid": "HAI_DEN_GAME__099m03_Denmark_Jensen",
+  "game": "HAI_DEN_GAME",
+  "stratum": "low_vaep",
+  "minute": "99:03",
+  "answer": "B",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0108,
+  "V_optimal": 0.0458,
+  "V_chance": 0.0143,
+  "pct_of_optimal": 0.236,
+  "skill": -0.11,
+  "regret": 0.035,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0199,
+  "sd": 0.0155,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__099m03_Denmark_Jensen/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__099m03_Denmark_Jensen_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__099m03_Denmark_Jensen_anon_map.png"
+  },
+  "options": {
+    "B": 0.0108,
+    "A": 0.0259,
+    "SHOOT": 0.0061
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star, D) is in a crowded, high-pressure area near the opponent's penalty box. The immediate decision is whether to shoot or pass. A shot from this position is highly unlikely to beat the goalkeeper, as the frame shows multiple defenders (E, F, G) in close proximity, with the goalkeeper (H) positioned to react. The angle and distance suggest a low-percentage shot.\n\nThe best option is to pass. The key is to find a teammate who is in space and can receive the ball to continue the attack. Looking at the map:\n\n- **A** is positioned centrally, but is surrounded by opponents (E and F) and is not clearly in a passing lane.\n- **B** is the most viable option. B is positioned slightly behind and to the side of the defender E, creating a clear passing lane. B is not being actively marked by an opponent in a way that would make the pass difficult. B is also positioned to receive the ball and continue the attack towards the goal.\n\nPassing to B allows the team to maintain possession, avoid a risky shot, and create a better scoring opportunity. B can then either shoot or make a more accurate pass into the goal area.\n\nTherefore, the optimal decision is to pass to B.\n\nANSWER: B"
+}

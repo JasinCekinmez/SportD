@@ -1,0 +1,53 @@
+{
+  "uid": "POR_SUI_GAME__081m43_Switzerland_Okafor",
+  "game": "POR_SUI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "81:43",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 6,
+  "V_model": 0.0165,
+  "V_optimal": 0.0271,
+  "V_chance": 0.0131,
+  "pct_of_optimal": 0.609,
+  "skill": 0.242,
+  "regret": 0.0106,
+  "human_regret": 0.0233,
+  "beat_player": true,
+  "margin": 0.0005,
+  "sd": 0.0106,
+  "coinflip": true,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POR_SUI_GAME__081m43_Switzerland_Okafor/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__081m43_Switzerland_Okafor/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__081m43_Switzerland_Okafor/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__081m43_Switzerland_Okafor/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__081m43_Switzerland_Okafor/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__081m43_Switzerland_Okafor/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__081m43_Switzerland_Okafor/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POR_SUI_GAME__081m43_Switzerland_Okafor/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "annotation_videos/POR_SUI_GAME/medium_vaep/labeled_image/081m43_Switzerland_Okafor.png",
+    "player_map": "annotation_videos/POR_SUI_GAME/medium_vaep/labeled_image/081m43_Switzerland_Okafor.png"
+  },
+  "options": {
+    "E": 0.0034,
+    "D": 0.0025,
+    "C": 0.0026,
+    "B": 0.0165,
+    "A": 0.0266,
+    "SHOOT": 0.0271
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (L) is in a deep, central position, surrounded by a compact defensive line. His immediate options are limited by the proximity of defenders A, G, and J, who are all within close striking distance. The space is tight, and a direct shot is highly unlikely to beat the goalkeeper, who is positioned centrally and appears ready to react.\n\nThe best option is to pass to a teammate who can immediately exploit the space behind the defensive line. Looking at the positions, teammate B is the most viable option. B is positioned wide on the right flank, which is a significant area of space that is currently unoccupied by defenders. B is not being marked by a central defender and is in a position to receive the ball, turn, and immediately drive toward the goal or deliver a cross. This pass would bypass the immediate pressure and create a clear opportunity for a goal-scoring chance.\n\nPassing to A, G, or J would be less effective because they are all in direct defensive coverage and would likely be tackled or intercepted. Passing to E, who is further out on the right, would require a longer, more difficult pass that is more likely to be intercepted.\n\nTherefore, the optimal decision is to pass to B, who is in a wide, open position and can create a scoring opportunity.\n\nANSWER: B"
+}

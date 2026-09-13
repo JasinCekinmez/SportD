@@ -1,0 +1,42 @@
+{
+  "uid": "BEL_CAN_GAME__031m58_Canada_David",
+  "game": "BEL_CAN_GAME",
+  "stratum": "low_vaep",
+  "minute": "31:58",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 4,
+  "V_model": 0.1139,
+  "V_optimal": 0.1139,
+  "V_chance": 0.0582,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0626,
+  "sd": 0.0378,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/BEL_CAN_GAME__031m58_Canada_David_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__031m58_Canada_David_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__031m58_Canada_David_anon_map.png"
+  },
+  "options": {
+    "C": 0.047,
+    "B": 0.0206,
+    "A": 0.0513,
+    "SHOOT": 0.1139
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in an excellent scoring position, very close to the goal, just inside the 6-yard box, slightly to the right of center.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The player is at an optimal range for a shot. While there is an opponent (red circle at x=8, y=34) directly in front and slightly to the right, there appears to be a clear lane to shoot towards the left side of the goal. The proximity to the goal means a quick, powerful shot is highly likely to beat the goalkeeper and the nearby defenders. This is a prime, high-percentage scoring opportunity.\n\n2.  **PASS to A (blue circle at x=10, y=38):** Teammate A is also inside the box, but further from the goal line than the player on the ball and is tightly marked by two red opponents (at x=14, y=39 and x=12, y=36). A pass to A would put him under immediate pressure, potentially leading to a loss of possession or a low-quality shot from a less advantageous position.\n\n3.  **PASS to B (blue circle at x=7, y=51):** Teammate B is wide left, outside the 6-yard box, and is also tightly marked by a red opponent (at x=12, y=47). A pass here would be difficult, take the ball away from a central scoring position, and likely result in a cross or a less direct attacking move.\n\n4.  **PASS to C (blue circle at x=24, y=30):** Teammate C is far out on the right wing, outside the penalty area. While C might be relatively free, a pass to C would reset the attack, move the ball away from the immediate goal threat, and would not lead to scoring *soon*.\n\nConsidering the extreme proximity to the goal and the relatively clear shooting lane to the left of the closest defender, a shot is the most direct and highest-probability action to score. The other passing options are either too risky due to tight marking or move the ball away from a prime scoring area.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,42 @@
+{
+  "uid": "ESP_ENG_GAME__043m49_Spain_Oliver",
+  "game": "ESP_ENG_GAME",
+  "stratum": "low_vaep",
+  "minute": "43:49",
+  "answer": "A",
+  "astar": "C",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 4,
+  "V_model": 0.008,
+  "V_optimal": 0.0964,
+  "V_chance": 0.006,
+  "pct_of_optimal": 0.083,
+  "skill": 0.022,
+  "regret": 0.0884,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0878,
+  "sd": 0.0362,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_ENG_GAME__043m49_Spain_Oliver_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_ENG_GAME__043m49_Spain_Oliver_masked.png",
+    "player_map": "eval/prepped_women/ESP_ENG_GAME__043m49_Spain_Oliver_anon_map.png"
+  },
+  "options": {
+    "A": 0.008,
+    "B": 0.0019,
+    "C": 0.0086,
+    "SHOOT": 0.0054
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in an advanced position just outside the penalty box, but the angle to goal is slightly off-center and there are multiple defenders (G, I, J, H) between the ball and the goal. A direct shot from here would be difficult and likely blocked or saved.\n\nLet's evaluate the passing options:\n*   **Pass to C:** Teammate C is tightly marked by two defenders (I and J). A pass to C would be very risky and likely lead to a loss of possession or a poor shot under immediate pressure. This would be giving the ball away cheaply.\n*   **Pass to B:** Teammate B is very wide and deep on the left side. While open, passing to B would move the ball away from the danger area and significantly reduce the immediate scoring threat.\n*   **Pass to A:** Teammate A is positioned more centrally than the player on the ball, but slightly deeper. Crucially, A has a significant amount of space around her, with defenders D and F not applying immediate pressure. A pass to A would allow her to receive the ball, turn, and potentially have a clearer shot at goal from a more central position, or dribble into the box, or play a through ball to a teammate making a run. This pass maintains possession in a dangerous area and creates a better platform for a subsequent attack or shot.\n\nComparing the options, a shot from the gold star's current position is low percentage. Passing to C or B are not optimal for creating a scoring opportunity soon. Passing to A is the best option as it moves the ball to a teammate in space, centrally located, who can then take a more advantageous action towards goal.\n\nANSWER: A"
+}

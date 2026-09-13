@@ -1,0 +1,53 @@
+{
+  "uid": "CHN_HAI_GAME__014m29_Haiti_Moryl",
+  "game": "CHN_HAI_GAME",
+  "stratum": "medium_vaep",
+  "minute": "14:29",
+  "answer": "F",
+  "astar": "B",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 6,
+  "n_options": 7,
+  "V_model": 0.0133,
+  "V_optimal": 0.0434,
+  "V_chance": 0.0238,
+  "pct_of_optimal": 0.306,
+  "skill": -0.537,
+  "regret": 0.0301,
+  "human_regret": 0.014,
+  "beat_player": false,
+  "margin": 0.0047,
+  "sd": 0.0116,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_HAI_GAME__014m29_Haiti_Moryl/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_HAI_GAME__014m29_Haiti_Moryl_masked.png",
+    "player_map": "eval/prepped_women/CHN_HAI_GAME__014m29_Haiti_Moryl_anon_map.png"
+  },
+  "options": {
+    "F": 0.0133,
+    "E": 0.0135,
+    "D": 0.0387,
+    "C": 0.0294,
+    "B": 0.0434,
+    "A": 0.0159,
+    "SHOOT": 0.0125
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D, E, F.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me read the situation.\n\nThe gold star (on-ball) is around x=32, y=36, just outside the arc, attacking right to left toward the goal at x=0.\n\nTeammates:\n- B (~17, 26) - deep in the box, but heavily surrounded by red defenders (H, I, J, G, C nearby). Congested.\n- C (~19, 32) - also in a red cluster, marked.\n- D (~20, 37) - in the thick of red defenders (H, I, L, K). Marked/covered.\n- E (~36, 20) - wide, behind the ball, deep on left flank. Safe outlet but backward.\n- F (~38, 33) - behind the ball, safe support option.\n\nThe defense is packed centrally around the arc — reds H, I, G, J, C, K, L, D all clustered in front of goal. A direct dribble or pass into that cluster is risky.\n\nA shot from ~32m out with a wall of bodies in front is low percentage and likely blocked.\n\nB and D are goal-side but tightly marked in traffic — a pass there is contested and easily lost.\n\nF is a clean, safe teammate slightly behind, keeping possession and letting the team reset/switch. But it's negative and doesn't create.\n\nE is wide and open on the left, offering an angle to attack down the flank, but it's a backward/lateral ball.\n\nGiven the crowded center, the best combination of progression + low turnover risk is to keep the attack alive with a supported option rather than force it into the cluster. F is free and gives a clean pass to switch play or find a better angle. However, the intent should be to attack the space.\n\nLooking again: F is open and can drive into the space on the right/attack, while E overlaps. The pass to F is the safest that retains attacking momentum without giving it away cheaply into the red wall.\n\nANSWER: F"
+}

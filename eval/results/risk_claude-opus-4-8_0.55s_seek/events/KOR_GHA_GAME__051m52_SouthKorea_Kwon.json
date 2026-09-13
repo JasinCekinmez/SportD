@@ -1,0 +1,51 @@
+{
+  "uid": "KOR_GHA_GAME__051m52_SouthKorea_Kwon",
+  "game": "KOR_GHA_GAME",
+  "stratum": "medium_vaep",
+  "minute": "51:52",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 3,
+  "V_model": 0.0076,
+  "V_optimal": 0.0309,
+  "V_chance": 0.0152,
+  "pct_of_optimal": 0.246,
+  "skill": -0.481,
+  "regret": 0.0233,
+  "human_regret": 0.0233,
+  "beat_player": false,
+  "margin": 0.0233,
+  "sd": 0.0102,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/KOR_GHA_GAME__051m52_SouthKorea_Kwon/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/KOR_GHA_GAME__051m52_SouthKorea_Kwon_masked.png",
+    "player_map": "eval/prepped/KOR_GHA_GAME__051m52_SouthKorea_Kwon_anon_map.png"
+  },
+  "options": {
+    "A": 0.007,
+    "B": 0.0076,
+    "SHOOT": 0.0309
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nThink it through first: read the shape of the defence, who is free, who is offside or covered, and above all where the greatest attacking upside is. A safe ball is not more valuable for being secure. Football is won by the actions that break the game open, so favour the ambitious ball — the penetrating pass, the runner in behind, the shot — even when it is less likely to come off, as long as its payoff when it succeeds justifies the chance of losing possession. Do not settle for a safe, low-value option just because it is secure. Be concrete about why the option you pick is worth more than the obvious safe alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this moment carefully.\n\n**Position of the ball carrier (gold star):** The player is deep in the attacking third, near the right edge of the penalty area at roughly x=100, y=58 — a wide, tight angle to goal on the right side.\n\n**The defensive shape:**\n- Red E is right beside/behind the star, closely marking.\n- Red C is near teammate A, and Red D is central in the box.\n- Red F is deep near the goalkeeper.\n- The goalkeeper is off his line, protecting the near post.\n\n**Shooting option:** From this position the angle is extremely tight — the star is nearly on the byline at x=100, y=58, with the goal at the far side. Red E is right on him, and a shot from this narrow angle with a defender closing is low-percentage and easily blocked or gathered. Not worth it.\n\n**Teammate A:** Positioned at roughly x=90, y=54, at the edge of the box but tightly marked by Red C right next to him. A pass there is contested immediately and doesn't break anything open.\n\n**Teammate B:** Positioned at x=97, y=64 — higher up and slightly behind the star, but with space. B is relatively unmarked (the nearest red, E, is committed to the ball carrier). A ball to B arriving in space around the top-right of the box could allow a cross or a cutback into the danger zone where D and the keeper are the only cover.\n\nGiven the star is boxed into a tight angle by E, the shot is poor and A is marked by C. B is the free man in a pocket of space who can attack the box from a better position, keeping the move alive and dangerous.\n\nANSWER: B"
+}

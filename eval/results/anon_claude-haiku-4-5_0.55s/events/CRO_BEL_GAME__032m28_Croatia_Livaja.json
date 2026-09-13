@@ -1,0 +1,53 @@
+{
+  "uid": "CRO_BEL_GAME__032m28_Croatia_Livaja",
+  "game": "CRO_BEL_GAME",
+  "stratum": "low_vaep",
+  "minute": "32:28",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0122,
+  "V_optimal": 0.1472,
+  "V_chance": 0.0506,
+  "pct_of_optimal": 0.083,
+  "skill": -0.398,
+  "regret": 0.135,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0994,
+  "sd": 0.0579,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/CRO_BEL_GAME__032m28_Croatia_Livaja/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__032m28_Croatia_Livaja/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__032m28_Croatia_Livaja/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__032m28_Croatia_Livaja/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__032m28_Croatia_Livaja/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__032m28_Croatia_Livaja/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__032m28_Croatia_Livaja/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__032m28_Croatia_Livaja/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/CRO_BEL_GAME__032m28_Croatia_Livaja/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/CRO_BEL_GAME__032m28_Croatia_Livaja_masked.png",
+    "player_map": "eval/prepped/CRO_BEL_GAME__032m28_Croatia_Livaja_anon_map.png"
+  },
+  "options": {
+    "A": 0.0215,
+    "B": 0.0244,
+    "C": 0.0122,
+    "D": 0.0477,
+    "SHOOT": 0.1472
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "# Analysis\n\n## Reading the Situation\n\n**The on-ball player (gold star):** Located at approximately (95, 33) in the right side of the attacking half, with possession.\n\n**Defending shape:** The opponents have clustered defenders around the box:\n- G, F, E form a defensive wall near the penalty area\n- H positioned high on the back line\n- L at the far post\n- M in goal area\n\n**Attacking teammates' positions:**\n- **A** at (88, 42): Deep, roughly level with the ball carrier, outside the box\n- **B** at (88, 25): Deeper still, below the play\n- **C** at (100, 63): Far forward, near the top corner—extremely advanced\n- **D** (not visible on map—likely off-camera or deep)\n\n## Evaluating Options\n\n**SHOOT:** From this angle (~95m, right flank, outside the box), the shot is tight. The goalkeeper is positioned, defenders block central lanes, and the geometry is poor—low probability of quality chance.\n\n**PASS to A:** Backwards/sideways movement. A is at roughly the same depth and not in a threatening position. Slows momentum.\n\n**PASS to B:** Even deeper. Kills the attack entirely.\n\n**PASS to C:** C is in an extremely advanced position (x ≈ 100, y ≈ 63)—near the top corner of the field. This is a long diagonal switch or cutback opportunity. Given C's positioning high and wide, a pass here:\n- Removes the ball from a congested area\n- Switches play to a player in a dangerous, dangerous position\n- Creates a potential 1v1 or crossing opportunity in the most advanced area\n- Exploits the space the opponents have left on the far flank\n\nC's advanced positioning suggests either a run to create space or a switch of play tactic. This pass unlocks the attack immediately.\n\n## Conclusion\n\n**C** is the answer. He is far advanced, relatively free, and positioned to either cut back or create from the byline. This move shifts play from a congested right flank to the most dangerous attacking area in one pass.\n\nANSWER: C"
+}

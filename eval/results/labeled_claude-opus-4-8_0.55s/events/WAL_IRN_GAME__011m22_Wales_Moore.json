@@ -1,0 +1,52 @@
+{
+  "uid": "WAL_IRN_GAME__011m22_Wales_Moore",
+  "game": "WAL_IRN_GAME",
+  "stratum": "low_vaep",
+  "minute": "11:22",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 6,
+  "V_model": 0.1773,
+  "V_optimal": 0.1773,
+  "V_chance": 0.0497,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1249,
+  "sd": 0.0703,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/WAL_IRN_GAME__011m22_Wales_Moore/0.55s_masked/f07.jpg"
+    ],
+    "final_frame": "annotation_videos/WAL_IRN_GAME/low_vaep/labeled_image/011m22_Wales_Moore.png",
+    "player_map": "annotation_videos/WAL_IRN_GAME/low_vaep/labeled_image/011m22_Wales_Moore.png"
+  },
+  "options": {
+    "A": 0.0106,
+    "B": 0.0159,
+    "C": 0.0146,
+    "D": 0.0272,
+    "E": 0.0524,
+    "SHOOT": 0.1773
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 7 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B, C, D, E. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking moment for the Wales player on the ball (gold dot).\n\n**Reading the situation:**\n- The player in red with the gold dot is a Wales attacker who has broken into the box near the goal, close to the goalkeeper (N).\n- He's very close to goal, on the right side of the six-yard area.\n- The goalkeeper (N) is positioned near his line but the attacker has gotten in behind.\n- M is an Iran defender right beside/on the ball carrier, contesting.\n- The ball is at the attacker's feet in a shooting position, having appeared to volley/reach it.\n\n**Evaluating options:**\n- **A** is deep, near the penalty spot edge - a backward pass that kills the momentum with defenders around.\n- **B** is central but marked and behind, a negative option.\n- **C** is way out on the far right, far from goal - pointless.\n- **D** is far left, deep - no.\n- **E** is central but has defender L right next to him and is further from goal.\n\n**The key insight:** The attacker is inside the six-yard box area, extremely close to goal, having beaten the defensive line. The goalkeeper is committed and slightly off his line. From this range, having gotten in behind the defense, hesitating to pass invites the covering defenders (M, K, I) to close him down. Any pass sideways or backward surrenders a golden position.\n\nAt this proximity with the goal at his mercy and the keeper not perfectly set, the shot is the highest-value action. Passing would waste the penetration already achieved and allow Iran to reorganize.\n\nANSWER: SHOOT"
+}

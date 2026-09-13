@@ -1,0 +1,41 @@
+{
+  "uid": "JPN_CRC_GAME__049m28_Japan_Hasegawa",
+  "game": "JPN_CRC_GAME",
+  "stratum": "medium_vaep",
+  "minute": "49:28",
+  "answer": "B",
+  "astar": "B",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.0626,
+  "V_optimal": 0.0626,
+  "V_chance": 0.0475,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0045,
+  "beat_player": true,
+  "margin": 0.0045,
+  "sd": 0.0165,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/JPN_CRC_GAME__049m28_Japan_Hasegawa_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/JPN_CRC_GAME__049m28_Japan_Hasegawa_masked.png",
+    "player_map": "eval/prepped_women/JPN_CRC_GAME__049m28_Japan_Hasegawa_anon_map.png"
+  },
+  "options": {
+    "A": 0.0218,
+    "B": 0.0626,
+    "SHOOT": 0.0582
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central, dangerous position, just outside the penalty area. However, they are under immediate pressure from opponent D, who is directly in the shooting lane, and also from E, who is closing in from the right. A shot from this position is highly likely to be blocked.\n\nLet's consider the alternatives:\n\n*   **SHOOT:** As mentioned, defender D is directly in front, making a successful shot very improbable. The angle to the goal is decent, but the immediate obstruction is too significant.\n*   **PASS to A:** Teammate A is very wide on the left flank, quite far from the goal. A pass to A would take the ball away from the central attacking zone and reduce the immediate goal threat. While A is open, it would require A to then dribble or cross, effectively restarting the attack from a less dangerous position. This is not the most direct path to scoring.\n*   **PASS to B:** Teammate B is centrally located, slightly to the left and behind the player on the ball, inside the 'D' area. Crucially, defenders D and E are focused on the player with the ball, which means B has more space and a potentially clearer line of sight to the goal. A quick layoff or pass to B would allow B to receive the ball facing the goal, potentially with time to take a shot or make a further play. This pass is short and low-risk, and it maintains the attack's momentum in a central, dangerous area, creating a new angle for a shot or a through ball.\n\nGiven the immediate pressure on the player on the ball and the blocked shooting lane, passing to B is the best option. It allows the team to retain possession in a critical area and gives a teammate in a better position a chance to shoot or make a decisive pass.\n\nANSWER: B"
+}

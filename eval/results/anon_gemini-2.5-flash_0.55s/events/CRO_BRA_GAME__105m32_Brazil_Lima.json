@@ -1,0 +1,43 @@
+{
+  "uid": "CRO_BRA_GAME__105m32_Brazil_Lima",
+  "game": "CRO_BRA_GAME",
+  "stratum": "low_vaep",
+  "minute": "105:32",
+  "answer": "B",
+  "astar": "A",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.046,
+  "V_optimal": 0.2454,
+  "V_chance": 0.0652,
+  "pct_of_optimal": 0.187,
+  "skill": -0.107,
+  "regret": 0.1994,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1443,
+  "sd": 0.0694,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_BRA_GAME__105m32_Brazil_Lima_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CRO_BRA_GAME__105m32_Brazil_Lima_masked.png",
+    "player_map": "eval/prepped/CRO_BRA_GAME__105m32_Brazil_Lima_anon_map.png"
+  },
+  "options": {
+    "D": 0.0623,
+    "C": 0.0643,
+    "B": 0.046,
+    "A": 0.0525,
+    "SHOOT": 0.1011
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (Gold Star, L) is in a dangerous position just outside the box, but he is immediately surrounded by several opponents (H, G, F, E, I) who are forming a defensive wall. A shot from this position is highly likely to be blocked by one of the numerous defenders in front of him.\n\nLet's evaluate the passing options:\n\n*   **PASS to A:** Player A is inside the box but is tightly marked by opponent O. The passing lane is also partially obstructed by other defenders. A pass here would be difficult to complete and A would be under immediate pressure.\n*   **PASS to C:** Player C is just inside the box but is heavily marked by opponent F and E, and the space around him is very congested. This pass carries a high risk of interception or immediate loss of possession.\n*   **PASS to D:** Player D is very deep and wide on the right. A pass to D would effectively move the ball backward and away from the goal, sacrificing the current attacking momentum. It's not an option for scoring soon.\n*   **PASS to B:** Player B is positioned wide on the left, just outside the box. Crucially, B has significant space around him. Opponent I is moving towards him, but B would receive the ball with time to control and assess his options. The passing lane to B appears relatively open. This pass would relieve the immediate pressure on the ball carrier, keep possession in a dangerous zone, and allow B to either take on a defender, cross the ball, or play it back into a central attacking position as other teammates move. It's the most constructive option to continue the attack without giving the ball away cheaply, setting up a potential scoring opportunity soon.\n\nConsidering the defensive congestion in the center and the open space for B, passing to B is the best decision to maintain possession and progress the attack towards a scoring chance.\n\nANSWER: B"
+}

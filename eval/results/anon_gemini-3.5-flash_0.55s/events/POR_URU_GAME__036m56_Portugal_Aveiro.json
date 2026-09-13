@@ -1,0 +1,43 @@
+{
+  "uid": "POR_URU_GAME__036m56_Portugal_Aveiro",
+  "game": "POR_URU_GAME",
+  "stratum": "high_vaep",
+  "minute": "36:56",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0583,
+  "V_optimal": 0.0994,
+  "V_chance": 0.0604,
+  "pct_of_optimal": 0.587,
+  "skill": -0.054,
+  "regret": 0.0411,
+  "human_regret": 0.0411,
+  "beat_player": false,
+  "margin": 0.0146,
+  "sd": 0.0258,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-3.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/POR_URU_GAME__036m56_Portugal_Aveiro_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/POR_URU_GAME__036m56_Portugal_Aveiro_masked.png",
+    "player_map": "eval/prepped/POR_URU_GAME__036m56_Portugal_Aveiro_anon_map.png"
+  },
+  "options": {
+    "A": 0.0286,
+    "B": 0.031,
+    "C": 0.0583,
+    "D": 0.0848,
+    "SHOOT": 0.0994
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "To decide the best option for the player on the ball (Bruno Fernandes), we can analyze the positions of his teammates and the defensive layout:\n\n* **PASS to A or B:** Both are positioned further away from the goal and would reset the attack rather than directly creating a high-value scoring opportunity.\n* **PASS to D:** Player D is making a run toward the near post but is closely watched by the defender **K** and the goalkeeper, leaving very little margin for a successful pass.\n* **SHOOT:** Bruno is at a very tight angle on the edge of the penalty area, making a direct shot highly unlikely to beat the goalkeeper.\n* **PASS to C:** Player **C** (Cristiano Ronaldo) is making a well-timed diagonal run into the center of the penalty box. He has managed to find a pocket of space between defenders **F** and **G**. A lofted cross into this area allows him to use his aerial ability to attempt a header or volley on goal.\n\nIn the match, Bruno Fernandes played this exact cross towards **C**, which flew past the defender and goalkeeper directly into the far corner of the net.\n\nANSWER: C"
+}

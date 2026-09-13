@@ -1,0 +1,43 @@
+{
+  "uid": "URU_KOR_GAME__026m44_Uruguay_Miramontes",
+  "game": "URU_KOR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "26:44",
+  "answer": "C",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": true,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0419,
+  "V_optimal": 0.0553,
+  "V_chance": 0.0302,
+  "pct_of_optimal": 0.758,
+  "skill": 0.467,
+  "regret": 0.0134,
+  "human_regret": 0.0134,
+  "beat_player": false,
+  "margin": 0.0134,
+  "sd": 0.015,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/URU_KOR_GAME__026m44_Uruguay_Miramontes_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/URU_KOR_GAME__026m44_Uruguay_Miramontes_masked.png",
+    "player_map": "eval/prepped/URU_KOR_GAME__026m44_Uruguay_Miramontes_anon_map.png"
+  },
+  "options": {
+    "A": 0.0147,
+    "B": 0.0192,
+    "C": 0.0419,
+    "D": 0.0198,
+    "SHOOT": 0.0553
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a central attacking position, just outside the penalty box, but is also facing immediate pressure from opponent H. There are several red defenders positioned directly in front of the goal, making a shot a low-percentage option with a high chance of being blocked.\n\nLet's evaluate the passing options:\n*   **PASS to A:** Teammate A is behind and to the left of the player on the ball. A pass to A would move the ball backward and sideways, away from the goal, and would likely disrupt the attacking momentum. This option does not lead to an immediate scoring opportunity.\n*   **PASS to B:** Teammate B is very wide and deep on the right wing. A long pass to B would also move the ball away from the central attacking zone and would require significant further play to generate a shot on goal.\n*   **PASS to D:** Teammate D is inside the box but is tightly marked by opponent I. A pass to D would be risky and has a high chance of being intercepted or D losing possession under pressure.\n*   **PASS to C:** Teammate C is high up on the right side, just outside the penalty area, and is relatively unmarked. A diagonal pass to C would move the ball into space and into a dangerous area. C is running forward and would be able to receive the ball with momentum, giving them options to drive towards the goal line, attempt a cross, or even take a shot from a wider angle. This option shifts the point of attack, forces the defense to react, and creates space without forcing a shot through a crowded defense.\n\nConsidering the defensive congestion in the center and the lack of immediate clear shooting lanes, moving the ball to the open player (C) in a forward, wide position is the most strategic choice to create a scoring opportunity while minimizing the risk of losing possession cheaply.\n\nANSWER: C"
+}

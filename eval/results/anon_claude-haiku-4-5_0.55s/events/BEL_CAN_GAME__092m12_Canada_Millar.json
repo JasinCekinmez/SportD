@@ -1,0 +1,53 @@
+{
+  "uid": "BEL_CAN_GAME__092m12_Canada_Millar",
+  "game": "BEL_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "92:12",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 4,
+  "n_options": 5,
+  "V_model": 0.0141,
+  "V_optimal": 0.0478,
+  "V_chance": 0.0246,
+  "pct_of_optimal": 0.295,
+  "skill": -0.451,
+  "regret": 0.0337,
+  "human_regret": 0.0277,
+  "beat_player": false,
+  "margin": 0.0193,
+  "sd": 0.0119,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-haiku-4-5",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/BEL_CAN_GAME__092m12_Canada_Millar/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped/BEL_CAN_GAME__092m12_Canada_Millar_masked.png",
+    "player_map": "eval/prepped/BEL_CAN_GAME__092m12_Canada_Millar_anon_map.png"
+  },
+  "options": {
+    "D": 0.0141,
+    "C": 0.0126,
+    "B": 0.02,
+    "A": 0.0284,
+    "SHOOT": 0.0478
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "Let me analyze this situation systematically.\n\n## Reading the Setup\n\nThe on-ball team (Blue) is attacking RIGHT to LEFT (toward x=0). The player on the ball (gold star) is at approximately (18, 18) in the left half of the field. The opponent's goal is at x=0.\n\n## Analyzing Player Positions\n\n**Blue team (on-ball team):**\n- **Gold star (on ball)**: ~(18, 18) - central, deep in own half\n- **A**: ~(15, 33) - left side, higher up\n- **B**: ~(12, 26) - left side, mid-height\n- **C**: ~(18, 18) - very close to ball carrier, almost in same spot\n- **D**: ~(16, 45) - far left, highest up field\n- **E**: ~(2, 38) - far left, deep but advanced\n\n**Red team (opponents):**\nClustered around the ball area and in the left zone (F, G, H, I, J, K) - they have significant defensive coverage in the left half.\n\n## Assessing Options\n\n**SHOOT**: From ~(18, 18), this is 50+ meters from goal. Completely unrealistic. No shot here.\n\n**PASS analysis:**\n- **Pass to C**: C is essentially at the same location as the ball carrier. Not a useful option.\n- **Pass to A**: A is at ~(15, 33), higher up the left flank but still congested with red defenders (H nearby). Limited space.\n- **Pass to B**: B is at ~(12, 26), on the left side but surrounded by opposition (H, I, K visible). High risk of turnover.\n- **Pass to D**: D is at ~(16, 45) - significantly higher up the left side with space ahead. This is the most advanced blue player and appears to have daylight above him (between opponents).\n- **Pass to E**: E is at ~(2, 38) - very deep, moving backward into own half area. Wrong direction.\n\n## The Decision\n\n**D** is clearly the best option. He is:\n1. The most advanced blue player (highest y-coordinate at 45m)\n2. In space away from immediate red pressure\n3. Positioned to receive and drive forward toward goal\n4. Can create a 2v1 or better attacking opportunity further up the field\n\nPassing to A or B invites immediate pressure in a congested area. Passing to D releases the ball to an open, advanced player who can progress the attack.\n\nANSWER: D"
+}

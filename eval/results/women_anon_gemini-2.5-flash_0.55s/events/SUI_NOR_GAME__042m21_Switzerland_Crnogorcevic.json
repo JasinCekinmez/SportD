@@ -1,0 +1,43 @@
+{
+  "uid": "SUI_NOR_GAME__042m21_Switzerland_Crnogorčević",
+  "game": "SUI_NOR_GAME",
+  "stratum": "medium_vaep",
+  "minute": "42:21",
+  "answer": "A",
+  "astar": "SHOOT",
+  "human": "D",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 5,
+  "V_model": 0.0142,
+  "V_optimal": 0.0383,
+  "V_chance": 0.0166,
+  "pct_of_optimal": 0.371,
+  "skill": -0.112,
+  "regret": 0.0241,
+  "human_regret": 0.0231,
+  "beat_player": false,
+  "margin": 0.024,
+  "sd": 0.0102,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/SUI_NOR_GAME__042m21_Switzerland_Crnogorcevic_masked.png",
+    "player_map": "eval/prepped_women/SUI_NOR_GAME__042m21_Switzerland_Crnogorčević_anon_map.png"
+  },
+  "options": {
+    "A": 0.0142,
+    "B": 0.0089,
+    "C": 0.0074,
+    "D": 0.0143,
+    "SHOOT": 0.0383
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a very congested area, just inside the penalty box. Three red defenders (N, L, J) are converging rapidly. Defender N is directly in the shooting lane, making a direct shot extremely difficult and highly likely to be blocked. Attempting a shot from this position carries a very high risk of losing possession cheaply.\n\nLet's evaluate the passing options:\n\n*   **PASS to D:** Player D is tightly marked by opponent K, and J is also close. A pass to D would likely result in D being dispossessed immediately or being unable to make a meaningful play, thus giving the ball away cheaply.\n*   **PASS to B:** Player B is behind the ball carrier and also appears to be covered by opponent I, with K also in the vicinity. A pass to B would be awkward and B would have to turn, losing critical time and likely encountering immediate pressure. This is also a high-risk pass.\n*   **PASS to C:** Player C is far wide and significantly deeper, well outside the penalty area. While C is open, a pass to this player would move the ball away from the danger zone and not help the team \"score soon.\"\n*   **PASS to A:** Player A is positioned outside the penalty area, slightly to the left of the ball carrier. While A is not in an immediate goal-scoring position, A has relatively more space than the ball carrier or players D and B. Opponent G is nearby but not marking tightly, and O is central. A pass to A would relieve the immediate pressure on the ball carrier, move the ball out of the extremely congested area, and allow A to assess options. A could then potentially take a touch, look for a shot, or play a cross into the box for other teammates. This option prioritizes retaining possession in the attacking third and gives the team a chance to reset and create a new opportunity, rather than forcing a low-percentage shot or a pass into a heavily marked player. It's the best choice to keep the attack alive without giving the ball away cheaply.\n\nGiven the immediate pressure and the blocked shooting lane, shooting is not a good option. Among the pass options, A is the only player who could receive the ball with some space and time, offering the best chance to maintain possession and build a subsequent attack.\n\nThe final decision is to pass to A.\n\nANSWER: A"
+}

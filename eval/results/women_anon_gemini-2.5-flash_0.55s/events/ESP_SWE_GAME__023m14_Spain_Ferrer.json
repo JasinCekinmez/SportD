@@ -1,0 +1,41 @@
+{
+  "uid": "ESP_SWE_GAME__023m14_Spain_Ferrer",
+  "game": "ESP_SWE_GAME",
+  "stratum": "medium_vaep",
+  "minute": "23:14",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.0555,
+  "V_optimal": 0.0555,
+  "V_chance": 0.0423,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0026,
+  "beat_player": true,
+  "margin": 0.0053,
+  "sd": 0.0139,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped_women/ESP_SWE_GAME__023m14_Spain_Ferrer_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped_women/ESP_SWE_GAME__023m14_Spain_Ferrer_masked.png",
+    "player_map": "eval/prepped_women/ESP_SWE_GAME__023m14_Spain_Ferrer_anon_map.png"
+  },
+  "options": {
+    "A": 0.0502,
+    "B": 0.0211,
+    "SHOOT": 0.0555
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball, #17, is on the right wing, just outside the penalty box. She is attacking from left to right.\n\nLet's evaluate the options:\n\n1.  **SHOOT:**\n    *   **Position:** The player is outside the 18-yard box, on a relatively wide angle to the goal.\n    *   **Defenders:** Opponent F is directly in the shooting lane, closing down on the player. Opponents E and H are also nearby.\n    *   **Goalkeeper:** The goalkeeper appears well-positioned to cover her near post.\n    *   **Conclusion:** A shot from this position is low-percentage. The angle is difficult, the distance is significant, and defender F is well-placed to block any attempt. While possible, it's not the most efficient way to score and is likely to be blocked or saved.\n\n2.  **PASS to A:**\n    *   **Position:** Teammate A (#10, blue circle on map) is inside the penalty box, more central than the player on the ball, and closer to goal.\n    *   **Defenders:** Opponent C (red circle on map) is marking A very tightly, almost shoulder-to-shoulder. Opponent F (red circle) is also in the passing lane between the ball-handler and A.\n    *   **Conclusion:** A pass to A is extremely risky. Opponent C is in a perfect position to intercept or challenge A immediately upon receiving the ball. The pass itself is also contested by F. It's highly probable the ball would be given away cheaply.\n\n3.  **PASS to B:**\n    *   **Position:** Teammate B (#14, blue circle on map) is inside the penalty box, central, but further back than A.\n    *   **Defenders:** Opponents D and E (red circles on map) are both very close to B, effectively sandwiching and double-teaming her.\n    *   **Conclusion:** A pass to B is almost certainly an interception. B is completely marked out of the play and has no space to receive or turn. This would be a very cheap turnover in a dangerous area.\n\n**Overall Analysis:**\nAll options present significant challenges. The defense has packed the central area, making passes to teammates A and B very high risk for an interception and cheap turnover. Of the three options, a shot, while low percentage due to the angle, distance, and defender F being in the way, is the least likely to result in a direct, cheap turnover that sets up a counter-attack. A blocked shot could still lead to a corner kick or a rebound opportunity, keeping possession within attacking territory. Forcing a pass into heavy traffic is a greater risk of giving the ball away cheaply.\n\nANSWER: SHOOT"
+}

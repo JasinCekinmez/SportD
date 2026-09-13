@@ -1,0 +1,41 @@
+{
+  "uid": "CRO_CAN_GAME__055m14_Canada_Osorio",
+  "game": "CRO_CAN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "55:14",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": true,
+  "matched_human": false,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.0493,
+  "V_optimal": 0.0493,
+  "V_chance": 0.0362,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0014,
+  "beat_player": true,
+  "margin": 0.0076,
+  "sd": 0.0127,
+  "coinflip": true,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/CRO_CAN_GAME__055m14_Canada_Osorio_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/CRO_CAN_GAME__055m14_Canada_Osorio_masked.png",
+    "player_map": "eval/prepped/CRO_CAN_GAME__055m14_Canada_Osorio_anon_map.png"
+  },
+  "options": {
+    "B": 0.0177,
+    "A": 0.0417,
+    "SHOOT": 0.0493
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) has just dribbled into a dangerous position inside the opponent's penalty area, on the left side. He is attacking from right to left, and his body orientation suggests he is lining up for a shot with his right foot.\n\nLet's evaluate the options:\n\n1.  **SHOOT:** The player is inside the box, relatively close to goal. While defender F is closing down, there is a small window for a shot, especially if it's struck quickly. A well-placed shot from this position has a good chance of scoring or forcing a save. Given the high-leverage position, taking a shot is often the best option here.\n\n2.  **PASS to A:** Teammate A is centrally located, but he is very tightly marked by opponent E, and opponent F is also in close proximity. A pass to A would be difficult to execute cleanly and would likely result in A losing possession or being immediately dispossessed. Furthermore, A's body shape isn't ideal for a quick shot or pass upon receiving. This is a high-risk pass with low reward potential.\n\n3.  **PASS to B:** Teammate B is positioned wider on the left, further away from the goal. While B has a bit more space, a pass to him would take the ball away from the immediate danger zone. B would then need to dribble, cross, or attempt a shot from a less advantageous angle. This option reduces the immediate goal threat created by the gold star player's current position.\n\n**Conclusion:** The player on the ball is in the most threatening position. While under pressure, the direct route to goal is the most impactful choice. Passing to A is too risky due to tight marking, and passing to B moves the ball further from goal, reducing the chance of an immediate score. A quick shot is the best option to capitalize on the attacking momentum and the advantageous position.\n\nANSWER: SHOOT"
+}

@@ -1,0 +1,41 @@
+{
+  "uid": "DEN_TUN_GAME__095m43_Denmark_Damsgaard",
+  "game": "DEN_TUN_GAME",
+  "stratum": "medium_vaep",
+  "minute": "95:43",
+  "answer": "SHOOT",
+  "astar": "B",
+  "human": "B",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0287,
+  "V_optimal": 0.0797,
+  "V_chance": 0.0546,
+  "pct_of_optimal": 0.36,
+  "skill": -1.035,
+  "regret": 0.051,
+  "human_regret": 0.0011,
+  "beat_player": false,
+  "margin": 0.0241,
+  "sd": 0.0208,
+  "coinflip": false,
+  "errored": false,
+  "model": "gemini-2.5-flash",
+  "interval": 0.55,
+  "inputs": {
+    "video": "eval/prepped/DEN_TUN_GAME__095m43_Denmark_Damsgaard_0.55s_masked.mp4",
+    "frames": [],
+    "final_frame": "eval/prepped/DEN_TUN_GAME__095m43_Denmark_Damsgaard_masked.png",
+    "player_map": "eval/prepped/DEN_TUN_GAME__095m43_Denmark_Damsgaard_anon_map.png"
+  },
+  "options": {
+    "A": 0.0555,
+    "B": 0.0797,
+    "SHOOT": 0.0287
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. CLIP - video of the seconds leading up to the moment. It has been slowed down so the movement is easy to follow (you effectively see the play every 0.55s of real time); ignore the slow motion when judging pace. No audio.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking LEFT to RIGHT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is in a good central-right attacking position, approximately 25-30 yards from the goal. He has just carried the ball forward, gaining momentum and a relatively clear view of the goal.\n\nLet's evaluate the options:\n\n*   **PASS to A:** Teammate A is deep inside the penalty box but is heavily marked by opponent F and has opponent H nearby. A's body position also appears to be facing somewhat away from the goal, making a direct shot difficult even if he received the pass. The pass would be risky and likely intercepted or result in A losing possession quickly.\n*   **PASS to B:** Teammate B is very wide on the right wing, almost on the goal line. While B has some space, a pass to this position would take the ball away from the central danger zone and likely lead to a cross, which is a lower-percentage scoring chance compared to a shot from the player's current position. B's angle for a shot would be extremely tight.\n*   **SHOOT:** The player on the ball is in a dangerous position just outside the box. Although opponents D and E are closing in, he has momentum and appears to have a window to get a shot off. Given the difficulty and lower immediate threat of the passing options to A and B, taking a shot from this position is the most direct and potentially rewarding action. A quick shot could catch the goalkeeper or defenders off guard.\n\nConsidering the immediate threat, the player's central position, and the congested or wide positions of his teammates, a shot is the most proactive and direct way to attempt to score.\n\nANSWER: SHOOT"
+}

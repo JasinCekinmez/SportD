@@ -1,0 +1,53 @@
+{
+  "uid": "HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen",
+  "game": "HAI_DEN_GAME",
+  "stratum": "high_vaep",
+  "minute": "80:38",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "A",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 2,
+  "n_options": 5,
+  "V_model": 0.0636,
+  "V_optimal": 0.0817,
+  "V_chance": 0.0423,
+  "pct_of_optimal": 0.778,
+  "skill": 0.541,
+  "regret": 0.0181,
+  "human_regret": 0.0474,
+  "beat_player": true,
+  "margin": 0.018,
+  "sd": 0.0244,
+  "coinflip": true,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f08.jpg",
+      "eval/prepped_women/frames/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "eval/prepped_women/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen_masked.png",
+    "player_map": "eval/prepped_women/HAI_DEN_GAME__080m38_Denmark_Troelsgaard-Nielsen_anon_map.png"
+  },
+  "options": {
+    "D": 0.0106,
+    "C": 0.0214,
+    "B": 0.0636,
+    "A": 0.0342,
+    "SHOOT": 0.0817
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (gold star) is just outside the top of the penalty area, roughly 18-20m from goal, in a central-left position. Let me read the situation.\n\nLooking at the defensive shape: the ball carrier has red defenders G, H, and E immediately around/in front of her, plus A (a teammate) is very close but tightly marked by G. The star is being pressured — H is right in front and E is to the left goal-side.\n\nTeammate options:\n- **A** — extremely close to the star but sandwiched with defender G right on top; a pass there is instantly contested, high turnover risk.\n- **B** — positioned higher (x≈15, y≈38), inside the box, slightly ahead toward goal and appears to have a lane. B is closer to goal and relatively free of an immediate tight marker.\n- **C** — deep and wide low (y≈21), marked closely by defender F; not advancing the attack.\n- **D** — wide right and high on the map (x≈22, y≈51), further from goal and marked by K.\n\nA shot from here is blocked — H is directly in the shooting lane and the star is still around the arc under pressure, not a clean look.\n\nThe best value is **B**, who is inside the penalty area, closer to goal, and in a more dangerous central position than the ball carrier. Sliding the ball to B gets it into a genuine finishing zone and past the immediate cluster of pressure (H/E), whereas A is smothered and C/D are wide and covered.\n\nB beats the alternatives: it advances into the box toward goal, breaks the press, and creates a shooting chance that the star herself doesn't have with H blocking.\n\nANSWER: B"
+}

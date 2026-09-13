@@ -1,0 +1,50 @@
+{
+  "uid": "CHN_ENG_GAME__012m57_England_Hemp",
+  "game": "CHN_ENG_GAME",
+  "stratum": "low_vaep",
+  "minute": "12:57",
+  "answer": "B",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 3,
+  "n_options": 3,
+  "V_model": 0.0244,
+  "V_optimal": 0.1717,
+  "V_chance": 0.0917,
+  "pct_of_optimal": 0.142,
+  "skill": -0.84,
+  "regret": 0.1473,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.0928,
+  "sd": 0.063,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped_women/frames/CHN_ENG_GAME__012m57_England_Hemp/0.55s_masked/f01.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__012m57_England_Hemp/0.55s_masked/f02.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__012m57_England_Hemp/0.55s_masked/f03.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__012m57_England_Hemp/0.55s_masked/f04.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__012m57_England_Hemp/0.55s_masked/f05.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__012m57_England_Hemp/0.55s_masked/f06.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__012m57_England_Hemp/0.55s_masked/f07.jpg",
+      "eval/prepped_women/frames/CHN_ENG_GAME__012m57_England_Hemp/0.55s_masked/f08.jpg"
+    ],
+    "final_frame": "eval/prepped_women/CHN_ENG_GAME__012m57_England_Hemp_masked.png",
+    "player_map": "eval/prepped_women/CHN_ENG_GAME__012m57_England_Hemp_anon_map.png"
+  },
+  "options": {
+    "B": 0.0244,
+    "A": 0.0789,
+    "SHOOT": 0.1717
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 8 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The gold star is inside the box on the left side, close to goal but at a tight angle. The keeper (O in the goal area, well, actually the keeper isn't lettered here but visible) is set. Let me read the situation.\n\nThe player on the ball is at roughly x=11, y=35 — inside the penalty area, but there's a defender C right next to them and F/H clustered around. Shooting from this angle with defenders draped on the star is low-percentage.\n\nTeammate A is at x=13, y=44 — slightly behind and to the side, near the top of the box on the far side. Passing there faces the same cluster of red defenders and doesn't clearly improve the angle.\n\nTeammate B is at x=17, y=16 — near the edge of the six-yard box / penalty area on the lower side, in space. Looking at the final frame, there's a white shirt arriving at the bottom of the box relatively unmarked. A pass across the face of goal to B would find someone in a much better central/finishing position with the keeper committed to the near side.\n\nShooting from the star's tight angle against a set keeper with a defender challenging is worse than sliding it across to B, who is arriving into space and would have a clearer look at goal.\n\nThe cutback/square pass to B beats the shot because it exploits the keeper's near-post commitment and finds a teammate in a better shooting position with less traffic.\n\nANSWER: B"
+}

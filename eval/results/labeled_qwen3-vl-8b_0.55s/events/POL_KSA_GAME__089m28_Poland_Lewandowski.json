@@ -1,0 +1,51 @@
+{
+  "uid": "POL_KSA_GAME__089m28_Poland_Lewandowski",
+  "game": "POL_KSA_GAME",
+  "stratum": "low_vaep",
+  "minute": "89:28",
+  "answer": "SHOOT",
+  "astar": "SHOOT",
+  "human": "SHOOT",
+  "valid": true,
+  "correct": true,
+  "matched_human": true,
+  "rank": 1,
+  "n_options": 3,
+  "V_model": 0.1552,
+  "V_optimal": 0.1552,
+  "V_chance": 0.0848,
+  "pct_of_optimal": 1.0,
+  "skill": 1.0,
+  "regret": 0.0,
+  "human_regret": 0.0,
+  "beat_player": false,
+  "margin": 0.1008,
+  "sd": 0.0529,
+  "coinflip": false,
+  "errored": false,
+  "model": "cocoscilab/llm-ads-qwen",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f06.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f07.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f08.jpg",
+      "eval/prepped/frames/POL_KSA_GAME__089m28_Poland_Lewandowski/0.55s_masked/f09.jpg"
+    ],
+    "final_frame": "annotation_videos/POL_KSA_GAME/low_vaep/labeled_image/089m28_Poland_Lewandowski.png",
+    "player_map": "annotation_videos/POL_KSA_GAME/low_vaep/labeled_image/089m28_Poland_Lewandowski.png"
+  },
+  "options": {
+    "A": 0.0449,
+    "B": 0.0544,
+    "SHOOT": 0.1552
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, two ways:\n\n1. RUN-UP - 9 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. LABELED FRAME - the broadcast frame at the exact instant the decision is made. Every player is tagged with a capital letter, and the player on the ball is marked with a gold dot. This is the decision point.\n\nTHE DECISION\nThe player on the ball is the one with the gold dot.\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered TEAMMATES. The teammates you can pass to are: A, B. Only these letters are legal answers.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "The player on the ball (marked with the gold dot) is in a dangerous position, surrounded by multiple defenders. His immediate options are to pass to a teammate or to shoot. Let's analyze the situation based on the labeled frame and the run-up.\n\nFirst, assess the defensive shape. There are at least three defenders (C, D, E) in close proximity, forming a compact wall. The goalkeeper is not in a position to immediately challenge a shot, but the defensive line is well-organized and pressing. The space for a pass is limited and risky.\n\nNow, evaluate the passing options:\n- **Pass to A**: Player A is running wide on the right flank, but he is not in a position to receive the ball cleanly. He is moving away from the ball carrier and is not in a channel or space that would allow him to immediately threaten the goal. The defender near him (E) is also closing in, making a pass to A a high-risk, low-reward option.\n- **Pass to B**: Player B is running diagonally towards the center, but he is also under immediate pressure from defender E. He is not in a clear passing lane and is not positioned to create a scoring opportunity immediately after receiving the ball.\n\nGiven the tight defensive shape, passing to either A or B would likely result in a turnover or a poor pass that the defense can easily intercept. The defenders are in good positions to close down the space and cut off any passing options.\n\nTherefore, the best option is to **SHOOT**. The player on the ball is in a position where he can take a shot on goal, and the defenders are not in a position to immediately block it. A shot from this position is more likely to score than a pass that would be intercepted or result in a turnover.\n\nANSWER: SHOOT"
+}

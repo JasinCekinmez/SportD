@@ -1,0 +1,50 @@
+{
+  "uid": "MAR_ESP_GAME__034m50_Spain_Moreno",
+  "game": "MAR_ESP_GAME",
+  "stratum": "high_vaep",
+  "minute": "34:50",
+  "answer": "D",
+  "astar": "SHOOT",
+  "human": "C",
+  "valid": true,
+  "correct": false,
+  "matched_human": false,
+  "rank": 5,
+  "n_options": 5,
+  "V_model": 0.0037,
+  "V_optimal": 0.0443,
+  "V_chance": 0.0179,
+  "pct_of_optimal": 0.084,
+  "skill": -0.537,
+  "regret": 0.0406,
+  "human_regret": 0.0331,
+  "beat_player": false,
+  "margin": 0.0253,
+  "sd": 0.0131,
+  "coinflip": false,
+  "errored": false,
+  "model": "claude-opus-4-8",
+  "interval": 0.55,
+  "inputs": {
+    "video": null,
+    "frames": [
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f01.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f02.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f03.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f04.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f05.jpg",
+      "eval/prepped/frames/MAR_ESP_GAME__034m50_Spain_Moreno/0.55s_masked/f06.jpg"
+    ],
+    "final_frame": "eval/prepped/MAR_ESP_GAME__034m50_Spain_Moreno_masked.png",
+    "player_map": "eval/prepped/MAR_ESP_GAME__034m50_Spain_Moreno_anon_map.png"
+  },
+  "options": {
+    "D": 0.0037,
+    "C": 0.019,
+    "B": 0.0092,
+    "A": 0.0132,
+    "SHOOT": 0.0443
+  },
+  "prompt": "You are an elite football (soccer) analyst. Watch this moment and decide what the player on the ball should do next - the choice that best helps his team score soon without giving the ball away cheaply. Judge it on what is visible at the moment the ball is played, not on hindsight.\n\nYou are shown one moment from a match, three ways:\n\n1. RUN-UP - 6 still frames from the seconds leading up to the moment, one every 0.55 seconds of real time, in chronological order. Read them as a sequence: they show who is moving where, and how fast.\n2. FINAL FRAME - the broadcast frame at the exact instant the decision is made. This is the decision point.\n3. PLAYER MAP - a top-down view of that same instant. Every player on camera is a lettered circle. Blue = the on-ball team (T). Red = the opponents (O). The gold star is the player on the ball. The arrow shows which way the on-ball team is attacking.\n\nTHE DECISION\nThe player on the ball is the gold star. They are attacking RIGHT to LEFT (the arrow on the map points the way).\n\nWhat should he do RIGHT NOW? Your options are:\n  - PASS to one of his lettered teammates (the blue circles on the map). The teammates you can pass to are: A, B, C, D.\n  - SHOOT.\n\nReason it through first: read the shape of the defence, who is actually free, who is covered or offside, where the space is. Ask whether a shot from here beats the best available pass. Say concretely why your choice beats the obvious alternatives.\n\nThen end your reply with this line and nothing after it:\n\nANSWER: <letter>\n\nwhere <letter> is one teammate letter (e.g. `ANSWER: E`) or the word SHOOT.",
+  "reply": "I'll analyze this attacking situation for the gold star player.\n\n**Reading the situation:**\n- The gold star player is on the ball just outside the penalty area, right side (from attacking direction), attacking right-to-left toward goal (x=0).\n- The defense is heavily concentrated: red defenders J, I, K, M, F, G, E, H are all packed in and around the box.\n- The star is being closely pressed by defender K (right next to him) and has J, I ahead.\n\n**Evaluating my options:**\n- **Teammate A**: Positioned near the penalty spot area at ~(17, 34), but completely surrounded by defenders F, G, H, and J. Passing there is heavily congested and risky.\n- **Teammate C**: At ~(23, 38), central, but flanked by defenders K and M immediately. Tight passing lane.\n- **Teammate D**: At ~(35, 46), further back and wider, with defender N right next to him. This is a safer recycling option but doesn't threaten goal.\n- **Teammate B**: Not clearly visible/available on the map.\n\n**The shot question:**\nThe star is roughly at (18, 44) — a tight angle from the right side, with defenders I and J directly in the shooting lane toward goal. A shot here would likely be blocked by the wall of red defenders in front.\n\n**Decision:**\nThe area in front of goal is jammed. A shot is blocked. Passing to A or C into that congestion risks losing it cheaply in a dangerous zone. The cleanest, most secure ball that keeps possession and lets the team reset/attack again is to **D**, who is freer with space to receive, turn, and redistribute — maintaining the attack without giving the ball away in a crowd.\n\nWhile D is less directly threatening, the instruction values not giving the ball away cheaply, and the congested central options are high-turnover risk against a compact block.\n\nANSWER: D"
+}
