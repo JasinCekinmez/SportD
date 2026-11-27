@@ -1,12 +1,21 @@
 # SportD: How do VLMs physically strategize?
 
-[![arXiv](https://img.shields.io/badge/arXiv-2607.14616-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2607.14616)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/addisonwu05/sportsd)
-[![Python 3.10](https://img.shields.io/badge/python-3.10-3776AB?logo=python&logoColor=white)](requirements.txt)
+**PhysUnderstand @ NeurIPS 2026 Oral**
+
+<a href="https://neurips.cc/"><img src="assets/badges/neurips.png" alt="PhysUnderstand @ NeurIPS 2026 Oral" height="28"></a>
+[![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2607.14616)
+<a href="https://huggingface.co/datasets/addisonwu05/sportsd"><img src="assets/badges/dataset.png" alt="Dataset" height="28"></a>
+<a href="requirements.txt"><img src="assets/badges/python.png" alt="Python 3.10" height="28"></a>
 
 [Jasin Cekinmez](https://jasincekinmez.github.io/)\*, [Addison J. Wu](https://addisonwu05.github.io/)\*, [Haotian Xia](https://haotianxia.github.io), Kyumin Andrew Shim, Anay Putty, Jinglin Xiao, Zhuohan Liu, Leo Liu, [Weining Shen](https://faculty.sites.uci.edu/weinings/)
 
 \* Equal contribution.
+
+<img src="assets/logos/princeton.png" alt="Princeton University" height="44">&nbsp;&nbsp;
+<img src="assets/logos/rice.png" alt="Rice University" height="44">&nbsp;&nbsp;
+<img src="assets/logos/uci.png" alt="UC Irvine" height="44">&nbsp;&nbsp;
+<img src="assets/logos/nyu.png" alt="New York University" height="44">&nbsp;&nbsp;
+<img src="assets/logos/ucsb.png" alt="UC Santa Barbara" height="44">
 
 ![The SportD task: run-up frames, a top-down map, and one decision](assets/figure1.png)
 
