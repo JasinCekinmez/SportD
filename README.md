@@ -24,7 +24,7 @@
 
 ---
 
-## Findings (from the paper)
+## Findings
 
 - **VLMs decide worse than professional players.** On average, VLMs find the optimal action on 27% of decisions against 35% for the real player, and the gap holds at every rank threshold and, more sharply, in skill.
 - **VLMs are risk-averse.** Models choose lower-variance actions and pass far less progressively than either the optimal action or the real player. Risk tolerance has *converged* across model generations rather than diversified.
