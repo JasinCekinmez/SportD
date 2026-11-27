@@ -5,7 +5,6 @@
 <a href="https://neurips.cc/"><img src="assets/badges/neurips.png" alt="PhysUnderstand @ NeurIPS 2026 Oral" height="28"></a>
 [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2607.14616)
 <a href="https://huggingface.co/datasets/addisonwu05/sportsd"><img src="assets/badges/dataset.png" alt="Dataset" height="28"></a>
-<a href="requirements.txt"><img src="assets/badges/python.png" alt="Python 3.10" height="28"></a>
 
 [Jasin Cekinmez](https://jasincekinmez.github.io/)\*, [Addison J. Wu](https://addisonwu05.github.io/)\*, [Haotian Xia](https://haotianxia.github.io), Kyumin Andrew Shim, Anay Putty, Jinglin Xiao, Zhuohan Liu, Leo Liu, [Weining Shen](https://faculty.sites.uci.edu/weinings/)
 
